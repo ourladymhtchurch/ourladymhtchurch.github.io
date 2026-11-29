@@ -63,6 +63,9 @@
 .schedule__time { font-size: 18px; font-weight: 700; color: var(--slate); }
 .schedule__feast { font-size: 18px; color: var(--slate); }
 .schedule__celebrant { font-size: 16px; font-weight: 700; color: var(--slate); margin-top: 6px; }
+/* Email and cell phone under the priest's name ("priests" in _data/schedule.yml, since 2026-11-28) */
+.schedule__contact { font-size: 16px; color: var(--gray); margin-top: 2px; }
+.schedule__contact a { color: var(--link); font-weight: 700; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 1px; white-space: nowrap; }
 .schedule__meta { font-size: 16px; color: var(--gray); margin-top: 6px; }
 .schedule__note { font-size: 16px; color: var(--gray); margin-top: 6px; font-style: italic; }
 /* MP3 sermon at the bottom of a Mass card ("sermon" in _data/schedule.yml) */

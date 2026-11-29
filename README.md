@@ -49,7 +49,10 @@ resources exactly as written.
 
 - **Mass times**: edit `_data/schedule.yml`. Each Mass is a block with `date`, `time`, `feast`,
   `celebrant` (the priest), `confessions`, `rosary` and an optional `note`. Add or remove blocks
-  as needed. A Mass can also list `sermons` (each with `title`, `by`, `text` and `url`, an MP3
+  as needed. Each priest's email and cell phone go once in the `priests` list in the same
+  file (`name`, `email`, `phone`): every Mass whose `celebrant` is spelled exactly like that
+  `name` shows "Email · Cell phone" under the priest's name. `email` can be an address or a
+  web address (cmri.org's contact form for that priest). A Mass can also list `sermons` (each with `title`, `by`, `text` and `url`, an MP3
   in `assets/audio/` or a web address), shown at the bottom of its card in that order, each
   with a "Listen (MP3)" button. When you delete that Mass's block, its sermons leave the
   page too, so move any you want to keep to `_data/sermons.yml` (the Media page).
