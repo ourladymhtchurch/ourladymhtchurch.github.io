@@ -78,13 +78,18 @@ resources exactly as written.
   `index.html` (`id="indulgences"`), one under the other. The first opens a PDF on the
   website of Immaculate Conception Catholic Church in Sartell, Minnesota
   (immaculateconceptioncmri.org). The second opens the Church Calendar page
-  (`calendar.html`, `/calendar/`), which shows that church's calendar pictures: the month,
-  then the second page of explanations (fast and abstinence, the Calendar Guide). To take a
-  button down, delete its line; to take both down, delete that `<section>`.
-- **Church Calendar page** (`calendar.html`): for a new month, change the title, the
-  description and the first sentence at the top of the file, and the first picture's file
-  name (that church names it after the month, e.g. `Nov.png`; find the new one on its home
-  page), then change the button's words in `index.html`.
+  (`calendar.html`, `/calendar/`), which shows the calendar's pages: November 2026,
+  December 2026 and January 2027, then the page of explanations (the Calendar Guide, fast
+  and abstinence). To take a button down, delete its line; to take both down, delete that
+  `<section>`.
+- **Church Calendar page** (`calendar.html`): each month is one `<figure>`, in order, then
+  the guide page. November and the guide page are pictures on Immaculate Conception's
+  website (that church names each month's picture after the month, e.g. `Nov.png`; find a new one on its
+  home page). December and January are photos of the printed calendar, straightened,
+  turned upright and brightened, in `assets/img/` (`calendar-2026-12.jpg`,
+  `calendar-2027-01.jpg`). When a month is over, delete its `<figure>` and update the title,
+  the description and the first sentence at the top of the file; change the button's words
+  in `index.html` if they name a month.
 - **New to the Chapel?**: its text (the welcome, the conditions for receiving Holy
   Communion, each list line a `<li>`, and why the Chair of Saint Peter is vacant) is in
   `index.html`, above its row of buttons (Dress Code, Modesty in Dress, Father Craig on
