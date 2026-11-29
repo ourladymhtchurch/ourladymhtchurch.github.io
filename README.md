@@ -70,7 +70,7 @@ resources exactly as written.
   and right under the schedule heading. Delete it, or leave it empty, once it no longer
   applies; both boxes disappear.
 - **Home page sections**, top to bottom: the Next Holy Latin Mass card, the "Indulgences
-  Granted for the Faithful Departed" and "Church Calendar, November 2026" buttons, Latest
+  Granted for the Faithful Departed" and "Church Calendar" buttons, Latest
   Sermon, The Liturgical Year, the Holy Latin Mass schedule, New to the Chapel?, Chapel
   News, Featured Content, Prayer Intentions, Devotions, The Papacy and Catholic Unity (the
   open letter), and a Donate band with the PayPal button.
@@ -88,8 +88,8 @@ resources exactly as written.
   home page). December and January are photos of the printed calendar, straightened,
   turned upright and brightened, in `assets/img/` (`calendar-2026-12.jpg`,
   `calendar-2027-01.jpg`). When a month is over, delete its `<figure>` and update the title,
-  the description and the first sentence at the top of the file; change the button's words
-  in `index.html` if they name a month.
+  the description and the first sentence at the top of the file. The home page button
+  says just "Church Calendar", so it needs no change.
 - **New to the Chapel?**: its text (the welcome, the conditions for receiving Holy
   Communion, each list line a `<li>`, and why the Chair of Saint Peter is vacant) is in
   `index.html`, above its row of buttons (Dress Code, Modesty in Dress, Father Craig on
