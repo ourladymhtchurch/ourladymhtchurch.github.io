@@ -52,8 +52,8 @@ resources exactly as written.
   as needed. Each priest's email and cell phone go once in the `priests` list in the same
   file (`name`, `email`, `phone`): every Mass whose `celebrant` is spelled exactly like that
   `name` shows "Email · Cell phone" under the priest's name. `email` can be an address or a
-  web address (cmri.org's contact form for that priest). A Mass can also list `sermons` (each with `title`, `by`, `text` and `url`, an MP3
-  in `assets/audio/` or a web address), shown at the bottom of its card in that order, each
+  web address (cmri.org's contact form for that priest). A Mass can also list `sermons` (each with `title`, `by`, `text` and `url`, the MP3's
+  Google Drive link or another web address; see "Sermon MP3s" below), shown at the bottom of its card in that order, each
   with a "Listen (MP3)" button. When you delete that Mass's block, its sermons leave the
   page too, so move any you want to keep to `_data/sermons.yml` (the Media page).
   The **Next Holy Latin Mass** box at the top of the home page reads this list and shows the first
@@ -140,8 +140,8 @@ resources exactly as written.
   the site: put an `.mp4` in `assets/video/` and a still picture in `assets/img/`, and give the
   card `file:` and `poster:` instead of `youtube:`. GitHub refuses any file over 100 MB, so
   compress videos first (the November 15, 2026 sermon is about 80 MB for 16½ minutes), and
-  remember the whole site should stay under about 1 GB. Add `audio:` (an MP3 in
-  `assets/audio/`) to a video card for a "Listen (MP3)" button under the video. `type: link`
+  remember the whole site should stay under about 1 GB. Add `audio:` (an MP3's Google
+  Drive link, see "Sermon MP3s" below) to a video card for a "Listen (MP3)" button under the video. `type: link`
   opens another page, with an optional picture and button text. Cards show two to a row
   (`wide: true` makes one fill a row, picture or video on the left).
 - **Media page** (`/sermons/`, "Media" in both menus; it was called the Sermons page until
@@ -157,7 +157,7 @@ resources exactly as written.
     video is shown large as the Latest Sermon, and also in the Latest Sermon section of the home page;
     the others form the Video Sermon Archive under it. Each has `title`, `by`, `text`, either
     `file:` + `poster:` (an `.mp4` in `assets/video/` and a picture in `assets/img/`) or
-    `youtube:` (with an optional `start:`), and an optional `audio:` MP3, shown as a "Listen
+    `youtube:` (with an optional `start:`), and an optional `audio:` (the MP3's Google Drive link), shown as a "Listen
     (MP3)" button on the home page's latest-sermon card only: the video cards on the Media
     page have no MP3 button, so also list the MP3 under "Sermons at the Chapel" (below).
     For a new sermon video, add it at the top of `videos:` and leave the older ones in
@@ -173,8 +173,16 @@ resources exactly as written.
     goes into Chapel News, add it at the top of this section too.
   - **MP3 sermons**: the `groups:` ("Sermons at the Chapel", "Sermons of the Saints"). Every
     chapel sermon MP3 goes in "Sermons at the Chapel", whether or not the sermon also has a
-    video. Each has `title`, `by`, `text` and `url` (an MP3 in `assets/audio/` or a web
-    address). Put a new chapel sermon at the top of its group.
+    video. Each has `title`, `by`, `text` and `url` (the MP3's Google Drive link, or another
+    web address). Put a new chapel sermon at the top of its group.
+  - **Sermon MP3s** (since November 30, 2026) are kept in the chapel's Google Drive
+    (info@olmhtchurch.org), in the folder `public` → `mp3`, not on the website, so they don't
+    count toward its 1 GB limit. To add one: upload it to that folder, keeping a name like
+    `sermon-2026-11-29-craig.mp3`; right-click it → **Share** → under "General access"
+    choose **Anyone with the link** (Viewer) → **Copy link**. Paste that link as the `url:`
+    (and as `audio:` on the sermon's video). It looks like
+    `https://drive.google.com/file/d/…/view?usp=sharing` and opens Drive's player, which
+    plays the sermon and has a download button.
 - **About page** (`/about/`): the chapel's story is written in `about.html`, beside the mural.
   Below it, each summary in `_data/about.yml` is its own band (light gray and white in turn)
   with its picture on the left, then the right: Bishop Thuc, Bishop Moisés Carmona, Bishop

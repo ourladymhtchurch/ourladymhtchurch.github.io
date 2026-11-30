@@ -19,8 +19,8 @@
 #                 start (in seconds); or a video file kept on this site: file
 #                 (an .mp4 in assets/video/) and poster (a picture shown before
 #                 it plays). GitHub refuses files over 100 MB, so keep each
-#                 video file well under that. Add audio (an .mp3, in
-#                 assets/audio/ or a web address) for a "Listen (MP3)" button
+#                 video file well under that. Add audio (an MP3's
+#                 Google Drive link or a web address) for a "Listen (MP3)" button
 #                 under the video.
 #   type: audio   an MP3 card (three to a row, after the others). Needs url.
 #                 Sermons belong on the Media page instead (see above).
@@ -66,7 +66,7 @@ items:
     by: "Rev. Father Brendan Hughes, CMRI"
     text: "Sermon for the Feast of Christ the King, Sunday, October 25, 2026, at Our Lady of the Most Holy Trinity Chapel."
     youtube: 6-WruuWnCNw
-    audio: /assets/audio/sermon-2026-10-25-hughes.mp3
+    audio: https://drive.google.com/file/d/1gcyQvHNW4ZtiKbu1F1n0dLZPcmi9SKGi/view
 
   - type: link
     wide: true
