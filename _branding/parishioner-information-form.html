@@ -9,11 +9,15 @@
 
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
       --no-pdf-header-footer --virtual-time-budget=3000 \
-      --print-to-pdf=../assets/pdf/parishioner-information-form.pdf \
+      --print-to-pdf="$HOME/Library/CloudStorage/GoogleDrive-info@olmhtchurch.org/My Drive/public/pdf/parishioner-information-form.pdf" \
       parishioner-information-form.html
 
-  This folder starts with "_", so Jekyll never publishes this source; only the PDF is
-  published.
+  This folder starts with "_", so Jekyll never publishes this source. Since 2026-11-30 the
+  PDF is kept on Google Drive (info@olmhtchurch.org, public/pdf), not in the site, so the
+  command above writes it straight into Drive for desktop's folder. Afterwards, check that
+  its Drive ID (xattr -p 'com.google.drivefs.item-id#S' on the file) still matches the
+  links in index.html and parish-registration.html; if Drive gave it a new ID, share the
+  new file with anyone with the link and update both links.
 -->
 <html lang="en">
 <head>

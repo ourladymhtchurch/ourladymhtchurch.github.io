@@ -36,7 +36,7 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | `about.html`, `contact-us.html`, `donation.html`, `dress-code.html`, `parish-registration.html`, `calendar.html` | The other pages |
 | `documents.html`, `resources.html`, `sermons.html`, `404.html` | The Documents index, Resources page, Media page, not-found page |
 | `_layouts/`, `_includes/`, `_sass/` | The theme: page skeletons, reusable pieces, styles |
-| `assets/img`, `assets/pdf`, `assets/fonts`, `assets/js` | Images, PDFs, web fonts, menu script |
+| `assets/img`, `assets/fonts`, `assets/js` | Images, web fonts, menu script (the PDFs and MP3s are on Google Drive, see "MP3s and PDFs on Google Drive") |
 | `.github/workflows/jekyll.yml` | Builds and publishes the site on GitHub Pages |
 | `archive/static-version.zip` | The earlier plain-HTML version, kept for reference |
 
@@ -54,7 +54,7 @@ resources exactly as written.
   file (`name`, `email`, `phone`): every Mass whose `celebrant` is spelled exactly like that
   `name` shows "Email · Cell phone" under the priest's name. `email` can be an address or a
   web address (cmri.org's contact form for that priest). A Mass can also list `sermons` (each with `title`, `by`, `text` and `url`, the MP3's
-  Google Drive link or another web address; see "Sermon MP3s" below), shown at the bottom of its card in that order, each
+  Google Drive link or another web address; see "MP3s and PDFs on Google Drive" below), shown at the bottom of its card in that order, each
   with a "Listen (MP3)" button. When you delete that Mass's block, its sermons leave the
   page too, so move any you want to keep to `_data/sermons.yml` (the Media page).
   The **Next Holy Latin Mass** box at the top of the home page reads this list and shows the first
@@ -64,9 +64,10 @@ resources exactly as written.
   To flag a change, add `label: "UPDATE:"` to that Mass: the word appears in red in front of
   "Next Holy Latin Mass" in the box while that Mass is the next one.
   The **Bulletins** under the Mass cards are `bulletins:` in the same file: a `title` (the
-  Sunday) and `files`, each a button with `title` and `url`, English first, then Spanish. Put
-  each week's PDFs in `assets/pdf/` (named like `bulletin-2026-11-29-english.pdf`) and delete
-  last week's, since every PDF on the site counts toward its 1 GB limit (about 15 MB a week).
+  Sunday) and `files`, each a button with `title` and `url`, English first, then Spanish. Upload
+  each week's PDFs to the chapel's Google Drive, folder `public` → `pdf` (named like
+  `bulletin-2026-11-29-english.pdf`), share them and paste their links as the `url`s (see
+  "MP3s and PDFs on Google Drive" below), then remove last week's from that folder.
   The box under the Mass cards (the San Antonio mission notice) is `notice:` at the top of
   the same file. Delete it, or leave it empty, to hide the box.
   For urgent news such as a cancellation, `alert:` (also at the top of the file) shows a red
@@ -105,10 +106,10 @@ resources exactly as written.
   (`parish-registration.html`, `/parish-registration/`): how to become a parishioner with a
   Parishioner Information Form from the vestibule, then Contact Us, Call and New to the
   Chapel? buttons. Edit its three paragraphs there. "Parishioner Information Form" in the
-  first paragraph opens the chapel's printable form, `assets/pdf/parishioner-information-form.pdf`
-  (front and back, each 8.5 × 5.5 inches, with the chapel's mural and name). To change the
+  first paragraph opens the chapel's printable form, `parishioner-information-form.pdf` on Google Drive
+  (`public` → `pdf`)   (front and back, each 8.5 × 5.5 inches, with the chapel's mural and name). To change the
   form, edit `_branding/parishioner-information-form.html` and render the PDF again with the
-  Chrome command at the top of that file.
+  Chrome command at the top of that file (it writes the PDF into the Drive folder).
 - **The Liturgical Year** (the day's video, under Latest Sermon): edit
   `_data/liturgical_year.yml`. Each day, take the InPrincipio Podcast's video for that day's
   saint or feast from <https://www.youtube.com/@InPrincipioCast/videos>, and change `title:`
@@ -142,7 +143,7 @@ resources exactly as written.
   card `file:` and `poster:` instead of `youtube:`. GitHub refuses any file over 100 MB, so
   compress videos first (the November 15, 2026 sermon is about 80 MB for 16½ minutes), and
   remember the whole site should stay under about 1 GB. Add `audio:` (an MP3's Google
-  Drive link, see "Sermon MP3s" below) to a video card for a "Listen (MP3)" button under the video. `type: link`
+  Drive link, see "MP3s and PDFs on Google Drive" below) to a video card for a "Listen (MP3)" button under the video. `type: link`
   opens another page, with an optional picture and button text. Cards show two to a row
   (`wide: true` makes one fill a row, picture or video on the left).
 - **Media page** (`/sermons/`, "Media" in both menus; it was called the Sermons page until
@@ -176,14 +177,16 @@ resources exactly as written.
     chapel sermon MP3 goes in "Sermons at the Chapel", whether or not the sermon also has a
     video. Each has `title`, `by`, `text` and `url` (the MP3's Google Drive link, or another
     web address). Put a new chapel sermon at the top of its group.
-  - **Sermon MP3s** (since November 30, 2026) are kept in the chapel's Google Drive
-    (info@olmhtchurch.org), in the folder `public` → `mp3`, not on the website, so they don't
-    count toward its 1 GB limit. To add one: upload it to that folder, keeping a name like
-    `sermon-2026-11-29-craig.mp3`; right-click it → **Share** → under "General access"
-    choose **Anyone with the link** (Viewer) → **Copy link**. Paste that link as the `url:`
-    (and as `audio:` on the sermon's video). It looks like
-    `https://drive.google.com/file/d/…/view?usp=sharing` and opens Drive's player, which
-    plays the sermon and has a download button.
+- **MP3s and PDFs on Google Drive** (since November 30, 2026): the website keeps no MP3s or
+  PDFs of its own, so they don't count toward its 1 GB limit. They are in the chapel's Google
+  Drive (info@olmhtchurch.org): sermon MP3s in the folder `public` → `mp3`, PDFs (bulletins,
+  forms, booklets, documents) in `public` → `pdf`. To add one: upload it to that folder,
+  keeping a name like `sermon-2026-11-29-craig.mp3` or `bulletin-2026-11-29-english.pdf`;
+  right-click it → **Share** → under "General access" choose **Anyone with the link**
+  (Viewer) → **Copy link**. Paste that link wherever the site asks for the file (`url:`,
+  `audio:`, `pdf:`, `file=`). It looks like `https://drive.google.com/file/d/…/view?usp=sharing`
+  and opens Drive's player or PDF viewer, which has a download button. Don't put MP3s or PDFs
+  in `assets/`.
 - **About page** (`/about/`): the chapel's story is written in `about.html`, beside the mural.
   Below it, each summary in `_data/about.yml` is its own band (light gray and white in turn)
   with its picture on the left, then the right: Bishop Thuc, Bishop Moisés Carmona, Bishop
@@ -240,8 +243,8 @@ resources exactly as written.
 
   Markdown (`.md`) or HTML (`.html`) files both work. Optional settings: `title_style`
   (`large` or `plain`), `subtitle`, `subtitle_style` (`plain`, `plain-lg`), `image_position: right`,
-  `intro`, `text_align: center`, `theme: brown`, and `pdf` / `pdf_title` / `pdf_thumb` /
-  `pdf_link_text` to embed a PDF. The page appears at `/documents/<file-name>/` and on the
+  `intro`, `text_align: center`, `theme: brown`, and `pdf` (the PDF's Google Drive link) /
+  `pdf_title` / `pdf_thumb` / `pdf_link_text` to embed a PDF. The page appears at `/documents/<file-name>/` and on the
   Documents page under its category. A document summarized on the About page also gets
   `about:` with its summary's `id` in `_data/about.yml` (Bishop Thuc's declaration has
   `about: bishop-thuc`): it then opens with a light gray title band, "About" above the
@@ -256,8 +259,9 @@ resources exactly as written.
 - **Videos** on other pages: `{% include video.html id="YOUTUBE_ID" title="Title" %}`. Add `start="14"`
   to begin playback 14 seconds in (the `t=14s` part of a YouTube link). For a click-to-play
   thumbnail that loads YouTube only when clicked, use `youtube-facade.html` with the same settings.
-- **PDFs**: put the file in `assets/pdf/` and use
-  `{% include pdf-viewer.html file="/assets/pdf/name.pdf" title="Heading" %}`.
+- **PDFs**: upload the file to the chapel's Google Drive (see "MP3s and PDFs on Google Drive") and use
+  `{% include pdf-viewer.html file="https://drive.google.com/file/d/…/view" title="Heading" %}`:
+  it shows the PDF in Drive's own viewer, with a download link above it.
 - **Colors and fonts**: `_sass/olmht/_variables.scss` (the main brown can also be set with
   `theme_color` in `_config.yml`).
 

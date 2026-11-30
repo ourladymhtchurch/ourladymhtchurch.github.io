@@ -1,14 +1,31 @@
 {%- comment -%}
 Embedded PDF with a download link.
-Usage: {% include pdf-viewer.html file="/assets/pdf/name.pdf" title="Heading" thumb="/assets/img/preview.png" link_text="Download PDF" %}
+Usage: {% include pdf-viewer.html file="https://drive.google.com/file/d/FILE_ID/view" title="Heading" thumb="/assets/img/preview.png" link_text="Download PDF" %}
+Since 2026-11-30 the chapel's PDFs are kept on Google Drive (info@olmhtchurch.org, public/pdf,
+shared with anyone with the link), not in this repo. For a Drive link (…/file/d/FILE_ID/view),
+the PDF is shown with Drive's own viewer (…/file/d/FILE_ID/preview) in an iframe, and the
+download link opens the file's Drive page, which has a download button. Any other address
+(a PDF on another site) is embedded with <object>, with the thumb picture as the fallback.
 {%- endcomment -%}
-{%- assign pdf = include.file | relative_url -%}
+{%- assign pdf = include.file -%}
+{%- assign drive_id = nil -%}
+{%- if pdf contains "drive.google.com/file/d/" -%}
+  {%- assign drive_id = pdf | split: "/file/d/" | last | split: "/" | first | split: "?" | first -%}
+{%- elsif pdf contains "://" -%}
+{%- else -%}
+  {%- assign pdf = pdf | relative_url -%}
+{%- endif -%}
+{%- assign label = include.title | default: include.link_text | default: 'PDF document' | strip_html | escape -%}
 <div class="pdf-viewer">
   {% if include.title %}<p class="pdf-viewer__title">{{ include.title }}</p>{% endif %}
   <a class="pdf-viewer__download" href="{{ pdf }}" target="_blank" rel="noopener">{{ include.link_text | default: "Download PDF" }} <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 2l6 6-6 6z"/></svg></a>
   <div class="pdf-viewer__frame">
-    <object data="{{ pdf }}#toolbar=0&amp;navpanes=0&amp;view=FitH" type="application/pdf" aria-label="{{ include.title | default: include.link_text | default: 'PDF document' | strip_html | escape }}">
+    {%- if drive_id %}
+    <iframe src="https://drive.google.com/file/d/{{ drive_id }}/preview" title="{{ label }}" loading="lazy" allow="fullscreen"></iframe>
+    {%- else %}
+    <object data="{{ pdf }}#toolbar=0&amp;navpanes=0&amp;view=FitH" type="application/pdf" aria-label="{{ label }}">
       <a href="{{ pdf }}" target="_blank" rel="noopener">{% if include.thumb %}<img src="{{ include.thumb | relative_url }}" alt="First page of the PDF">{% else %}Open the PDF{% endif %}</a>
     </object>
+    {%- endif %}
   </div>
 </div>

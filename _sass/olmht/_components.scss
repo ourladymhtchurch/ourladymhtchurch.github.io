@@ -84,8 +84,9 @@
 .pdf-viewer__download:hover { color: var(--brown-hover); }
 .pdf-viewer__download svg { width: 14px; height: 14px; }
 .pdf-viewer__frame { margin: 32px auto 0; max-width: 734px; border: 1px solid var(--rule); background: var(--panel); }
-.pdf-viewer__frame object { display: block; width: 100%; height: 520px; }
-@media (min-width: 768px) { .pdf-viewer__frame object { height: 950px; } }
+.pdf-viewer__frame object,
+.pdf-viewer__frame iframe { display: block; width: 100%; height: 520px; border: 0; }
+@media (min-width: 768px) { .pdf-viewer__frame object, .pdf-viewer__frame iframe { height: 950px; } }
 .pdf-viewer__frame img { width: 100%; }
 
 /* Buttons and forms */
