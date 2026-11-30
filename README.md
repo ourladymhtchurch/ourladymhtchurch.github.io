@@ -27,6 +27,7 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | `_data/prayer.yml` | Prayer Intentions and the quotes under them |
 | `_data/devotions.yml` | Devotions cards: videos, prayers, the Pledge of Modesty |
 | `_data/about.yml` | The summaries below the chapel's story on the About page (Bishop Thuc, Bishop Carmona, Bishop Pivarunas, the CMRI, Submission to the Magisterium) |
+| `_data/true_papacy.yml` | The three parts of the True Papacy page and the talks and writings summarized in each |
 | `_data/navigation.yml` | The menus: primary links, the ☰ drawer, footer links |
 | `_data/resources.yml` | The link groups on the Resources page (the Oath of Fidelity PDF at the bottom of that page is in `resources.html`) |
 | `_data/document_categories.yml` | Section order and descriptions on the Documents page |
@@ -76,7 +77,7 @@ resources exactly as written.
   Granted for the Faithful Departed" and "Church Calendar" buttons, Latest
   Sermon, The Liturgical Year, the Holy Latin Mass schedule, New to the Chapel?, Chapel
   News, Featured Content, Prayer Intentions, Devotions, The Papacy and Catholic Unity (the
-  open letter), and a Donate band with the PayPal button.
+  open letter and a True Papacy button), and a Donate band with the PayPal button.
 - **Indulgences and Church Calendar buttons**: in their own band near the top of
   `index.html` (`id="indulgences"`), one under the other. The first opens a PDF on the
   website of Immaculate Conception Catholic Church in Sartell, Minnesota
@@ -194,6 +195,17 @@ resources exactly as written.
   Bishop Pivarunas's biography and the CMRI's history are on cmri.org; Bishop Thuc's
   declaration and the Submission letter are documents on this site (see `about:` under
   "A new document"). Since November 19, 2026 these five are not in the ☰ menu.
+- **True Papacy page** (`/true-papacy/`, since November 30, 2026): built the same way as
+  the About page. The chapel's position, beside the picture of Pope Boniface VIII, is
+  written in `true-papacy.html`. Below it come three parts from `_data/true_papacy.yml`:
+  The Papacy, The Great Apostasy and Toward a True Pope (addresses such as
+  `/true-papacy/#the-papacy`). Each part opens with a brown band (`eyebrow`, `title`,
+  `intro`) and lists its `items`, with the same fields as the About page's summaries.
+  An item may have a `youtube` id in place of a picture: the video plays on the page when
+  it is clicked. An item with neither shows its text alone, centered. Each summary says
+  whose talk or writing it is, since priests and bishops outside the CMRI speak for
+  themselves. These talks and writings used to be separate links in the ☰ menu
+  ("Catholic Papacy and Unity" and the five links under it) and on the Resources page.
 - **Prayer intentions and quotes**: `_data/prayer.yml`.
 - **Devotions** (the video cards near the bottom): `_data/devotions.yml`. Each card has a
   `group` label, a `title`, a `youtube` id or an `image` (or neither, for a text card), optional
@@ -201,13 +213,16 @@ resources exactly as written.
   (`/#that-id`).
 - **Menus**: `_data/navigation.yml`. Links beginning with `http` open in a new tab. An item
   with `children:` has a list of links under it: in the ☰ menu it opens and closes, and in
-  the row of links (Modesty, Media, Resources) the list drops down when the mouse is over it.
-  Resources lists the same links in both menus; add a new one to both. Modesty,
-  in both menus, lists the five links of the Resources page's Modesty section (`_data/resources.yml`;
-  keep them the same), and in the row of links it opens that section (`/resources/#modesty`). A link to one
+  the row of links (True Papacy, Dress Code, Media, Resources) the list drops down when the
+  mouse is over it. Resources lists the same links in both menus; add a new one to both.
+  True Papacy, in the row of links, drops down the page's three parts; in the ☰ menu it is
+  a plain link to the page. Dress Code, in both menus, lists the five links of the
+  Resources page's Modesty section (`_data/resources.yml`; keep them the same), and in the
+  row of links it opens the Dress Code page (until November 30, 2026, Dress Code and
+  Modesty were two items). A link to one
   section of a page is the page's address, `#` and the section's title in lower case with
   dashes, such as `/sermons/#video-sermons`. The pages summarized on the About page are
-  reached from there, not from the ☰ menu.
+  reached from there, not from the ☰ menu, and so are the talks on the True Papacy page.
 - **A new document**: add a file to `_documents/`, for example `_documents/apostles-creed.md`:
 
   ```

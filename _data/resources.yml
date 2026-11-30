@@ -9,20 +9,11 @@
     - { title: "Congregation of Mary Immaculate Queen (CMRI)", url: "https://cmri.org" }
 
 - title: Catholic Papacy and Unity
-  description: Talks and writings on the papacy and the unity of the Church.
+  description: Talks and writings on the Papacy, the great apostasy and the call for a true Pope.
+  # Since 2026-11-30 the twelve links that were here are summarized on the True Papacy
+  # page (_data/true_papacy.yml); the group keeps its title so /resources/#catholic-papacy-and-unity still works.
   links:
-    - { title: "Bishop Pivarunas on Unity (video)", url: "https://www.youtube.com/shorts/VijomUKdPpw" }
-    - { title: "Bishop Roy: Where Peter is... (video)", url: "https://www.youtube.com/watch?v=-zAWIAvlB7k" }
-    - { title: "Why an Imperfect Council (video)", url: "https://www.youtube.com/watch?v=f5qSqQ93VFM" }
-    - { title: "Transalpine Redemptorists (video)", url: "https://www.youtube.com/watch?v=Q9ZLs-kl7eQ" }
-    - { title: "Suggestions of Fr Zepeda (video)", url: "https://www.youtube.com/watch?v=fV814uE2cKw" }
-    - { title: "Open Letter from the Laity to their Bishops and Clergy", url: "https://www.unamsanctam.org/open-letter" }
-    - { title: "For a True Pope (unamsanctam.org)", url: "http://www.unamsanctam.org" }
-    - { title: "The True Papacy (The Catholic Wire)", url: "https://thecatholicwire.org/the-crisis-in-the-catholic-church/do-we-have-a-bad-pope-or-no-pope-understanding-the-papacy-and-the-passion-of-the-church/" }
-    - { title: "Prophecy of Apostasy", url: "http://www.marienfried.com/catholic%20teachings/prophecy%20of%20apostasy.html" }
-    - { title: "False Ecumenism in Action", url: "http://www.marienfried.com/catholic%20teachings/false%20ecumenism%20in%20action.htm" }
-    - { title: "Satan will deceive if... (video)", url: "https://www.youtube.com/watch?v=7RrUmvqc31g" }
-    - { title: "False Popes versus Infallibility", url: "http://www.marienfried.com/catholic%20teachings/false%20popes%20versus%20infallibility.html" }
+    - { title: "True Papacy", url: "/true-papacy/", note: "(The Papacy, The Great Apostasy, Toward a True Pope)" }
 
 - title: Catechisms / English
   links:

@@ -7,7 +7,8 @@ description: "About Our Lady of the Most Holy Trinity Chapel, a Traditional Roma
 {%- comment -%}
 About page: the chapel's story (written below), then one band for each summary in
 _data/about.yml (Bishop Thuc, Bishop Carmona, Bishop Pivarunas, the CMRI, Submission to
-the Magisterium), then the Donate band. Styles: _sass/olmht/_about.scss.
+the Magisterium), each drawn by _includes/summary-band.html (the True Papacy page uses
+it too), then the Donate band. Styles: _sass/olmht/_about.scss.
 {%- endcomment -%}
 <section class="section">
   <div class="container">
@@ -32,31 +33,7 @@ the Magisterium), then the Donate band. Styles: _sass/olmht/_about.scss.
 
 {% for item in site.data.about.summaries %}
 {%- assign odd = forloop.index0 | modulo: 2 %}
-<section class="section{% if odd == 0 %} section--panel{% endif %} about-summary" id="{{ item.id }}">
-  <div class="container">
-    <div class="about-summary__grid{% if odd == 1 %} about-summary__grid--reverse{% endif %}">
-      <div class="about-summary__media{% if item.frame %} about-summary__media--framed{% endif %}">
-        <img src="{{ item.image | relative_url }}" alt="{{ item.image_alt | escape }}" loading="lazy">
-      </div>
-      <div class="about-summary__body">
-        {% if item.label %}<p class="about-summary__label">{{ item.label }}</p>{% endif %}
-        <h2 class="content-heading content-heading--lg">{{ item.title }}</h2>
-        <div class="rich text text--md text--slate">{{ item.text | markdownify }}</div>
-        {% if item.links %}
-        <p class="about-summary__actions">
-          {%- for link in item.links %}
-          {%- if link.url contains "://" %}
-          <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.title }}</a>
-          {%- else %}
-          <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{{ link.url | relative_url }}">{{ link.title }}</a>
-          {%- endif %}
-          {%- endfor %}
-        </p>
-        {% endif %}
-      </div>
-    </div>
-  </div>
-</section>
+{% if odd == 0 %}{% include summary-band.html item=item panel=true %}{% else %}{% include summary-band.html item=item reverse=true %}{% endif %}
 {% endfor %}
 
 {% include donate-band.html %}

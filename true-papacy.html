@@ -1,0 +1,53 @@
+---
+layout: "default"
+title: "True Papacy"
+permalink: "/true-papacy/"
+description: "Why Our Lady of the Most Holy Trinity Chapel holds that the Chair of St. Peter is vacant, with talks and writings on the Papacy, the great apostasy and the call for a true Pope."
+---
+{%- comment -%}
+True Papacy page (added 2026-11-30 at the user's request, built like the About page): the
+chapel's position (written below, beside Pope Boniface VIII), then the three parts in
+_data/true_papacy.yml, each a brown band followed by one summary band per talk or writing
+(_includes/summary-band.html), then the Donate band. Styles: _sass/olmht/_about.scss
+(the bands) and the .papacy-* rules at its end.
+{%- endcomment -%}
+<section class="section">
+  <div class="container">
+    <h1 class="section-title">True Papacy</h1>
+    <div class="grid grid--4-8 about-intro">
+      <img src="{{ '/assets/img/boniface-viii.jpg' | relative_url }}" alt="Pope Boniface VIII wearing the papal tiara">
+      <div>
+        <h2 class="content-heading content-heading--lg">Where Peter Is, There Is the Church</h2>
+        <p class="about-summary__label">Ubi Petrus, ibi Ecclesia · St. Ambrose</p>
+        <div class="rich text text--md text--slate papacy-intro">
+<p>We are Roman Catholics, and we believe in the Papacy as Our Lord Jesus Christ established it. The Roman Pontiff is the successor of St. Peter, the Vicar of Christ and the visible head of the Church, the rock on which She is built, and Our Lord prayed that his faith might not fail (Luke 22:32). Pope Boniface VIII, pictured here, defined in his bull <a href="{{ '/documents/unam-sanctam/' | relative_url }}"><em>Unam Sanctam</em></a> (1302) that “it is absolutely necessary for salvation that every human creature be subject to the Roman Pontiff.”</p>
+<p>It is because we believe this that we cannot accept as Popes the men who have claimed the papacy since the death of Pope Pius XII in 1958. Because Vatican II teachings, liturgical rites and disciplines contain heresy contrary to what the Catholic Church has always taught for 2,000 years, we arrive at the only logical conclusion that John XXIII, Paul VI, John Paul I, John Paul II, Benedict XVI, Francis I and Leo XIV are illegitimate usurpers of the papal office, who did not, do not and cannot possess papal authority. The Chair of St. Peter is vacant (<em>sede vacante</em>).</p>
+<p>Our Chapel is served by priests of the Congregation of Mary Immaculate Queen (CMRI), sent by His Excellency Bishop Mark A. Pivarunas, CMRI, and the CMRI’s Theological Position explains the present crisis in the Church. We pray for a true and holy Pope soon.</p>
+<p>Below, in three parts, are the talks and writings we recommend on the Papacy, on the great apostasy foretold for the latter times, and on how the Church may once again have a true Pope.</p>
+        </div>
+        <p class="about-summary__actions">
+          <a class="btn" href="https://cmri.org/about-cmri/theological-position-sede-vacante-2/" target="_blank" rel="noopener">The Theological Position of the CMRI</a>
+          {%- for part in site.data.true_papacy.parts %}
+          <a class="btn btn--outline" href="#{{ part.id }}">{{ part.eyebrow }}: {{ part.title }}</a>
+          {%- endfor %}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% for part in site.data.true_papacy.parts %}
+<section class="section section--brown papacy-part" id="{{ part.id }}">
+  <div class="container">
+    <p class="eyebrow">{{ part.eyebrow }}</p>
+    <h2 class="section-title">{{ part.title }}</h2>
+    <div class="rich text text--md papacy-part__intro">{{ part.intro | markdownify }}</div>
+  </div>
+</section>
+{% for item in part.items %}
+{%- assign odd = forloop.index0 | modulo: 2 %}
+{% if odd == 0 %}{% include summary-band.html item=item panel=true heading="h3" %}{% else %}{% include summary-band.html item=item reverse=true heading="h3" %}{% endif %}
+{% endfor %}
+{% endfor %}
+
+{% include donate-band.html %}

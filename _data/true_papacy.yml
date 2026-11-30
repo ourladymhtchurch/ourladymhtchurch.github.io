@@ -1,0 +1,229 @@
+# ---------------------------------------------------------------------------
+# The True Papacy page (true-papacy.html, /true-papacy/): the talks and writings on the
+# Papacy that the ☰ menu used to list one by one ("Catholic Papacy and Unity", "The True
+# Papacy", "Prophecy of Apostasy" and the others), gathered in three parts on 2026-11-30
+# at the user's request, like the About page.
+#
+# parts: each part opens with a brown band (eyebrow, title, intro), then one band per
+# item, light gray and white in turn, the picture or video on the left, then the right.
+#   id:     the part's address on the page, e.g. /true-papacy/#the-papacy (the True
+#           Papacy menus in _data/navigation.yml link to these three)
+#   eyebrow, title, intro (Markdown)
+#   items:  the same fields as the About page's summaries (_data/about.yml):
+#     id, label (the small brown line above the title), title, text (Markdown),
+#     links (buttons: the first brown, the rest outlined; an address with :// or ending
+#     in .pdf opens in a new tab), and one of
+#       image + image_alt (+ frame: true for a crest or a document's first page),
+#       youtube (a video's id, played on the page when clicked; + optional start),
+#       or neither (the text alone, centered).
+#
+# The intro at the top of the page is in true-papacy.html. Write "Holy Latin Mass"
+# wherever the chapel's own words would say "Mass", and She/Her for the Church. Each
+# summary says whose talk or writing it is: clergy outside the CMRI speak for themselves.
+# ---------------------------------------------------------------------------
+parts:
+  - id: the-papacy
+    eyebrow: "Part I"
+    title: "The Papacy"
+    intro: >-
+      What the Church teaches about the Roman Pontiff, and why a public heretic cannot
+      hold the Chair of St. Peter.
+    items:
+      - id: bad-pope-or-no-pope
+        label: "Article · The Reign of Mary"
+        title: "Do We Have a Bad Pope or No Pope?"
+        image: /assets/img/cmri-emblem.jpg
+        image_alt: "Crest of the Congregation of Mary Immaculate Queen: a crowned shield, white and blue, with stars and the monogram of Mary under a cross"
+        frame: true
+        text: >-
+          Mario Derksen's lecture at the CMRI's Fatima Conference of October 2016, printed
+          in the CMRI's magazine *The Reign of Mary*. From the teaching of Pope Pius IX,
+          Pope Leo XIII, the Vatican Council and Pope Boniface VIII's *Unam Sanctam*, he
+          shows that the Papacy is Christ's own guarantee of the true Faith, so that a
+          public heretic cannot be the true Pope: “where the Church is not, there Peter is
+          not, either.” He then traces the Mystical Passion of the Church foretold in
+          Scripture and by Cardinal Manning, when the shepherd is struck and the sheep are
+          scattered, and the certain resurrection that follows it.
+        links:
+          - title: "Read the Article"
+            url: https://thecatholicwire.org/the-crisis-in-the-catholic-church/do-we-have-a-bad-pope-or-no-pope-understanding-the-papacy-and-the-passion-of-the-church/
+
+      - id: satan-will-deceive
+        label: "Lecture · Bishop Pivarunas · 42 minutes"
+        title: "Satan Will Deceive, If Possible, Even the Elect"
+        youtube: 7RrUmvqc31g
+        text: >-
+          In the third part of his lecture at the 2013 Fatima Conference, His Excellency
+          Bishop Mark A. Pivarunas, CMRI, explains papal infallibility as the Vatican
+          Council defined it in 1870, why the cases of Pope Honorius and Pope Liberius do
+          not contradict it, and how the Church's infallibility extends to Her universal
+          laws and Her liturgy. Those who hold that the Chair of Peter is vacant, he says,
+          do not reject the Papacy: it is because they believe in the Papacy as Christ
+          established it that they cannot accept the Vatican II claimants. He closes with
+          the prophecies of Cardinal Manning and Fr. E. Sylvester Berry on the latter
+          times.
+
+      - id: false-popes-versus-infallibility
+        label: "Article · Our Lady of Marienfried Church"
+        title: "False Popes versus Infallibility"
+        image: /assets/img/pdf-cum-ex-apostolatus-officio.png
+        image_alt: "First page of Pope Paul IV's bull Cum ex Apostolatus Officio"
+        frame: true
+        text: >-
+          The Popes from St. Peter to Pius XII taught one Faith, and the Vatican II
+          claimants have taught doctrines contrary to it. Since Christ's promise of
+          infallibility cannot fail, this article concludes that those claimants are not
+          true Popes. With Pope Paul IV's *Cum ex Apostolatus Officio*, St. Robert
+          Bellarmine and St. Francis de Sales, it shows that a heretic cannot become Pope,
+          and that a Pope who fell into manifest heresy would cease to be Pope. It then
+          examines the Novus Ordo, the new rite for consecrating bishops, and false
+          ecumenism. From Our Lady of Marienfried Traditional Catholic Church.
+        links:
+          - title: "Read the Article"
+            url: http://www.marienfried.com/catholic%20teachings/false%20popes%20versus%20infallibility.html
+          - title: "Cum ex Apostolatus Officio (1559)"
+            url: /documents/cum-ex-apostolatus/
+
+  - id: the-great-apostasy
+    eyebrow: "Part II"
+    title: "The Great Apostasy"
+    intro: >-
+      The falling away from the Faith foretold by Scripture, by Our Lady and by the
+      saints, and the false ecumenism by which it has spread.
+    items:
+      - id: prophecy-of-apostasy
+        label: "Article · Our Lady of Marienfried Church"
+        title: "Prophecy of Apostasy"
+        image: /assets/img/miracle-of-the-sun.jpg
+        image_alt: "The crowd at Fatima looking up at the Miracle of the Sun, October 13, 1917"
+        text: >-
+          Was the great falling away foretold? From sources the Church approved before
+          1958, this article gathers the warnings of Our Lady of Good Success, of La
+          Salette, of Fatima and of Marienfried; of saints from St. Hippolytus to St. John
+          Bosco, and of Venerable Anne Catherine Emmerich; and of Pope Leo XIII, Pope St.
+          Pius X and Pope Pius XII. It ends in hope, with Our Lady's promise at Fatima:
+          “In the end, my Immaculate Heart will triumph.” From Our Lady of Marienfried
+          Traditional Catholic Church.
+        links:
+          - title: "Read the Article"
+            url: http://www.marienfried.com/catholic%20teachings/prophecy%20of%20apostasy.html
+
+      - id: false-ecumenism
+        label: "Booklet · Bishop Pivarunas"
+        title: "False Ecumenism"
+        image: /assets/img/pdf-false-ecumenism-booklet-pivarunas.png
+        image_alt: "Cover of the booklet False Ecumenism (Abandoning the religion revealed by God) by Most Rev. Mark A. Pivarunas, CMRI"
+        frame: true
+        text: >-
+          In his booklet *False Ecumenism (Abandoning the religion revealed by God)*,
+          Bishop Pivarunas sets the Church's condemnations of religious indifferentism and
+          false ecumenism, by Pope Pius IX in the *Syllabus of Errors*, by Pope Pius XI in
+          *Mortalium Animos* and by the Code of Canon Law of 1917, beside the teaching of
+          Vatican II, with photographs of the interreligious worship that has followed it.
+          *False Ecumenism in Action*, from Our Lady of Marienfried Traditional Catholic
+          Church, shows more of these acts, from the gathering of religions at Assisi in
+          1986 onward, each beside the Church's own teaching.
+        links:
+          - title: "Read the Booklet (PDF)"
+            url: /assets/pdf/false-ecumenism-booklet-pivarunas.pdf
+          - title: "False Ecumenism in Action"
+            url: http://www.marienfried.com/catholic%20teachings/false%20ecumenism%20in%20action.htm
+
+  - id: toward-a-true-pope
+    eyebrow: "Part III"
+    title: "Toward a True Pope"
+    intro: >-
+      How may the Church once again have a true Pope? Some bishops and priests now call
+      for an Imperfect General Council: a gathering, without a Pope, of the clergy who
+      have kept the Faith, to examine the vacancy of the Holy See and, if need be, to
+      provide for the election of a true Pope, as the Council of Constance ended the
+      Great Western Schism. Our bishop's answer comes first; the other talks give each
+      speaker's own view. With our bishop, we pray for a true and holy Pope soon.
+    items:
+      - id: bishop-pivarunas-on-unity
+        label: "Our Bishop · 3 minutes"
+        title: "An Imperfect General Council Is the Answer, But We Need to Have Unity First"
+        youtube: VijomUKdPpw
+        text: >-
+          Asked on the Catholic Family Podcast how the Church can get a new Pope, Bishop
+          Pivarunas answers Bishop Roy with respect: in theory, yes. With the Council of
+          Constance, which ended the Great Western Schism by the election of Pope Martin V,
+          and theologians such as Cajetan, he grants that when the cardinals are lacking
+          or doubtful, the Church may provide Herself with a head. But, he says, such a
+          council is not possible today unless there is unity among all traditional
+          clergy, and that unity, worldwide, would itself be a sign from God.
+        links:
+          - title: "More from Bishop Pivarunas"
+            url: /sermons/#selected-sermons-or-lectures-of-bishop-pivarunas
+
+      - id: where-peter-is
+        label: "Sermon · Bishop Roy · 39 minutes"
+        title: "Where Peter Is, There Is the Church"
+        youtube: -zAWIAvlB7k
+        text: >-
+          Preaching on the Feast of the Circumcision, January 1, 2026, His Excellency
+          Bishop Pierre Roy of Our Lady of Joy Mission in New Brunswick, Canada, asks how
+          long the faithful must live without a Pope. The Church, he says, never simply
+          waited for God to intervene, nor for the conversion of the modernists: in the
+          Great Western Schism an Imperfect General Council restored Her unity. The clergy,
+          he holds, need not first agree on everything, only that the Chair of Peter is
+          vacant and that something must be done. He asks the faithful to pray, as the
+          Church prayed for St. Peter in chains, that Peter be given back to the Church.
+
+      - id: council-to-elect-a-pope
+        label: "Interview · Bishop Roy · 87 minutes"
+        title: "Should Traditional Catholics Hold a Council to Elect a Pope?"
+        youtube: f5qSqQ93VFM
+        text: >-
+          Bishop Roy, a priest of the Society of St. Pius X until 2016, explains his call
+          to Stephen Kokx of *Integrity Magazine*: the practical, political and
+          theological obstacles to an Imperfect General Council, the question of
+          jurisdiction, and why such a council would not be the “conclavism” of the few who
+          have elected “popes” of their own. He speaks warmly of Bishop Pivarunas, and
+          grants that other bishops disagree with him.
+
+      - id: transalpine-redemptorists
+        label: "Interview · Transalpine Redemptorists · 43 minutes"
+        title: "Transalpine Redemptorists Call for an Imperfect Council"
+        youtube: Q9ZLs-kl7eQ
+        text: >-
+          Fr. Martin Mary and Brother Dismas Maria of the Sons of the Most Holy Redeemer,
+          the Transalpine Redemptorists, tell Stephen Kokx why their community has come to
+          support the Imperfect General Council proposed by Unam Sanctam, as set out in
+          its statement “The Dogma to Steer By.” They see it as the only realistic
+          solution, for the Church, a perfect society, always has within Herself the means
+          to provide Herself with a head.
+
+      - id: father-zepeda-on-the-imperfect-council
+        label: "Interview · Father Zepeda · 56 minutes"
+        title: "My Thoughts and Suggestions Regarding the Imperfect Council"
+        youtube: fV814uE2cKw
+        text: >-
+          Father Carlos Zepeda, CMRI, of The Catholic Wire, speaking for himself and not
+          for the CMRI, which leaves its priests free to discuss questions the Church has
+          not settled, tells Kevin Davis of the Catholic Family Podcast that no one
+          proposes to elect a Pope now, but that the question must be studied and
+          discussed. He suggests an orderly gathering of the traditional clergy, with
+          conferences rather than debates, and four principles it should uphold: the Faith,
+          with Vatican II and false ecumenism condemned; the Commandments; the sacraments
+          in their traditional forms; and the liturgy as it was before Vatican II.
+          Meanwhile, he says, all must keep to prayer, penance and the duties of their
+          state.
+
+      - id: open-letter
+        label: "Unam Sanctam"
+        title: "Open Letter from the Laity to Their Bishops and Clergy"
+        text: >-
+          Unam Sanctam, an association of clergy and laity, works for the convening of an
+          Imperfect General Council. Its Open Letter, signed by Catholics around the world,
+          asks the faithful clergy to put aside their differences, gather in such a
+          council, tell the faithful where the true Pope is and, if necessary, remedy the
+          usurpation of the Throne of Peter. For a true Pope and Catholic unity, please
+          read the Open Letter.
+        links:
+          - title: "Read the Open Letter"
+            url: https://www.unamsanctam.org/open-letter
+          - title: "For a True Pope: unamsanctam.org"
+            url: https://www.unamsanctam.org/
+          - title: "The Bull Unam Sanctam (1302)"
+            url: /documents/unam-sanctam/

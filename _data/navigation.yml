@@ -4,20 +4,28 @@
 #   drawer:  the full menu behind the ☰ button (every page and link, except the five
 #            reached from the About page's summaries since 2026-11-19: Bishop Thuc,
 #            Bishop Carmona, Bishop Pivarunas, the CMRI and Submission to the
-#            Magisterium; their summaries are in _data/about.yml)
+#            Magisterium; their summaries are in _data/about.yml; and, since
+#            2026-11-30, the talks and writings on the True Papacy page, which used to
+#            be the "Catholic Papacy and Unity" group and five links under it; they are
+#            in _data/true_papacy.yml)
 #   footer:  the links in the footer
 # Links that start with http:// or https:// open in a new tab.
-# Page addresses: /about/, /contact-us/, /donation/, /dress-code/, /documents/,
-# /resources/, /sermons/ (the Media page), and /documents/<file-name>/ for anything in
+# Page addresses: /about/, /true-papacy/, /contact-us/, /donation/, /dress-code/,
+# /documents/, /resources/, /sermons/ (the Media page), and /documents/<file-name>/ for anything in
 # the _documents folder. A section of a page is its address plus # and the section's
 # title in lower case with dashes, e.g. /sermons/#video-sermons.
 #
 # children: a list of links under one menu item. In the drawer, the item becomes a
 # heading that opens and closes its list. In the primary row, the item keeps its own
 # url and its children drop down under it when the mouse is over it (Media lists
-# the sections of the Media page; keep both copies of that list the same). Modesty
-# (since 2026-11-22) opens the Resources page's Modesty section and lists all of its
-# links in both menus; keep both lists in step with that section.
+# the sections of the Media page; keep both copies of that list the same).
+# True Papacy (since 2026-11-30) opens the True Papacy page in the primary row, and its
+# drop-down lists the page's three parts (the ids in _data/true_papacy.yml); the
+# drawer has a plain link to the page.
+# Dress Code lists all the links of the Resources page's Modesty section, in both menus
+# (as "Modesty" from 2026-11-22; on 2026-11-30 the user combined the Dress Code and
+# Modesty items into one "Dress Code" item, to make room for True Papacy). In the
+# primary row it opens the Dress Code page. Keep both lists in step with that section.
 # Resources (since 2026-11-27) opens the Resources page in the primary row, and its
 # drop-down lists the same links as the drawer's Resources group; keep both lists the same.
 # ---------------------------------------------------------------------------
@@ -26,10 +34,17 @@ primary:
     url: /
   - title: "About"
     url: /about/
+  - title: "True Papacy"
+    url: /true-papacy/
+    children:
+      - title: "The Papacy"
+        url: /true-papacy/#the-papacy
+      - title: "The Great Apostasy"
+        url: /true-papacy/#the-great-apostasy
+      - title: "Toward a True Pope"
+        url: /true-papacy/#toward-a-true-pope
   - title: "Dress Code"
     url: /dress-code/
-  - title: "Modesty"
-    url: /resources/#modesty
     children:
       - title: "Traditional Catholic Dress Code"
         url: /dress-code/
@@ -109,9 +124,9 @@ drawer:
     url: /
   - title: "About"
     url: /about/
+  - title: "True Papacy"
+    url: /true-papacy/
   - title: "Dress Code"
-    url: /dress-code/
-  - title: "Modesty"
     children:
       - title: "Traditional Catholic Dress Code"
         url: /dress-code/
@@ -145,32 +160,6 @@ drawer:
     url: /resources/
   - title: "Contact Us"
     url: /contact-us/
-  - title: "Catholic Papacy and Unity"
-    children:
-      - title: "Bp Pivarunas on Unity"
-        url: https://www.youtube.com/shorts/VijomUKdPpw
-      - title: "Bp Roy: Where Peter is..."
-        url: https://www.youtube.com/watch?v=-zAWIAvlB7k
-      - title: "Why an Imperfect Council"
-        url: https://www.youtube.com/watch?v=f5qSqQ93VFM
-      - title: "Transalpine Redemptorists"
-        url: https://www.youtube.com/watch?v=Q9ZLs-kl7eQ
-      - title: "Suggestions of Fr Zepeda"
-        url: https://www.youtube.com/watch?v=fV814uE2cKw
-      - title: "Open Letter from Laity"
-        url: https://www.unamsanctam.org/open-letter
-      - title: "For a True Pope"
-        url: http://www.unamsanctam.org
-  - title: "THE TRUE PAPACY"
-    url: https://thecatholicwire.org/the-crisis-in-the-catholic-church/do-we-have-a-bad-pope-or-no-pope-understanding-the-papacy-and-the-passion-of-the-church/
-  - title: "PROPHECY OF APOSTASY"
-    url: http://www.marienfried.com/catholic%20teachings/prophecy%20of%20apostasy.html
-  - title: "FALSE ECUMENISM IN ACTION"
-    url: http://www.marienfried.com/catholic%20teachings/false%20ecumenism%20in%20action.htm
-  - title: "Satan will deceive if..."
-    url: https://www.youtube.com/watch?v=7RrUmvqc31g
-  - title: "False Popes versus Infallibility"
-    url: http://www.marienfried.com/catholic%20teachings/false%20popes%20versus%20infallibility.html
   - title: "Catholic Creeds"
     children:
       - title: "Profession of Faith"
@@ -277,7 +266,7 @@ footer:
     url: https://cmri.org/priests-religious/superior-general-bishop-mark-a-pivarunas-cmri/
   - title: "Cong Mary Imm Queen- CMRI"
     url: https://cmri.org
-  - title: "THE TRUE PAPACY"
-    url: https://thecatholicwire.org/the-crisis-in-the-catholic-church/do-we-have-a-bad-pope-or-no-pope-understanding-the-papacy-and-the-passion-of-the-church/
+  - title: "True Papacy"
+    url: /true-papacy/
   - title: "Dress Code"
     url: /dress-code/

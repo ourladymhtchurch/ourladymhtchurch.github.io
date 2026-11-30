@@ -1,0 +1,54 @@
+{%- comment -%}
+One summary band: a picture or a video beside a short summary with buttons. The About
+page (about.html, from _data/about.yml) and the True Papacy page (true-papacy.html, from
+_data/true_papacy.yml) are built from these bands. Styles: _sass/olmht/_about.scss.
+
+Usage: {% include summary-band.html item=item panel=true reverse=false heading="h3" %}
+  item:     id, label, title, text (Markdown), links (title + url), and one of:
+            image + image_alt (+ frame: true for a crest or a document's first page),
+            youtube (a click-to-play video, + optional start), or neither (text only,
+            centered)
+  panel:    true gives the band the light gray background
+  reverse:  true puts the picture on the right from 768px
+  heading:  the title's tag (default h2)
+Buttons: the first is brown, the rest outlined. An address with :// or ending in .pdf
+opens in a new tab.
+{%- endcomment -%}
+{%- assign s = include.item -%}
+{%- assign tag = include.heading | default: "h2" -%}
+{%- assign media = "image" -%}
+{%- if s.youtube -%}{%- assign media = "video" -%}{%- elsif s.image == nil -%}{%- assign media = "none" -%}{%- endif -%}
+<section class="section{% if include.panel %} section--panel{% endif %} about-summary" id="{{ s.id }}">
+  <div class="container">
+    <div class="about-summary__grid{% if include.reverse %} about-summary__grid--reverse{% endif %}{% if media == 'video' %} about-summary__grid--video{% elsif media == 'none' %} about-summary__grid--text{% endif %}">
+      {%- if media == "image" %}
+      <div class="about-summary__media{% if s.frame %} about-summary__media--framed{% endif %}">
+        <img src="{{ s.image | relative_url }}" alt="{{ s.image_alt | escape }}" loading="lazy">
+      </div>
+      {%- elsif media == "video" %}
+      <div class="about-summary__media about-summary__media--video">
+        {% include youtube-facade.html id=s.youtube start=s.start title=s.title %}
+      </div>
+      {%- endif %}
+      <div class="about-summary__body">
+        {% if s.label %}<p class="about-summary__label">{{ s.label }}</p>{% endif %}
+        <{{ tag }} class="content-heading content-heading--lg">{{ s.title }}</{{ tag }}>
+        <div class="rich text text--md text--slate">{{ s.text | markdownify }}</div>
+        {% if s.links %}
+        <p class="about-summary__actions">
+          {%- for link in s.links %}
+          {%- assign ext = link.url | split: "." | last | downcase %}
+          {%- if link.url contains "://" %}
+          <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.title }}</a>
+          {%- elsif ext == "pdf" %}
+          <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{{ link.url | relative_url }}" target="_blank" rel="noopener">{{ link.title }}</a>
+          {%- else %}
+          <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{{ link.url | relative_url }}">{{ link.title }}</a>
+          {%- endif %}
+          {%- endfor %}
+        </p>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</section>
