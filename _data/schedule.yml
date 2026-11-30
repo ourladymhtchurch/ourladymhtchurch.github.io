@@ -68,12 +68,6 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
-  - date: "Sunday, November 29, 2026"
-    time: "8:00 AM"
-    feast: "First Sunday of Advent (St. Saturninus, M)"
-    celebrant: "Rev. Father Adam Joseph Craig, CMRI"
-    confessions: "7:20 AM"
-    rosary: "7:35 AM"
   - date: "Sunday, December 6, 2026"
     time: "8:00 AM"
     feast: "Second Sunday of Advent (St. Nicholas, BC)"
