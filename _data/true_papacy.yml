@@ -129,6 +129,34 @@ parts:
           - title: "False Ecumenism in Action"
             url: http://www.marienfried.com/catholic%20teachings/false%20ecumenism%20in%20action.htm
 
+      # The lecture in which Bishop Pivarunas goes through the booklet above, page by page
+      # (copies were handed out in the hall); added beside it on 2026-11-30 at the user's
+      # request. The video runs 100 minutes: his lecture until 1:17:20, then a few words
+      # from Bishop Espina.
+      - id: strike-the-shepherd
+        label: "Lecture · Bishop Pivarunas · 77 minutes"
+        title: "“Strike the Shepherd and the Sheep Shall Be Scattered” (Zach. 13:7)"
+        youtube: v6ElD6rhY74
+        text: >-
+          In the 7th Lecture of the 2026 Fatima Conference, October 9, 2026, Bishop
+          Pivarunas takes his listeners through the booklet *False Ecumenism*, page by
+          page. He begins with the words of the prophet Zacharias, which Our Lord applied to
+          His Passion and Pope Leo XIII to his prayer to St. Michael, and with St. Paul's
+          warning that the apostasy must come first. He sets the condemnations of Pope Pius
+          IX and Pope Pius XI beside the interreligious worship of the Vatican II claimants,
+          up to the commemoration of *Nostra Aetate* in October 2025, and traces the Holy
+          Sacrifice from the prophecies of Malachias and the priesthood of Melchisedech to
+          the new rite for consecrating bishops of 1968 and the Novus Ordo of 1969. Where,
+          then, is the Catholic Church today? Since Christ's promise that the gates of hell
+          shall not prevail cannot fail, he answers, this new religion cannot be His Church,
+          and he shows why the claimants cannot be held to be “material” popes. Bishop
+          Espina adds a few words at the end.
+        links:
+          - title: "Read the Booklet (PDF)"
+            url: https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view
+          - title: "More from Bishop Pivarunas"
+            url: /sermons/#selected-sermons-or-lectures-of-bishop-pivarunas
+
   - id: toward-a-true-pope
     eyebrow: "Part III"
     title: "Toward a True Pope"
