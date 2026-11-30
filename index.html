@@ -42,7 +42,7 @@ article: in the same file links to an article (title, by, url), since 2026-11-27
   <div class="container">
     {% if site.data.notices.updated %}<p class="news-updated news-updated--top">{{ site.data.notices.updated }}</p>{% endif %}
     {%- assign article = site.data.notices.article %}
-    {% if article.url %}<p class="news-article rich"><a href="{{ article.url }}" target="_blank" rel="noopener">{{ article.title }}</a>{% if article.by %} by {{ article.by }}{% endif %}</p>{% endif %}
+    {% if article.url %}<p class="news-article rich">{% if article.url contains '://' %}<a href="{{ article.url }}" target="_blank" rel="noopener">{% else %}<a href="{{ article.url | relative_url }}">{% endif %}{{ article.title }}</a>{% if article.by %} by {{ article.by }}{% endif %}{% if article.note %}, {{ article.note }}{% endif %}</p>{% endif %}
     <h2 class="section-title">Latest Sermon</h2>
     <div class="tiles tiles--two">
       {% include sermon-video-tile.html item=site.data.sermons.videos.first wide=true more=true %}
@@ -262,7 +262,7 @@ article: in the same file links to an article (title, by, url), since 2026-11-27
     {% if intro %}<p class="devotions-intro">{{ intro.text }} <span class="quote__attribution">{{ intro.attribution }}</span></p>{% endif %}
     <div class="tiles tiles--three">
       {% for item in site.data.devotions.items %}
-      <article class="tile{% if item.wide %} tile--wide{% endif %}">
+      <article class="tile{% if item.wide %} tile--wide{% endif %}"{% if item.id %} id="{{ item.id }}"{% endif %}>
         {% if item.youtube %}{% include youtube-facade.html id=item.youtube start=item.start title=item.title %}
         {% elsif item.image %}<div class="tile__media"><img src="{{ item.image | relative_url }}" alt="{{ item.image_alt | escape }}" loading="lazy"></div>{% endif %}
         <div class="tile__body">

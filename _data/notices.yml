@@ -5,7 +5,10 @@
 #            Change the date when you post news.
 #   article: an article linked on its own line under the date line (since
 #            2026-11-27): title (the link's words), by (the author, shown after
-#            "by") and url. Leave it out, or empty, to show nothing there.
+#            "by"), note (optional words after a comma) and url. A url with
+#            "://" (another website) opens in a new tab; a url on this site,
+#            like "/#st-andrew-christmas-novena" (a Devotions card's id), opens
+#            in the same tab. Leave it out, or empty, to show nothing there.
 #   items:   short notices, listed under the main news text. Each notice may use
 #            Markdown: links as [text](https://address), *italics*, **bold**.
 #            Example:
@@ -15,11 +18,11 @@
 # The main news text itself (beside the side-altar photo) is near the top of
 # index.html.
 # ---------------------------------------------------------------------------
-updated: "Updated 11.29.26, First Sunday of Advent, St. Saturninus, Martyr, pray for us+"
+updated: "Updated 11.30.26, St. Andrew, Apostle, pray for us+"
 
 article:
-  title: "The Miraculous Medal"
-  by: "Rev. Fr. Dominic Radecki, CMRI"
-  url: "https://cmri.org/articles-on-the-traditional-catholic-faith/the-miraculous-medal/"
+  title: "Saint Andrew Christmas Novena"
+  note: "from November 30 until Christmas"
+  url: "/#st-andrew-christmas-novena"
 
 items: []

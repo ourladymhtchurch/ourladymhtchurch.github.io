@@ -128,7 +128,9 @@ resources exactly as written.
   The "Updated …" date line is `updated:` in `_data/notices.yml`; change its date when you
   post news. Since November 24, 2026 it is shown above the Latest Sermon heading, not under
   the Chapel News heading. An article can be linked on its own line under the date line with
-  `article:` in the same file (`title`, `by`, `url`); delete those lines to remove it. Short
+  `article:` in the same file (`title`, `by`, optional `note` words after a comma, `url`);
+  a `url` on another website opens in a new tab, one on this site (like
+  `/#st-andrew-christmas-novena`, a Devotions card) in the same tab. Delete those lines to remove it. Short
   extra notices go in the same file under `items:`, each as a
   `text:` block (links are written as `[words](https://address)`).
 - **Featured Content** (the CMRI article "The Miraculous Medal" by Rev. Fr. Dominic Radecki,
@@ -186,7 +188,9 @@ resources exactly as written.
   "A new document"). Since November 19, 2026 these five are not in the ☰ menu.
 - **Prayer intentions and quotes**: `_data/prayer.yml`.
 - **Devotions** (the video cards near the bottom): `_data/devotions.yml`. Each card has a
-  `group` label, a `title`, a `youtube` id or an `image`, and optional `text`.
+  `group` label, a `title`, a `youtube` id or an `image` (or neither, for a text card), optional
+  `text`, `wide: true` for a whole row, and an optional `id` for linking straight to the card
+  (`/#that-id`).
 - **Menus**: `_data/navigation.yml`. Links beginning with `http` open in a new tab. An item
   with `children:` has a list of links under it: in the ☰ menu it opens and closes, and in
   the row of links (Modesty, Media, Resources) the list drops down when the mouse is over it.

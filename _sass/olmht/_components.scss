@@ -30,6 +30,7 @@
 }
 @media (min-width: 1024px) { .tiles--three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .tile { display: flex; flex-direction: column; min-width: 0; background: #fff; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; }
+.tile[id] { scroll-margin-top: 24px; }   /* a card linked as /#its-id stops a little below the top of the screen */
 .tile__media { aspect-ratio: 16 / 9; overflow: hidden; background: var(--panel); }   /* overflow keeps the box 16:9 */
 .tile__media img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .tile__body { display: flex; flex-direction: column; flex: 1; padding: 20px 22px 24px; }
