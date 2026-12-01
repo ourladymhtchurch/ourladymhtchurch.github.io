@@ -9,6 +9,8 @@
 #            "://" (another website) opens in a new tab; a url on this site,
 #            like "/#st-andrew-christmas-novena" (a Devotions card's id), opens
 #            in the same tab. Leave it out, or empty, to show nothing there.
+#            Its optional links: (since 2026-12-01) add buttons under it: title
+#            (the button's words), subtitle (optional, a second line) and url.
 #   videos:  large cards at the top of Chapel News, two to a row, above the main
 #            news text (since 2026-11-30). Same fields as a card in
 #            _data/featured.yml: type: video with youtube (the id after "v=")
@@ -30,6 +32,15 @@ article:
   title: "Saint Andrew Christmas Novena"
   note: "from November 30 until Christmas"
   url: "/#st-andrew-christmas-novena"
+  # A video to go with it, as a button under it (added 2026-12-01 at the user's
+  # request, a link at first, then a button): the Catholic Family Podcast's
+  # "St Andrew and the Christmas Novena" (11 minutes 40 seconds, posted
+  # November 29, 2026; the title is the video's own). The same button is at
+  # the end of the novena's Devotions card (_data/devotions.yml).
+  links:
+    - title: "St Andrew and the Christmas&nbsp;Novena"
+      subtitle: "Video by the Catholic Family&nbsp;Podcast"
+      url: "https://www.youtube.com/watch?v=K-m813WPz0U"
 
 # Father Netzel's First Solemn High Mass, Thursday, October 1, 2026, at Mount
 # Saint Michael, from Mater Dei Seminary's YouTube channel (added 2026-11-30 at

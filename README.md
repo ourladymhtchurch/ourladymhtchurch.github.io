@@ -149,7 +149,10 @@ resources exactly as written.
   the Chapel News heading. An article can be linked on its own line under the date line with
   `article:` in the same file (`title`, `by`, optional `note` words after a comma, `url`);
   a `url` on another website opens in a new tab, one on this site (like
-  `/#st-andrew-christmas-novena`, a Devotions card) in the same tab. Delete those lines to remove it. Short
+  `/#st-andrew-christmas-novena`, a Devotions card) in the same tab. Under it, `links:`
+  adds buttons (`title`, an optional second line `subtitle`, `url`); since December 1, 2026
+  it holds a button to the Catholic Family Podcast's video "St Andrew and the Christmas
+  Novena". Delete those lines to remove it. Short
   extra notices go in the same file under `items:`, each as a
   `text:` block (links are written as `[words](https://address)`).
 - **Featured Content** (the CMRI article "The Miraculous Medal" by Rev. Fr. Dominic Radecki,
@@ -230,7 +233,10 @@ resources exactly as written.
 - **Devotions** (the video cards near the bottom): `_data/devotions.yml`. Each card has a
   `group` label, a `title`, a `youtube` id or an `image` (or neither, for a text card), optional
   `text`, `wide: true` for a whole row, and an optional `id` for linking straight to the card
-  (`/#that-id`).
+  (`/#that-id`). Optional `buttons:` go at the bottom of a card (`title`, an optional second
+  line `subtitle`, `url`; another website opens in a new tab), like the video button on the
+  Saint Andrew Christmas Novena card. Write `&nbsp;` between two words to keep them together
+  when a button's words wrap on a phone.
 - **Menus**: `_data/navigation.yml`. Links beginning with `http` open in a new tab. An item
   with `children:` has a list of links under it: in the ☰ menu it opens and closes, and in
   the row of links (True Papacy, Dress Code, Media, Resources) the list drops down when the

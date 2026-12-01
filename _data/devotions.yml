@@ -10,6 +10,9 @@
 #            (good for a card with a long text)
 #   id:      optional. A name for linking straight to the card, as /#that-name
 #            (lowercase words joined by hyphens, unique on the home page)
+#   buttons: optional buttons at the bottom of the card (since 2026-12-01), each
+#            with title (the button's words), subtitle (optional, a second line)
+#            and url. Another website opens in a new tab.
 # "intro" is the quotation shown under the section heading.
 # ---------------------------------------------------------------------------
 
@@ -34,6 +37,11 @@ items:
       New York, [February 6, 1897](https://archive.org/details/ourfavoritenoven0000revd/page/n7/mode/1up)
 
       Source: Lings, A. A. (Comp.). (1897). *Our favorite novenas*. Benziger Brothers. [https://archive.org/details/ourfavoritenoven0000revd](https://archive.org/details/ourfavoritenoven0000revd)
+    # The same video button as under the date line (_data/notices.yml), since 2026-12-01.
+    buttons:
+      - title: "St Andrew and the Christmas&nbsp;Novena"
+        subtitle: "Video by the Catholic Family&nbsp;Podcast"
+        url: "https://www.youtube.com/watch?v=K-m813WPz0U"
 
   - group: "The Holy Rosary"
     title: "The Importance of the Daily Rosary for Our Times"

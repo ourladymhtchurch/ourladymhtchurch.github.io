@@ -36,13 +36,15 @@ remove a button, delete its line; to remove them all, delete this section. {% en
 request on 2026-11-21; above The Liturgical Year since 2026-11-23 (the user's request).
 The "Updated …" date line (updated: in _data/notices.yml) is above its heading since
 2026-11-24, the user's request; it was under the Chapel News heading before. Under it,
-article: in the same file links to an article (title, by, url), since 2026-11-27. {% endcomment %}
+article: in the same file links to an article (title, by, url), since 2026-11-27, and its
+links: add buttons under it (title, optional subtitle as a second line, url), since 2026-12-01. {% endcomment %}
 {% if site.data.sermons.videos.size > 0 %}
 <section class="section section--panel" id="latest-sermon">
   <div class="container">
     {% if site.data.notices.updated %}<p class="news-updated news-updated--top">{{ site.data.notices.updated }}</p>{% endif %}
     {%- assign article = site.data.notices.article %}
-    {% if article.url %}<p class="news-article rich">{% if article.url contains '://' %}<a href="{{ article.url }}" target="_blank" rel="noopener">{% else %}<a href="{{ article.url | relative_url }}">{% endif %}{{ article.title }}</a>{% if article.by %} by {{ article.by }}{% endif %}{% if article.note %}, {{ article.note }}{% endif %}</p>{% endif %}
+    {% if article.url %}<p class="news-article rich">{% if article.url contains '://' %}<a href="{{ article.url }}" target="_blank" rel="noopener">{% else %}<a href="{{ article.url | relative_url }}">{% endif %}{{ article.title }}</a>{% if article.by %} by {{ article.by }}{% endif %}{% if article.note %}, {{ article.note }}{% endif %}
+      {%- for l in article.links %}<span class="news-article__button">{% if l.url contains '://' %}<a class="btn" href="{{ l.url }}" target="_blank" rel="noopener">{% else %}<a class="btn" href="{{ l.url | relative_url }}">{% endif %}{{ l.title }}{% if l.subtitle %}<br>{{ l.subtitle }}{% endif %}</a></span>{% endfor %}</p>{% endif %}
     <h2 class="section-title">Latest Sermon</h2>
     <div class="tiles tiles--two">
       {% include sermon-video-tile.html item=site.data.sermons.videos.first wide=true more=true %}
@@ -267,6 +269,10 @@ article: in the same file links to an article (title, by, url), since 2026-11-27
           {% if item.group %}<p class="tile__label">{{ item.group }}</p>{% endif %}
           <h3 class="tile__title">{{ item.title }}</h3>
           {% if item.text %}<div class="tile__text rich">{{ item.text | markdownify }}</div>{% endif %}
+          {%- comment %} buttons: in _data/devotions.yml (title, optional subtitle, url), since 2026-12-01 {% endcomment %}
+          {% if item.buttons %}<p class="tile__actions tile__actions--row">
+            {%- for b in item.buttons %}{% if b.url contains '://' %}<a class="btn btn--outline" href="{{ b.url }}" target="_blank" rel="noopener">{% else %}<a class="btn btn--outline" href="{{ b.url | relative_url }}">{% endif %}{{ b.title }}{% if b.subtitle %}<br>{{ b.subtitle }}{% endif %}</a>{% endfor -%}
+          </p>{% endif %}
         </div>
       </article>
       {% endfor %}
