@@ -91,6 +91,10 @@ resources exactly as written.
   Minnesota) was in that band until December 1, 2026; it is now under the second prayer
   intention (`buttons:` in `_data/prayer.yml`: `after`, the intention's number, `title`
   and `url`).
+- **The altar photo at the top of the home page** is `assets/img/hero.jpg`. To change it,
+  replace that file with another picture of the same name (a JPEG with no location data;
+  a picture saved from a chat or a message usually has none), and describe the new picture
+  in the `alt="…"` text in `_includes/hero.html`, for those who can't see it.
 - **Chapel email and Church Calendar button** (since December 1, 2026): at the top of the
   home page, under the chapel's phone number (`_includes/hero.html`). The email is `email:`
   under `chapel:` in `_config.yml`. The button opens the Church Calendar page
