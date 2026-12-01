@@ -20,7 +20,12 @@
 #                 start (in seconds); or a video file kept on this site: file
 #                 (an .mp4 in assets/video/) and poster (a picture shown before
 #                 it plays). GitHub refuses files over 100 MB, so keep each
-#                 video file well under that. Add audio (an MP3's
+#                 video file well under that. Or a Rumble video (since
+#                 2026-12-01): rumble (the video's address on Rumble),
+#                 rumble_id (its embed id, the part after /embed/ in the
+#                 "html" that https://rumble.com/api/Media/oembed.json?url=
+#                 followed by the video's address gives) and poster (the
+#                 "thumbnail_url" given there). Add audio (an MP3's
 #                 Google Drive link or a web address) for a "Listen (MP3)" button
 #                 under the video.
 #   type: audio   an MP3 card (three to a row, after the others). Needs url.

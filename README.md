@@ -22,7 +22,7 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | `_data/schedule.yml` | **Holy Latin Mass schedule** (home page) |
 | `_data/notices.yml` | Chapel News: the "Updated" line, the video cards at its top and short notices |
 | `_data/liturgical_year.yml` | The Liturgical Year: the day's saint or feast video (home page, under Latest Sermon) |
-| `_data/featured.yml` | Featured Content cards: other videos, conference recordings, links (the latest sermon has its own section, from `sermons.yml`) |
+| `_data/featured.yml` | Featured Content cards: other videos, conference recordings, links (the latest sermon has its own section, from `sermons.yml`, with `home_videos:` under it) |
 | `_data/sermons.yml` | **Media page** (`/sermons/`): recordings of the Holy Latin Mass, the chapel's sermon videos (newest first), Bishop Pivarunas' sermons and lectures, and the MP3 sermons, in groups |
 | `_data/prayer.yml` | Prayer Intentions and the quotes under them |
 | `_data/devotions.yml` | Devotions cards: videos, prayers, the Pledge of Modesty |
@@ -125,6 +125,10 @@ resources exactly as written.
   video in `_data/sermons.yml` (see Media page below), with its "Listen (MP3)" and "More
   sermons" buttons. Older sermons are not given their own cards on the home page. The
   "Updated …" date line above its heading comes from `_data/notices.yml` (see Chapel News).
+  Since December 1, 2026, `home_videos:` in `_data/sermons.yml` adds more video cards under
+  the latest sermon, with the same fields as a Featured Content card (see
+  `_data/featured.yml`): first Father Craig's first sermon, on Rumble. Write
+  `home_videos: []` to show the latest sermon alone.
 - **Chapel News**: since November 30, 2026 it opens with large video cards, two to a row:
   `videos:` in `_data/notices.yml`, with the same fields as a Featured Content card (see
   `_data/featured.yml`), first Father Netzel's sermon at his First Solemn High Mass, then
@@ -267,6 +271,9 @@ resources exactly as written.
 - **Videos** on other pages: `{% include video.html id="YOUTUBE_ID" title="Title" %}`. Add `start="14"`
   to begin playback 14 seconds in (the `t=14s` part of a YouTube link). For a click-to-play
   thumbnail that loads YouTube only when clicked, use `youtube-facade.html` with the same settings.
+  A **Rumble** video (since December 1, 2026) works the same way on a card: `rumble:` (the video's
+  address), `rumble_id:` and `poster:`, as explained at the top of `_data/featured.yml`; on other
+  pages, use `rumble-facade.html` (`id`, `url`, `poster`, `title`).
 - **PDFs**: upload the file to the chapel's Google Drive (see "MP3s and PDFs on Google Drive") and use
   `{% include pdf-viewer.html file="https://drive.google.com/file/d/…/view" title="Heading" %}`:
   it shows the PDF in Drive's own viewer, with a download link above it.

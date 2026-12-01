@@ -46,6 +46,9 @@ article: in the same file links to an article (title, by, url), since 2026-11-27
     <h2 class="section-title">Latest Sermon</h2>
     <div class="tiles tiles--two">
       {% include sermon-video-tile.html item=site.data.sermons.videos.first wide=true more=true %}
+      {% comment %} More videos under the latest sermon (home_videos: in _data/sermons.yml, since 2026-12-01). {% endcomment %}
+      {% for item in site.data.sermons.home_videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
     </div>
   </div>
 </section>

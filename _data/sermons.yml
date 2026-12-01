@@ -54,6 +54,22 @@ mass_videos:
       youtube: T1iqo-P0lz8
       wide: true
 
+# home_videos: more video cards on the home page, under the latest sermon in the
+# Latest Sermon section (since 2026-12-01, at the user's request). Not shown on
+# this page. Same fields as a card in _data/featured.yml (type: video, with
+# youtube, or a Rumble video's rumble, rumble_id and poster). Write
+# home_videos: [] to show the latest sermon alone.
+home_videos:
+  - type: video
+    wide: true
+    label: "Sermon"
+    title: "Father Adam Craig's First Sermon"
+    by: "Rev. Father Adam Joseph Craig, CMRI"
+    text: "Posted on Rumble by the Catholic Family Podcast, July 1, 2023 (32 minutes)."
+    rumble: https://rumble.com/v2xdgav-father-adam-craigs-first-sermon.html
+    rumble_id: v2us13d
+    poster: https://hugh.cdn.rumble.cloud/video/s8/1/h/Z/j/J/hZjJk.qR4e-small-Father-Adam-Craigs-First-Se.jpg
+
 videos:
   - title: "Sermon for the First Sunday of Advent"
     by: "Rev. Father Adam Joseph Craig, CMRI"

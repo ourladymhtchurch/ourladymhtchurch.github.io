@@ -1,0 +1,16 @@
+{%- comment -%}
+Click-to-play Rumble video (since 2026-12-01), like youtube-facade.html: shows the
+video's picture and a play button, and only loads Rumble's player when clicked
+(assets/js/main.js swaps it in). Without JavaScript the link opens the video on Rumble.
+  id      Rumble's embed id (the part after rumble.com/embed/; it differs from the
+          v… code in the video's address, see _data/featured.yml)
+  url     the video's page on Rumble
+  poster  its picture (Rumble's thumbnail address)
+  title   the video's title
+Usage: {% include rumble-facade.html id="v2us13d" url="https://rumble.com/…" poster="https://…jpg" title="Video title" %}
+{%- endcomment -%}
+<a class="yt" href="{{ include.url }}" target="_blank" rel="noopener" data-rumble="{{ include.id }}" data-title="{{ include.title | escape }}">
+  {% if include.poster %}<img src="{{ include.poster }}" alt="" width="1280" height="720" loading="lazy">{% endif %}
+  <span class="yt__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></span>
+  <span class="visually-hidden">Play video: {{ include.title }}</span>
+</a>

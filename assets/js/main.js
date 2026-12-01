@@ -97,15 +97,19 @@
     if (none) none.hidden = !!shown;
   }
 
-  /* Click-to-play videos (_includes/youtube-facade.html): the page shows only a thumbnail,
-     and YouTube's player is loaded when the visitor clicks it. Without this script the
-     link simply opens the video on YouTube. */
-  Array.prototype.forEach.call(document.querySelectorAll('a[data-youtube]'), function (link) {
+  /* Click-to-play videos (_includes/youtube-facade.html, and since 2026-12-01
+     _includes/rumble-facade.html): the page shows only a thumbnail, and YouTube's or
+     Rumble's player is loaded when the visitor clicks it. Without this script the link
+     simply opens the video on YouTube or Rumble. */
+  Array.prototype.forEach.call(document.querySelectorAll('a[data-youtube], a[data-rumble]'), function (link) {
     link.addEventListener('click', function (e) {
       e.preventDefault();
       var start = link.getAttribute('data-start');
+      var rumble = link.getAttribute('data-rumble');
       var frame = document.createElement('iframe');
-      frame.src = 'https://www.youtube.com/embed/' + encodeURIComponent(link.getAttribute('data-youtube')) +
+      frame.src = rumble ?
+        'https://rumble.com/embed/' + encodeURIComponent(rumble) + '/?autoplay=2' :
+        'https://www.youtube.com/embed/' + encodeURIComponent(link.getAttribute('data-youtube')) +
         '?rel=0&autoplay=1' + (start ? '&start=' + encodeURIComponent(start) : '');
       frame.title = link.getAttribute('data-title') || 'Video';
       frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
