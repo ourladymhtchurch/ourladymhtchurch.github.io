@@ -2,6 +2,9 @@
 # "Prayer Intentions" section on the home page.
 #   intentions: one line per intention, shown as a list
 #   quotes:     shown under the intentions, each with an attribution
+#   buttons:    buttons shown under an intention (since 2026-12-01): after (the
+#               intention's number, counting from 1), title and url. A url with
+#               "://" (another website) opens in a new tab.
 # ---------------------------------------------------------------------------
 
 intentions:
@@ -14,3 +17,11 @@ quotes:
     attribution: "Blessed Virgin Mary to Saint Dominic"
   - text: "\"Pray the Rosary daily... God wishes to establish in the world devotion to my Immaculate Heart. If people do what I tell you, many souls will be saved and there will be peace.\""
     attribution: "Our Lady of the Rosary to the three shepherd children (Lucia, Jacinta, and Francisco) during the apparitions in Fatima, Portugal in 1917"
+
+# A PDF on the website of Immaculate Conception Catholic Church, Sartell, MN; at the top of
+# the home page from 2026-11-21 until 2026-12-01, when the user asked to put it after the
+# second intention (the one for the poor souls and our faithful departed).
+buttons:
+  - after: 2
+    title: "Indulgences Granted for the Faithful Departed"
+    url: "https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/CALENDAR/Yearly%20Devotionals/Indulgences%20for%20the%20Faithful%20Departed.pdf"

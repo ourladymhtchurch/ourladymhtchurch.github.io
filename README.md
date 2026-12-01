@@ -24,7 +24,7 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | `_data/liturgical_year.yml` | The Liturgical Year: the day's saint or feast video (home page, under Latest Sermon) |
 | `_data/featured.yml` | Featured Content cards: other videos, conference recordings, links (the latest sermon has its own section, from `sermons.yml`, with `home_videos:` under it) |
 | `_data/sermons.yml` | **Media page** (`/sermons/`): recordings of the Holy Latin Mass, the chapel's sermon videos (newest first), Bishop Pivarunas' sermons and lectures, and the MP3 sermons, in groups |
-| `_data/prayer.yml` | Prayer Intentions and the quotes under them |
+| `_data/prayer.yml` | Prayer Intentions, buttons under them (the Indulgences PDF) and the quotes under them |
 | `_data/devotions.yml` | Devotions cards: videos, prayers, the Pledge of Modesty |
 | `_data/about.yml` | The summaries below the chapel's story on the About page (Bishop Thuc, Bishop Carmona, Bishop Pivarunas, the CMRI, Submission to the Magisterium) |
 | `_data/true_papacy.yml` | The three parts of the True Papacy page and the talks and writings summarized in each |
@@ -79,15 +79,18 @@ resources exactly as written.
   and right under the schedule heading. Delete it, or leave it empty, once it no longer
   applies; both boxes disappear.
 - **Home page sections**, top to bottom: the Next Holy Latin Mass card with the chapel's
-  name, address, phone, email and a "Church Calendar" button, the "Indulgences Granted for
-  the Faithful Departed" button, Latest
+  name, address, phone, email and a "Church Calendar" button, the "2027 Vocations Weekend"
+  button, Latest
   Sermon, The Liturgical Year, the Holy Latin Mass schedule, New to the Chapel?, Chapel
   News, Featured Content, Prayer Intentions, Devotions, The Papacy and Catholic Unity (the
   open letter and a True Papacy button), and a Donate band with the PayPal button.
-- **Indulgences button**: in its own band near the top of `index.html`
-  (`id="indulgences"`). It opens a PDF on the website of Immaculate Conception Catholic
-  Church in Sartell, Minnesota (immaculateconceptioncmri.org). To take it down, delete that
-  `<section>`.
+- **Vocations Weekend button**: in its own band near the top of `index.html`
+  (`id="home-links"`), opening the CMRI Sisters' Vocations Weekend page on cmri.org. To take
+  it down, delete that `<section>`. The "Indulgences Granted for the Faithful Departed"
+  button (a PDF on the website of Immaculate Conception Catholic Church in Sartell,
+  Minnesota) was in that band until December 1, 2026; it is now under the second prayer
+  intention (`buttons:` in `_data/prayer.yml`: `after`, the intention's number, `title`
+  and `url`).
 - **Chapel email and Church Calendar button** (since December 1, 2026): at the top of the
   home page, under the chapel's phone number (`_includes/hero.html`). The email is `email:`
   under `chapel:` in `_config.yml`. The button opens the Church Calendar page

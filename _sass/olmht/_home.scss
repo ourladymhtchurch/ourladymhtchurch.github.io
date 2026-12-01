@@ -12,8 +12,7 @@
 .news-list { list-style: none; margin: 40px 0 0; padding: 0; }
 
 /* A narrow white band of buttons, one under the other, between the hero and Latest
-   Sermon (index.html #indulgences: "Indulgences Granted for the Faithful Departed", then
-   "Church Calendar") */
+   Sermon (index.html #home-links: since 2026-12-01 the 2027 Vocations Weekend) */
 .section.home-links { padding: 28px 0; }
 .home-links .button-row { margin-top: 0; flex-direction: column; align-items: center; }
 
@@ -99,6 +98,8 @@
 .intentions { list-style: none; margin: 0 0 32px; padding: 0; }
 .intentions li { font-size: 18px; font-weight: 700; color: var(--slate); padding: 10px 0; border-top: 1px solid var(--rule); }
 .intentions li:first-child { border-top: 0; }
+/* A button under an intention (buttons: in _data/prayer.yml, since 2026-12-01) */
+.intentions__button { display: block; margin-top: 14px; }
 .quote { font-size: 20px; font-weight: 700; color: var(--slate); border-top: 1px solid var(--rule); padding-top: 24px; }
 .quote + .quote { margin-top: 24px; }
 .quote__attribution { display: block; font-size: 16px; font-weight: 400; color: var(--gray); margin-top: 4px; }
