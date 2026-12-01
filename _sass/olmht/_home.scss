@@ -62,6 +62,9 @@
 .schedule__date { font-family: var(--font-display); font-size: 17px; color: var(--ink); line-height: 1.4; }
 .schedule__time { font-size: 18px; font-weight: 700; color: var(--slate); }
 .schedule__feast { font-size: 18px; color: var(--slate); }
+/* Linked devotion under the feast ("devotion" in _data/schedule.yml, since 2026-11-30) */
+.schedule__devotion { font-size: 16px; margin-top: 4px; }
+.schedule__devotion a, .next-mass__devotion a { color: var(--link); font-weight: 700; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 1px; }
 .schedule__celebrant { font-size: 16px; font-weight: 700; color: var(--slate); margin-top: 6px; }
 /* Email and cell phone under the priest's name ("priests" in _data/schedule.yml, since 2026-11-28) */
 .schedule__contact { font-size: 16px; color: var(--gray); margin-top: 2px; }

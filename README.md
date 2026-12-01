@@ -63,6 +63,10 @@ resources exactly as written.
   do (`"Sunday, November 8, 2026"`, `"8:00 AM"`) so the box can tell which Mass is next.
   To flag a change, add `label: "UPDATE:"` to that Mass: the word appears in red in front of
   "Next Holy Latin Mass" in the box while that Mass is the next one.
+  A Mass can also have a `devotion` (a `title` and a `url`), shown as a link under the feast,
+  on its card and in the box: for example the First Saturday Immaculate Heart of Mary
+  Devotion, linked to `/documents/our-ladys-fatima-message/#first-saturday-devotion`
+  (item 11 of Our Lady's Fatima Message). Delete it to hide the line.
   The **Bulletins** under the Mass cards are `bulletins:` in the same file: a `title` (the
   Sunday) and `files`, each a button with `title` and `url`, English first, then Spanish. Upload
   each week's PDFs to the chapel's Google Drive, folder `public` → `pdf` (named like

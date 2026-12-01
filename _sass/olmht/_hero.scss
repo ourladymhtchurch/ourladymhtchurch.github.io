@@ -56,6 +56,7 @@
 .next-mass__date { display: block; font-family: var(--font-display); font-size: 18px; }
 .next-mass__time { display: block; font-size: 30px; font-weight: 700; line-height: 1.2; color: var(--brown); margin-top: 2px; }
 .next-mass__feast { font-size: 17px; line-height: 1.4; color: var(--slate); margin-top: 6px; }
+.next-mass__devotion { font-size: 15px; line-height: 1.4; margin-top: 4px; }   /* link styles with .schedule__devotion in _home.scss */
 .next-mass__celebrant { font-size: 15px; font-weight: 700; color: var(--slate); margin-top: 6px; }
 .next-mass__meta { font-size: 15px; color: var(--gray); margin-top: 6px; }
 .next-mass__meta a { color: var(--brown); }

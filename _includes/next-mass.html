@@ -16,6 +16,7 @@ only while it is the next Mass.
     <p class="next-mass__eyebrow">{% if mass.label %}<span class="next-mass__label">{{ mass.label }}</span> {% endif %}Next Holy Latin Mass</p>
     <p class="next-mass__when"><span class="next-mass__date">{{ mass.date }}</span> <span class="next-mass__time">{{ mass.time }}</span></p>
     {% if mass.feast %}<p class="next-mass__feast">{{ mass.feast }}</p>{% endif %}
+    {% if mass.devotion.title %}<p class="next-mass__devotion">{% if mass.devotion.url %}<a href="{% if mass.devotion.url contains '://' %}{{ mass.devotion.url }}" target="_blank" rel="noopener{% else %}{{ mass.devotion.url | relative_url }}{% endif %}">{{ mass.devotion.title }}</a>{% else %}{{ mass.devotion.title }}{% endif %}</p>{% endif %}
     {%- assign celebrant = mass.celebrant | default: site.data.schedule.celebrant %}
     {% if celebrant %}<p class="next-mass__celebrant">{{ celebrant }}</p>{% endif %}
     {% if mass.confessions or mass.rosary %}<p class="next-mass__meta">{% if mass.confessions %}Confessions {{ mass.confessions }}{% endif %}{% if mass.confessions and mass.rosary %} &middot; {% endif %}{% if mass.rosary %}Rosary {{ mass.rosary }}{% endif %}</p>{% endif %}

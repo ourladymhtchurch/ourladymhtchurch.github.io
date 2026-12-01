@@ -81,6 +81,7 @@ article: in the same file links to an article (title, by, url), since 2026-11-27
         <p class="schedule__date">{{ mass.date }}</p>
         <p class="schedule__time">{{ mass.time }}</p>
         {% if mass.feast %}<p class="schedule__feast">{{ mass.feast }}</p>{% endif %}
+        {% if mass.devotion.title %}<p class="schedule__devotion">{% if mass.devotion.url %}<a href="{% if mass.devotion.url contains '://' %}{{ mass.devotion.url }}" target="_blank" rel="noopener{% else %}{{ mass.devotion.url | relative_url }}{% endif %}">{{ mass.devotion.title }}</a>{% else %}{{ mass.devotion.title }}{% endif %}</p>{% endif %}
         {% if mass.celebrant %}<p class="schedule__celebrant">{{ mass.celebrant }}</p>{% endif %}
         {%- assign contact = nil %}{% if mass.celebrant %}{% assign contact = site.data.schedule.priests | where: "name", mass.celebrant | first %}{% endif %}
         {% if contact.email or contact.phone %}<p class="schedule__contact">{% if contact.email %}{% if contact.email contains '://' %}<a href="{{ contact.email }}" target="_blank" rel="noopener">Email</a>{% else %}<a href="mailto:{{ contact.email }}">Email</a>{% endif %}{% endif %}{% if contact.email and contact.phone %} &middot; {% endif %}{% if contact.phone %}Cell phone: <a href="tel:+1{{ contact.phone | remove: '(' | remove: ')' | remove: ' ' | remove: '-' }}">{{ contact.phone }}</a>{% endif %}</p>{% endif %}

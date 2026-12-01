@@ -10,6 +10,11 @@
 # below ("Sunday, November 8, 2026", "8:00 AM") so the Next Holy Latin Mass box at the top
 # of the home page can tell which Mass is next.
 #
+# "devotion" (since 2026-11-30) is a linked line under the feast, on the Mass's card and in
+# the Next Holy Latin Mass box, e.g. the First Saturday devotion: its title and url (a page
+# of this site, like /documents/our-ladys-fatima-message/#first-saturday-devotion, opens in
+# the same tab; a web address with https:// opens in a new tab). Delete it to hide the line.
+#
 # "priests" (since 2026-11-28) holds each visiting priest's email and cell phone. A Mass
 # card whose "celebrant" is spelled exactly like a "name" here shows them under the
 # priest's name: "email" is an address (name@address) or a web address (a contact form on
@@ -68,6 +73,15 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
+  - date: "Saturday, December 5, 2026"
+    time: "8:00 AM"
+    feast: "Saturday of the First Week of Advent (St. Sabbas, Ab)"
+    devotion:
+      title: "First Saturday Immaculate Heart of Mary Devotion"
+      url: "/documents/our-ladys-fatima-message/#first-saturday-devotion"
+    celebrant: "Rev. Father Thomas Netzel, CMRI"
+    confessions: "7:30 AM"
+    rosary: "7:35 AM"
   - date: "Sunday, December 6, 2026"
     time: "8:00 AM"
     feast: "Second Sunday of Advent (St. Nicholas, BC)"
