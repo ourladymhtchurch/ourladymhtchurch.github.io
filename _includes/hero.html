@@ -10,7 +10,10 @@
         <p><strong>{{ site.tagline }}</strong></p>
         <p>{{ site.chapel.address }}</p>
         <p>phone: <a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }}</p>
+        {% if site.chapel.email %}<p class="hero-email">email: <a href="mailto:{{ site.chapel.email }}">{{ site.chapel.email | replace: "@", "<wbr>@" }}</a></p>{% endif %}
       </div>
+      {% comment %} The Church Calendar page (calendar.html); this button was in the white band of buttons under the hero until 2026-12-01, when the user asked to move it up here. {% endcomment %}
+      <p class="hero-links"><a class="btn btn--light" href="{{ '/calendar/' | relative_url }}">Church Calendar</a></p>
     </div>
   </div>
   </div>

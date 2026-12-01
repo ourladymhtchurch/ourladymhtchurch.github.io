@@ -18,7 +18,7 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 
 | Path | What it holds |
 | --- | --- |
-| `_config.yml` | Site name, tagline, address, phone, main color, hosting address |
+| `_config.yml` | Site name, tagline, address, phone, email, main color, hosting address |
 | `_data/schedule.yml` | **Holy Latin Mass schedule** (home page) |
 | `_data/notices.yml` | Chapel News: the "Updated" line, the video cards at its top and short notices |
 | `_data/liturgical_year.yml` | The Liturgical Year: the day's saint or feast video (home page, under Latest Sermon) |
@@ -78,23 +78,25 @@ resources exactly as written.
   box in two places: at the very top of the home page, above the Next Holy Latin Mass card,
   and right under the schedule heading. Delete it, or leave it empty, once it no longer
   applies; both boxes disappear.
-- **Home page sections**, top to bottom: the Next Holy Latin Mass card, the "Indulgences
-  Granted for the Faithful Departed" and "Church Calendar" buttons, Latest
+- **Home page sections**, top to bottom: the Next Holy Latin Mass card with the chapel's
+  name, address, phone, email and a "Church Calendar" button, the "Indulgences Granted for
+  the Faithful Departed" button, Latest
   Sermon, The Liturgical Year, the Holy Latin Mass schedule, New to the Chapel?, Chapel
   News, Featured Content, Prayer Intentions, Devotions, The Papacy and Catholic Unity (the
   open letter and a True Papacy button), and a Donate band with the PayPal button.
-- **Indulgences and Church Calendar buttons**: in their own band near the top of
-  `index.html` (`id="indulgences"`), one under the other. The first opens a PDF on the
-  website of Immaculate Conception Catholic Church in Sartell, Minnesota
-  (immaculateconceptioncmri.org). The second opens the Church Calendar page
-  (`calendar.html`, `/calendar/`), which shows the calendar's pages: November 2026,
-  December 2026 and January 2027, then the page of explanations (the Calendar Guide, fast
-  and abstinence). To take a button down, delete its line; to take both down, delete that
+- **Indulgences button**: in its own band near the top of `index.html`
+  (`id="indulgences"`). It opens a PDF on the website of Immaculate Conception Catholic
+  Church in Sartell, Minnesota (immaculateconceptioncmri.org). To take it down, delete that
   `<section>`.
+- **Chapel email and Church Calendar button** (since December 1, 2026): at the top of the
+  home page, under the chapel's phone number (`_includes/hero.html`). The email is `email:`
+  under `chapel:` in `_config.yml`. The button opens the Church Calendar page
+  (`calendar.html`, `/calendar/`), which shows the calendar's pages: December 2026 and
+  January 2027, then the page of explanations (the Calendar Guide, fast and abstinence).
 - **Church Calendar page** (`calendar.html`): each month is one `<figure>`, in order, then
-  the guide page. November and the guide page are pictures on Immaculate Conception's
-  website (that church names each month's picture after the month, e.g. `Nov.png`; find a new one on its
-  home page). December and January are photos of the printed calendar, straightened,
+  the guide page. The guide page is a picture on Immaculate Conception's website (that
+  church names each month's picture after the month, e.g. `Nov.png`, shown here until
+  December 1, 2026; find a new one on its home page). December and January are photos of the printed calendar, straightened,
   turned upright and brightened, in `assets/img/` (`calendar-2026-12.jpg`,
   `calendar-2027-01.jpg`). When a month is over, delete its `<figure>` and update the title,
   the description and the first sentence at the top of the file. The home page button

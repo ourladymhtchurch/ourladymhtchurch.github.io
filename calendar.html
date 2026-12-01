@@ -2,26 +2,22 @@
 layout: page
 title: "Church Calendar"
 permalink: /calendar/
-description: "The Church calendar for November 2026, the Month of the Holy Souls; December 2026, the Month of the Divine Infancy; and January 2027, the Month of the Holy Name of Jesus; with the Calendar Guide and the Church laws of fast and abstinence."
+description: "The Church calendar for December 2026, the Month of the Divine Infancy, and January 2027, the Month of the Holy Name of Jesus, with the Calendar Guide and the Church laws of fast and abstinence."
 ---
 {% comment %}
-The user asked on 2026-11-21 for a home page button to this calendar (the button is under
-"Indulgences Granted for the Faithful Departed" at the top of index.html). November and the
-guide page are pictures on the home page of Immaculate Conception Catholic Church, Sartell,
-MN (immaculateconceptioncmri.org); they are shown here from that site, not copied (that
-site names each month's picture after the month, e.g. CALENDAR/Nov.png; the guide page has
+The user asked on 2026-11-21 for a home page button to this calendar (at the top of
+index.html). The guide page is a picture on the home page of Immaculate Conception Catholic
+Church, Sartell, MN (immaculateconceptioncmri.org), shown here from that site, not copied
+(that site names each month's picture after the month, e.g. CALENDAR/Nov.png, which was
+shown here until 2026-12-01, when the user asked to remove November; the guide page has
 stayed the same). December 2026 and January 2027 (added 2026-11-28 at the user's request)
 are the user's photos of the printed calendar, straightened, turned upright and brightened,
 in assets/img/. Months go in order, then the guide page; when a month is over, remove its
 figure and update the title, the description and the intro.
 {% endcomment %}
 {%- assign cal_base = "https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/CALENDAR/" -%}
-<p class="narrow text text--md text--center page-intro">November 2026, the Month of the Holy Souls; December 2026, the Month of the Divine Infancy; January 2027, the Month of the Holy Name of Jesus; and the calendar’s guide page: the Calendar Guide, the Church laws of fast and abstinence, the Eucharistic fast laws and the Holydays of Obligation. Tap or click a page to open it full size.</p>
+<p class="narrow text text--md text--center page-intro">December 2026, the Month of the Divine Infancy; January 2027, the Month of the Holy Name of Jesus; and the calendar’s guide page: the Calendar Guide, the Church laws of fast and abstinence, the Eucharistic fast laws and the Holydays of Obligation. Tap or click a page to open it full size.</p>
 <div class="calendar-pages">
-  <figure class="calendar-page" id="november-2026">
-    <a href="{{ cal_base }}Nov.png" target="_blank" rel="noopener"><img src="{{ cal_base }}Nov.png" width="3300" height="2550" alt="The Church calendar for November 2026, the Month of the Holy Souls, with the feast of each day"></a>
-    <figcaption>November 2026, the Month of the Holy Souls</figcaption>
-  </figure>
   <figure class="calendar-page" id="december-2026">
     <a href="{{ '/assets/img/calendar-2026-12.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/calendar-2026-12.jpg' | relative_url }}" width="3300" height="2518" loading="lazy" alt="The Church calendar for December 2026, the Month of the Divine Infancy, with the feast of each day"></a>
     <figcaption>December 2026, the Month of the Divine Infancy</figcaption>
@@ -35,5 +31,5 @@ figure and update the title, the description and the intro.
     <figcaption>Calendar Guide, the Church laws of fast and abstinence, the Eucharistic fast laws and the Holydays of Obligation</figcaption>
   </figure>
 </div>
-<p class="rich text text--md text--center calendar-source">November and the Calendar Guide are from the website of <a href="https://immaculateconceptioncmri.org" target="_blank" rel="noopener">Immaculate Conception Catholic Church</a>, Sartell, Minnesota.</p>
+<p class="rich text text--md text--center calendar-source">The Calendar Guide is from the website of <a href="https://immaculateconceptioncmri.org" target="_blank" rel="noopener">Immaculate Conception Catholic Church</a>, Sartell, Minnesota.</p>
 <p class="button-row"><a class="btn btn--outline" href="{{ '/' | relative_url }}">Back to the home page</a></p>
