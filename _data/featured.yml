@@ -7,7 +7,8 @@
 # Sermon", the first video in _data/sermons.yml). Since 2026-11-21 the chapel's
 # sermon videos are not listed here one by one (the user's request); the one
 # exception is the Christ the King sermon under the Holy Latin Mass excerpt of
-# that day, which the user asked to keep here.
+# that day, which the user asked to keep here. Video cards can also go at the top
+# of Chapel News: videos: in _data/notices.yml, with the same fields as here.
 #
 #   type: sermon  the chapel's most recent sermon video, taken from the top of
 #                 videos: in _data/sermons.yml, with "Listen (MP3)" and

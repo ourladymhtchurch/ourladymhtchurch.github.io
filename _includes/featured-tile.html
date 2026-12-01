@@ -1,0 +1,24 @@
+{%- comment -%}
+One large card: a YouTube video, a video file on this site, or a link with a picture.
+Used by Featured Content (items in _data/featured.yml, except type: sermon and audio)
+and, since 2026-11-30, by the videos at the top of Chapel News (videos: in
+_data/notices.yml). The fields are described at the top of _data/featured.yml.
+  item  the card's entry
+{%- endcomment -%}
+{%- assign featured_item = include.item -%}
+      <article class="tile{% if featured_item.wide %} tile--wide{% endif %}">
+        {% if featured_item.type == "video" and featured_item.file %}<video class="tile__video" controls preload="none" playsinline{% if featured_item.poster %} poster="{{ featured_item.poster | relative_url }}"{% endif %} aria-label="{{ featured_item.title | escape }}">
+          <source src="{{ featured_item.file | relative_url }}" type="video/mp4">
+          <a href="{{ featured_item.file | relative_url }}">Download the video</a>
+        </video>
+        {% elsif featured_item.type == "video" %}{% include youtube-facade.html id=featured_item.youtube start=featured_item.start title=featured_item.title %}
+        {% elsif featured_item.image %}<div class="tile__media"><img src="{{ featured_item.image | relative_url }}" alt="{{ featured_item.image_alt | escape }}" loading="lazy"></div>{% endif %}
+        <div class="tile__body">
+          {% if featured_item.label %}<p class="tile__label">{{ featured_item.label }}</p>{% endif %}
+          <h3 class="tile__title">{{ featured_item.title }}</h3>
+          {% if featured_item.by %}<p class="tile__by">{{ featured_item.by }}</p>{% endif %}
+          {% if featured_item.text %}<p class="tile__text">{{ featured_item.text }}</p>{% endif %}
+          {% if featured_item.type == "video" and featured_item.audio %}<p class="tile__actions"><a class="btn btn--outline" href="{% if featured_item.audio contains '://' %}{{ featured_item.audio }}{% else %}{{ featured_item.audio | relative_url }}{% endif %}" target="_blank" rel="noopener">Listen (MP3)</a></p>{% endif %}
+          {% if featured_item.type == "link" and featured_item.url %}<p class="tile__actions"><a class="btn" href="{% if featured_item.url contains '://' %}{{ featured_item.url }}{% else %}{{ featured_item.url | relative_url }}{% endif %}"{% if featured_item.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ featured_item.button | default: "Open" }}</a></p>{% endif %}
+        </div>
+      </article>

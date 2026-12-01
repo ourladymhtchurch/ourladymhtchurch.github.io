@@ -162,8 +162,14 @@ article: in the same file links to an article (title, by, url), since 2026-11-27
 <section class="section" id="chapel-news">
   <div class="container">
     <h2 class="section-title">Chapel News</h2>
-    <div class="grid grid--4-8">
-      <img src="{{ '/assets/img/chapel-altar.jpg' | relative_url }}" alt="Side altar of the chapel with the statue of the Sacred Heart and the image of the Holy Face">
+    {% comment %} Video cards at the top of Chapel News (videos: in _data/notices.yml, since 2026-11-30; the side-altar picture beside the text was removed that day, at the user's request). {% endcomment %}
+    {% if site.data.notices.videos.size > 0 %}
+    <div class="tiles tiles--two news-videos">
+      {% for item in site.data.notices.videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% endif %}
+    <div class="news-text">
       <div class="rich text text--slate">
 {% comment %} Parish Registration (the user's request, 2026-11-22): the same text as parish-registration.html, linking to the chapel's Parishioner Information Form. {% endcomment %}
 <p><strong>Parish Registration</strong></p>
@@ -209,23 +215,7 @@ article: in the same file links to an article (title, by, url), since 2026-11-27
     <div class="tiles tiles--two">
       {% for item in featured_large %}
       {% if item.type == "sermon" %}{% if site.data.sermons.videos.size > 0 %}{% include sermon-video-tile.html item=site.data.sermons.videos.first label=item.label wide=item.wide more=true %}{% endif %}
-      {% else %}
-      <article class="tile{% if item.wide %} tile--wide{% endif %}">
-        {% if item.type == "video" and item.file %}<video class="tile__video" controls preload="none" playsinline{% if item.poster %} poster="{{ item.poster | relative_url }}"{% endif %} aria-label="{{ item.title | escape }}">
-          <source src="{{ item.file | relative_url }}" type="video/mp4">
-          <a href="{{ item.file | relative_url }}">Download the video</a>
-        </video>
-        {% elsif item.type == "video" %}{% include youtube-facade.html id=item.youtube start=item.start title=item.title %}
-        {% elsif item.image %}<div class="tile__media"><img src="{{ item.image | relative_url }}" alt="{{ item.image_alt | escape }}" loading="lazy"></div>{% endif %}
-        <div class="tile__body">
-          {% if item.label %}<p class="tile__label">{{ item.label }}</p>{% endif %}
-          <h3 class="tile__title">{{ item.title }}</h3>
-          {% if item.by %}<p class="tile__by">{{ item.by }}</p>{% endif %}
-          {% if item.text %}<p class="tile__text">{{ item.text }}</p>{% endif %}
-          {% if item.type == "video" and item.audio %}<p class="tile__actions"><a class="btn btn--outline" href="{% if item.audio contains '://' %}{{ item.audio }}{% else %}{{ item.audio | relative_url }}{% endif %}" target="_blank" rel="noopener">Listen (MP3)</a></p>{% endif %}
-          {% if item.type == "link" and item.url %}<p class="tile__actions"><a class="btn" href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}"{% if item.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ item.button | default: "Open" }}</a></p>{% endif %}
-        </div>
-      </article>
+      {% else %}{% include featured-tile.html item=item %}
       {% endif %}
       {% endfor %}
     </div>

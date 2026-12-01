@@ -20,7 +20,7 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | --- | --- |
 | `_config.yml` | Site name, tagline, address, phone, main color, hosting address |
 | `_data/schedule.yml` | **Holy Latin Mass schedule** (home page) |
-| `_data/notices.yml` | Chapel News: the "Updated" line and short notices |
+| `_data/notices.yml` | Chapel News: the "Updated" line, the video cards at its top and short notices |
 | `_data/liturgical_year.yml` | The Liturgical Year: the day's saint or feast video (home page, under Latest Sermon) |
 | `_data/featured.yml` | Featured Content cards: other videos, conference recordings, links (the latest sermon has its own section, from `sermons.yml`) |
 | `_data/sermons.yml` | **Media page** (`/sermons/`): recordings of the Holy Latin Mass, the chapel's sermon videos (newest first), Bishop Pivarunas' sermons and lectures, and the MP3 sermons, in groups |
@@ -125,8 +125,12 @@ resources exactly as written.
   video in `_data/sermons.yml` (see Media page below), with its "Listen (MP3)" and "More
   sermons" buttons. Older sermons are not given their own cards on the home page. The
   "Updated …" date line above its heading comes from `_data/notices.yml` (see Chapel News).
-- **Chapel News**: the main text (beside the side-altar photo) is near the top of `index.html`.
-  Since 2026-11-22 it opens with Parish Registration, the same three paragraphs as the Parish
+- **Chapel News**: since November 30, 2026 it opens with large video cards, two to a row:
+  `videos:` in `_data/notices.yml`, with the same fields as a Featured Content card (see
+  `_data/featured.yml`), first Father Netzel's sermon at his First Solemn High Mass, then
+  that whole Holy Latin Mass. Under them comes the main text, near the top of `index.html`, in a
+  centered column (the side-altar photo beside it was removed that day). The text
+  opens, since 2026-11-22, with Parish Registration, the same three paragraphs as the Parish
   Registration page (spaced apart, with "Sacraments" capitalized), linking to the Parishioner
   Information Form; change both together.
   To show a link there as a brown button (like "Watch on YouTube"), copy that line:
