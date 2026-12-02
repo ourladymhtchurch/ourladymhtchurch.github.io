@@ -1,6 +1,15 @@
 /* About page (about.html): the chapel's story, with the mural beside it. On wide screens
    the mural stays in view while the long text scrolls past. */
 @media (min-width: 768px) { .about-intro > img { position: sticky; top: 24px; } }
+/* The chapel's name under the "About" heading (since 2026-12-01): the blackletter of the
+   site title in the header, in brown */
+.about-title { margin-bottom: 6px; }
+.about-name {
+  font-family: var(--font-logo); font-weight: 600; color: var(--brown);
+  text-align: center; font-size: 34px; line-height: 1.15; text-wrap: balance; margin-bottom: 40px;
+}
+@media (min-width: 768px)  { .about-name { font-size: 42px; } }
+@media (min-width: 1280px) { .about-name { font-size: 48px; } }
 
 /* Summary bands (_includes/summary-band.html): the About page's summaries below the
    chapel's story (_data/about.yml) and the True Papacy page (_data/true_papacy.yml).
