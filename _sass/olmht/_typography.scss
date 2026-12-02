@@ -21,6 +21,15 @@
 .content-heading--plain-lg { font-family: var(--font-body); text-transform: none; font-size: 28px; }
 @media (min-width: 1024px) { .content-heading--plain-lg { font-size: 32px; } }
 
+/* The chapel's (or church's) name in the blackletter of the site title, brown: the About page,
+   under its heading, and the Donation page (since 2026-12-01, the user's request) */
+.heading-logo {
+  font-family: var(--font-logo); font-weight: 600; text-transform: none; color: var(--brown);
+  font-size: 34px; line-height: 1.15; text-wrap: balance; margin-bottom: 16px;
+}
+@media (min-width: 768px)  { .heading-logo { font-size: 38px; } }
+@media (min-width: 1280px) { .heading-logo { font-size: 42px; } }
+
 .heading-middle { font-size: 22px; margin-bottom: 24px; color: var(--ink); }
 .heading-middle--display { font-family: var(--font-display); text-transform: uppercase; font-size: 19px; margin-bottom: 8px; }
 .heading-minor { font-size: 18px; margin-bottom: 16px; color: var(--ink); }
