@@ -22,7 +22,8 @@ description: "Contact Our Lady of the Most Holy Trinity Chapel in Corpus Christi
         </form>
       </div>
       <div>
-        <h2 class="content-heading content-heading--lg">{{ site.title }}</h2>
+        {% comment %} The chapel's name in the site title's blackletter, brown, like the About and Donation pages' (since 2026-12-01). {% endcomment %}
+        <h2 class="heading-logo">{{ site.title }}</h2>
         <div class="rich text text--lg">
 <p>{{ site.chapel.address }}</p>
 <p><br></p>
