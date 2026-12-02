@@ -3,7 +3,9 @@
   {% include alert.html modifier="hero" %}
   <div class="hero__grid">
     {% include next-mass.html %}
-    <img class="hero-image" src="{{ '/assets/img/hero.jpg' | relative_url }}" alt="The sanctuary of Our Lady of the Most Holy Trinity Chapel: the high altar, vested in violet for Advent, beneath the mural of Our Lady crowned by the Most Holy Trinity, with statues of Our Lady on the left and St. Joseph holding the Child Jesus on the right, and the monogram of the Miraculous Medal inlaid in the floor before the altar steps">
+    {% comment %} When you replace hero.jpg, change the v= after it (to that day's date, say), so browsers
+       that saved the old photo fetch the new one (2026-12-01: phones kept showing the old photo). {% endcomment %}
+    <img class="hero-image" src="{{ '/assets/img/hero.jpg' | relative_url }}?v=2026-12-01-sanctuary" alt="The sanctuary of Our Lady of the Most Holy Trinity Chapel: the high altar, vested in violet for Advent, beneath the mural of Our Lady crowned by the Most Holy Trinity, with statues of Our Lady on the left and St. Joseph holding the Child Jesus on the right, and the monogram of the Miraculous Medal inlaid in the floor before the altar steps">
     <div class="hero-text">
       <h1 class="tagline">{{ site.title }}</h1>
       <div class="subtagline">
