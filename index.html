@@ -83,6 +83,7 @@ links: add buttons under it (title, optional subtitle as a second line, url), si
     <div class="schedule">
       {% for mass in site.data.schedule.masses %}
       <div class="schedule__item">
+        {% if mass.highlight %}<p class="schedule__highlight">{{ mass.highlight }}</p>{% endif %}
         <p class="schedule__date">{{ mass.date }}</p>
         <p class="schedule__time">{{ mass.time }}</p>
         {% if mass.feast %}<p class="schedule__feast">{{ mass.feast }}</p>{% endif %}

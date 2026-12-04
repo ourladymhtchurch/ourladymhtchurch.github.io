@@ -14,6 +14,7 @@ only while it is the next Mass.
   {%- assign starts = mass.date | append: " " | append: mass.time | date: "%Y-%m-%dT%H:%M:%S%:z" %}
   <div class="next-mass__item" data-start="{{ starts }}"{% unless forloop.first %} hidden{% endunless %}>
     <p class="next-mass__eyebrow">{% if mass.label %}<span class="next-mass__label">{{ mass.label }}</span> {% endif %}Next Holy Latin Mass</p>
+    {% if mass.highlight %}<p class="next-mass__highlight">{{ mass.highlight }}</p>{% endif %}
     <p class="next-mass__when"><span class="next-mass__date">{{ mass.date }}</span> <span class="next-mass__time">{{ mass.time }}</span></p>
     {% if mass.feast %}<p class="next-mass__feast">{{ mass.feast }}</p>{% endif %}
     {% if mass.devotion.title %}<p class="next-mass__devotion">{% if mass.devotion.url %}<a href="{% if mass.devotion.url contains '://' %}{{ mass.devotion.url }}" target="_blank" rel="noopener{% else %}{{ mass.devotion.url | relative_url }}{% endif %}">{{ mass.devotion.title }}</a>{% else %}{{ mass.devotion.title }}{% endif %}</p>{% endif %}

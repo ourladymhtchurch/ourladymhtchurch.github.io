@@ -10,6 +10,10 @@
 # below ("Sunday, November 8, 2026", "8:00 AM") so the Next Holy Latin Mass box at the top
 # of the home page can tell which Mass is next.
 #
+# "highlight" (since 2026-12-03) is a short line in a brown pill above the date, on the
+# Mass's card and in the Next Holy Latin Mass box, e.g. highlight: "Holy Day of Obligation".
+# Delete it to hide the pill.
+#
 # "devotion" (since 2026-11-30) is a linked line under the feast, on the Mass's card and in
 # the Next Holy Latin Mass box, e.g. the First Saturday devotion: its title and url (a page
 # of this site, like /documents/our-ladys-fatima-message/#first-saturday-devotion, opens in
@@ -89,6 +93,13 @@ masses:
     confessions: "7:20 AM"
     rosary: "7:35 AM"
     note: "After the Holy Latin Mass: Adoration and Benediction of the Most Blessed Sacrament."
+  - date: "Tuesday, December 8, 2026"
+    highlight: "Holy Day of Obligation"
+    time: "8:00 AM"
+    feast: "Feast of the Immaculate Conception"
+    celebrant: "Rev. Father Thomas Netzel, CMRI"
+    confessions: "7:20 AM"
+    rosary: "7:35 AM"
   - date: "Sunday, December 13, 2026"
     time: "8:00 AM"
     feast: "Third Sunday of Advent, Gaudete Sunday (St. Lucy, VM)"
