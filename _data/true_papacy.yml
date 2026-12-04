@@ -20,6 +20,12 @@
 # The intro at the top of the page is in true-papacy.html. Write "Holy Latin Mass"
 # wherever the chapel's own words would say "Mass", and She/Her for the Church. Each
 # summary says whose talk or writing it is: clergy outside the CMRI speak for themselves.
+#
+# Nothing from Our Lady of Marienfried Traditional Catholic Church (marienfried.com):
+# on 2026-12-03 the user had every mention of Our Lady of Marienfried removed from the
+# site, because the 1946 Marienfried apparition was never approved by the Church. Its
+# three articles, "Prophecy of Apostasy", "False Popes versus Infallibility" and
+# "False Ecumenism in Action", were taken off this page then. Don't link them again.
 # ---------------------------------------------------------------------------
 parts:
   - id: the-papacy
@@ -63,27 +69,6 @@ parts:
           the prophecies of Cardinal Manning and Fr. E. Sylvester Berry on the latter
           times.
 
-      - id: false-popes-versus-infallibility
-        label: "Article · Our Lady of Marienfried Church"
-        title: "False Popes versus Infallibility"
-        image: /assets/img/pdf-cum-ex-apostolatus-officio.png
-        image_alt: "First page of Pope Paul IV's bull Cum ex Apostolatus Officio"
-        frame: true
-        text: >-
-          The Popes from St. Peter to Pius XII taught one Faith, and the Vatican II
-          claimants have taught doctrines contrary to it. Since Christ's promise of
-          infallibility cannot fail, this article concludes that those claimants are not
-          true Popes. With Pope Paul IV's *Cum ex Apostolatus Officio*, St. Robert
-          Bellarmine and St. Francis de Sales, it shows that a heretic cannot become Pope,
-          and that a Pope who fell into manifest heresy would cease to be Pope. It then
-          examines the Novus Ordo, the new rite for consecrating bishops, and false
-          ecumenism. From Our Lady of Marienfried Traditional Catholic Church.
-        links:
-          - title: "Read the Article"
-            url: http://www.marienfried.com/catholic%20teachings/false%20popes%20versus%20infallibility.html
-          - title: "Cum ex Apostolatus Officio (1559)"
-            url: /documents/cum-ex-apostolatus/
-
   - id: the-great-apostasy
     eyebrow: "Part II"
     title: "The Great Apostasy"
@@ -91,23 +76,6 @@ parts:
       The falling away from the Faith foretold by Scripture, by Our Lady and by the
       saints, and the false ecumenism by which it has spread.
     items:
-      - id: prophecy-of-apostasy
-        label: "Article · Our Lady of Marienfried Church"
-        title: "Prophecy of Apostasy"
-        image: /assets/img/miracle-of-the-sun.jpg
-        image_alt: "The crowd at Fatima looking up at the Miracle of the Sun, October 13, 1917"
-        text: >-
-          Was the great falling away foretold? This article gathers the warnings of Our
-          Lady of Good Success, of La Salette and of Fatima, and the reported messages of
-          Marienfried; of saints from St. Hippolytus to St. John
-          Bosco, and of Venerable Anne Catherine Emmerich; and of Pope Leo XIII, Pope St.
-          Pius X and Pope Pius XII. It ends in hope, with Our Lady's promise at Fatima:
-          “In the end, my Immaculate Heart will triumph.” From Our Lady of Marienfried
-          Traditional Catholic Church.
-        links:
-          - title: "Read the Article"
-            url: http://www.marienfried.com/catholic%20teachings/prophecy%20of%20apostasy.html
-
       - id: false-ecumenism
         label: "Booklet · Bishop Pivarunas"
         title: "False Ecumenism"
@@ -120,14 +88,9 @@ parts:
           false ecumenism, by Pope Pius IX in the *Syllabus of Errors*, by Pope Pius XI in
           *Mortalium Animos* and by the Code of Canon Law of 1917, beside the teaching of
           Vatican II, with photographs of the interreligious worship that has followed it.
-          *False Ecumenism in Action*, from Our Lady of Marienfried Traditional Catholic
-          Church, shows more of these acts, from the gathering of religions at Assisi in
-          1986 onward, each beside the Church's own teaching.
         links:
           - title: "Read the Booklet (PDF)"
             url: https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view
-          - title: "False Ecumenism in Action"
-            url: http://www.marienfried.com/catholic%20teachings/false%20ecumenism%20in%20action.htm
 
       # The lecture in which Bishop Pivarunas goes through the booklet above, page by page
       # (copies were handed out in the hall); added beside it on 2026-11-30 at the user's
