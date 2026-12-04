@@ -69,6 +69,30 @@ parts:
           the prophecies of Cardinal Manning and Fr. E. Sylvester Berry on the latter
           times.
 
+      # Put back in Part I on 2026-12-03 at the user's request, as its own band: until
+      # then the bull was a button on the Marienfried article removed that day. Summary
+      # written from the bull's text (the PDF on the document page), §§ 1, 3, 6 and 7.
+      - id: cum-ex-apostolatus-officio
+        label: "Papal Bull · Pope Paul IV · 1559"
+        title: "Cum ex Apostolatus Officio"
+        image: /assets/img/pdf-cum-ex-apostolatus-officio.png
+        image_alt: "First page of Pope Paul IV's bull Cum ex Apostolatus Officio"
+        frame: true
+        text: >-
+          In this bull of February 15, 1559, Pope Paul IV, “in the manner of a vigilant
+          pastor,” renews every penalty the Church had decreed against heretics and
+          schismatics, and declares that bishops, cardinals and princes who fall into
+          heresy lose their offices by that very fact. He adds that if a bishop, a
+          cardinal or even a Roman Pontiff is found to have deviated from the Catholic
+          Faith before his election, that election is “null, void and worthless,” even if
+          made with the unanimous assent of all the cardinals: neither his consecration,
+          nor his taking possession of the office, nor the obedience given to him by all,
+          for however long, can make it legitimate, and the faithful may withdraw from
+          his obedience.
+        links:
+          - title: "Read the Bull"
+            url: /documents/cum-ex-apostolatus/
+
   - id: the-great-apostasy
     eyebrow: "Part II"
     title: "The Great Apostasy"
