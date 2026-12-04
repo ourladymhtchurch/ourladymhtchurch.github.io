@@ -20,7 +20,7 @@ only while it is the next Mass.
     {% if mass.devotion.title %}<p class="next-mass__devotion">{% if mass.devotion.url %}<a href="{% if mass.devotion.url contains '://' %}{{ mass.devotion.url }}" target="_blank" rel="noopener{% else %}{{ mass.devotion.url | relative_url }}{% endif %}">{{ mass.devotion.title }}</a>{% else %}{{ mass.devotion.title }}{% endif %}</p>{% endif %}
     {%- assign celebrant = mass.celebrant | default: site.data.schedule.celebrant %}
     {% if celebrant %}<p class="next-mass__celebrant">{{ celebrant }}</p>{% endif %}
-    {% if mass.confessions or mass.rosary %}<p class="next-mass__meta">{% if mass.confessions %}Confessions {{ mass.confessions }}{% endif %}{% if mass.confessions and mass.rosary %} &middot; {% endif %}{% if mass.rosary %}Rosary {{ mass.rosary }}{% endif %}</p>{% endif %}
+    {% if mass.confessions or mass.rosary %}<p class="next-mass__meta">{% if mass.confessions and mass.confessions == mass.rosary %}Confessions and Rosary {{ mass.confessions }}{% else %}{% if mass.confessions %}Confessions {{ mass.confessions }}{% endif %}{% if mass.confessions and mass.rosary %} &middot; {% endif %}{% if mass.rosary %}Rosary {{ mass.rosary }}{% endif %}{% endif %}</p>{% elsif site.data.schedule.confessions_rosary %}<p class="next-mass__meta">{{ site.data.schedule.confessions_rosary }}</p>{% endif %}
   </div>
   {%- endfor %}
   <div class="next-mass__item" data-next-mass-none{% if masses.size > 0 %} hidden{% endif %}>

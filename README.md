@@ -49,8 +49,11 @@ documents, the Profession of Faith, Bishop Thuc's declaration) and the titles of
 resources exactly as written.
 
 - **Mass times**: edit `_data/schedule.yml`. Each Mass is a block with `date`, `time`, `feast`,
-  `celebrant` (the priest), `confessions`, `rosary` and an optional `note`. Add or remove blocks
-  as needed. Each priest's email and cell phone go once in the `priests` list in the same
+  `celebrant` (the priest) and an optional `note`. Add or remove blocks as needed.
+  Every card says "Confessions and Rosary 30 minutes before Holy Latin Mass" (since
+  December 4, 2026): that line is `confessions_rosary` near the top of the file, written
+  once for all Masses. To give one Mass its own times instead, add `confessions` and/or
+  `rosary` to its block (for example `confessions: "7:00 AM"`). Each priest's email and cell phone go once in the `priests` list in the same
   file (`name`, `email`, `phone`): every Mass whose `celebrant` is spelled exactly like that
   `name` shows "Email · Cell phone" under the priest's name. `email` can be an address or a
   web address (cmri.org's contact form for that priest). A Mass can also list `sermons` (each with `title`, `by`, `text` and `url`, the MP3's
