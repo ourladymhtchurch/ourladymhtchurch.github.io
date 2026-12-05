@@ -1,0 +1,234 @@
+<!doctype html>
+<!--
+  The Sunday bulletin (English): two A4 landscape pages, each in three panels, folded as a
+  trifold, made like the chapel's Canva bulletins (the November 29, 2026 one is the model:
+  Announcements with the dress code, the chapel's name with a picture and the Sunday, the
+  hymns; then the Epistle and the Gospel). First made on 2026-12-04, at the user's request,
+  for the Second Sunday of Advent, December 6, 2026: the picture is the first one on the
+  website (assets/img/hero.jpg), the Epistle and Gospel come from the 1937 Lasance missal
+  linked on the Resources page (ccwatershed.org), and the Holy Latin Mass schedule from
+  _data/schedule.yml takes the panel where "Postures for Low Mass" was.
+
+  Each week: change the Sunday and its priest (page 1, middle), the Epistle and Gospel
+  (page 2), and the schedule (page 2, left). Render it from this folder with:
+
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+      --no-pdf-header-footer --virtual-time-budget=3000 \
+      --print-to-pdf="bulletin-YYYY-MM-DD-english.pdf" bulletin.html
+
+  then move the PDF out of this folder (PDFs never go in the site's repository: they go on
+  Google Drive, info@olmhtchurch.org, public/pdf; see CLAUDE.md, "PDFs and MP3s on Google
+  Drive"). This folder starts with "_", so Jekyll never publishes this source.
+  No QR code or Facebook address (the user had them removed on 2026-12-04).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bulletin, Second Sunday of Advent, December 6, 2026</title>
+<style>
+  @page { size: 297mm 210mm; margin: 0; }
+  :root {
+    --gold: #a9853f;
+    --gold-light: #d8c08a;
+    --navy: #22314f;
+    --red: #c8202f;
+    --paper: #fffdf8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: "PT Serif", Georgia, serif; font-weight: 700; color: var(--navy);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .sheet {
+    width: 297mm; height: 210mm; position: relative; overflow: hidden;
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    background: radial-gradient(ellipse at 50% 40%, #fffefb 0%, var(--paper) 55%, #f8f1e2 100%);
+    break-after: page;
+  }
+  .sheet:last-child { break-after: auto; }
+  .panel { position: relative; padding: 9mm 9mm 8mm; display: flex; flex-direction: column; }
+  /* the double gold frame of each panel, with a small cross at the top */
+  .panel::before, .panel::after { content: ""; position: absolute; pointer-events: none; }
+  .panel::before { inset: 3.2mm; border: 0.5mm solid var(--gold-light); border-radius: 1.5mm; }
+  .panel::after  { inset: 4.4mm; border: 0.2mm solid var(--gold-light); border-radius: 1mm; }
+  .crown { position: absolute; top: 1.2mm; left: 50%; transform: translateX(-50%); width: 7mm; height: 4.6mm;
+           background: var(--paper); z-index: 1; }
+  .crown svg { display: block; width: 3.4mm; height: 4.4mm; margin: 0 auto; color: var(--gold); }
+
+  h1, h2, h3 { font-family: Baskerville, "Baskerville Old Face", Georgia, serif; font-weight: 600; color: var(--gold); text-align: center; }
+  h1 { font-size: 18.5pt; line-height: 1.18; }
+  h2 { font-size: 19pt; line-height: 1.15; }
+  h2.big { font-size: 27pt; }
+  h3 { font-size: 13pt; color: var(--navy); line-height: 1.2; }
+  .flourish { display: block; width: 42mm; height: 4mm; margin: 2.2mm auto; color: var(--gold); }
+  .flourish--wide { width: 56mm; }
+  .center { text-align: center; }
+  .ref { font-size: 11.5pt; text-align: center; color: #111; margin-top: -0.5mm; }
+
+  /* page 1, left: Announcements */
+  .announce { font-size: 10.2pt; line-height: 1.38; }
+  .announce h3 { margin-bottom: 2.2mm; }
+  .announce .who { text-align: center; margin: 1mm 0 0.8mm; }
+  .announce ul { list-style: none; }
+  .announce li { padding-left: 3.2mm; text-indent: -3.2mm; margin-bottom: 0.3mm; }
+  .announce li::before { content: "• "; }
+  .prohibited { color: var(--red); }
+  .resources { margin-top: 2.5mm; text-align: center; font-size: 10pt; color: #2a3f66; }
+
+  /* page 1, middle: the chapel, the picture, the Sunday */
+  .title { margin-top: 1mm; }
+  .picture { width: 79mm; height: 105.3mm; margin: 0 auto; border: 0.5mm solid var(--gold-light); padding: 0.8mm; background: #fff; }
+  .picture img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+  .sunday { margin-top: 3.4mm; text-align: center; font-size: 12.5pt; line-height: 1.3; }
+  .sunday sup { font-size: 0.6em; }
+  .celebrant { margin-top: 1.8mm; text-align: center; font-size: 11pt; line-height: 1.35; color: var(--gold); }
+  .celebrant span { display: block; color: var(--navy); font-size: 10pt; margin-top: 0.6mm; }
+
+  /* page 1, right: hymns */
+  .hymn { text-align: center; font-size: 12.8pt; line-height: 1.45; }
+  .hymn h2 { margin-top: 1.5mm; }
+  .hymn p + p { margin-top: 3mm; }
+  .hymn .gap { margin-top: 8mm; }
+
+  /* page 2, left: the schedule */
+  .schedule { font-size: 8.9pt; line-height: 1.27; }
+  .schedule .note { text-align: center; font-size: 8.9pt; line-height: 1.3; margin-bottom: 1.2mm; }
+  .nowrap { white-space: nowrap; }
+  .schedule .priest { color: var(--gold); font-family: Baskerville, Georgia, serif; font-size: 11pt; font-weight: 600;
+                      text-align: center; margin: 2.2mm 0 0.8mm; padding-top: 1.8mm; border-top: 0.2mm solid var(--gold-light); }
+  .schedule .priest:first-of-type { border-top: 0; padding-top: 0; margin-top: 0.6mm; }
+  .schedule .mass { margin-bottom: 1.1mm; }
+  .schedule .when { color: #111; }
+  .schedule .feast { font-weight: 400; }
+  .schedule .after { font-weight: 400; font-style: italic; }
+  .holyday { display: inline-block; margin-left: 1mm; padding: 0 1.6mm; border-radius: 2mm; background: #854204; color: #fff;
+             font-size: 7pt; letter-spacing: .05em; text-transform: uppercase; line-height: 1.5; vertical-align: 0.2mm; }
+
+  /* page 2: the readings */
+  .reading { font-size: 11.2pt; line-height: 1.4; }
+  .reading--long { font-size: 10.6pt; line-height: 1.38; }
+  .reading p + p { margin-top: 2.4mm; }
+  .reading .lesson { font-weight: 400; font-style: italic; text-align: center; font-size: 9.6pt; margin-bottom: 2.4mm; }
+  .source { margin-top: auto; padding-top: 2mm; text-align: center; font-weight: 400; font-style: italic; font-size: 7.6pt; color: #5a6275; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="cross" viewBox="0 0 10 13"><path fill="currentColor" d="M4 0h2v3.6h3.4v2H6V13H4V5.6H.6v-2H4z"/></symbol>
+    <symbol id="flourish" viewBox="0 0 160 14">
+      <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+        <path d="M4 7H58"/><path d="M102 7H156"/>
+        <path d="M58 7c6-6 12-6 15 0c-3 6-9 6-15 0z"/><path d="M102 7c-6-6-12-6-15 0c3 6 9 6 15 0z"/>
+      </g>
+      <g fill="currentColor">
+        <path d="M80 1.5l5.5 5.5l-5.5 5.5l-5.5-5.5z"/>
+        <circle cx="4" cy="7" r="1.6"/><circle cx="156" cy="7" r="1.6"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ======================= Page 1 (outside) ======================= -->
+<section class="sheet">
+
+  <div class="panel announce">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>Announcements</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <h3>Friendly reminder<br>Dress Code</h3>
+    <p class="who">Ladies and girls:</p>
+    <ul>
+      <li>Cover your head with a veil or mantilla</li>
+      <li>Modest dress: wear skirts or dresses that cover the knee, even when seated; closer to the ankle is preferable.</li>
+      <li><span class="prohibited">Strictly prohibited</span>: pants of any kind for women, tight or form-fitting clothing, transparent or translucent fabrics, and skirts with slits.</li>
+      <li>Shoulders and back must remain covered, and necklines should be modest.</li>
+    </ul>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="who">Men and boys</p>
+    <ul>
+      <li>Dress formally and reverently for the Holy Sacrifice.</li>
+      <li>A suit and tie are recommended; otherwise, dress pants with a collared shirt.</li>
+      <li><span class="prohibited">Strictly Prohibited</span>: Shorts, casual T-shirts, athletic wear, or distressed denim jeans.</li>
+    </ul>
+    <p class="resources">View more of our resources at:<br>https://olmhtchurch.org/</p>
+  </div>
+
+  <div class="panel">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
+    <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
+    <div class="picture"><img src="../assets/img/hero.jpg" alt=""></div>
+    <p class="sunday">December 6<sup>th</sup>: The Second<br>Sunday of Advent</p>
+    <p class="celebrant">Rev. Father Thomas Netzel, CMRI<span>Holy Latin Mass 8:00 AM<br>Confessions and Rosary 7:30 AM</span></p>
+  </div>
+
+  <div class="panel hymn">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>Opening Hymn:<br>Come Holy Ghost</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p>Come, Holy Ghost, Creator blest, And in our hearts take up Thy rest; Come with Thy grace and heav’nly aid, To fill the hearts which Thou hast made, To fill the hearts which Thou hast made.</p>
+    <h2 class="gap">Closing Hymn<br>Immaculate Mary</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p>Immaculate Mary, your praises we sing. You reign now in Heaven with Jesus our King. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p>In Heaven the blessed your glory proclaim; On earth we your children invoke your sweet name. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
+  </div>
+
+</section>
+
+<!-- ======================= Page 2 (inside) ======================= -->
+<section class="sheet">
+
+  <div class="panel schedule">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>Holy Latin Mass Schedule</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="note">At 8:00 AM, except <span class="nowrap">Friday, December 18, at 6:30 PM.</span><br>Confessions and Rosary 30 minutes before Holy&nbsp;Latin&nbsp;Mass.</p>
+
+    <p class="priest">Rev. Father Thomas Netzel, CMRI</p>
+    <p class="mass"><span class="when">Sunday, December 6</span><br><span class="feast">Second Sunday of Advent (St. Nicholas, BC)</span><br><span class="after">After the Holy Latin Mass: Adoration and Benediction of the Most Blessed Sacrament.</span></p>
+    <p class="mass"><span class="when">Monday, December 7</span><br><span class="feast">St. Ambrose, Bishop, Confessor and Doctor</span></p>
+    <p class="mass"><span class="when">Tuesday, December 8</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Feast of the Immaculate Conception</span></p>
+
+    <p class="priest">Rev. Father Benedict Hughes, CMRI</p>
+    <p class="mass"><span class="when">Saturday, December 12</span><br><span class="feast">Our Lady of Guadalupe</span></p>
+    <p class="mass"><span class="when">Sunday, December 13</span><br><span class="feast">Third Sunday of Advent, Gaudete Sunday (St. Lucy, VM)</span></p>
+
+    <p class="priest">Rev. Father Martin Marie Sentman, CMRI</p>
+    <p class="mass"><span class="when">Friday, December 18, 6:30 PM</span><br><span class="feast">Ember Friday of Advent (Expectation of the Blessed Virgin Mary)</span></p>
+    <p class="mass"><span class="when">Saturday, December 19</span><br><span class="feast">Ember Saturday of Advent (St. Urban V, PC)</span></p>
+    <p class="mass"><span class="when">Sunday, December 20</span><br><span class="feast">Fourth Sunday of Advent (St. Dominic of Silos, Ab)</span></p>
+
+    <p class="priest">Rev. Father Brendan Hughes, CMRI</p>
+    <p class="mass"><span class="when">Friday, December 25</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Nativity of Our Lord Jesus Christ (St. Anastasia, M)</span></p>
+    <p class="mass"><span class="when">Saturday, December 26</span><br><span class="feast">St. Stephen, Protomartyr</span></p>
+    <p class="mass"><span class="when">Sunday, December 27</span><br><span class="feast">St. John, Apostle and Evangelist</span></p>
+  </div>
+
+  <div class="panel reading reading--long">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2 class="big">The Epistle</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="ref">Romans 15:4–13</p>
+    <p class="lesson">Lesson from the Epistle of blessed Paul the apostle to the Romans.</p>
+    <p>Brethren, what things soever were written, were written for our learning; that through patience and the comfort of the Scriptures we might have hope. Now the God of patience and of comfort grant you to be of one mind one toward another, according to Jesus Christ: that with one mind, and with one mouth, you may glorify God and the Father of our Lord Jesus Christ. Wherefore receive one another; as Christ also hath received you, unto the honor of God.</p>
+    <p>For I say that Christ Jesus was minister of the circumcision for the truth of God, to confirm the promises made unto the fathers. But that the Gentiles are to glorify God for His mercy, as it is written: Therefore will I confess to Thee, O Lord, among the Gentiles, and will sing to Thy name. And again He saith: Rejoice, ye Gentiles, with His people. And again: Praise the Lord, all ye Gentiles; and magnify Him, all ye people. And again, Isaias saith: There shall be a root of Jesse; and He that shall rise up to rule the Gentiles, in Him the Gentiles shall hope. Now the God of hope fill you with all joy and peace in believing; that you may abound in hope, and in the power of the Holy Ghost.</p>
+  </div>
+
+  <div class="panel reading">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2 class="big">The Gospel</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="ref">Matthew 11:2–10</p>
+    <p class="lesson">✠ Continuation of the holy Gospel according to St. Matthew.</p>
+    <p>At that time when John had heard in prison the works of Christ: sending two of his disciples, he said to Him: Art Thou He that art to come, or do we look for another? and Jesus making answer, said to them, Go and relate to John what you have heard and seen. The blind see, the lame walk, the lepers are cleansed, the deaf hear, the dead rise again, the poor have the gospel preached to them; and blessed is he that shall not be scandalized in Me.</p>
+    <p>And when they went their way, Jesus began to say to the multitudes concerning John, What went you out into the desert to see? a reed shaken with the wind? But what went you out to see? a man clothed in soft garments? Behold they that are clothed in soft garments are in the houses of kings. But what went you out to see? a prophet? yea, I tell you, and more than a prophet. For this is He of whom it is written, Behold I send My angel before Thy face, who shall prepare Thy way before Thee.</p>
+    <p class="source">The Epistle and Gospel: The New Roman Missal, Rev. F. X. Lasance (1937).</p>
+  </div>
+
+</section>
+</body>
+</html>
