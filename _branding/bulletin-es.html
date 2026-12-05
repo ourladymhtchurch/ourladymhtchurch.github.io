@@ -1,0 +1,249 @@
+<!doctype html>
+<!--
+  The Sunday bulletin in Spanish, the companion of bulletin.html (same design: two A4
+  landscape pages of three panels each, folded as a trifold), made like the chapel's Canva
+  "Boletín en español" of November 29, 2026: the dress code in Spanish, the hymns in English
+  under Spanish headings, the readings in Spanish. First made on 2026-12-04 for the Second
+  Sunday of Advent, December 6, 2026, at the user's request.
+
+  The Epistle and Gospel are Felipe Scío de San Miguel's Spanish translation of the Latin
+  Vulgate (the Catholic word-for-word translation, 1790s, out of copyright; the same source
+  text as the Lasance missal's English), read from the scans of El Nuevo Testamento (Nueva
+  York, 1823; archive.org item elnuevotestament00scio, pages 19 and 237), checked against
+  the Catholic Madrid edition of 1807 (labibliavulgatal14scio, Romans 15), with today's
+  spelling (dixo > dijo, coxos > cojos, accents) and the Missal's openings "Hermanos:" and
+  "En aquel tiempo:". The November 29 Canva bulletin's Spanish readings came from an
+  unidentified source, close to the Reina-Valera 1909; don't use that one.
+
+  Each week: change the Sunday and its priest (page 1, middle), the Epistle and Gospel
+  (page 2), and the schedule (page 2, left), in step with bulletin.html. Render it from
+  this folder with:
+
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+      --no-pdf-header-footer --virtual-time-budget=3000 \
+      --print-to-pdf="bulletin-YYYY-MM-DD-spanish.pdf" bulletin-es.html
+
+  then move the PDF out of this folder (it goes on Google Drive, info@olmhtchurch.org,
+  public/pdf; never in the site's repository). The styles are the same as bulletin.html's;
+  change both together. No QR code or Facebook address (the user's wish, 2026-12-04).
+-->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Boletín, Segundo Domingo de Adviento, 6 de diciembre de 2026</title>
+<style>
+  @page { size: 297mm 210mm; margin: 0; }
+  :root {
+    --gold: #a9853f;
+    --gold-light: #d8c08a;
+    --navy: #22314f;
+    --red: #c8202f;
+    --paper: #fffdf8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: "PT Serif", Georgia, serif; font-weight: 700; color: var(--navy);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .sheet {
+    width: 297mm; height: 210mm; position: relative; overflow: hidden;
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    background: radial-gradient(ellipse at 50% 40%, #fffefb 0%, var(--paper) 55%, #f8f1e2 100%);
+    break-after: page;
+  }
+  .sheet:last-child { break-after: auto; }
+  .panel { position: relative; padding: 9mm 9mm 8mm; display: flex; flex-direction: column; }
+  /* the double gold frame of each panel, with a small cross at the top */
+  .panel::before, .panel::after { content: ""; position: absolute; pointer-events: none; }
+  .panel::before { inset: 3.2mm; border: 0.5mm solid var(--gold-light); border-radius: 1.5mm; }
+  .panel::after  { inset: 4.4mm; border: 0.2mm solid var(--gold-light); border-radius: 1mm; }
+  .crown { position: absolute; top: 1.2mm; left: 50%; transform: translateX(-50%); width: 7mm; height: 4.6mm;
+           background: var(--paper); z-index: 1; }
+  .crown svg { display: block; width: 3.4mm; height: 4.4mm; margin: 0 auto; color: var(--gold); }
+
+  h1, h2, h3 { font-family: Baskerville, "Baskerville Old Face", Georgia, serif; font-weight: 600; color: var(--gold); text-align: center; }
+  h1 { font-size: 18.5pt; line-height: 1.18; }
+  h2 { font-size: 19pt; line-height: 1.15; }
+  h2.big { font-size: 27pt; }
+  h3 { font-size: 13pt; color: var(--navy); line-height: 1.2; }
+  .flourish { display: block; width: 42mm; height: 4mm; margin: 2.2mm auto; color: var(--gold); }
+  .flourish--wide { width: 56mm; }
+  .center { text-align: center; }
+  .ref { font-size: 11.5pt; text-align: center; color: #111; margin-top: -0.5mm; }
+
+  /* page 1, left: Announcements */
+  .announce { font-size: 10.2pt; line-height: 1.38; }
+  .announce h3 { margin-bottom: 2.2mm; }
+  .announce .who { text-align: center; margin: 1mm 0 0.8mm; }
+  .announce ul { list-style: none; }
+  .announce li { padding-left: 3.2mm; text-indent: -3.2mm; margin-bottom: 0.3mm; }
+  .announce li::before { content: "• "; }
+  .prohibited { color: var(--red); }
+  .resources { margin-top: 2.5mm; text-align: center; font-size: 10pt; color: #2a3f66; }
+
+  /* page 1, middle: the chapel, the picture, the Sunday */
+  .title { margin-top: 1mm; }
+  .picture { width: 79mm; height: 105.3mm; margin: 0 auto; border: 0.5mm solid var(--gold-light); padding: 0.8mm; background: #fff; }
+  .picture img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+  .sunday { margin-top: 3.4mm; text-align: center; font-size: 12.5pt; line-height: 1.3; }
+  .sunday sup { font-size: 0.6em; }
+  .celebrant { margin-top: 1.8mm; text-align: center; font-size: 11pt; line-height: 1.35; color: var(--gold); }
+  .celebrant span { display: block; color: var(--navy); font-size: 10pt; margin-top: 0.6mm; }
+
+  /* page 1, right: hymns */
+  .hymn { text-align: center; font-size: 12.8pt; line-height: 1.45; }
+  .hymn h2 { margin-top: 1.5mm; }
+  .hymn p + p { margin-top: 3mm; }
+  .hymn .gap { margin-top: 8mm; }
+
+  /* page 2, left: the schedule */
+  .schedule { font-size: 8.9pt; line-height: 1.27; }
+  .schedule .note { text-align: center; font-size: 8.9pt; line-height: 1.3; margin-bottom: 1.2mm; }
+  .nowrap { white-space: nowrap; }
+  .schedule .priest { color: var(--gold); font-family: Baskerville, Georgia, serif; font-size: 11pt; font-weight: 600;
+                      text-align: center; margin: 2.2mm 0 0.8mm; padding-top: 1.8mm; border-top: 0.2mm solid var(--gold-light); }
+  .schedule .priest:first-of-type { border-top: 0; padding-top: 0; margin-top: 0.6mm; }
+  .schedule .mass { margin-bottom: 1.1mm; }
+  .schedule .when { color: #111; }
+  .schedule .feast { font-weight: 400; }
+  .schedule .after { font-weight: 400; font-style: italic; }
+  .holyday { display: inline-block; margin-left: 1mm; padding: 0 1.6mm; border-radius: 2mm; background: #854204; color: #fff;
+             font-size: 7pt; letter-spacing: .05em; text-transform: uppercase; line-height: 1.5; vertical-align: 0.2mm; }
+
+  /* page 2: the readings */
+  .reading { font-size: 11.2pt; line-height: 1.4; }
+  .reading--long { font-size: 10.6pt; line-height: 1.38; }
+  .reading p + p { margin-top: 2.4mm; }
+  .reading .lesson { font-weight: 400; font-style: italic; text-align: center; font-size: 9.6pt; margin-bottom: 2.4mm; }
+  .source { margin-top: auto; padding-top: 2mm; text-align: center; font-weight: 400; font-style: italic; font-size: 7.6pt; color: #5a6275; }
+</style>
+<style>
+  /* Spanish runs longer than English: a slightly smaller schedule so December fits */
+  .schedule h2 { font-size: 16.5pt; }
+  .schedule { font-size: 8.4pt; line-height: 1.24; }
+  .schedule .note { font-size: 8.4pt; margin-bottom: 0.8mm; }
+  .schedule .priest { font-size: 10.4pt; margin: 1.8mm 0 0.6mm; padding-top: 1.5mm; }
+  .schedule .mass { margin-bottom: 0.9mm; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="cross" viewBox="0 0 10 13"><path fill="currentColor" d="M4 0h2v3.6h3.4v2H6V13H4V5.6H.6v-2H4z"/></symbol>
+    <symbol id="flourish" viewBox="0 0 160 14">
+      <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+        <path d="M4 7H58"/><path d="M102 7H156"/>
+        <path d="M58 7c6-6 12-6 15 0c-3 6-9 6-15 0z"/><path d="M102 7c-6-6-12-6-15 0c3 6 9 6 15 0z"/>
+      </g>
+      <g fill="currentColor">
+        <path d="M80 1.5l5.5 5.5l-5.5 5.5l-5.5-5.5z"/>
+        <circle cx="4" cy="7" r="1.6"/><circle cx="156" cy="7" r="1.6"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ======================= Página 1 (exterior) ======================= -->
+<section class="sheet">
+
+  <div class="panel announce">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>Avisos</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <h3>Recordatorio amistoso<br>Código de vestimenta</h3>
+    <p class="who">Damas y niñas:</p>
+    <ul>
+      <li>Cubrir su cabeza con velo o mantilla.</li>
+      <li>Modestia en el vestir: usar faldas o vestidos que cubran la rodilla, incluso al estar sentadas; es preferible que lleguen más cerca del tobillo.</li>
+      <li><span class="prohibited">Estrictamente prohibido</span>: pantalones de cualquier tipo para la mujer, ropa ajustada o ceñida al cuerpo, telas transparentes o traslúcidas, y faldas con aberturas.</li>
+      <li>Hombros y espalda deben permanecer cubiertos, y los escotes deben ser recatados.</li>
+    </ul>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="who">Caballeros y niños:</p>
+    <ul>
+      <li>Vestir de manera formal y digna del Santo Sacrificio.</li>
+      <li>Se recomienda el uso de traje y corbata, o en su defecto pantalón de vestir con camisa de cuello.</li>
+      <li><span class="prohibited">Estrictamente prohibido</span>: el uso de pantalones cortos (shorts), camisetas informales, ropa deportiva o pantalones de mezclilla desgastados.</li>
+    </ul>
+    <p class="resources">¡Dios los bendiga!</p>
+    <p class="resources">Visite nuestra página para más información:<br>https://olmhtchurch.org/</p>
+  </div>
+
+  <div class="panel">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
+    <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
+    <div class="picture"><img src="../assets/img/hero.jpg" alt=""></div>
+    <p class="sunday">6 de diciembre: Segundo<br>Domingo de Adviento</p>
+    <p class="celebrant">Rev. Padre Thomas Netzel, CMRI<span>Santa Misa en Latín 8:00 AM<br>Confesiones y Rosario 7:30 AM</span></p>
+  </div>
+
+  <div class="panel hymn">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>Himno de Apertura:<br>Come Holy Ghost</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p lang="en">Come, Holy Ghost, Creator blest, And in our hearts take up Thy rest; Come with Thy grace and heav’nly aid, To fill the hearts which Thou hast made, To fill the hearts which Thou hast made.</p>
+    <h2 class="gap">Himno de Clausura:<br>Immaculate Mary</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p lang="en">Immaculate Mary, your praises we sing. You reign now in Heaven with Jesus our King. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p lang="en">In Heaven the blessed your glory proclaim; On earth we your children invoke your sweet name. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
+  </div>
+
+</section>
+
+<!-- ======================= Página 2 (interior) ======================= -->
+<section class="sheet">
+
+  <div class="panel schedule">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>Horario de la Santa<br>Misa en Latín</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="note">A las 8:00 AM, excepto el <span class="nowrap">viernes 18 de diciembre, a las 6:30 PM.</span><br>Confesiones y Rosario 30 minutos antes de la Santa&nbsp;Misa&nbsp;en&nbsp;Latín.</p>
+
+    <p class="priest">Rev. Padre Thomas Netzel, CMRI</p>
+    <p class="mass"><span class="when">Domingo 6 de diciembre</span><br><span class="feast">Segundo Domingo de Adviento (San Nicolás, Obispo y Confesor)</span><br><span class="after">Después de la Santa Misa: Adoración y Bendición con el Santísimo Sacramento.</span></p>
+    <p class="mass"><span class="when">Lunes 7 de diciembre</span><br><span class="feast">San Ambrosio, Obispo, Confesor y Doctor</span></p>
+    <p class="mass"><span class="when">Martes 8 de diciembre</span><span class="holyday">Día de precepto</span><br><span class="feast">Fiesta de la Inmaculada Concepción</span></p>
+
+    <p class="priest">Rev. Padre Benedict Hughes, CMRI</p>
+    <p class="mass"><span class="when">Sábado 12 de diciembre</span><br><span class="feast">Nuestra Señora de Guadalupe</span></p>
+    <p class="mass"><span class="when">Domingo 13 de diciembre</span><br><span class="feast">Tercer Domingo de Adviento, Domingo Gaudete (Santa Lucía, Virgen y Mártir)</span></p>
+
+    <p class="priest">Rev. Padre Martin Marie Sentman, CMRI</p>
+    <p class="mass"><span class="when">Viernes 18 de diciembre, 6:30 PM</span><br><span class="feast">Viernes de Témporas de Adviento (Expectación de la Santísima Virgen María)</span></p>
+    <p class="mass"><span class="when">Sábado 19 de diciembre</span><br><span class="feast">Sábado de Témporas de Adviento (San Urbano V, Papa y Confesor)</span></p>
+    <p class="mass"><span class="when">Domingo 20 de diciembre</span><br><span class="feast">Cuarto Domingo de Adviento (Santo Domingo de Silos, Abad)</span></p>
+
+    <p class="priest">Rev. Padre Brendan Hughes, CMRI</p>
+    <p class="mass"><span class="when">Viernes 25 de diciembre</span><span class="holyday">Día de precepto</span><br><span class="feast">Natividad de Nuestro Señor Jesucristo (Santa Anastasia, Mártir)</span></p>
+    <p class="mass"><span class="when">Sábado 26 de diciembre</span><br><span class="feast">San Esteban, Protomártir</span></p>
+    <p class="mass"><span class="when">Domingo 27 de diciembre</span><br><span class="feast">San Juan, Apóstol y Evangelista</span></p>
+  </div>
+
+  <div class="panel reading reading--long">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2 class="big">La Epístola</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="ref">Romanos 15, 4–13</p>
+    <p class="lesson">Lección de la Epístola del bienaventurado Pablo Apóstol a los Romanos.</p>
+    <p>Hermanos: Todas las cosas que han sido escritas, para nuestra enseñanza están escritas, para que por la paciencia y consolación de las Escrituras tengamos esperanza. Mas el Dios de la paciencia y del consuelo os dé a sentir una misma cosa entre vosotros conforme a Jesucristo: para que unánimes, a una boca glorifiquéis al Dios y Padre de nuestro Señor Jesucristo. Por tanto recibíos los unos a los otros, como Cristo os recibió para gloria de Dios.</p>
+    <p>Digo pues, que Jesucristo fue Ministro de la circuncisión por la verdad de Dios, para confirmar las promesas de los padres: y los Gentiles glorifiquen a Dios por la merced que os hizo, como está escrito: Por esto yo te confesaré, Señor, entre las Gentes, y cantaré a tu nombre. Y en otro lugar: Alegraos, Gentes, con su pueblo. Y otra vez: Alabad al Señor todas las Gentes; y ensalzadle todos los pueblos. Y así mismo dice Isaías: Será raíz de Jesé, y el que se levantará a regir las Gentes, en él esperarán las Gentes. El Dios de la esperanza os colme de todo gozo, y de paz en el creer; para que abundéis en esperanza y en la virtud del Espíritu Santo.</p>
+  </div>
+
+  <div class="panel reading">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2 class="big">El Evangelio</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="ref">San Mateo 11, 2–10</p>
+    <p class="lesson">✠ Continuación del santo Evangelio según San Mateo.</p>
+    <p>En aquel tiempo: Como Juan estando en la cárcel oyese las obras de Cristo, envió dos de sus discípulos, y le dijo: ¿Eres tú el que ha de venir, o esperamos a otro? Y respondiendo Jesús, les dijo: Id y contad a Juan lo que habéis oído, y visto. Los ciegos ven, los cojos andan, los leprosos son limpiados, los sordos oyen, los muertos resucitan, y a los pobres les es anunciado el Evangelio: y bienaventurado el que no fuere escandalizado en mí.</p>
+    <p>Y luego que ellos se fueron, comenzó Jesús a hablar de Juan a las gentes: ¿Qué salisteis a ver al desierto? ¿una caña movida del viento? ¿Mas qué salisteis a ver? ¿un hombre vestido de ropas delicadas? Cierto los que visten ropas delicadas, en casas de reyes están. ¿Mas qué salisteis a ver? ¿un Profeta? Ciertamente os digo, y aun más que Profeta. Porque este es de quien está escrito: He aquí yo envío mi Ángel ante tu faz, que aparejará tu camino delante de ti.</p>
+    <p class="source">La Epístola y el Evangelio: traducción de la Vulgata por Felipe Scío de San Miguel, con la ortografía actual.</p>
+  </div>
+
+</section>
+</body>
+</html>
