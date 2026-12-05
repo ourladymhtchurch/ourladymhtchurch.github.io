@@ -68,15 +68,29 @@
     });
   }
 
-  /* Contact form: a static site has no mail server, so the form shows a
-     confirmation message. Point the form's action at a form service to send email. */
+  /* Contact form: a static site has no mail server. Since 2026-12-04 Send opens the
+     visitor's email app with a message to the form's data-mailto address (info@olmhtchurch.org,
+     site.chapel.email), the name, email and message filled in, and shows a note.
+     The fields are kept, in case no email app opens. A form with an action (a form service)
+     is left alone. */
   var form = document.getElementById('contact-form');
   if (form && !form.getAttribute('action')) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      if (form.reportValidity && !form.reportValidity()) return;
+      var to = form.getAttribute('data-mailto');
+      if (to) {
+        var name = (form.elements.name && form.elements.name.value || '').trim();
+        var email = (form.elements.email && form.elements.email.value || '').trim();
+        var message = (form.elements.message && form.elements.message.value || '').trim();
+        var subject = 'Message from ' + (name || 'a visitor') + ' (olmhtchurch.org)';
+        var text = (message ? message + '\n\n' : '') + name + (email ? '\n' + email : '');
+        var link = document.createElement('a');
+        link.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+        link.click();
+      }
       var note = form.querySelector('.form-success');
       if (note) note.hidden = false;
-      form.reset();
     });
   }
 

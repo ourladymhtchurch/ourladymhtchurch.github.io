@@ -336,8 +336,12 @@ new document pages, so existing links keep working.
 
 ## Notes
 
-- The contact form shows a confirmation message but does not send email. To send email, add a
-  form service address to the form in `contact-us.html` (see the comment there).
+- The chapel's email, info@olmhtchurch.org, is `email` under `chapel` in `_config.yml`. It
+  is shown under the phone number at the top of the home page and on the Contact Us page. Its message form can't send email
+  by itself (the site has no mail server): Send opens the visitor's own email app with a
+  message to that address, their name, email and message filled in, and a note asks them to
+  press Send there. To have the form send messages directly instead, sign up with a form
+  service and add its address to the form in `contact-us.html` (see the comment there).
 - The Donate buttons are the chapel's PayPal donate button: on the donation page, and in the
   "Donate" band at the bottom of the home, About and Contact Us pages. Their PayPal button id
   is `paypal_button_id` in `_config.yml`, so changing it there updates every button. (After
