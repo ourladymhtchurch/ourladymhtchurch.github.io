@@ -81,6 +81,8 @@
   .announce li::before { content: "• "; }
   .prohibited { color: var(--red); }
   .resources { margin-top: 2.5mm; text-align: center; font-size: 10pt; color: #2a3f66; }
+  .verse { text-align: center; font-style: italic; font-size: 9.6pt; line-height: 1.34; margin: 0 1mm 1.2mm; }
+  .verse .cite { font-style: normal; white-space: nowrap; }
 
   /* page 1, middle: the chapel, the picture, the Sunday */
   .title { margin-top: 1mm; }
@@ -90,6 +92,11 @@
   .sunday sup { font-size: 0.6em; }
   .celebrant { margin-top: 1.8mm; text-align: center; font-size: 11pt; line-height: 1.35; color: var(--gold); }
   .celebrant span { display: block; color: var(--navy); font-size: 10pt; margin-top: 0.6mm; }
+  .contact { margin-top: 2.4mm; text-align: center; font-size: 10pt; line-height: 1.35; }
+  /* the closing lines, at the foot of the middle panel since 2026-12-05 (the Psalm verse and the
+     tattoo rule took their room in the dress code panel) */
+  .closing { margin-top: auto; }
+  .announce .flourish { margin: 1.6mm auto; }
 
   /* page 1, right: hymns */
   .hymn { text-align: center; font-size: 12.8pt; line-height: 1.45; }
@@ -125,6 +132,9 @@
   .schedule .note { font-size: 8.4pt; margin-bottom: 0.8mm; }
   .schedule .priest { font-size: 10.4pt; margin: 1.8mm 0 0.6mm; padding-top: 1.5mm; }
   .schedule .mass { margin-bottom: 0.9mm; }
+  /* the Spanish dress code runs longer */
+  .announce { font-size: 9.5pt; line-height: 1.36; }
+  .verse { font-size: 9pt; }
 </style>
 </head>
 <body>
@@ -153,6 +163,7 @@
     <h2>Avisos</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
     <h3>Recordatorio amistoso<br>Código de vestimenta</h3>
+    <p class="verse">“Bienaventurados los que están sin mancilla en el camino: los que andan en la ley del Señor. Bienaventurados los que escudriñan los testimonios de él: los que de todo corazón le buscan.” <span class="cite">[Salmo 118]</span></p>
     <p class="who">Damas y niñas:</p>
     <ul>
       <li>Cubrir su cabeza con velo o mantilla.</li>
@@ -167,8 +178,10 @@
       <li>Se recomienda el uso de traje y corbata, o en su defecto pantalón de vestir con camisa de cuello.</li>
       <li><span class="prohibited">Estrictamente prohibido</span>: el uso de pantalones cortos (shorts), camisetas informales, ropa deportiva o pantalones de mezclilla desgastados.</li>
     </ul>
-    <p class="resources">¡Dios los bendiga!</p>
-    <p class="resources">Visite nuestra página para más información:<br>https://olmhtchurch.org/</p>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <ul>
+      <li>“Ni sajaréis vuestra carne por causa de un muerto, ni haréis algunas figuras, o marcas sobre vosotros. Yo el Señor.” <span class="nowrap">[Levítico 19: 28]</span> Por lo tanto, si tiene tatuajes o perforaciones (piercings) en el rostro, por favor cubra los tatuajes y quítese las perforaciones del rostro.</li>
+    </ul>
   </div>
 
   <div class="panel">
@@ -178,6 +191,11 @@
     <div class="picture"><img src="../assets/img/hero.jpg" alt=""></div>
     <p class="sunday">6 de diciembre: Segundo<br>Domingo de Adviento</p>
     <p class="celebrant">Rev. Padre Thomas Netzel, CMRI<span>Santa Misa en Latín 8:00 AM<br>Confesiones y Rosario 7:30 AM</span></p>
+    <p class="contact">En cuanto al catecismo o a recibir los Sacramentos, por favor comuníquese con el sacerdote.</p>
+    <div class="closing">
+      <p class="resources">¡Dios los bendiga!</p>
+      <p class="resources">Visite nuestra página para más información:<br>https://olmhtchurch.org/</p>
+    </div>
   </div>
 
   <div class="panel hymn">
