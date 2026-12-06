@@ -60,6 +60,17 @@ mass_videos:
 # youtube, or a Rumble video's rumble, rumble_id and poster). Write
 # home_videos: [] to show the latest sermon alone.
 home_videos:
+  # The previous Sunday's sermon, kept under the latest one at the user's request
+  # (2026-12-06, when the Second Sunday of Advent's became the latest).
+  - type: video
+    wide: true
+    label: "Sermon"
+    title: "Sermon for the First Sunday of Advent"
+    by: "Rev. Father Adam Joseph Craig, CMRI"
+    text: "Sunday, November 29, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    youtube: 44L4F5ykirk
+    audio: https://drive.google.com/file/d/19CkoS1oxcD95toAewaKqE1F5JR_tme7f/view
+
   - type: video
     wide: true
     label: "Sermon"
@@ -71,6 +82,14 @@ home_videos:
     poster: https://hugh.cdn.rumble.cloud/video/s8/1/h/Z/j/J/hZjJk.qR4e-small-Father-Adam-Craigs-First-Se.jpg
 
 videos:
+  - title: "Sermon for the Second Sunday of Advent"
+    by: "Rev. Father Thomas Netzel, CMRI"
+    text: "Sunday, December 6, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    # On the chapel's YouTube channel since 2026-12-06 ("Zeal Like St. John the Baptist");
+    # the video opens with Father reading the Epistle and Gospel.
+    youtube: 52vH6gFCZcw
+    audio: https://drive.google.com/file/d/1PZNbWxZ42kzffI_UALdCMMyO7t5KvkUY/view
+
   - title: "Sermon for the First Sunday of Advent"
     by: "Rev. Father Adam Joseph Craig, CMRI"
     text: "Sunday, November 29, 2026, at Our Lady of the Most Holy Trinity Chapel."
@@ -168,6 +187,11 @@ groups:
   - title: "Sermons at the Chapel"
     description: "Audio recordings of sermons preached at Our Lady of the Most Holy Trinity Chapel, newest first. Sermons that were also filmed are under Video Sermons."
     sermons:
+      - title: "Second Sunday of Advent"
+        by: "Father Thomas Netzel, CMRI"
+        text: "Sunday, December 6, 2026."
+        url: https://drive.google.com/file/d/1PZNbWxZ42kzffI_UALdCMMyO7t5KvkUY/view
+
       - title: "First Sunday of Advent"
         by: "Father Adam Craig, CMRI"
         text: "Sunday, November 29, 2026."
