@@ -70,16 +70,8 @@ home_videos:
     text: "Sunday, November 29, 2026, at Our Lady of the Most Holy Trinity Chapel."
     youtube: 44L4F5ykirk
     audio: https://drive.google.com/file/d/19CkoS1oxcD95toAewaKqE1F5JR_tme7f/view
-
-  - type: video
-    wide: true
-    label: "Sermon"
-    title: "Father Adam Craig's First Sermon"
-    by: "Rev. Father Adam Joseph Craig, CMRI"
-    text: "Posted on Rumble by the Catholic Family Podcast, July 1, 2023 (32 minutes)."
-    rumble: https://rumble.com/v2xdgav-father-adam-craigs-first-sermon.html
-    rumble_id: v2us13d
-    poster: https://hugh.cdn.rumble.cloud/video/s8/1/h/Z/j/J/hZjJk.qR4e-small-Father-Adam-Craigs-First-Se.jpg
+  # Father Adam Craig's First Sermon (Rumble, embed id v2us13d), the first card
+  # here from 2026-12-01, was removed on 2026-12-06 at the user's request.
 
 videos:
   - title: "Sermon for the Second Sunday of Advent"

@@ -143,12 +143,12 @@ resources exactly as written.
   "Updated …" date line above its heading comes from `_data/notices.yml` (see Chapel News).
   Since December 1, 2026, `home_videos:` in `_data/sermons.yml` adds more video cards under
   the latest sermon, with the same fields as a Featured Content card (see
-  `_data/featured.yml`): first Father Craig's first sermon, on Rumble. Write
+  `_data/featured.yml`): since December 6, 2026, the previous Sunday's sermon. Write
   `home_videos: []` to show the latest sermon alone.
-- **Chapel News**: since November 30, 2026 it opens with large video cards, two to a row:
-  `videos:` in `_data/notices.yml`, with the same fields as a Featured Content card (see
-  `_data/featured.yml`), first Father Netzel's sermon at his First Solemn High Mass, then
-  that whole Holy Latin Mass. Under them comes the main text, near the top of `index.html`, in a
+- **Chapel News**: it can open with large video cards, two to a row: `videos:` in
+  `_data/notices.yml`, with the same fields as a Featured Content card (see
+  `_data/featured.yml`); there are none since December 6, 2026 (`videos: []`). Under them
+  comes the main text, near the top of `index.html`, in a
   centered column (the side-altar photo beside it was removed that day). The text
   opens, since 2026-11-22, with Parish Registration, the same three paragraphs as the Parish
   Registration page (spaced apart, with "Sacraments" capitalized), linking to the Parishioner
