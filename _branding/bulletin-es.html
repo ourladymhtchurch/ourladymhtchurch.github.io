@@ -86,13 +86,16 @@
 
   /* page 1, middle: the chapel, the picture, the Sunday */
   .title { margin-top: 1mm; }
-  .picture { width: 72mm; height: 96mm; margin: 0 auto; border: 0.5mm solid var(--gold-light); padding: 0.8mm; background: #fff; }
+  .picture { width: 60mm; height: 80mm; margin: 0 auto; border: 0.5mm solid var(--gold-light); padding: 0.8mm; background: #fff; }
   .picture img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
-  .sunday { margin-top: 3.4mm; text-align: center; font-size: 12.5pt; line-height: 1.3; }
+  .sunday { margin-top: 2.6mm; text-align: center; font-size: 12.5pt; line-height: 1.3; }
   .sunday sup { font-size: 0.6em; }
   .celebrant { margin-top: 1.8mm; text-align: center; font-size: 11pt; line-height: 1.35; color: var(--gold); }
   .celebrant span { display: block; color: var(--navy); font-size: 10pt; margin-top: 0.6mm; }
-  .contact { margin-top: 2.4mm; text-align: center; font-size: 10pt; line-height: 1.35; }
+  .contact { margin-top: 2.2mm; text-align: center; font-size: 9.6pt; line-height: 1.33; }
+  /* the Rosary and the Brown Scapular, at the foot of the middle panel (2026-12-05, the user's words) */
+  .devotion { margin-top: auto; text-align: center; font-style: italic; font-size: 9.5pt; line-height: 1.32; }
+  .devotion .flourish { margin: 1.4mm auto 1.2mm; }
   /* the closing lines, at the foot of the hymns panel since 2026-12-05 (the Psalm verse and the
      tattoo rule took their room in the dress code panel, the note on Catechism and Holy Communion
      theirs in the middle panel) */
@@ -102,8 +105,17 @@
   /* page 1, right: hymns */
   .hymn { text-align: center; font-size: 12.8pt; line-height: 1.45; }
   .hymn h2 { margin-top: 1.5mm; }
+  /* a welcome above the Opening Hymn (2026-12-05, for the Sacred Heart Singers) */
+  .welcome { font-style: italic; font-size: 12pt; line-height: 1.35; margin: 1.5mm 0 1.5mm; }
+  /* the Vocations Retreat under the Closing Hymn (2026-12-05, from the home page's button) */
+  .hymn { font-size: 11.3pt; line-height: 1.38; }
+  .hymn h2 { font-size: 17pt; }
+  .hymn .flourish { margin: 1.8mm auto; }
+  .hymn h3.vocations-title { color: var(--gold); font-size: 14pt; margin-top: 0.5mm; }
+  .vocations { font-size: 10pt; line-height: 1.35; margin-top: 1mm; }
+  .vocations .web { font-weight: 400; color: #2a3f66; }
   .hymn p + p { margin-top: 3mm; }
-  .hymn .gap { margin-top: 8mm; }
+  .hymn .gap { margin-top: 4.5mm; }
 
   /* page 2, left: the schedule */
   .schedule { font-size: 8.9pt; line-height: 1.27; }
@@ -136,6 +148,11 @@
   /* the Spanish dress code runs longer */
   .announce { font-size: 9.5pt; line-height: 1.36; }
   .verse { font-size: 9pt; }
+  /* and so does its hymns panel */
+  .hymn { font-size: 11pt; line-height: 1.36; }
+  .welcome { font-size: 11.5pt; margin-bottom: 0.5mm; }
+  .hymn .gap { margin-top: 3mm; }
+  .hymn .flourish { margin: 1.4mm auto; }
 </style>
 </head>
 <body>
@@ -193,18 +210,25 @@
     <p class="sunday">6 de diciembre: Segundo<br>Domingo de Adviento</p>
     <p class="celebrant">Rev. Padre Thomas Netzel, CMRI<span>Santa Misa en Latín 8:00 AM<br>Confesiones y Rosario 7:30 AM</span></p>
     <p class="contact">En cuanto al Catecismo o a recibir los Sacramentos, para usted o su familia, por favor comuníquese con el Padre. Además, a menos que haya estado asistiendo exclusivamente a la Santa Misa Tridentina en Latín, debe abstenerse de recibir la Sagrada Comunión hasta que haya tenido la oportunidad de reunirse con el Padre.</p>
+    <div class="devotion">
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p>La familia que reza unida el Rosario diario, permanece unida. Lleve siempre el Escapulario Café como protección contra el mal, una <span class="nowrap">“vestidura de gracia”</span> y <span class="nowrap">“señal de salvación”.</span></p>
+    </div>
   </div>
 
   <div class="panel hymn">
     <span class="crown"><svg><use href="#cross"/></svg></span>
+    <p class="welcome">Damos la bienvenida a los <span class="nowrap" lang="en">Sacred Heart Singers</span>.</p>
     <h2>Himno de Apertura:<br>Come Holy Ghost</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
     <p lang="en">Come, Holy Ghost, Creator blest, And in our hearts take up Thy rest; Come with Thy grace and heav’nly aid, To fill the hearts which Thou hast made, To fill the hearts which Thou hast made.</p>
     <h2 class="gap">Himno de Clausura:<br>Immaculate Mary</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
     <p lang="en">Immaculate Mary, your praises we sing. You reign now in Heaven with Jesus our King. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
-    <svg class="flourish"><use href="#flourish"/></svg>
     <p lang="en">In Heaven the blessed your glory proclaim; On earth we your children invoke your sweet name. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <h3 class="vocations-title">Retiro Vocacional</h3>
+    <p class="vocations">Fin de Semana Vocacional 2027<br>5–7 de marzo de 2027<br><span lang="en">St. Michael’s Convent</span><br>Jóvenes solteras: desde el tercer año de preparatoria (<span lang="en">junior</span>) hasta los 35 años<br><span class="web">cmri.org/vocations-weekend</span></p>
     <div class="closing">
       <p class="resources">¡Dios los bendiga!</p>
       <p class="resources">Visite nuestra página para más información:<br>https://olmhtchurch.org/</p>
@@ -220,7 +244,7 @@
     <span class="crown"><svg><use href="#cross"/></svg></span>
     <h2>Horario de la Santa<br>Misa en Latín</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
-    <p class="note">A las 8:00 AM, excepto el <span class="nowrap">viernes 18 de diciembre, a las 6:30 PM.</span><br>Confesiones y Rosario 30 minutos antes de la Santa&nbsp;Misa&nbsp;en&nbsp;Latín.</p>
+    <p class="note">A las 8:00 AM, excepto el <span class="nowrap">viernes 18 de diciembre, a las 6:30 PM,</span> y el <span class="nowrap">jueves 24 de diciembre, a las 4:00 PM.</span><br>Confesiones y Rosario 30 minutos antes de la Santa&nbsp;Misa&nbsp;en&nbsp;Latín.</p>
 
     <p class="priest">Rev. Padre Thomas Netzel, CMRI</p>
     <p class="mass"><span class="when">Domingo 6 de diciembre</span><br><span class="feast">Segundo Domingo de Adviento (San Nicolás, Obispo y Confesor)</span><br><span class="after">Después de la Santa Misa: Adoración y Bendición con el Santísimo Sacramento.</span></p>
@@ -236,6 +260,7 @@
     <p class="mass"><span class="when">Domingo 20 de diciembre</span><br><span class="feast">Cuarto Domingo de Adviento (Santo Domingo de Silos, Abad)</span></p>
 
     <p class="priest">Rev. Padre Brendan Hughes, CMRI</p>
+    <p class="mass"><span class="when">Jueves 24 de diciembre, 4:00 PM</span><br><span class="feast">Vigilia de la Natividad de Nuestro Señor Jesucristo</span></p>
     <p class="mass"><span class="when">Viernes 25 de diciembre</span><span class="holyday">Día de precepto</span><br><span class="feast">Natividad de Nuestro Señor Jesucristo (Santa Anastasia, Mártir)</span></p>
     <p class="mass"><span class="when">Sábado 26 de diciembre</span><br><span class="feast">San Esteban, Protomártir</span></p>
     <p class="mass"><span class="when">Domingo 27 de diciembre</span><br><span class="feast">San Juan, Apóstol y Evangelista</span></p>
