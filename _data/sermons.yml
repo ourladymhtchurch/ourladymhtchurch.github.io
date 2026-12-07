@@ -125,12 +125,9 @@ videos:
     text: "Sunday, October 25, 2026, at Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-19 ("The Kingship of Christ").
     youtube: 6-WruuWnCNw
-
-  - title: "First Sermon (after ordination April 28, 2025)"
-    by: "Father Martin Sentman, CMRI"
-    text: "Recorded by the Catholic Family Podcast."
-    youtube: d7nFr9nXhSI
-    start: 14
+  # Father Martin Sentman's "First Sermon (after ordination April 28, 2025)"
+  # (YouTube d7nFr9nXhSI, recorded by the Catholic Family Podcast) was the last
+  # card here until 2026-12-06, when the user had it removed.
 
 video_groups:
   - title: "Selected Sermons or Lectures of Bishop Pivarunas"
