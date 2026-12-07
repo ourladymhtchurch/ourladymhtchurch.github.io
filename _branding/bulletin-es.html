@@ -16,8 +16,13 @@
   unidentified source, close to the Reina-Valera 1909; don't use that one.
 
   Each week: change the Sunday and its priest (page 1, middle), the Epistle and Gospel
-  (page 2), and the schedule (page 2, left), in step with bulletin.html. Render it from
-  this folder with:
+  (page 2), and the schedule (page 2, left), in step with bulletin.html. Since 2026-12-07
+  (the bulletin for the Feast of the Immaculate Conception, Tuesday, December 8, 2026) the
+  Epistle and Gospel flow in two columns across the middle and right panels of page 2, as in
+  bulletin.html. That feast's Lesson, Proverbs 8:22–35, is from the Madrid edition of 1808
+  (archive.org labibliavulgatal08scio, pp. 34–36, leaves 37–39), and its Gospel, Luke 1:26–28,
+  from the 1823 New Testament (p. 83), without "Y al sexto mes", as the Missal reads it.
+  Render it from this folder with:
 
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
       --no-pdf-header-footer --virtual-time-budget=3000 \
@@ -30,7 +35,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Boletín, Segundo Domingo de Adviento, 6 de diciembre de 2026</title>
+<title>Boletín, Fiesta de la Inmaculada Concepción, 8 de diciembre de 2026</title>
 <style>
   @page { size: 297mm 210mm; margin: 0; }
   :root {
@@ -138,6 +143,26 @@
   .reading p + p { margin-top: 2.4mm; }
   .reading .lesson { font-weight: 400; font-style: italic; text-align: center; font-size: 9.6pt; margin-bottom: 2.4mm; }
   .source { margin-top: auto; padding-top: 2mm; text-align: center; font-weight: 400; font-style: italic; font-size: 7.6pt; color: #5a6275; }
+
+  /* page 1, middle: a Holy Day of Obligation under the day (2026-12-08) */
+  .sunday .holyday { display: table; margin: 1.6mm auto 0; font-size: 7.6pt; }
+  /* the pill's line costs the middle panel 5mm: the picture is 57 × 76 mm (it was 60 × 80) */
+  .picture { width: 57mm; height: 76mm; }
+  /* page 2, left: a devotion under a Mass (the First Saturday, from schedule.yml) */
+  .schedule .devotion-line { font-weight: 400; font-style: italic; color: #2a3f66; }
+
+  /* page 2, middle and right (since 2026-12-08): the Epistle and the Gospel flow in two
+     columns across both panels, which are empty frames under them */
+  .readings { position: absolute; top: 0; bottom: 0; left: calc(297mm / 3); right: 0;
+              padding: 9mm 9mm 8mm; columns: 2; column-gap: 18mm; column-fill: auto; }
+  .readings .head { break-inside: avoid; break-after: avoid; }
+  .readings .head + .head, .readings p + .head { margin-top: 5mm; }
+  .readings .source { position: absolute; left: calc(50% + 9mm); right: 9mm; bottom: 8mm; margin: 0; }
+  .readings.reading { font-size: 12.3pt; line-height: 1.42; }
+
+  /* page 2 is printed upside down (since 2026-12-07, the user's request), so that it comes
+     out the right way up on the chapel's double-sided printer */
+  .sheet--back { transform: rotate(180deg); }
 </style>
 <style>
   /* Spanish runs longer than English: a slightly smaller schedule so December fits */
@@ -146,6 +171,14 @@
   .schedule .note { font-size: 8.4pt; margin-bottom: 0.8mm; }
   .schedule .priest { font-size: 10.4pt; margin: 1.8mm 0 0.6mm; padding-top: 1.5mm; }
   .schedule .mass { margin-bottom: 0.9mm; }
+  /* through January 3, 2027 (five priests): smaller still (2026-12-08) */
+  .schedule { font-size: 8.1pt; line-height: 1.22; }
+  .schedule .note { font-size: 8.1pt; margin-bottom: 0.5mm; }
+  .schedule .priest { font-size: 10.2pt; margin: 1.4mm 0 0.5mm; padding-top: 1.3mm; }
+  .schedule .mass { margin-bottom: 0.7mm; }
+  .schedule h2 { font-size: 15.5pt; }
+  .schedule .flourish { margin: 1.6mm auto; }
+  .schedule, .schedule .note { font-size: 7.9pt; }
   /* the Spanish dress code runs longer */
   .announce { font-size: 9.5pt; line-height: 1.36; }
   .verse { font-size: 9pt; }
@@ -186,14 +219,14 @@
     <p class="who">Damas y niñas:</p>
     <ul>
       <li>Cubrir su cabeza con velo o mantilla.</li>
-      <li>Modestia en el vestir: usar faldas o vestidos que cubran la rodilla, incluso al estar sentadas; es preferible que lleguen más cerca del tobillo.</li>
+      <li>Modestia en el vestir: usar faldas o vestidos que cubran la rodilla, incluso al estar sentadas; es preferible que lleguen más cerca de los tobillos.</li>
       <li><span class="prohibited">Estrictamente prohibido</span>: pantalones de cualquier tipo para la mujer, prendas sin mangas, ropa ajustada o ceñida al cuerpo, telas transparentes o traslúcidas, y faldas con aberturas. En cuanto al largo de las mangas, se recomienda al menos manga tres cuartos (3/4).</li>
       <li>Hombros y espalda deben permanecer cubiertos, y los escotes deben ser recatados.</li>
     </ul>
     <svg class="flourish"><use href="#flourish"/></svg>
     <p class="who">Caballeros y niños:</p>
     <ul>
-      <li>Vestir de manera formal y digna del Santo Sacrificio.</li>
+      <li>Vestir de manera formal y digna del Santísimo Sacrificio.</li>
       <li>Se recomienda el uso de traje y corbata, o en su defecto pantalón de vestir con camisa de cuello.</li>
       <li><span class="prohibited">Estrictamente prohibido</span>: el uso de pantalones cortos (shorts), camisetas informales, ropa deportiva o pantalones de mezclilla desgastados.</li>
     </ul>
@@ -208,7 +241,7 @@
     <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
     <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
     <div class="picture"><img src="../assets/img/hero.jpg" alt=""></div>
-    <p class="sunday">6 de diciembre: Segundo<br>Domingo de Adviento</p>
+    <p class="sunday">8 de diciembre: Fiesta de la<br>Inmaculada Concepción<span class="holyday">Día de precepto</span></p>
     <p class="celebrant">Rev. Padre Thomas Netzel, CMRI<span>Santa Misa en Latín 8:00 AM<br>Confesiones y Rosario 7:30 AM</span></p>
     <p class="contact">En cuanto al Catecismo o a recibir los Sacramentos, para usted o su familia, por favor comuníquese con el Padre. Además, a menos que haya estado asistiendo exclusivamente a la Santa Misa Tridentina en Latín, debe abstenerse de recibir la Sagrada Comunión hasta que haya tenido la oportunidad de reunirse con el Padre.</p>
     <div class="devotion">
@@ -219,7 +252,7 @@
 
   <div class="panel hymn">
     <span class="crown"><svg><use href="#cross"/></svg></span>
-    <p class="welcome">Damos la bienvenida a los <span class="nowrap" lang="en">Sacred Heart Singers</span>.</p>
+    <p class="welcome">Oh María sin pecado concebida, rogad por nosotros que recurrimos a Vos.</p>
     <h2>Himno de Apertura:<br>Come Holy Ghost</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
     <p lang="en">Come, Holy Ghost, Creator blest, And in our hearts take up Thy rest; Come with Thy grace and heav’nly aid, To fill the hearts which Thou hast made, To fill the hearts which Thou hast made.</p>
@@ -239,7 +272,7 @@
 </section>
 
 <!-- ======================= Página 2 (interior) ======================= -->
-<section class="sheet">
+<section class="sheet sheet--back">
 
   <div class="panel schedule">
     <span class="crown"><svg><use href="#cross"/></svg></span>
@@ -248,8 +281,6 @@
     <p class="note">A las 8:00 AM, excepto el <span class="nowrap">viernes 18 de diciembre, a las 6:30 PM,</span> y el <span class="nowrap">jueves 24 de diciembre, a las 4:00 PM.</span><br>Confesiones y Rosario 30 minutos antes de la Santa&nbsp;Misa&nbsp;en&nbsp;Latín.</p>
 
     <p class="priest">Rev. Padre Thomas Netzel, CMRI</p>
-    <p class="mass"><span class="when">Domingo 6 de diciembre</span><br><span class="feast">Segundo Domingo de Adviento (San Nicolás, Obispo y Confesor)</span><br><span class="after">Después de la Santa Misa: Adoración y Bendición con el Santísimo Sacramento.</span></p>
-    <p class="mass"><span class="when">Lunes 7 de diciembre</span><br><span class="feast">San Ambrosio, Obispo, Confesor y Doctor</span></p>
     <p class="mass"><span class="when">Martes 8 de diciembre</span><span class="holyday">Día de precepto</span><br><span class="feast">Fiesta de la Inmaculada Concepción</span></p>
 
     <p class="priest">Rev. Padre Benedict Hughes, CMRI</p>
@@ -265,26 +296,33 @@
     <p class="mass"><span class="when">Viernes 25 de diciembre</span><span class="holyday">Día de precepto</span><br><span class="feast">Natividad de Nuestro Señor Jesucristo (Santa Anastasia, Mártir)</span></p>
     <p class="mass"><span class="when">Sábado 26 de diciembre</span><br><span class="feast">San Esteban, Protomártir</span></p>
     <p class="mass"><span class="when">Domingo 27 de diciembre</span><br><span class="feast">San Juan, Apóstol y Evangelista</span></p>
+
+    <p class="priest">Rev. Padre Adam Joseph Craig, CMRI</p>
+    <p class="mass"><span class="when">Viernes 1 de enero de 2027</span><span class="holyday">Día de precepto</span><br><span class="feast">Circuncisión de Nuestro Señor</span><br><span class="after">Después de la Santa Misa: Adoración y Bendición con el Santísimo Sacramento.</span></p>
+    <p class="mass"><span class="when">Sábado 2 de enero</span><br><span class="feast">Santísima Virgen María en sábado (San Gaspar del Búfalo, Confesor)</span><br><span class="devotion-line">Devoción de los Primeros Sábados al Inmaculado Corazón de María</span></p>
+    <p class="mass"><span class="when">Domingo 3 de enero</span><br><span class="feast">Santísimo Nombre de Jesús (Santa Genoveva, Virgen)</span></p>
   </div>
 
-  <div class="panel reading reading--long">
-    <span class="crown"><svg><use href="#cross"/></svg></span>
-    <h2 class="big">La Epístola</h2>
-    <svg class="flourish"><use href="#flourish"/></svg>
-    <p class="ref">Romanos 15, 4–13</p>
-    <p class="lesson">Lección de la Epístola del bienaventurado Pablo Apóstol a los Romanos.</p>
-    <p>Hermanos: Todas las cosas que han sido escritas, para nuestra enseñanza están escritas, para que por la paciencia y consolación de las Escrituras tengamos esperanza. Mas el Dios de la paciencia y del consuelo os dé a sentir una misma cosa entre vosotros conforme a Jesucristo: para que unánimes, a una boca glorifiquéis al Dios y Padre de nuestro Señor Jesucristo. Por tanto recibíos los unos a los otros, como Cristo os recibió para gloria de Dios.</p>
-    <p>Digo pues, que Jesucristo fue Ministro de la circuncisión por la verdad de Dios, para confirmar las promesas de los padres: y los Gentiles glorifiquen a Dios por la merced que os hizo, como está escrito: Por esto yo te confesaré, Señor, entre las Gentes, y cantaré a tu nombre. Y en otro lugar: Alegraos, Gentes, con su pueblo. Y otra vez: Alabad al Señor todas las Gentes; y ensalzadle todos los pueblos. Y así mismo dice Isaías: Será raíz de Jesé, y el que se levantará a regir las Gentes, en él esperarán las Gentes. El Dios de la esperanza os colme de todo gozo, y de paz en el creer; para que abundéis en esperanza y en la virtud del Espíritu Santo.</p>
-  </div>
+  <div class="panel"><span class="crown"><svg><use href="#cross"/></svg></span></div>
+  <div class="panel"><span class="crown"><svg><use href="#cross"/></svg></span></div>
 
-  <div class="panel reading">
-    <span class="crown"><svg><use href="#cross"/></svg></span>
-    <h2 class="big">El Evangelio</h2>
-    <svg class="flourish"><use href="#flourish"/></svg>
-    <p class="ref">San Mateo 11, 2–10</p>
-    <p class="lesson">✠ Continuación del santo Evangelio según San Mateo.</p>
-    <p>En aquel tiempo: Como Juan estando en la cárcel oyese las obras de Cristo, envió dos de sus discípulos, y le dijo: ¿Eres tú el que ha de venir, o esperamos a otro? Y respondiendo Jesús, les dijo: Id y contad a Juan lo que habéis oído, y visto. Los ciegos ven, los cojos andan, los leprosos son limpiados, los sordos oyen, los muertos resucitan, y a los pobres les es anunciado el Evangelio: y bienaventurado el que no fuere escandalizado en mí.</p>
-    <p>Y luego que ellos se fueron, comenzó Jesús a hablar de Juan a las gentes: ¿Qué salisteis a ver al desierto? ¿una caña movida del viento? ¿Mas qué salisteis a ver? ¿un hombre vestido de ropas delicadas? Cierto los que visten ropas delicadas, en casas de reyes están. ¿Mas qué salisteis a ver? ¿un Profeta? Ciertamente os digo, y aun más que Profeta. Porque este es de quien está escrito: He aquí yo envío mi Ángel ante tu faz, que aparejará tu camino delante de ti.</p>
+  <div class="readings reading">
+    <div class="head">
+      <h2 class="big">La Epístola</h2>
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="ref">Proverbios 8, 22–35</p>
+      <p class="lesson">Lección del libro de la Sabiduría.</p>
+    </div>
+    <p>El Señor me poseyó en el principio de sus caminos, desde el principio antes que criase cosa alguna. Desde la eternidad fui ordenada, y desde antiguo antes que la tierra fuese hecha. Aun no eran los abismos, y yo ya era concebida: aun no habían brotado las fuentes de las aguas: aun no se habían sentado los montes sobre su pesada masa: antes que los collados era yo dada a luz: aun no había hecho él la tierra, ni los ríos, ni los polos de la redondez de la tierra.</p>
+    <p>Cuando él preparaba los cielos, estaba yo presente: cuando con ley cierta, y círculo redondo cercaba los abismos: cuando afirmaba arriba la región etérea, y equilibraba las fuentes de las aguas: cuando circunscribía al mar su término, y ponía ley a las aguas para que no pasasen sus límites: cuando ponía colgados los cimientos de la tierra. Con él estaba yo concertándolo todo; y me deleitaba cada día, regocijándome en su presencia en todo tiempo: regocijándome en la redondez de la tierra; y mis delicias estar con los hijos de los hombres.</p>
+    <p>Ahora pues, hijos, oídme: Bienaventurados los que guardan mis caminos. Escuchad la doctrina, y sed sabios, y no queráis desecharla. Bienaventurado el hombre que me oye, y que vela a mis puertas cada día, y está de acecho en los postigos de mi puerta. Quien me hallare, hallará la vida, y sacará salud del Señor.</p>
+    <div class="head">
+      <h2 class="big">El Evangelio</h2>
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="ref">San Lucas 1, 26–28</p>
+      <p class="lesson">✠ Continuación del santo Evangelio según San Lucas.</p>
+    </div>
+    <p>En aquel tiempo: El Ángel Gabriel fue enviado de Dios a una ciudad de Galilea, llamada Nazaret, a una Virgen desposada con un varón, que se llamaba José, de la casa de David, y el nombre de la Virgen era María. Y habiendo entrado el Ángel, a donde estaba, dijo: Dios te salve, llena de gracia: El Señor es contigo: Bendita tú entre las mujeres.</p>
     <p class="source">La Epístola y el Evangelio: traducción de la Vulgata por Felipe Scío de San Miguel, con la ortografía actual.</p>
   </div>
 

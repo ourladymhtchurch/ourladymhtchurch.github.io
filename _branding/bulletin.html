@@ -10,7 +10,11 @@
   _data/schedule.yml takes the panel where "Postures for Low Mass" was.
 
   Each week: change the Sunday and its priest (page 1, middle), the Epistle and Gospel
-  (page 2), and the schedule (page 2, left). Render it from this folder with:
+  (page 2), and the schedule (page 2, left). Since 2026-12-07 (the bulletin for the Feast of
+  the Immaculate Conception, Tuesday, December 8, 2026, the user's request) the Epistle and
+  Gospel flow in two columns across the middle and right panels of page 2 (.readings), so a
+  long Epistle and a short Gospel share the room; the two panels are empty frames under it.
+  Render it from this folder with:
 
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
       --no-pdf-header-footer --virtual-time-budget=3000 \
@@ -24,7 +28,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Bulletin, Second Sunday of Advent, December 6, 2026</title>
+<title>Bulletin, Feast of the Immaculate Conception, December 8, 2026</title>
 <style>
   @page { size: 297mm 210mm; margin: 0; }
   :root {
@@ -132,6 +136,36 @@
   .reading p + p { margin-top: 2.4mm; }
   .reading .lesson { font-weight: 400; font-style: italic; text-align: center; font-size: 9.6pt; margin-bottom: 2.4mm; }
   .source { margin-top: auto; padding-top: 2mm; text-align: center; font-weight: 400; font-style: italic; font-size: 7.6pt; color: #5a6275; }
+
+  /* page 1, middle: a Holy Day of Obligation under the day (2026-12-08) */
+  .sunday .holyday { display: table; margin: 1.6mm auto 0; font-size: 7.6pt; }
+  /* the pill's line costs the middle panel 5mm: the picture is 57 × 76 mm (it was 60 × 80) */
+  .picture { width: 57mm; height: 76mm; }
+  /* page 2, left: a devotion under a Mass (the First Saturday, from schedule.yml) */
+  .schedule .devotion-line { font-weight: 400; font-style: italic; color: #2a3f66; }
+
+  /* page 2, middle and right (since 2026-12-08): the Epistle and the Gospel flow in two
+     columns across both panels, which are empty frames under them; the columns line up with
+     the panels' own padding (9mm each side, so an 18mm gap) */
+  .readings { position: absolute; top: 0; bottom: 0; left: calc(297mm / 3); right: 0;
+              padding: 9mm 9mm 8mm; columns: 2; column-gap: 18mm; column-fill: auto; }
+  .readings .head { break-inside: avoid; break-after: avoid; }
+  .readings .head + .head, .readings p + .head { margin-top: 5mm; }
+  .readings .source { position: absolute; left: calc(50% + 9mm); right: 9mm; bottom: 8mm; margin: 0; }
+  .readings.reading { font-size: 12.3pt; line-height: 1.42; }
+
+  /* page 2 is printed upside down (since 2026-12-07, the user's request), so that it comes
+     out the right way up on the chapel's double-sided printer */
+  .sheet--back { transform: rotate(180deg); }
+  /* the two-line aspiration above the Opening Hymn (2026-12-08) needs room in the hymns panel */
+  .welcome { font-size: 11.3pt; margin: 0.5mm 0 0.8mm; }
+  .hymn .gap { margin-top: 3mm; }
+  .hymn p + p { margin-top: 2.2mm; }
+  /* the schedule through January 3, 2027 (five priests): a little smaller to fit */
+  .schedule { font-size: 8.5pt; line-height: 1.24; }
+  .schedule .note { font-size: 8.5pt; margin-bottom: 0.6mm; }
+  .schedule .priest { font-size: 10.5pt; margin: 1.6mm 0 0.6mm; padding-top: 1.4mm; }
+  .schedule .mass { margin-bottom: 0.8mm; }
 </style>
 </head>
 <body>
@@ -164,14 +198,14 @@
     <p class="who">Ladies and girls:</p>
     <ul>
       <li>Cover your head with a veil or mantilla</li>
-      <li>Modest dress: wear skirts or dresses that cover the knee, even when seated; closer to the ankle is preferable.</li>
+      <li>Modest dress: Wear skirts or dresses that cover the knee, even when seated, closer to the ankles are preferable.</li>
       <li><span class="prohibited">Strictly prohibited</span>: pants of any kind for women, sleeveless, tight or form-fitting clothing, transparent or translucent fabrics, and skirts with slits. Regarding sleeve length, at least 3/4 sleeves are recommended.</li>
       <li>Shoulders and back must remain covered, and necklines should be modest.</li>
     </ul>
     <svg class="flourish"><use href="#flourish"/></svg>
     <p class="who">Men and boys</p>
     <ul>
-      <li>Dress formally and reverently for the Holy Sacrifice.</li>
+      <li>Dress formally and reverently for the Most Holy Sacrifice.</li>
       <li>A suit and tie are recommended; otherwise, dress pants with a collared shirt.</li>
       <li><span class="prohibited">Strictly Prohibited</span>: Shorts, casual T-shirts, athletic wear, or distressed denim jeans.</li>
     </ul>
@@ -186,7 +220,7 @@
     <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
     <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
     <div class="picture"><img src="../assets/img/hero.jpg" alt=""></div>
-    <p class="sunday">December 6<sup>th</sup>: The Second<br>Sunday of Advent</p>
+    <p class="sunday">December 8<sup>th</sup>: The Feast of the<br>Immaculate Conception<span class="holyday">Holy Day of Obligation</span></p>
     <p class="celebrant">Rev. Father Thomas Netzel, CMRI<span>Holy Latin Mass 8:00 AM<br>Confessions and Rosary 7:30 AM</span></p>
     <p class="contact">Concerning Catechism or receiving the Sacraments for yourself or your family, please contact Father. Also, unless you have been attending the Tridentine Holy Latin Mass exclusively, you should refrain from receiving Holy Communion until you have had an opportunity to meet with Father.</p>
     <div class="devotion">
@@ -197,7 +231,7 @@
 
   <div class="panel hymn">
     <span class="crown"><svg><use href="#cross"/></svg></span>
-    <p class="welcome">We welcome the Sacred Heart Singers.</p>
+    <p class="welcome">O’ Mary conceived without sin, pray for us who have recourse to Thee.</p>
     <h2>Opening Hymn:<br>Come Holy Ghost</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
     <p>Come, Holy Ghost, Creator blest, And in our hearts take up Thy rest; Come with Thy grace and heav’nly aid, To fill the hearts which Thou hast made, To fill the hearts which Thou hast made.</p>
@@ -217,7 +251,7 @@
 </section>
 
 <!-- ======================= Page 2 (inside) ======================= -->
-<section class="sheet">
+<section class="sheet sheet--back">
 
   <div class="panel schedule">
     <span class="crown"><svg><use href="#cross"/></svg></span>
@@ -226,8 +260,6 @@
     <p class="note">At 8:00 AM, except <span class="nowrap">Friday, December 18, at 6:30 PM,</span> and <span class="nowrap">Thursday, December 24, at 4:00 PM.</span><br>Confessions and Rosary 30 minutes before Holy&nbsp;Latin&nbsp;Mass.</p>
 
     <p class="priest">Rev. Father Thomas Netzel, CMRI</p>
-    <p class="mass"><span class="when">Sunday, December 6</span><br><span class="feast">Second Sunday of Advent (St. Nicholas, BC)</span><br><span class="after">After the Holy Latin Mass: Adoration and Benediction of the Most Blessed Sacrament.</span></p>
-    <p class="mass"><span class="when">Monday, December 7</span><br><span class="feast">St. Ambrose, Bishop, Confessor and Doctor</span></p>
     <p class="mass"><span class="when">Tuesday, December 8</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Feast of the Immaculate Conception</span></p>
 
     <p class="priest">Rev. Father Benedict Hughes, CMRI</p>
@@ -243,26 +275,33 @@
     <p class="mass"><span class="when">Friday, December 25</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Nativity of Our Lord Jesus Christ (St. Anastasia, M)</span></p>
     <p class="mass"><span class="when">Saturday, December 26</span><br><span class="feast">St. Stephen, Protomartyr</span></p>
     <p class="mass"><span class="when">Sunday, December 27</span><br><span class="feast">St. John, Apostle and Evangelist</span></p>
+
+    <p class="priest">Rev. Father Adam Joseph Craig, CMRI</p>
+    <p class="mass"><span class="when">Friday, January 1, 2027</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Circumcision of Our Lord</span><br><span class="after">After the Holy Latin Mass: Adoration and Benediction of the Most Blessed Sacrament.</span></p>
+    <p class="mass"><span class="when">Saturday, January 2</span><br><span class="feast">Blessed Virgin Mary on Saturday (St. Gaspar del Bufalo, C)</span><br><span class="devotion-line">First Saturday Immaculate Heart of Mary Devotion</span></p>
+    <p class="mass"><span class="when">Sunday, January 3</span><br><span class="feast">Holy Name of Jesus (St. Genevieve, V)</span></p>
   </div>
 
-  <div class="panel reading reading--long">
-    <span class="crown"><svg><use href="#cross"/></svg></span>
-    <h2 class="big">The Epistle</h2>
-    <svg class="flourish"><use href="#flourish"/></svg>
-    <p class="ref">Romans 15:4–13</p>
-    <p class="lesson">Lesson from the Epistle of blessed Paul the apostle to the Romans.</p>
-    <p>Brethren, what things soever were written, were written for our learning; that through patience and the comfort of the Scriptures we might have hope. Now the God of patience and of comfort grant you to be of one mind one toward another, according to Jesus Christ: that with one mind, and with one mouth, you may glorify God and the Father of our Lord Jesus Christ. Wherefore receive one another; as Christ also hath received you, unto the honor of God.</p>
-    <p>For I say that Christ Jesus was minister of the circumcision for the truth of God, to confirm the promises made unto the fathers. But that the Gentiles are to glorify God for His mercy, as it is written: Therefore will I confess to Thee, O Lord, among the Gentiles, and will sing to Thy name. And again He saith: Rejoice, ye Gentiles, with His people. And again: Praise the Lord, all ye Gentiles; and magnify Him, all ye people. And again, Isaias saith: There shall be a root of Jesse; and He that shall rise up to rule the Gentiles, in Him the Gentiles shall hope. Now the God of hope fill you with all joy and peace in believing; that you may abound in hope, and in the power of the Holy Ghost.</p>
-  </div>
+  <div class="panel"><span class="crown"><svg><use href="#cross"/></svg></span></div>
+  <div class="panel"><span class="crown"><svg><use href="#cross"/></svg></span></div>
 
-  <div class="panel reading">
-    <span class="crown"><svg><use href="#cross"/></svg></span>
-    <h2 class="big">The Gospel</h2>
-    <svg class="flourish"><use href="#flourish"/></svg>
-    <p class="ref">Matthew 11:2–10</p>
-    <p class="lesson">✠ Continuation of the holy Gospel according to St. Matthew.</p>
-    <p>At that time when John had heard in prison the works of Christ: sending two of his disciples, he said to Him: Art Thou He that art to come, or do we look for another? and Jesus making answer, said to them, Go and relate to John what you have heard and seen. The blind see, the lame walk, the lepers are cleansed, the deaf hear, the dead rise again, the poor have the gospel preached to them; and blessed is he that shall not be scandalized in Me.</p>
-    <p>And when they went their way, Jesus began to say to the multitudes concerning John, What went you out into the desert to see? a reed shaken with the wind? But what went you out to see? a man clothed in soft garments? Behold they that are clothed in soft garments are in the houses of kings. But what went you out to see? a prophet? yea, I tell you, and more than a prophet. For this is He of whom it is written, Behold I send My angel before Thy face, who shall prepare Thy way before Thee.</p>
+  <div class="readings reading">
+    <div class="head">
+      <h2 class="big">The Epistle</h2>
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="ref">Proverbs 8:22–35</p>
+      <p class="lesson">Lesson from the Book of Wisdom.</p>
+    </div>
+    <p>The Lord possessed me in the beginning of His ways, before He made anything, from the beginning. I was set up from eternity, and of old, before the earth was made. The depths were not as yet, and I was already conceived; neither had the fountains of waters as yet sprung out; the mountains with their huge bulk had not as yet been established: before the hills I was brought forth; He had not yet made the earth, nor the rivers, nor the poles of the world.</p>
+    <p>When He prepared the heavens, I was there; when with a certain law and compass He enclosed the depths; when He established the sky above, and poised the fountains of waters; when He compassed the sea with its bounds, and set a law to the waters that they should not pass their limits; when He balanced the foundations of the earth, I was with him, forming all things, and was delighted every day, playing before Him at all times, playing in the world: and my delight is to be with the children of men.</p>
+    <p>Now, therefore, ye children, hear me: blessed are they that keep my ways. Hear instruction, and be wise, and refuse it not. Blessed is the man that heareth me, and that watcheth daily at my gates, and waiteth at the posts of my doors. He that shall find me shall find life, and shall have salvation from the Lord.</p>
+    <div class="head">
+      <h2 class="big">The Gospel</h2>
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="ref">Luke 1:26–28</p>
+      <p class="lesson">✠ Continuation of the holy Gospel according to St. Luke.</p>
+    </div>
+    <p>The angel Gabriel was sent from God into a city of Galilee, called Nazareth, to a virgin espoused to a man whose name was Joseph, of the house of David: and the virgin’s name was Mary. And the angel being come in, said unto her: Hail, full of grace, the Lord is with thee: blessed art thou among women.</p>
     <p class="source">The Epistle and Gospel: The New Roman Missal, Rev. F. X. Lasance (1937).</p>
   </div>
 
