@@ -59,19 +59,11 @@ mass_videos:
 # this page. Same fields as a card in _data/featured.yml (type: video, with
 # youtube, or a Rumble video's rumble, rumble_id and poster). Write
 # home_videos: [] to show the latest sermon alone.
-home_videos:
-  # The previous Sunday's sermon, kept under the latest one at the user's request
-  # (2026-12-06, when the Second Sunday of Advent's became the latest).
-  - type: video
-    wide: true
-    label: "Sermon"
-    title: "Sermon for the First Sunday of Advent"
-    by: "Rev. Father Adam Joseph Craig, CMRI"
-    text: "Sunday, November 29, 2026, at Our Lady of the Most Holy Trinity Chapel."
-    youtube: 44L4F5ykirk
-    audio: https://drive.google.com/file/d/19CkoS1oxcD95toAewaKqE1F5JR_tme7f/view
-  # Father Adam Craig's First Sermon (Rumble, embed id v2us13d), the first card
-  # here from 2026-12-01, was removed on 2026-12-06 at the user's request.
+# Empty since 2026-12-07, at the user's request: the First Sunday of Advent's
+# sermon (44L4F5ykirk), kept here under the latest one from 2026-12-06, was
+# removed (it stays in the Video Sermon Archive on the Media page), as Father Adam
+# Craig's First Sermon (Rumble, embed id v2us13d) had been on 2026-12-06.
+home_videos: []
 
 videos:
   - title: "Sermon for the Second Sunday of Advent"

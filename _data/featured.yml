@@ -38,6 +38,19 @@
 # ---------------------------------------------------------------------------
 
 items:
+  # The Sacred Heart Singers at the Holy Latin Mass for the Second Sunday of Advent
+  # (uploaded 2026-12-06 through the YouTube pipeline, step 9; at the top at the
+  # user's request): four sung parts of that Holy Latin Mass, joined. The MP3 of the
+  # same four parts is on Google Drive, public/mp3/mass-2026-12-06-netzel-excerpt.mp3.
+  - type: video
+    wide: true
+    label: "Holy Latin Mass"
+    title: "Second Sunday of Advent"
+    by: "The Sacred Heart Singers, at the Holy Latin Mass offered by Rev. Father Thomas Netzel, CMRI"
+    text: "“Come, Thou Long-Expected Jesus”, “O Sanctissima” at the Offertory, and their hymns at Holy Communion and at the end of the Holy Latin Mass. Sunday, December 6, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    youtube: ghBkkhXShpo
+    audio: https://drive.google.com/file/d/1NMpXk7k18VHxA4Z9NtdWQcz1_X8DHECO/view
+
   # The CMRI article also linked under the date line (added 2026-11-27, the day of
   # Our Lady of the Miraculous Medal, at the user's request, at the top). The
   # picture is the article's own, copied from cmri.org.
