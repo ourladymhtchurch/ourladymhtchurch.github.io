@@ -107,6 +107,19 @@ resources exactly as written.
   under `chapel:` in `_config.yml`. The button opens the Church Calendar page
   (`calendar.html`, `/calendar/`), which shows the calendar's pages: December 2026 and
   January 2027, then the page of explanations (the Calendar Guide, fast and abstinence).
+- **Background music** (since December 7, 2026): the home page plays the Sacred Heart
+  Singers (the December 6, 2026 Holy Latin Mass) on a loop, and under the Church Calendar
+  button a credit names them, with a **Play on YouTube** button and, to its right, a **Play MP3** /
+  **Pause MP3** button. Edit `_data/music.yml`: `credit` and `occasion` (the two lines of the
+  credit), `file` (the MP3 the page plays, in `assets/music/`), `drive_id` (the same MP3's
+  Google Drive file ID, opened by the MP3 button when a browser runs no scripts), `youtube`
+  (the video's ID) and `volume` (0 to 1). Browsers don't let a page start sound by itself
+  until the visitor taps, clicks or presses a key on it, so most visitors hear the music from
+  their first tap or click on the home page; a visitor who presses Pause MP3 isn't played it
+  again on later visits. This MP3 is the one exception to "MP3s and PDFs on Google Drive"
+  below: Drive won't let other websites play its files. To change the music, put the new MP3
+  in `assets/music/`, delete the old one, and change `file`, `drive_id` and `youtube`. To turn
+  it off, leave `file` empty (`file: ""`).
 - **Church Calendar page** (`calendar.html`): each month is one `<figure>`, in order, then
   the guide page. The guide page is a picture on Immaculate Conception's website (that
   church names each month's picture after the month, e.g. `Nov.png`, shown here until
@@ -217,7 +230,7 @@ resources exactly as written.
   (Viewer) → **Copy link**. Paste that link wherever the site asks for the file (`url:`,
   `audio:`, `pdf:`, `file=`). It looks like `https://drive.google.com/file/d/…/view?usp=sharing`
   and opens Drive's player or PDF viewer, which has a download button. Don't put MP3s or PDFs
-  in `assets/`.
+  in `assets/` (the one exception is the home page's background music, above).
 - **About page** (`/about/`): the chapel's story is written in `about.html`, beside the mural.
   Below it, each summary in `_data/about.yml` is its own band (light gray and white in turn)
   with its picture on the left, then the right: Bishop Thuc, Bishop Moisés Carmona, Bishop

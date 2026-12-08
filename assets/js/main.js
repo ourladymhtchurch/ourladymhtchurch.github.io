@@ -135,4 +135,86 @@
       frame.focus();
     });
   });
+
+  /* Background music on the home page (since 2026-12-07; _data/music.yml, _includes/hero.html).
+     The MP3 (assets/music/, the one MP3 kept on the site, since Google Drive won't let other
+     websites play its files) loops. Browsers block sound until the visitor
+     interacts with the page, so it starts at once where that is allowed, otherwise at the
+     first tap, click or key press anywhere on the page. The MP3 button plays and pauses it; a
+     visitor who pauses it is not played it again on later visits. It pauses when a video
+     starts, and picks up where it was when the visitor comes back to the home page. */
+  var musicToggle = document.querySelector('[data-music-toggle]');
+  if (musicToggle) {
+    var PAUSED_KEY = 'olmht-music-paused', TIME_KEY = 'olmht-music-time';
+    var store = function (area, key, value) {
+      try { if (value === null) window[area].removeItem(key); else window[area].setItem(key, value); } catch (e) {}
+    };
+    var read = function (area, key) { try { return window[area].getItem(key); } catch (e) { return null; } };
+
+    var music = new Audio();
+    music.preload = 'none';
+    music.loop = true;
+    music.src = musicToggle.getAttribute('data-src');
+    music.volume = Math.min(1, Math.max(0, parseFloat(musicToggle.getAttribute('data-volume')) || 0.6));
+    var resumeAt = parseFloat(read('sessionStorage', TIME_KEY));
+    if (resumeAt > 0) {
+      music.addEventListener('loadedmetadata', function () {
+        if (resumeAt < music.duration) music.currentTime = resumeAt;
+      }, { once: true });
+    }
+
+    var label = musicToggle.querySelector('[data-music-label]');
+    var showPlaying = function (playing) {
+      musicToggle.setAttribute('aria-pressed', playing ? 'true' : 'false');
+      label.textContent = musicToggle.getAttribute(playing ? 'data-pause-text' : 'data-play-text');
+    };
+    musicToggle.setAttribute('role', 'button');
+    showPlaying(false);
+    music.addEventListener('playing', function () { showPlaying(true); });
+    music.addEventListener('pause', function () { showPlaying(false); });
+
+    var start = function () {
+      var p = music.play();
+      return p && p.then ? p : Promise.resolve();
+    };
+
+    var gestures = ['pointerdown', 'keydown', 'touchend', 'click'];
+    var stopWaiting = function () {
+      gestures.forEach(function (type) { document.removeEventListener(type, onFirstGesture, true); });
+    };
+    /* the first tap, click or key press anywhere, except on the music's own buttons, a video
+       or a link to one (those handle the music themselves) */
+    var onFirstGesture = function (e) {
+      var t = e.target;
+      if (t.closest && t.closest('[data-music], a[data-youtube], a[data-rumble], video, audio, iframe')) return;
+      start().then(stopWaiting, function () {});
+    };
+
+    musicToggle.addEventListener('click', function (e) {
+      e.preventDefault();
+      stopWaiting();
+      if (music.paused) {
+        store('localStorage', PAUSED_KEY, null);
+        start().catch(function () { window.open(musicToggle.href, '_blank', 'noopener'); });
+      } else {
+        store('localStorage', PAUSED_KEY, '1');
+        music.pause();
+      }
+    });
+
+    /* another recording or a video on the page takes over */
+    document.addEventListener('play', function (e) { if (e.target !== music) music.pause(); }, true);
+    Array.prototype.forEach.call(document.querySelectorAll('a[data-youtube], a[data-rumble], [data-music-youtube]'), function (el) {
+      el.addEventListener('click', function () { stopWaiting(); music.pause(); });
+    });
+
+    window.addEventListener('pagehide', function () {
+      store('sessionStorage', TIME_KEY, music.currentTime > 0 ? String(music.currentTime) : null);
+    });
+
+    if (read('localStorage', PAUSED_KEY) !== '1') {
+      gestures.forEach(function (type) { document.addEventListener(type, onFirstGesture, true); });
+      start().then(stopWaiting, function () {});
+    }
+  }
 })();

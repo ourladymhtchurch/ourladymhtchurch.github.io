@@ -16,6 +16,26 @@
       </div>
       {% comment %} The Church Calendar page (calendar.html); this button was in the white band of buttons under the hero until 2026-12-01, when the user asked to move it up here. {% endcomment %}
       <p class="hero-links"><a class="btn btn--light" href="{{ '/calendar/' | relative_url }}">Church Calendar</a></p>
+      {% comment %} The home page's background music and its credit (since 2026-12-07, the user's request):
+         settings in _data/music.yml, the player in assets/js/main.js, the MP3 in assets/music/. Without
+         JavaScript the MP3 button opens the MP3's Google Drive page. {% endcomment %}
+      {% assign music = site.data.music %}
+      {% if music.file and music.file != "" %}
+      <div class="hero-music" data-music>
+        <p class="hero-music__credit"><strong>{{ music.credit }}</strong>{% if music.occasion %}<br>{{ music.occasion }}{% endif %}</p>
+        <p class="hero-music__buttons">
+          {% comment %} YouTube first, then the MP3 (the user's order, 2026-12-07) {% endcomment %}
+          {% if music.youtube %}<a class="btn btn--light-outline" href="https://www.youtube.com/watch?v={{ music.youtube }}" target="_blank" rel="noopener" data-music-youtube>Play on YouTube</a>{% endif %}
+          <a class="btn btn--light-outline" href="https://drive.google.com/file/d/{{ music.drive_id }}/view" target="_blank" rel="noopener"
+             data-music-toggle data-src="{{ music.file | relative_url }}"
+             data-volume="{{ music.volume | default: 0.6 }}" data-play-text="Play MP3" data-pause-text="Pause MP3">
+            <svg class="btn__icon btn__icon--play" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z"/></svg>
+            <svg class="btn__icon btn__icon--pause" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1.2h3v9.6H2zM7 1.2h3v9.6H7z"/></svg>
+            <span data-music-label>Play MP3</span>
+          </a>
+        </p>
+      </div>
+      {% endif %}
     </div>
   </div>
   </div>

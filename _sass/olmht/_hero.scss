@@ -30,6 +30,25 @@
 .hero .btn--light:hover { background: var(--peach); border-color: var(--peach); color: var(--ink); }
 .hero .btn--light:focus-visible { outline-color: #fff; }
 
+/* The background music's credit and its two buttons under the Church Calendar button (since
+   2026-12-07; _data/music.yml, the player in main.js): white outline pills on the brown; the
+   MP3 button turns white while the music plays */
+.hero-music { margin-top: 18px; }
+.hero-music__credit { font-size: 16px; line-height: 1.45; }
+.hero-music__buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 10px; }
+.hero .btn--light-outline { background: transparent; border-color: #fff; color: #fff; }
+.hero .btn--light-outline:hover,
+.hero .btn--light-outline[aria-pressed="true"] { background: #fff; border-color: #fff; color: var(--brown); }
+.hero .btn--light-outline:focus-visible { outline-color: #fff; }
+.hero-music .btn__icon { width: 12px; height: 12px; margin-right: 8px; fill: currentColor; flex: none; }
+.hero-music .btn__icon--pause,
+.hero-music [aria-pressed="true"] .btn__icon--play { display: none; }
+.hero-music [aria-pressed="true"] .btn__icon--pause { display: block; }
+@media (min-width: 768px) {
+  .hero-music__credit { font-size: 17px; }
+  .hero-music__buttons { justify-content: flex-start; }
+}
+
 @media (min-width: 768px) {
   .hero { text-align: left; }
   .hero .container { padding-top: 32px; padding-bottom: 72px; }

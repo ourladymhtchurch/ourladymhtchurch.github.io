@@ -1,0 +1,28 @@
+# ---------------------------------------------------------------------------
+# Background music on the home page (since 2026-12-07, the user's request). The MP3 plays on
+# the home page, over and over, and under the Church Calendar button a credit names the singers,
+# with a button that plays or pauses the MP3 and one that opens the recording on YouTube.
+#
+# Browsers don't let a page start sound by itself until the visitor has tapped, clicked or
+# pressed a key on it, so the music starts at the visitor's first tap or click anywhere on
+# the home page (or at once, where the browser allows it). A visitor who pauses it isn't
+# played it again on later visits (the browser remembers). It also pauses when a video on
+# the page starts.
+#
+# file is the copy the page plays, in assets/music/. It is the one exception to the rule that
+# MP3s live only on Google Drive (the user's choice, 2026-12-07): Drive refuses to let other
+# websites play its files (it answers a page's audio request with 403 Forbidden), so the
+# background music needs its own copy here. Keep just the one file in assets/music/, and
+# delete it when the music changes (git rm). drive_id is the same MP3's Google Drive file ID
+# (the part after /file/d/ in its Drive link): without JavaScript the MP3 button opens its
+# Drive page, and every other link to the MP3 stays the Drive one. youtube is the video's ID.
+# volume is from 0 (silent) to 1 (full); phones ignore it. Leave file empty to turn the
+# music and the credit off.
+# ---------------------------------------------------------------------------
+
+credit: "Music by the Sacred Heart Singers"
+occasion: "Holy Latin Mass for the Second Sunday of Advent, December 6, 2026"
+file: /assets/music/mass-2026-12-06-netzel-excerpt.mp3
+drive_id: 1NMpXk7k18VHxA4Z9NtdWQcz1_X8DHECO
+youtube: ghBkkhXShpo
+volume: 0.6
