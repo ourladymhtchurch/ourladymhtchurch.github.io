@@ -84,15 +84,6 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
-  - date: "Sunday, December 6, 2026"
-    time: "8:00 AM"
-    feast: "Second Sunday of Advent (St. Nicholas, BC)"
-    celebrant: "Rev. Father Thomas Netzel, CMRI"
-    note: "After the Holy Latin Mass: Adoration and Benediction of the Most Blessed Sacrament."
-  - date: "Monday, December 7, 2026"
-    time: "8:00 AM"
-    feast: "St. Ambrose, Bishop, Confessor and Doctor"
-    celebrant: "Rev. Father Thomas Netzel, CMRI"
   - date: "Tuesday, December 8, 2026"
     highlight: "Holy Day of Obligation"
     time: "8:00 AM"
