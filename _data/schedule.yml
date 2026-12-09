@@ -84,11 +84,6 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
-  - date: "Tuesday, December 8, 2026"
-    highlight: "Holy Day of Obligation"
-    time: "8:00 AM"
-    feast: "Feast of the Immaculate Conception"
-    celebrant: "Rev. Father Thomas Netzel, CMRI"
   - date: "Sunday, December 13, 2026"
     time: "8:00 AM"
     feast: "Third Sunday of Advent, Gaudete Sunday (St. Lucy, VM)"
