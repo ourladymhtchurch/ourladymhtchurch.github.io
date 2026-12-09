@@ -38,6 +38,20 @@
 # ---------------------------------------------------------------------------
 
 items:
+  # The Sacred Heart Singers at the Holy Latin Mass for the Feast of the Immaculate
+  # Conception (uploaded 2026-12-08 through the YouTube pipeline, step 9; at the top at
+  # the user's request, above December 6's): four sung parts of that Holy Latin Mass,
+  # joined. The MP3 of the same four parts is on Google Drive,
+  # public/mp3/mass-2026-12-08-netzel-excerpt.mp3.
+  - type: video
+    wide: true
+    label: "Holy Latin Mass"
+    title: "Feast of the Immaculate Conception"
+    by: "The Sacred Heart Singers, at the Holy Latin Mass offered by Rev. Father Thomas Netzel, CMRI"
+    text: "A hymn to Our Lady as the Holy Latin Mass begins, the Ave Maria at the Offertory and again at Holy Communion, and “Immaculate Mary” at the end. Tuesday, December 8, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    youtube: BOra_KwYt3Y
+    audio: https://drive.google.com/file/d/1gDU4xelD2GKiUn9f92tSvq0SclcAlwUp/view
+
   # The Sacred Heart Singers at the Holy Latin Mass for the Second Sunday of Advent
   # (uploaded 2026-12-06 through the YouTube pipeline, step 9; at the top at the
   # user's request): four sung parts of that Holy Latin Mass, joined. The MP3 of the

@@ -66,6 +66,14 @@ mass_videos:
 home_videos: []
 
 videos:
+  - title: "Sermon for the Feast of the Immaculate Conception"
+    by: "Rev. Father Thomas Netzel, CMRI"
+    text: "Tuesday, December 8, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    # On the chapel's YouTube channel since 2026-12-08 ("All Fair, Without Stain");
+    # the video opens with Father reading the Lesson and Gospel.
+    youtube: 6eL4ljwEIRA
+    audio: https://drive.google.com/file/d/1m6e54KNWkc0oJ9-cwxUJSgJtjm61c3wp/view
+
   - title: "Sermon for the Second Sunday of Advent"
     by: "Rev. Father Thomas Netzel, CMRI"
     text: "Sunday, December 6, 2026, at Our Lady of the Most Holy Trinity Chapel."
@@ -168,6 +176,11 @@ groups:
   - title: "Sermons at the Chapel"
     description: "Audio recordings of sermons preached at Our Lady of the Most Holy Trinity Chapel, newest first. Sermons that were also filmed are under Video Sermons."
     sermons:
+      - title: "Feast of the Immaculate Conception"
+        by: "Father Thomas Netzel, CMRI"
+        text: "Tuesday, December 8, 2026."
+        url: https://drive.google.com/file/d/1m6e54KNWkc0oJ9-cwxUJSgJtjm61c3wp/view
+
       - title: "Second Sunday of Advent"
         by: "Father Thomas Netzel, CMRI"
         text: "Sunday, December 6, 2026."
