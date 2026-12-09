@@ -20,9 +20,14 @@
 # music and the credit off.
 # ---------------------------------------------------------------------------
 
+# Since 2026-12-08 (the user's request): the Sacred Heart Singers at the Holy Latin Mass for the
+# Feast of the Immaculate Conception (YouTube BOra_KwYt3Y). From 2026-12-07 until then: their
+# singing at the Holy Latin Mass for the Second Sunday of Advent (YouTube ghBkkhXShpo, Drive
+# 1NMpXk7k18VHxA4Z9NtdWQcz1_X8DHECO).
+
 credit: "Music by the Sacred Heart Singers"
-occasion: "Holy Latin Mass for the Second Sunday of Advent, December 6, 2026"
-file: /assets/music/mass-2026-12-06-netzel-excerpt.mp3
-drive_id: 1NMpXk7k18VHxA4Z9NtdWQcz1_X8DHECO
-youtube: ghBkkhXShpo
+occasion: "Holy Latin Mass for the Feast of the Immaculate Conception, December&nbsp;8,&nbsp;2026"
+file: /assets/music/mass-2026-12-08-netzel-excerpt.mp3
+drive_id: 1gDU4xelD2GKiUn9f92tSvq0SclcAlwUp
+youtube: BOra_KwYt3Y
 volume: 0.6

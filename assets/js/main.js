@@ -156,7 +156,9 @@
     music.loop = true;
     music.src = musicToggle.getAttribute('data-src');
     music.volume = Math.min(1, Math.max(0, parseFloat(musicToggle.getAttribute('data-volume')) || 0.6));
-    var resumeAt = parseFloat(read('sessionStorage', TIME_KEY));
+    /* the saved place is "seconds file", so a new recording starts from its beginning */
+    var saved = (read('sessionStorage', TIME_KEY) || '').split(' ');
+    var resumeAt = saved[1] === music.src ? parseFloat(saved[0]) : 0;
     if (resumeAt > 0) {
       music.addEventListener('loadedmetadata', function () {
         if (resumeAt < music.duration) music.currentTime = resumeAt;
@@ -209,7 +211,7 @@
     });
 
     window.addEventListener('pagehide', function () {
-      store('sessionStorage', TIME_KEY, music.currentTime > 0 ? String(music.currentTime) : null);
+      store('sessionStorage', TIME_KEY, music.currentTime > 0 ? music.currentTime + ' ' + music.src : null);
     });
 
     if (read('localStorage', PAUSED_KEY) !== '1') {
