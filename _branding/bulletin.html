@@ -24,11 +24,27 @@
   Google Drive, info@olmhtchurch.org, public/pdf; see CLAUDE.md, "PDFs and MP3s on Google
   Drive"). This folder starts with "_", so Jekyll never publishes this source.
   No QR code or Facebook address (the user had them removed on 2026-12-04).
+
+  Since 2026-12-11 (the bulletin for the Third Sunday of Advent, December 13, 2026, the
+  user's request) the Opening Hymn is "O Come, O Come, Emmanuel!" word for word from The
+  St. Gregory Hymnal and Catholic Choir Book (Nicola A. Montani, Philadelphia, 1920; Nihil
+  Obstat J. M. Corrigan, Imprimatur D. J. Dougherty, Archbishop of Philadelphia), No. 2,
+  pp. 2-3, J. M. Neale's translation, read from the scan of archive.org item
+  stgregoryhymnalc00montuoft (leaf n20); the scan's "Satans" lacks its apostrophe. The
+  middle panel gives the Sunday's priest's cell phone and contact form, from priests: in
+  _data/schedule.yml (the website's Mass cards show the same).
+
+  The picture is the website's hero (../assets/img/hero.jpg), so the two always match. Since
+  2026-12-11 (the user's request, for both) it is the photo of the Sacred Heart Singers'
+  YouTube card for the Feast of the Immaculate Conception (BOra_KwYt3Y) without its words,
+  Father Netzel at the high altar (frame.png in Church Videos/youtube/mass-2026-12-08-netzel-
+  excerpt, 1080 x 1080, sRGB; also kept in ../Church Photos/high-altar-fr-netzel-2026-12-08.jpg),
+  in a square frame so that the statues and the servers at the sides stay in it.
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Bulletin, Feast of the Immaculate Conception, December 8, 2026</title>
+<title>Bulletin, Third Sunday of Advent, December 13, 2026</title>
 <style>
   @page { size: 297mm 210mm; margin: 0; }
   :root {
@@ -166,6 +182,33 @@
   .schedule .note { font-size: 8.5pt; margin-bottom: 0.6mm; }
   .schedule .priest { font-size: 10.5pt; margin: 1.6mm 0 0.6mm; padding-top: 1.4mm; }
   .schedule .mass { margin-bottom: 0.8mm; }
+
+  /* December 13, 2026: no Holy Day pill under the Sunday, and the priest's cell phone and
+     contact form under his name (from priests: in schedule.yml) */
+  .priest-contact { margin-top: 1.4mm; text-align: center; font-size: 9.4pt; line-height: 1.3; }
+  .priest-contact .web { font-weight: 400; color: #2a3f66; font-size: 8.6pt; }
+  /* the contact lines cost the middle panel room: the picture was 54 × 72 mm; since
+     2026-12-11 it is the square photo of the Sacred Heart Singers' December 8 card, 66 × 66 mm */
+  .picture { width: 66mm; height: 66mm; }
+  /* a short Epistle and a long Gospel: larger type fills the two columns */
+  .readings.reading { font-size: 13.4pt; line-height: 1.42; }
+  .contact { font-size: 9.3pt; }
+  /* the Opening Hymn has four verses and a chorus (the St. Gregory Hymnal, No. 2) */
+  .hymn { font-size: 9.5pt; line-height: 1.26; }
+  .hymn h2 { font-size: 14pt; }
+  .hymn .flourish { margin: 1.1mm auto; }
+  .hymn p + p { margin-top: 1.3mm; }
+  .welcome { font-size: 10pt; }
+  .hymn .gap { margin-top: 2.4mm; }
+  .vocations { font-size: 9.2pt; }
+  .hymn h3.vocations-title { font-size: 12.5pt; }
+  .hymn .chorus { font-style: italic; }
+  .hymn .hymn-source { font-weight: 400; font-style: italic; font-size: 7.6pt; color: #5a6275; margin-top: 1.2mm; }
+  /* the schedule from December 13 (four priests): back to the earlier size */
+  .schedule { font-size: 8.9pt; line-height: 1.27; }
+  .schedule .note { font-size: 8.9pt; margin-bottom: 1.2mm; }
+  .schedule .priest { font-size: 11pt; margin: 2.2mm 0 0.8mm; padding-top: 1.8mm; }
+  .schedule .mass { margin-bottom: 1.1mm; }
 </style>
 </head>
 <body>
@@ -220,8 +263,9 @@
     <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
     <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
     <div class="picture"><img src="../assets/img/hero.jpg" alt=""></div>
-    <p class="sunday">December 8<sup>th</sup>: The Feast of the<br>Immaculate Conception<span class="holyday">Holy Day of Obligation</span></p>
-    <p class="celebrant">Rev. Father Thomas Netzel, CMRI<span>Holy Latin Mass 8:00 AM<br>Confessions and Rosary 7:30 AM</span></p>
+    <p class="sunday">December 13<sup>th</sup>: The Third Sunday<br>of Advent, Gaudete Sunday</p>
+    <p class="celebrant">Rev. Father Benedict Hughes, CMRI<span>Holy Latin Mass 8:00 AM<br>Confessions and Rosary 7:30 AM</span></p>
+    <p class="priest-contact">Cell phone: (208) 818-4943<br>Contact form: <span class="web">cmri.org/cmri-contact-information/<wbr>contact-fr-benedict-hughes</span></p>
     <p class="contact">Concerning Catechism or receiving the Sacraments for yourself or your family, please contact Father. Also, unless you have been attending the Tridentine Holy Latin Mass exclusively, you should refrain from receiving Holy Communion until you have had an opportunity to meet with Father.</p>
     <div class="devotion">
       <svg class="flourish"><use href="#flourish"/></svg>
@@ -231,10 +275,14 @@
 
   <div class="panel hymn">
     <span class="crown"><svg><use href="#cross"/></svg></span>
-    <p class="welcome">O’ Mary conceived without sin, pray for us who have recourse to Thee.</p>
-    <h2>Opening Hymn:<br>Come Holy Ghost</h2>
+    <h2>Opening Hymn:<br>O Come, O Come, Emmanuel!</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
-    <p>Come, Holy Ghost, Creator blest, And in our hearts take up Thy rest; Come with Thy grace and heav’nly aid, To fill the hearts which Thou hast made, To fill the hearts which Thou hast made.</p>
+    <p>O come, O come, Emmanuel! And ransom captive Israel, That mourns in lonely exile here, Until the Son of God appear.</p>
+    <p class="chorus">Rejoice! Rejoice! O Israel! To thee shall come Emmanuel.</p>
+    <p>O come Thou Rod of Jesse, free Thine own from Satan’s tyranny; From depths of hell Thy people save, And give them vict’ry o’er the grave.</p>
+    <p>O come, Thou Day-Spring, come and cheer Our spirits by Thine Advent here, Disperse the gloomy clouds of night, And death’s dark shadows put to flight.</p>
+    <p>O come, O come, Thou Lord of Might, Who to Thy tribes on Sinai’s height, In ancient times didst give the law, In cloud, and majesty and awe.</p>
+    <p class="hymn-source">The St. Gregory Hymnal (1920), No. 2, tr. J. M. Neale.</p>
     <h2 class="gap">Closing Hymn<br>Immaculate Mary</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
     <p>Immaculate Mary, your praises we sing. You reign now in Heaven with Jesus our King. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
@@ -258,9 +306,6 @@
     <h2>Holy Latin Mass Schedule</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
     <p class="note">At 8:00 AM, except <span class="nowrap">Friday, December 18, at 6:30 PM,</span> and <span class="nowrap">Thursday, December 24, at 4:00 PM.</span><br>Confessions and Rosary 30 minutes before Holy&nbsp;Latin&nbsp;Mass.</p>
-
-    <p class="priest">Rev. Father Thomas Netzel, CMRI</p>
-    <p class="mass"><span class="when">Tuesday, December 8</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Feast of the Immaculate Conception</span></p>
 
     <p class="priest">Rev. Father Benedict Hughes, CMRI</p>
     <p class="mass"><span class="when">Sunday, December 13</span><br><span class="feast">Third Sunday of Advent, Gaudete Sunday (St. Lucy, VM)</span></p>
@@ -289,19 +334,18 @@
     <div class="head">
       <h2 class="big">The Epistle</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">Proverbs 8:22–35</p>
-      <p class="lesson">Lesson from the Book of Wisdom.</p>
+      <p class="ref">Philippians 4:4–7</p>
+      <p class="lesson">Lesson from the Epistle of blessed Paul the apostle to the Philippians.</p>
     </div>
-    <p>The Lord possessed me in the beginning of His ways, before He made anything, from the beginning. I was set up from eternity, and of old, before the earth was made. The depths were not as yet, and I was already conceived; neither had the fountains of waters as yet sprung out; the mountains with their huge bulk had not as yet been established: before the hills I was brought forth; He had not yet made the earth, nor the rivers, nor the poles of the world.</p>
-    <p>When He prepared the heavens, I was there; when with a certain law and compass He enclosed the depths; when He established the sky above, and poised the fountains of waters; when He compassed the sea with its bounds, and set a law to the waters that they should not pass their limits; when He balanced the foundations of the earth, I was with him, forming all things, and was delighted every day, playing before Him at all times, playing in the world: and my delight is to be with the children of men.</p>
-    <p>Now, therefore, ye children, hear me: blessed are they that keep my ways. Hear instruction, and be wise, and refuse it not. Blessed is the man that heareth me, and that watcheth daily at my gates, and waiteth at the posts of my doors. He that shall find me shall find life, and shall have salvation from the Lord.</p>
+    <p>Brethren: Rejoice in the Lord always: again I say, rejoice. Let your modesty be known to all men. The Lord is nigh. Be nothing solicitous; but in everything by prayer and supplication with thanksgiving let your requests be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus our Lord.</p>
     <div class="head">
       <h2 class="big">The Gospel</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">Luke 1:26–28</p>
-      <p class="lesson">✠ Continuation of the holy Gospel according to St. Luke.</p>
+      <p class="ref">John 1:19–28</p>
+      <p class="lesson">✠ Continuation of the holy Gospel according to St. John.</p>
     </div>
-    <p>The angel Gabriel was sent from God into a city of Galilee, called Nazareth, to a virgin espoused to a man whose name was Joseph, of the house of David: and the virgin’s name was Mary. And the angel being come in, said unto her: Hail, full of grace, the Lord is with thee: blessed art thou among women.</p>
+    <p>At that time: the Jews sent from Jerusalem priests and Levites to John, to ask him, Who art thou? And he confessed, and did not deny; and he confessed, I am not the Christ. And they asked him, What then? Art thou Elias? And he said, I am not. Art thou the prophet? And he answered, No. They said therefore unto him, Who art thou, that we may give an answer to them that sent us? what sayest thou of thyself? He said, I am the voice of one crying in the wilderness, Make straight the way of the Lord, as said the prophet Isaias.</p>
+    <p>And they that were sent were of the pharisees. And they asked him, and said to him, Why, then, dost thou baptize, if thou be not Christ, nor Elias, nor the prophet? John answered them, saying, I baptize with water; but there hath stood one in the midst of you, Whom you know not; the same is He that shall come after me, Who is preferred before me, the latchet of Whose shoe I am not worthy to loose. These things were done in Bethania beyond the Jordan, where John was baptizing.</p>
     <p class="source">The Epistle and Gospel: The New Roman Missal, Rev. F. X. Lasance (1937).</p>
   </div>
 

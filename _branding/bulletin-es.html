@@ -31,11 +31,20 @@
   then move the PDF out of this folder (it goes on Google Drive, info@olmhtchurch.org,
   public/pdf; never in the site's repository). The styles are the same as bulletin.html's;
   change both together. No QR code or Facebook address (the user's wish, 2026-12-04).
+
+  The Third Sunday of Advent, December 13, 2026 (made 2026-12-11): the Epistle, Philippians
+  4:4-7, and the Gospel, John 1:19-28, from the 1823 New Testament (p. 290, leaf 294, and
+  p. 133, leaf 137), with the Missal's openings; the Missal begins the Gospel at "Misérunt
+  Judæi", so "Y este es el testimonio de Juan, quando los Judíos enviáron á él" became
+  "Los Judíos enviaron a Juan" (the Lasance English reads "the Jews sent ... to John"), and
+  the Missal ends the Epistle "in Christo Jesu Dómino nostro", so "en Jesucristo" became
+  "en Jesucristo nuestro Señor". The Opening Hymn, "O Come, O Come, Emmanuel!", in English
+  as always, is from The St. Gregory Hymnal (Philadelphia, 1920), No. 2 (see bulletin.html).
 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Boletín, Fiesta de la Inmaculada Concepción, 8 de diciembre de 2026</title>
+<title>Boletín, Tercer Domingo de Adviento, 13 de diciembre de 2026</title>
 <style>
   @page { size: 297mm 210mm; margin: 0; }
   :root {
@@ -187,6 +196,27 @@
   .welcome { font-size: 11.5pt; margin-bottom: 0.5mm; }
   .hymn .gap { margin-top: 3mm; }
   .hymn .flourish { margin: 1.4mm auto; }
+  /* 13 de diciembre de 2026: the priest's cell phone and contact form under his name, no
+     Holy Day pill, the Opening Hymn's four verses and chorus (as in bulletin.html) */
+  .priest-contact { margin-top: 1.4mm; text-align: center; font-size: 9.4pt; line-height: 1.3; }
+  .priest-contact .web { font-weight: 400; color: #2a3f66; font-size: 8.6pt; }
+  .picture { width: 64mm; height: 64mm; } /* the square photo of the singers' December 8 card (hero.jpg) */
+  .contact { font-size: 9.1pt; }
+  .hymn { font-size: 9.2pt; line-height: 1.25; }
+  .hymn h2 { font-size: 13.5pt; }
+  .hymn .flourish { margin: 1.1mm auto; }
+  .hymn p + p { margin-top: 1.3mm; }
+  .hymn .gap { margin-top: 2.4mm; }
+  .hymn .chorus { font-style: italic; }
+  .hymn .hymn-source { font-weight: 400; font-style: italic; font-size: 7.6pt; color: #5a6275; margin-top: 1.2mm; }
+  .vocations { font-size: 8.9pt; }
+  .hymn h3.vocations-title { font-size: 12.5pt; }
+  /* the schedule from December 13 (four priests) */
+  .schedule, .schedule .note { font-size: 8.4pt; line-height: 1.24; }
+  .schedule .priest { font-size: 10.5pt; margin: 1.7mm 0 0.6mm; padding-top: 1.4mm; }
+  .schedule .mass { margin-bottom: 0.7mm; }
+  .schedule h2 { font-size: 16.5pt; }
+  .readings.reading { font-size: 13.2pt; line-height: 1.4; }
 </style>
 </head>
 <body>
@@ -241,8 +271,9 @@
     <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
     <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
     <div class="picture"><img src="../assets/img/hero.jpg" alt=""></div>
-    <p class="sunday">8 de diciembre: Fiesta de la<br>Inmaculada Concepción<span class="holyday">Día de precepto</span></p>
-    <p class="celebrant">Rev. Padre Thomas Netzel, CMRI<span>Santa Misa en Latín 8:00 AM<br>Confesiones y Rosario 7:30 AM</span></p>
+    <p class="sunday">13 de diciembre: Tercer Domingo<br>de Adviento, Domingo Gaudete</p>
+    <p class="celebrant">Rev. Padre Benedict Hughes, CMRI<span>Santa Misa en Latín 8:00 AM<br>Confesiones y Rosario 7:30 AM</span></p>
+    <p class="priest-contact">Celular: (208) 818-4943<br>Formulario de contacto: <span class="web">cmri.org/cmri-contact-information/<wbr>contact-fr-benedict-hughes</span></p>
     <p class="contact">En cuanto al Catecismo o a recibir los Sacramentos, para usted o su familia, por favor comuníquese con el Padre. Además, a menos que haya estado asistiendo exclusivamente a la Santa Misa Tridentina en Latín, debe abstenerse de recibir la Sagrada Comunión hasta que haya tenido la oportunidad de reunirse con el Padre.</p>
     <div class="devotion">
       <svg class="flourish"><use href="#flourish"/></svg>
@@ -252,10 +283,14 @@
 
   <div class="panel hymn">
     <span class="crown"><svg><use href="#cross"/></svg></span>
-    <p class="welcome">Oh María sin pecado concebida, rogad por nosotros que recurrimos a Vos.</p>
-    <h2>Himno de Apertura:<br>Come Holy Ghost</h2>
+    <h2>Himno de Apertura:<br><span lang="en">O Come, O Come, Emmanuel!</span></h2>
     <svg class="flourish"><use href="#flourish"/></svg>
-    <p lang="en">Come, Holy Ghost, Creator blest, And in our hearts take up Thy rest; Come with Thy grace and heav’nly aid, To fill the hearts which Thou hast made, To fill the hearts which Thou hast made.</p>
+    <p lang="en">O come, O come, Emmanuel! And ransom captive Israel, That mourns in lonely exile here, Until the Son of God appear.</p>
+    <p lang="en" class="chorus">Rejoice! Rejoice! O Israel! To thee shall come Emmanuel.</p>
+    <p lang="en">O come Thou Rod of Jesse, free Thine own from Satan’s tyranny; From depths of hell Thy people save, And give them vict’ry o’er the grave.</p>
+    <p lang="en">O come, Thou Day-Spring, come and cheer Our spirits by Thine Advent here, Disperse the gloomy clouds of night, And death’s dark shadows put to flight.</p>
+    <p lang="en">O come, O come, Thou Lord of Might, Who to Thy tribes on Sinai’s height, In ancient times didst give the law, In cloud, and majesty and awe.</p>
+    <p class="hymn-source"><span lang="en">The St. Gregory Hymnal</span> (1920), n.º 2, trad. J. M. Neale.</p>
     <h2 class="gap">Himno de Clausura:<br>Immaculate Mary</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
     <p lang="en">Immaculate Mary, your praises we sing. You reign now in Heaven with Jesus our King. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
@@ -280,8 +315,6 @@
     <svg class="flourish"><use href="#flourish"/></svg>
     <p class="note">A las 8:00 AM, excepto el <span class="nowrap">viernes 18 de diciembre, a las 6:30 PM,</span> y el <span class="nowrap">jueves 24 de diciembre, a las 4:00 PM.</span><br>Confesiones y Rosario 30 minutos antes de la Santa&nbsp;Misa&nbsp;en&nbsp;Latín.</p>
 
-    <p class="priest">Rev. Padre Thomas Netzel, CMRI</p>
-    <p class="mass"><span class="when">Martes 8 de diciembre</span><span class="holyday">Día de precepto</span><br><span class="feast">Fiesta de la Inmaculada Concepción</span></p>
 
     <p class="priest">Rev. Padre Benedict Hughes, CMRI</p>
     <p class="mass"><span class="when">Domingo 13 de diciembre</span><br><span class="feast">Tercer Domingo de Adviento, Domingo Gaudete (Santa Lucía, Virgen y Mártir)</span></p>
@@ -310,19 +343,18 @@
     <div class="head">
       <h2 class="big">La Epístola</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">Proverbios 8, 22–35</p>
-      <p class="lesson">Lección del libro de la Sabiduría.</p>
+      <p class="ref">Filipenses 4, 4–7</p>
+      <p class="lesson">Lección de la Epístola del bienaventurado Pablo Apóstol a los Filipenses.</p>
     </div>
-    <p>El Señor me poseyó en el principio de sus caminos, desde el principio antes que criase cosa alguna. Desde la eternidad fui ordenada, y desde antiguo antes que la tierra fuese hecha. Aun no eran los abismos, y yo ya era concebida: aun no habían brotado las fuentes de las aguas: aun no se habían sentado los montes sobre su pesada masa: antes que los collados era yo dada a luz: aun no había hecho él la tierra, ni los ríos, ni los polos de la redondez de la tierra.</p>
-    <p>Cuando él preparaba los cielos, estaba yo presente: cuando con ley cierta, y círculo redondo cercaba los abismos: cuando afirmaba arriba la región etérea, y equilibraba las fuentes de las aguas: cuando circunscribía al mar su término, y ponía ley a las aguas para que no pasasen sus límites: cuando ponía colgados los cimientos de la tierra. Con él estaba yo concertándolo todo; y me deleitaba cada día, regocijándome en su presencia en todo tiempo: regocijándome en la redondez de la tierra; y mis delicias estar con los hijos de los hombres.</p>
-    <p>Ahora pues, hijos, oídme: Bienaventurados los que guardan mis caminos. Escuchad la doctrina, y sed sabios, y no queráis desecharla. Bienaventurado el hombre que me oye, y que vela a mis puertas cada día, y está de acecho en los postigos de mi puerta. Quien me hallare, hallará la vida, y sacará salud del Señor.</p>
+    <p>Hermanos: Gozaos siempre en el Señor; otra vez digo, gozaos. Vuestra modestia sea manifiesta a todos los hombres; el Señor está cerca. No tengáis solicitud de cosa alguna; mas con mucha oración y ruegos, con hacimiento de gracias sean manifiestas vuestras peticiones delante de Dios. Y la paz de Dios, que sobrepuja todo entendimiento, guarde vuestros corazones, y vuestros sentimientos en Jesucristo nuestro Señor.</p>
     <div class="head">
       <h2 class="big">El Evangelio</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">San Lucas 1, 26–28</p>
-      <p class="lesson">✠ Continuación del santo Evangelio según San Lucas.</p>
+      <p class="ref">San Juan 1, 19–28</p>
+      <p class="lesson">✠ Continuación del santo Evangelio según San Juan.</p>
     </div>
-    <p>En aquel tiempo: El Ángel Gabriel fue enviado de Dios a una ciudad de Galilea, llamada Nazaret, a una Virgen desposada con un varón, que se llamaba José, de la casa de David, y el nombre de la Virgen era María. Y habiendo entrado el Ángel, a donde estaba, dijo: Dios te salve, llena de gracia: El Señor es contigo: Bendita tú entre las mujeres.</p>
+    <p>En aquel tiempo: Los Judíos enviaron a Juan de Jerusalén Sacerdotes, y Levitas a preguntarle: ¿Tú quién eres? Y confesó, y no negó; y confesó: Que yo no soy el Cristo. Y le preguntaron: ¿Pues qué cosa? ¿Eres tú Elías? Y dijo: No soy. ¿Eres tú el Profeta? Y respondió: No. Y le dijeron: ¿Pues quién eres, para que podamos dar respuesta a los que nos han enviado? ¿Qué dices de ti mismo? Él dijo: Yo soy voz del que clama en el desierto: Enderezad el camino del Señor, como dijo Isaías Profeta.</p>
+    <p>Y los que habían sido enviados, eran de los Fariseos. Y le preguntaron, y le dijeron: ¿Pues por qué bautizas, si tú no eres el Cristo, ni Elías, ni el Profeta? Juan les respondió, y dijo: Yo bautizo en agua; mas en medio de vosotros estuvo, a quien vosotros no conocéis. Este es el que ha de venir en pos de mí, que ha sido engendrado antes de mí; del cual yo no soy digno de desatar la correa del zapato. Esto aconteció en Betania de la otra parte del Jordán, en donde estaba Juan bautizando.</p>
     <p class="source">La Epístola y el Evangelio: traducción de la Vulgata por Felipe Scío de San Miguel, con la ortografía actual.</p>
   </div>
 
