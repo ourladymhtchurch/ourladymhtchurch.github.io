@@ -31,7 +31,8 @@
   Obstat J. M. Corrigan, Imprimatur D. J. Dougherty, Archbishop of Philadelphia), No. 2,
   pp. 2-3, J. M. Neale's translation, read from the scan of archive.org item
   stgregoryhymnalc00montuoft (leaf n20); the scan's "Satans" lacks its apostrophe. The
-  middle panel gives the Sunday's priest's cell phone and contact form, from priests: in
+  middle panel gives the Sunday's priest's cell phone (his contact form too until the user had
+  it taken off the same night), from priests: in
   _data/schedule.yml (the website's Mass cards show the same).
 
   The picture is the website's hero (../assets/img/hero.jpg), so the two always match. Since
@@ -189,7 +190,7 @@
   .priest-contact .web { font-weight: 400; color: #2a3f66; font-size: 8.6pt; }
   /* the contact lines cost the middle panel room: the picture was 54 × 72 mm; since
      2026-12-11 it is the square photo of the Sacred Heart Singers' December 8 card, 66 × 66 mm */
-  .picture { width: 66mm; height: 66mm; }
+  .picture { width: 72mm; height: 72mm; } /* 72 mm since the contact form line came off */
   /* a short Epistle and a long Gospel: larger type fills the two columns */
   .readings.reading { font-size: 13.4pt; line-height: 1.42; }
   .contact { font-size: 9.3pt; }
@@ -209,6 +210,24 @@
   .schedule .note { font-size: 8.9pt; margin-bottom: 1.2mm; }
   .schedule .priest { font-size: 11pt; margin: 2.2mm 0 0.8mm; padding-top: 1.8mm; }
   .schedule .mass { margin-bottom: 1.1mm; }
+  /* under the chapel's name, its description, address, phone and email (2026-12-11, the user's
+     words, as in the website's hero), and the priest's cell phone right under his name */
+  .chapel-info { margin-top: 1.2mm; text-align: center; font-size: 8.9pt; line-height: 1.32; }
+  .chapel-info .lines { font-weight: 400; }
+  .chapel-info + .flourish { margin-top: 1.6mm; }
+  .celebrant .cell { color: var(--navy); font-size: 9.6pt; margin-top: 0.3mm; }
+  .celebrant .cell + span { margin-top: 0.8mm; }
+  .chapel-info { font-size: 8.6pt; line-height: 1.3; }
+  .title + .chapel-info + .flourish { margin: 1.4mm auto 1.6mm; }
+  .contact { font-size: 9pt; line-height: 1.3; }
+  /* the four lines under the chapel's name take the middle panel's room: the picture is 64 mm */
+  .picture { width: 64mm; height: 64mm; }
+  /* the chapel's name in the website heading's blackletter, Grenze Gotisch 600 (2026-12-11, the
+     user's request), from the site's own font files; normal capitalization, as on the site */
+  @font-face { font-family: 'Grenze Gotisch'; font-style: normal; font-weight: 600;
+    src: url('../assets/fonts/GrenzeGotisch-600-normal-latin.woff2') format('woff2'); }
+  h1.title { font-family: 'Grenze Gotisch', Baskerville, Georgia, serif; font-weight: 600;
+    font-size: 22pt; line-height: 1.08; letter-spacing: 0.1pt; }
 </style>
 </head>
 <body>
@@ -261,11 +280,11 @@
   <div class="panel">
     <span class="crown"><svg><use href="#cross"/></svg></span>
     <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
+    <p class="chapel-info">A Traditional Roman Catholic Chapel<span class="lines"><br>4421 Carroll Lane, Corpus Christi, TX 78411, USA<br>phone: 361-857-6279 (MARY)<br>email: info@olmhtchurch.org</span></p>
     <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
     <div class="picture"><img src="../assets/img/hero.jpg" alt=""></div>
     <p class="sunday">December 13<sup>th</sup>: The Third Sunday<br>of Advent, Gaudete Sunday</p>
-    <p class="celebrant">Rev. Father Benedict Hughes, CMRI<span>Holy Latin Mass 8:00 AM<br>Confessions and Rosary 7:30 AM</span></p>
-    <p class="priest-contact">Cell phone: (208) 818-4943<br>Contact form: <span class="web">cmri.org/cmri-contact-information/<wbr>contact-fr-benedict-hughes</span></p>
+    <p class="celebrant">Rev. Father Benedict Hughes, CMRI<span class="cell">Cell phone: (208) 818-4943</span><span>Holy Latin Mass 8:00 AM<br>Confessions and Rosary 7:30 AM</span></p>
     <p class="contact">Concerning Catechism or receiving the Sacraments for yourself or your family, please contact Father. Also, unless you have been attending the Tridentine Holy Latin Mass exclusively, you should refrain from receiving Holy Communion until you have had an opportunity to meet with Father.</p>
     <div class="devotion">
       <svg class="flourish"><use href="#flourish"/></svg>
