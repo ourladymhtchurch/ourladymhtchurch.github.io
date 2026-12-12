@@ -108,15 +108,16 @@ resources exactly as written.
   (`calendar.html`, `/calendar/`), which shows the calendar's pages: December 2026 and
   January 2027, then the page of explanations (the Calendar Guide, fast and abstinence).
 - **Background music** (since December 7, 2026): the home page plays the Sacred Heart
-  Singers (the December 6, 2026 Holy Latin Mass) on a loop, and under the Church Calendar
+  Singers (since December 8, 2026, the Holy Latin Mass for the Feast of the Immaculate
+  Conception) on a loop, and under the Church Calendar
   button a credit names them, with a **Play on YouTube** button and, to its right, a **Play MP3** /
   **Pause MP3** button. Edit `_data/music.yml`: `credit` and `occasion` (the two lines of the
   credit), `file` (the MP3 the page plays, in `assets/music/`), `drive_id` (the same MP3's
   Google Drive file ID, opened by the MP3 button when a browser runs no scripts), `youtube`
   (the video's ID) and `volume` (0 to 1). Browsers don't let a page start sound by itself
   until the visitor taps, clicks or presses a key on it, so most visitors hear the music from
-  their first tap or click on the home page; a visitor who presses Pause MP3 isn't played it
-  again on later visits. This MP3 is the one exception to "MP3s and PDFs on Google Drive"
+  their first tap or click on the home page. Pause MP3 keeps it quiet for the rest of that
+  visit; the next visit plays it again. This MP3 is the one exception to "MP3s and PDFs on Google Drive"
   below: Drive won't let other websites play its files. To change the music, put the new MP3
   in `assets/music/`, delete the old one, and change `file`, `drive_id` and `youtube`. To turn
   it off, leave `file` empty (`file: ""`).

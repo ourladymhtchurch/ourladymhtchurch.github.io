@@ -141,8 +141,10 @@
      websites play its files) loops. Browsers block sound until the visitor
      interacts with the page, so it starts at once where that is allowed, otherwise at the
      first tap, click or key press anywhere on the page. The MP3 button plays and pauses it; a
-     visitor who pauses it is not played it again on later visits. It pauses when a video
-     starts, and picks up where it was when the visitor comes back to the home page. */
+     pause lasts for that visit only (sessionStorage, since 2026-12-11, the user's request that
+     it play whenever someone enters the page; until then it was kept for later visits too, in
+     localStorage, which is cleared here). It pauses when a video starts, and picks up where it
+     was when the visitor comes back to the home page. */
   var musicToggle = document.querySelector('[data-music-toggle]');
   if (musicToggle) {
     var PAUSED_KEY = 'olmht-music-paused', TIME_KEY = 'olmht-music-time';
@@ -150,6 +152,7 @@
       try { if (value === null) window[area].removeItem(key); else window[area].setItem(key, value); } catch (e) {}
     };
     var read = function (area, key) { try { return window[area].getItem(key); } catch (e) { return null; } };
+    store('localStorage', PAUSED_KEY, null);
 
     var music = new Audio();
     music.preload = 'none';
@@ -196,10 +199,10 @@
       e.preventDefault();
       stopWaiting();
       if (music.paused) {
-        store('localStorage', PAUSED_KEY, null);
+        store('sessionStorage', PAUSED_KEY, null);
         start().catch(function () { window.open(musicToggle.href, '_blank', 'noopener'); });
       } else {
-        store('localStorage', PAUSED_KEY, '1');
+        store('sessionStorage', PAUSED_KEY, '1');
         music.pause();
       }
     });
@@ -214,7 +217,7 @@
       store('sessionStorage', TIME_KEY, music.currentTime > 0 ? music.currentTime + ' ' + music.src : null);
     });
 
-    if (read('localStorage', PAUSED_KEY) !== '1') {
+    if (read('sessionStorage', PAUSED_KEY) !== '1') {
       gestures.forEach(function (type) { document.addEventListener(type, onFirstGesture, true); });
       start().then(stopWaiting, function () {});
     }
