@@ -3,6 +3,7 @@
 .news-updated { text-align: center; font-size: 17px; font-weight: 700; color: var(--brown); margin: -24px 0 32px; }
 /* The date line above the Latest Sermon heading (since 2026-11-24; it was under Chapel News) */
 .news-updated--top { margin: 0 0 24px; }
+.news-top-videos { margin-bottom: 32px; }   /* videos under the date line (updated_videos:), since 2026-12-12 */
 /* An article linked under the date line (article: in _data/notices.yml, since 2026-11-27) */
 .news-article { text-align: center; font-size: 17px; font-weight: 700; color: var(--brown); margin: -16px 0 24px; }
 .news-article__button { display: block; margin-top: 12px; }   /* links: under the article, since 2026-12-01 */

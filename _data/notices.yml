@@ -28,6 +28,19 @@
 # ---------------------------------------------------------------------------
 updated: "Updated 12.12.26, Our Lady of Guadalupe, pray for us...+"
 
+# Videos right under the date line, above the article (since 2026-12-12, the user's
+# request): wide cards drawn by featured-tile.html, with the same fields as
+# _data/featured.yml. Empty list ([]) for none. The first: the Catholic Family
+# Podcast's "Our Lady of Guadalupe" (37 minutes, posted December 12, 2025; the
+# title is the video's own), for her feast day.
+updated_videos:
+  - type: video
+    wide: true
+    title: "Our Lady of Guadalupe"
+    by: "Video by the Catholic Family Podcast"
+    text: "For the Feast of Our Lady of Guadalupe, December 12."
+    youtube: d8O5zd3Ry3Q
+
 article:
   title: "Saint Andrew Christmas Novena"
   note: "from November 30 until Christmas"
