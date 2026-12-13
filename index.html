@@ -75,6 +75,9 @@ links: add buttons under it (title, optional subtitle as a second line, url), si
           {% if ly.text %}<p class="tile__text">{{ ly.text }}</p>{% endif %}
         </div>
       </article>
+      {%- comment %} More cards under the day's video (videos: in _data/liturgical_year.yml, since 2026-12-13). {% endcomment %}
+      {% for item in ly.videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
     </div>
   </div>
 </section>
