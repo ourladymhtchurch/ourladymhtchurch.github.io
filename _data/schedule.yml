@@ -74,15 +74,12 @@ bulletins:
   # Recordings of the Sunday's two hymns, as buttons under the bulletins (since
   # 2026-12-12, the user's request): title, optional subtitle (a second line), url;
   # &nbsp; keeps word pairs together so the buttons wrap evenly on phones.
-  # Empty list ([]) for none. December 13: "O Come, O Come, Emmanuel" sung by a LibriVox
-  # volunteer (Christmas Carol Collection 2015, track 13, public domain), and "Immaculate
-  # Mary" by the Sacred Heart Singers at the end of the December 8 Holy Latin Mass
-  # (the chapel's own video, from 5:23, where the organ begins it).
-  hymns_title: "Hymns for This Sunday"
+  # Empty list ([]) for none. December 13: "Immaculate Mary" by the Sacred Heart Singers
+  # at the end of the December 8 Holy Latin Mass (the chapel's own video, from 5:23,
+  # where the organ begins it). A LibriVox recording of "O Come, O Come, Emmanuel"
+  # was there too for a few hours; the user had it removed the same day.
+  hymns_title: "Hymn for This Sunday"
   hymns:
-    - title: "Opening Hymn: O&nbsp;Come, O&nbsp;Come,&nbsp;Emmanuel"
-      subtitle: "Sung by Michael&nbsp;Armenta (LibriVox, public&nbsp;domain)"
-      url: https://archive.org/download/christmascarols_2015_1512_librivox/ccc15_13_immanuel_128kb.mp3
     - title: "Closing Hymn: Immaculate&nbsp;Mary"
       subtitle: "The Sacred Heart Singers, December&nbsp;8,&nbsp;2026"
       url: https://youtu.be/BOra_KwYt3Y?t=323
