@@ -112,3 +112,6 @@
 
 .devotions-intro { max-width: 860px; margin: -16px auto 40px; text-align: center; font-size: 18px; font-style: italic; line-height: 1.7; color: var(--slate); }
 .devotions-intro .quote__attribution { font-style: normal; }
+
+/* The Liturgical Year: a heading over a group of video cards (groups: in _data/liturgical_year.yml, since 2026-12-13) */
+.liturgical-year__group { text-align: center; margin: 48px 0 24px; }

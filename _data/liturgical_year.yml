@@ -34,9 +34,17 @@ videos:
     by: "From Dom Guéranger's The Liturgical Year"
     text: "Video by the InPrincipio Podcast."
     youtube: s1UOhstG350
-  - type: video
-    wide: true
-    title: "Our Lady of Guadalupe"
-    by: "Video by the Catholic Family Podcast"
-    text: "For the Feast of Our Lady of Guadalupe, December 12."
-    youtube: d8O5zd3Ry3Q
+
+# Groups of video cards under their own heading, after the cards above (since
+# 2026-12-13, the user's request: the Our Lady of Guadalupe video "under a title:
+# Catholic Family Podcast"). Each: title (the heading) and videos (the same fields
+# as videos: above). Empty list ([]) for none.
+groups:
+  - title: "Catholic Family Podcast"
+    videos:
+      - type: video
+        wide: true
+        title: "Our Lady of Guadalupe"
+        by: "Video by the Catholic Family Podcast"
+        text: "For the Feast of Our Lady of Guadalupe, December 12."
+        youtube: d8O5zd3Ry3Q

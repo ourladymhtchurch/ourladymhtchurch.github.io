@@ -65,6 +65,14 @@ links: add buttons under it (title, optional subtitle as a second line, url), si
       {% for item in ly.videos %}{% include featured-tile.html item=item %}
       {% endfor %}
     </div>
+    {%- comment %} Groups of cards under their own heading (groups: in _data/liturgical_year.yml, since 2026-12-13). {% endcomment %}
+    {% for group in ly.groups %}{% if group.videos.size > 0 %}
+    <h3 class="content-heading liturgical-year__group">{{ group.title }}</h3>
+    <div class="tiles tiles--two">
+      {% for item in group.videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% endif %}{% endfor %}
   </div>
 </section>
 {% endif %}
