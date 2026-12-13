@@ -1,0 +1,386 @@
+<!doctype html>
+<!--
+  The Sunday bulletin in Japanese, a companion of bulletin.html and bulletin-es.html (same
+  design and styles; change them together). First made on 2026-12-12 for the Third Sunday of
+  Advent, December 13, 2026, at the user's request ("translate the bulletin into Vietnamese
+  and Japanese and make a button for each in the bulletin section").
+
+  The Epistle and Gospel are Fr. Emile Raguet's Japanese New Testament, translated from the
+  Vulgate (我主イエズスキリストの新約聖書, 公教会, 1910; the traditional Catholic text,
+  out of copyright), from the getBible transcription "japraguet" (api.getbible.net), with
+  the Missal's openings "兄弟等よ、" and "其時、" (verse 19 begins at the Jews' sending, as
+  the Missal's "Miserunt Judaei", so "抑ヨハネの證明は次の如し。" is left out and "彼に"
+  became "ヨハネに"), the Missal's "Domino nostro" as "我主キリスト、イエズス", and the
+  transcription's brackets around supplied words ([彼], [河]) dropped. Raguet has no Old
+  Testament, so Psalm 118:1-2 and Leviticus 19:28 are translated here from the Vulgate in
+  the same literary style (the user's choice), with a note on page 2. The hymns stay in
+  English under Japanese headings, as in the Spanish bulletin. A Japanese speaker should
+  proofread it.
+
+  Fonts: PT Serif for Latin letters, Hiragino Mincho ProN (Mac system font) for Japanese;
+  Japanese has no italics, so the italic lines are upright.
+
+  Render it from this folder with:
+
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+      --no-pdf-header-footer --virtual-time-budget=3000 \
+      --print-to-pdf="bulletin-YYYY-MM-DD-japanese.pdf" bulletin-ja.html
+
+  then move the PDF out of this folder (it goes on Google Drive, info@olmhtchurch.org,
+  public/pdf; never in the site's repository).
+-->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>週報　待降節第三主日　2026年12月13日</title>
+<style>
+  @page { size: 297mm 210mm; margin: 0; }
+  :root {
+    --gold: #a9853f;
+    --gold-light: #d8c08a;
+    --navy: #22314f;
+    --red: #c8202f;
+    --paper: #fffdf8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: "PT Serif", Georgia, serif; font-weight: 700; color: var(--navy);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .sheet {
+    width: 297mm; height: 210mm; position: relative; overflow: hidden;
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    background: radial-gradient(ellipse at 50% 40%, #fffefb 0%, var(--paper) 55%, #f8f1e2 100%);
+    break-after: page;
+  }
+  .sheet:last-child { break-after: auto; }
+  .panel { position: relative; padding: 9mm 9mm 8mm; display: flex; flex-direction: column; }
+  /* the double gold frame of each panel, with a small cross at the top */
+  .panel::before, .panel::after { content: ""; position: absolute; pointer-events: none; }
+  .panel::before { inset: 3.2mm; border: 0.5mm solid var(--gold-light); border-radius: 1.5mm; }
+  .panel::after  { inset: 4.4mm; border: 0.2mm solid var(--gold-light); border-radius: 1mm; }
+  .crown { position: absolute; top: 1.2mm; left: 50%; transform: translateX(-50%); width: 7mm; height: 4.6mm;
+           background: var(--paper); z-index: 1; }
+  .crown svg { display: block; width: 3.4mm; height: 4.4mm; margin: 0 auto; color: var(--gold); }
+
+  h1, h2, h3 { font-family: Baskerville, "Baskerville Old Face", Georgia, serif; font-weight: 600; color: var(--gold); text-align: center; }
+  h1 { font-size: 18.5pt; line-height: 1.18; }
+  h2 { font-size: 19pt; line-height: 1.15; }
+  h2.big { font-size: 27pt; }
+  h3 { font-size: 13pt; color: var(--navy); line-height: 1.2; }
+  .flourish { display: block; width: 42mm; height: 4mm; margin: 2.2mm auto; color: var(--gold); }
+  .flourish--wide { width: 56mm; }
+  .center { text-align: center; }
+  .ref { font-size: 11.5pt; text-align: center; color: #111; margin-top: -0.5mm; }
+
+  /* page 1, left: Announcements */
+  .announce { font-size: 10.2pt; line-height: 1.38; }
+  .announce h3 { margin-bottom: 2.2mm; }
+  .announce .who { text-align: center; margin: 1mm 0 0.8mm; }
+  .announce ul { list-style: none; }
+  .announce li { padding-left: 3.2mm; text-indent: -3.2mm; margin-bottom: 0.3mm; }
+  .announce li::before { content: "• "; }
+  .prohibited { color: var(--red); }
+  .resources { margin-top: 2.5mm; text-align: center; font-size: 10pt; color: #2a3f66; }
+  .verse { text-align: center; font-style: italic; font-size: 9.6pt; line-height: 1.34; margin: 0 1mm 1.2mm; }
+  .verse .cite { font-style: normal; white-space: nowrap; }
+
+  /* page 1, middle: the chapel, the picture, the Sunday */
+  .title { margin-top: 1mm; }
+  .picture { width: 60mm; height: 80mm; margin: 0 auto; border: 0.5mm solid var(--gold-light); padding: 0.8mm; background: #fff; }
+  .picture img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+  .sunday { margin-top: 2.6mm; text-align: center; font-size: 12.5pt; line-height: 1.3; }
+  .sunday sup { font-size: 0.6em; }
+  .celebrant { margin-top: 1.8mm; text-align: center; font-size: 11pt; line-height: 1.35; color: var(--gold); }
+  .celebrant span { display: block; color: var(--navy); font-size: 10pt; margin-top: 0.6mm; }
+  .contact { margin-top: 2.2mm; text-align: center; font-size: 9.6pt; line-height: 1.33; }
+  /* the Rosary and the Brown Scapular, at the foot of the middle panel (2026-12-05, the user's words) */
+  .devotion { margin-top: auto; text-align: center; font-style: italic; font-size: 9.5pt; line-height: 1.32; }
+  .devotion .flourish { margin: 1.4mm auto 1.2mm; }
+  /* the closing lines, at the foot of the hymns panel since 2026-12-05 (the Psalm verse and the
+     tattoo rule took their room in the dress code panel, the note on Catechism and Holy Communion
+     theirs in the middle panel) */
+  .closing { margin-top: auto; }
+  .closing .resources + .resources { margin-top: 1.6mm; }
+  .announce .flourish { margin: 1.6mm auto; }
+
+  /* page 1, right: hymns */
+  .hymn { text-align: center; font-size: 12.8pt; line-height: 1.45; }
+  .hymn h2 { margin-top: 1.5mm; }
+  /* a welcome above the Opening Hymn (2026-12-05, for the Sacred Heart Singers) */
+  .welcome { font-style: italic; font-size: 12pt; line-height: 1.35; margin: 1.5mm 0 1.5mm; }
+  /* the Vocations Retreat under the Closing Hymn (2026-12-05, from the home page's button) */
+  .hymn { font-size: 11.3pt; line-height: 1.38; }
+  .hymn h2 { font-size: 17pt; }
+  .hymn .flourish { margin: 1.8mm auto; }
+  .hymn h3.vocations-title { color: var(--gold); font-size: 14pt; margin-top: 0.5mm; }
+  .vocations { font-size: 10pt; line-height: 1.35; margin-top: 1mm; }
+  .vocations .web { font-weight: 400; color: #2a3f66; }
+  .hymn p + p { margin-top: 3mm; }
+  .hymn .gap { margin-top: 4.5mm; }
+
+  /* page 2, left: the schedule */
+  .schedule { font-size: 8.9pt; line-height: 1.27; }
+  .schedule .note { text-align: center; font-size: 8.9pt; line-height: 1.3; margin-bottom: 1.2mm; }
+  .nowrap { white-space: nowrap; }
+  .schedule .priest { color: var(--gold); font-family: Baskerville, Georgia, serif; font-size: 11pt; font-weight: 600;
+                      text-align: center; margin: 2.2mm 0 0.8mm; padding-top: 1.8mm; border-top: 0.2mm solid var(--gold-light); }
+  .schedule .priest:first-of-type { border-top: 0; padding-top: 0; margin-top: 0.6mm; }
+  .schedule .mass { margin-bottom: 1.1mm; }
+  .schedule .when { color: #111; }
+  .schedule .feast { font-weight: 400; }
+  .schedule .after { font-weight: 400; font-style: italic; }
+  .holyday { display: inline-block; margin-left: 1mm; padding: 0 1.6mm; border-radius: 2mm; background: #854204; color: #fff;
+             font-size: 7pt; letter-spacing: .05em; text-transform: uppercase; line-height: 1.5; vertical-align: 0.2mm; }
+
+  /* page 2: the readings */
+  .reading { font-size: 11.2pt; line-height: 1.4; }
+  .reading--long { font-size: 10.6pt; line-height: 1.38; }
+  .reading p + p { margin-top: 2.4mm; }
+  .reading .lesson { font-weight: 400; font-style: italic; text-align: center; font-size: 9.6pt; margin-bottom: 2.4mm; }
+  .source { margin-top: auto; padding-top: 2mm; text-align: center; font-weight: 400; font-style: italic; font-size: 7.6pt; color: #5a6275; }
+
+  /* page 1, middle: a Holy Day of Obligation under the day (2026-12-08) */
+  .sunday .holyday { display: table; margin: 1.6mm auto 0; font-size: 7.6pt; }
+  /* the pill's line costs the middle panel 5mm: the picture is 57 × 76 mm (it was 60 × 80) */
+  .picture { width: 57mm; height: 76mm; }
+  /* page 2, left: a devotion under a Mass (the First Saturday, from schedule.yml) */
+  .schedule .devotion-line { font-weight: 400; font-style: italic; color: #2a3f66; }
+
+  /* page 2, middle and right (since 2026-12-08): the Epistle and the Gospel flow in two
+     columns across both panels, which are empty frames under them */
+  .readings { position: absolute; top: 0; bottom: 0; left: calc(297mm / 3); right: 0;
+              padding: 9mm 9mm 8mm; columns: 2; column-gap: 18mm; column-fill: auto; }
+  .readings .head { break-inside: avoid; break-after: avoid; }
+  .readings .head + .head, .readings p + .head { margin-top: 5mm; }
+  .readings .source { position: absolute; left: calc(50% + 9mm); right: 9mm; bottom: 8mm; margin: 0; }
+  .readings.reading { font-size: 12.3pt; line-height: 1.42; }
+
+  /* page 2 is printed upside down (since 2026-12-07, the user's request), so that it comes
+     out the right way up on the chapel's double-sided printer */
+  .sheet--back { transform: rotate(180deg); }
+</style>
+<style>
+  /* Spanish runs longer than English: a slightly smaller schedule so December fits */
+  .schedule h2 { font-size: 16.5pt; }
+  .schedule { font-size: 8.4pt; line-height: 1.24; }
+  .schedule .note { font-size: 8.4pt; margin-bottom: 0.8mm; }
+  .schedule .priest { font-size: 10.4pt; margin: 1.8mm 0 0.6mm; padding-top: 1.5mm; }
+  .schedule .mass { margin-bottom: 0.9mm; }
+  /* through January 3, 2027 (five priests): smaller still (2026-12-08) */
+  .schedule { font-size: 8.1pt; line-height: 1.22; }
+  .schedule .note { font-size: 8.1pt; margin-bottom: 0.5mm; }
+  .schedule .priest { font-size: 10.2pt; margin: 1.4mm 0 0.5mm; padding-top: 1.3mm; }
+  .schedule .mass { margin-bottom: 0.7mm; }
+  .schedule h2 { font-size: 15.5pt; }
+  .schedule .flourish { margin: 1.6mm auto; }
+  .schedule, .schedule .note { font-size: 7.9pt; }
+  /* the Spanish dress code runs longer */
+  .announce { font-size: 9.5pt; line-height: 1.36; }
+  .verse { font-size: 9pt; }
+  /* and so does its hymns panel */
+  .hymn { font-size: 11pt; line-height: 1.36; }
+  .welcome { font-size: 11.5pt; margin-bottom: 0.5mm; }
+  .hymn .gap { margin-top: 3mm; }
+  .hymn .flourish { margin: 1.4mm auto; }
+  /* 13 de diciembre de 2026: the priest's cell phone and contact form under his name, no
+     Holy Day pill, the Opening Hymn's four verses and chorus (as in bulletin.html) */
+  .priest-contact { margin-top: 1.4mm; text-align: center; font-size: 9.4pt; line-height: 1.3; }
+  .priest-contact .web { font-weight: 400; color: #2a3f66; font-size: 8.6pt; }
+  .picture { width: 70mm; height: 70mm; } /* the square photo of the singers' December 8 card (hero.jpg); 70 mm since the contact form line came off */
+  .contact { font-size: 9.1pt; }
+  .hymn { font-size: 9.2pt; line-height: 1.25; }
+  .hymn h2 { font-size: 13.5pt; }
+  .hymn .flourish { margin: 1.1mm auto; }
+  .hymn p + p { margin-top: 1.3mm; }
+  .hymn .gap { margin-top: 2.4mm; }
+  .hymn .chorus { font-style: italic; }
+  .hymn .hymn-source { font-weight: 400; font-style: italic; font-size: 7.6pt; color: #5a6275; margin-top: 1.2mm; }
+  .vocations { font-size: 8.9pt; }
+  .hymn h3.vocations-title { font-size: 12.5pt; }
+  /* the schedule from December 13 (four priests) */
+  .schedule, .schedule .note { font-size: 8.4pt; line-height: 1.24; }
+  .schedule .priest { font-size: 10.5pt; margin: 1.7mm 0 0.6mm; padding-top: 1.4mm; }
+  .schedule .mass { margin-bottom: 0.7mm; }
+  .schedule h2 { font-size: 16.5pt; }
+  .readings.reading { font-size: 13.2pt; line-height: 1.4; }
+  /* under the chapel's name, its description, address, phone and email (2026-12-11, the user's
+     words, as in the website's hero), and the priest's cell phone right under his name */
+  .chapel-info { margin-top: 1.2mm; text-align: center; font-size: 8.9pt; line-height: 1.32; }
+  .chapel-info .lines { font-weight: 400; }
+  .chapel-info + .flourish { margin-top: 1.6mm; }
+  .celebrant .cell { color: var(--navy); font-size: 9.6pt; margin-top: 0.3mm; }
+  .celebrant .cell + span { margin-top: 0.8mm; }
+  .chapel-info { font-size: 8.6pt; line-height: 1.3; }
+  .title + .chapel-info + .flourish { margin: 1.4mm auto 1.6mm; }
+  .contact { font-size: 9pt; line-height: 1.3; }
+  /* the four lines under the chapel's name take the middle panel's room: the picture is 60 mm since the blackletter name */
+  .picture { width: 60mm; height: 60mm; }
+  /* the chapel's name in the website heading's blackletter, Grenze Gotisch 600 (2026-12-11, the
+     user's request), from the site's own font files; normal capitalization, as on the site */
+  @font-face { font-family: 'Grenze Gotisch'; font-style: normal; font-weight: 600;
+    src: url('../assets/fonts/GrenzeGotisch-600-normal-latin.woff2') format('woff2'); }
+  h1.title { font-family: 'Grenze Gotisch', Baskerville, Georgia, serif; font-weight: 600;
+    font-size: 22pt; line-height: 1.08; letter-spacing: 0.1pt; }
+</style>
+<style>
+  /* Japanese: Hiragino Mincho for Japanese, PT Serif for Latin letters. Chrome took the thin
+     W3 for bold text, so each weight is named: W3 for normal, W6 for bold and semibold */
+  @font-face { font-family: "JA Mincho"; font-weight: 400; src: local("HiraMinProN-W3"); }
+  @font-face { font-family: "JA Mincho"; font-weight: 600 700; src: local("HiraMinProN-W6"); }
+  body { font-family: "PT Serif", "JA Mincho", "Hiragino Mincho ProN", serif; line-break: strict; }
+  h1, h2, h3, .schedule .priest { font-family: Baskerville, "JA Mincho", "Hiragino Mincho ProN", serif; }
+  .verse, .devotion, .lesson, .source, .hymn-source, .schedule .after, .schedule .devotion-line { font-style: normal; }
+  [lang="en"].chorus { font-style: italic; }
+  /* Japanese takes less room than Spanish: larger type where it fits */
+  .announce { font-size: 10.2pt; line-height: 1.42; }
+  .verse { font-size: 9.8pt; }
+  .schedule, .schedule .note { font-size: 9.2pt; line-height: 1.3; }
+  .schedule .priest { font-size: 11pt; }
+  .schedule .mass { margin-bottom: 1.1mm; }
+  .readings.reading { font-size: 13.8pt; line-height: 1.5; }
+  .contact { font-size: 9.4pt; line-height: 1.4; }
+  .devotion { font-size: 9.8pt; line-height: 1.45; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="cross" viewBox="0 0 10 13"><path fill="currentColor" d="M4 0h2v3.6h3.4v2H6V13H4V5.6H.6v-2H4z"/></symbol>
+    <symbol id="flourish" viewBox="0 0 160 14">
+      <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+        <path d="M4 7H58"/><path d="M102 7H156"/>
+        <path d="M58 7c6-6 12-6 15 0c-3 6-9 6-15 0z"/><path d="M102 7c-6-6-12-6-15 0c3 6 9 6 15 0z"/>
+      </g>
+      <g fill="currentColor">
+        <path d="M80 1.5l5.5 5.5l-5.5 5.5l-5.5-5.5z"/>
+        <circle cx="4" cy="7" r="1.6"/><circle cx="156" cy="7" r="1.6"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ======================= 第1面（外側） ======================= -->
+<section class="sheet">
+
+  <div class="panel announce">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>お知らせ</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <h3>お願い<br>服装の規定</h3>
+    <p class="verse">「福なるかな、道に汚れなくして主の律法に歩む人。福なるかな、主の證を探りて、心を盡して之を求むる人。」<span class="cite">〔聖詠118〕</span></p>
+    <p class="who">女性・女子の方へ</p>
+    <ul>
+      <li>ベールまたはマンティラで頭をおおってください。</li>
+      <li>慎み深い服装：座ったときにも膝が隠れるスカートかワンピースを着用してください。くるぶしに近い丈が望まれます。</li>
+      <li><span class="prohibited">厳禁</span>：女性のあらゆる種類のズボン、袖なしの服、体にぴったりした服、透ける生地や半透明の生地、スリットの入ったスカート。袖の長さは、少なくとも七分袖をおすすめします。</li>
+      <li>肩と背中は覆い、襟元は慎み深くしてください。</li>
+    </ul>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="who">男性・男子の方へ</p>
+    <ul>
+      <li>至聖なる犠牲にふさわしく、改まった敬虔な服装をしてください。</li>
+      <li>スーツとネクタイをおすすめします。そうでない場合は、スラックスに襟付きのシャツを着用してください。</li>
+      <li><span class="prohibited">厳禁</span>：半ズボン、カジュアルなTシャツ、運動着、ダメージジーンズ。</li>
+    </ul>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <ul>
+      <li>「汝等死者の爲に己が肉を傷くべからず、又己が身に何の形をも印をも作るべからず。我は主なり。」<span class="nowrap">〔レヴィ記19・28〕</span>したがって、入れ墨のある方はそれを隠してください。また、顔にピアスをしている方は外してください。</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
+    <p class="chapel-info">伝統的ローマ・カトリック礼拝堂<span class="lines"><br><span lang="en">4421 Carroll Lane, Corpus Christi, TX 78411, USA</span><br>電話：361-857-6279 (MARY)<br>メール：info@olmhtchurch.org</span></p>
+    <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
+    <div class="picture"><img src="../assets/img/hero.jpg" alt=""></div>
+    <p class="sunday">12月13日：待降節第三主日<br>（ガウデーテの主日）</p>
+    <p class="celebrant">ベネディクト・ヒューズ神父（CMRI）<span class="cell">携帯電話：(208) 818-4943</span><span>ラテン語聖ミサ　午前8時<br>告解とロザリオ　午前7時30分</span></p>
+    <p class="contact">公教要理について、またご自身やご家族が秘跡を受けることについては、神父様にご連絡ください。また、トリエント式のラテン語聖ミサだけに与ってきた方を除き、神父様とお会いする機会があるまでは、聖体拝領を控えてください。</p>
+    <div class="devotion">
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p>毎日共にロザリオを祈る家族は、いつまでも共にあります。悪からの守りとして、また「恩寵の衣」「救いのしるし」として、いつも茶色のスカプラリオを身に着けてください。</p>
+    </div>
+  </div>
+
+  <div class="panel hymn">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>入祭の聖歌<br><span lang="en">O Come, O Come, Emmanuel!</span></h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p lang="en">O come, O come, Emmanuel! And ransom captive Israel, That mourns in lonely exile here, Until the Son of God appear.</p>
+    <p lang="en" class="chorus">Rejoice! Rejoice! O Israel! To thee shall come Emmanuel.</p>
+    <p lang="en">O come Thou Rod of Jesse, free Thine own from Satan’s tyranny; From depths of hell Thy people save, And give them vict’ry o’er the grave.</p>
+    <p lang="en">O come, Thou Day-Spring, come and cheer Our spirits by Thine Advent here, Disperse the gloomy clouds of night, And death’s dark shadows put to flight.</p>
+    <p lang="en">O come, O come, Thou Lord of Might, Who to Thy tribes on Sinai’s height, In ancient times didst give the law, In cloud, and majesty and awe.</p>
+    <p class="hymn-source"><span lang="en">The St. Gregory Hymnal</span>（1920年）第2番、<span lang="en">J. M. Neale</span>訳。</p>
+    <h2 class="gap">閉祭の聖歌<br><span lang="en">Immaculate Mary</span></h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p lang="en">Immaculate Mary, your praises we sing. You reign now in Heaven with Jesus our King. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
+    <p lang="en">In Heaven the blessed your glory proclaim; On earth we your children invoke your sweet name. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <h3 class="vocations-title">召命の黙想会</h3>
+    <p class="vocations">2027年 召命の週末<br>2027年3月5日〜7日<br><span lang="en">St. Michael’s Convent</span><br>独身の若い女性（高校2年生から35歳まで）<br><span class="web">cmri.org/vocations-weekend</span></p>
+    <div class="closing">
+      <p class="resources">最新のお知らせはウェブサイトをご覧ください。その他の資料もこちらにあります：<br>https://olmhtchurch.org</p>
+    </div>
+  </div>
+
+</section>
+
+<!-- ======================= 第2面（内側） ======================= -->
+<section class="sheet sheet--back">
+
+  <div class="panel schedule">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>ラテン語聖ミサの予定</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="note">午前8時。ただし<span class="nowrap">12月18日（金）は午後6時30分、</span><span class="nowrap">12月24日（木）は午後4時。</span><br>告解とロザリオは、ラテン語聖ミサの30分前です。</p>
+
+    <p class="priest">ベネディクト・ヒューズ神父（CMRI）</p>
+    <p class="mass"><span class="when">12月13日（日）</span><br><span class="feast">待降節第三主日、ガウデーテの主日（童貞殉教者聖ルチア）</span></p>
+
+    <p class="priest">マーティン・マリー・セントマン神父（CMRI）</p>
+    <p class="mass"><span class="when">12月18日（金）午後6時30分</span><br><span class="feast">待降節の四季の斎日・金曜日（聖母御出産の待望）</span></p>
+    <p class="mass"><span class="when">12月19日（土）</span><br><span class="feast">待降節の四季の斎日・土曜日（教皇証聖者聖ウルバノ五世）</span></p>
+    <p class="mass"><span class="when">12月20日（日）</span><br><span class="feast">待降節第四主日（修道院長シロスの聖ドミニコ）</span></p>
+
+    <p class="priest">ブレンダン・ヒューズ神父（CMRI）</p>
+    <p class="mass"><span class="when">12月24日（木）午後4時</span><br><span class="feast">我主イエズス・キリスト御降誕の前日</span></p>
+    <p class="mass"><span class="when">12月25日（金）</span><span class="holyday">守るべき祝日</span><br><span class="feast">我主イエズス・キリストの御降誕（殉教者聖アナスタジア）</span></p>
+    <p class="mass"><span class="when">12月26日（土）</span><br><span class="feast">最初の殉教者聖ステファノ</span></p>
+    <p class="mass"><span class="when">12月27日（日）</span><br><span class="feast">使徒福音史家聖ヨハネ</span></p>
+
+    <p class="priest">アダム・ジョセフ・クレイグ神父（CMRI）</p>
+    <p class="mass"><span class="when">2027年1月1日（金）</span><span class="holyday">守るべき祝日</span><br><span class="feast">主の御割礼</span><br><span class="after">ラテン語聖ミサの後：聖体礼拝と聖体降福式。</span></p>
+    <p class="mass"><span class="when">1月2日（土）</span><br><span class="feast">土曜日の聖母（証聖者聖ガスパル・デル・ブファロ）</span><br><span class="devotion-line">初土曜日の聖母の汚れなき御心への信心</span></p>
+    <p class="mass"><span class="when">1月3日（日）</span><br><span class="feast">イエズスの至聖なる御名（童貞聖ジェノヴェファ）</span></p>
+  </div>
+
+  <div class="panel"><span class="crown"><svg><use href="#cross"/></svg></span></div>
+  <div class="panel"><span class="crown"><svg><use href="#cross"/></svg></span></div>
+
+  <div class="readings reading">
+    <div class="head">
+      <h2 class="big">書簡</h2>
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="ref">フィリッピ書　4・4〜7</p>
+      <p class="lesson">使徒聖パウロがフィリッピ人に贈りし書簡の朗読。</p>
+    </div>
+    <p>兄弟等よ、汝等常に主に於て喜べ。我は重て言ふ喜べ。汝等の温良なる事、凡ての人に知れよかし、主は近く在すなり。何事をも思ひ煩ふ勿れ、唯萬事に就きて祈祷と懇願と感謝とによりて、汝等の願は、神に知られよかし、斯て一切の智識に優れる神の平安は、我主キリスト、イエズスに於て汝等の心と思とを守るべし。</p>
+    <div class="head">
+      <h2 class="big">福音</h2>
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="ref">ヨハネ　1・19〜28</p>
+      <p class="lesson">✠ 聖ヨハネによる聖福音の続き。</p>
+    </div>
+    <p>其時、ユデア人がエルザレムより司祭及びレヴィ人等をヨハネに遣はして、汝は誰なるぞ、と問はしめし時、彼は宣言せしが、否む事なくして、我キリストに非ずと宣言せり。彼等、然らば何ぞや、汝はエリアなるか、と問ひしに、彼、然らずと云ひ、彼預言者なるか、と云ひしに、否と答へたり。斯て彼等、汝は誰なるぞ、我等を遣はしし人々に答ふる事を得しめよ、自ら己を何と稱するぞ、と云ひしかば、彼云ひけるは、我は預言者イザヤの云ひし如く、「汝等主の道を平にせよ」と野に呼はる者の聲なり、と。</p>
+    <p>此遣はされし人々はファリザイの徒なりしが、又ヨハネに問ひて、然らば汝はキリストにも非ず、エリアにも非ず、彼預言者にも非ざるに、何ぞ洗するや、と云ひしに、ヨハネ答へて云ひけるは、我は水にて洗すれども、汝等の中に、汝等の知らざる一個の人立てり、是ぞ我後に來るべき者、我より先にせられたる者にして、我は其履の紐を解くにだも堪へず、と。此等の事は、ヨハネの洗しつつありしヨルダン河の彼方、ベタニアにて成りき。</p>
+    <p class="source">書簡と福音：エミール・ラゲ訳『我主イエズスキリストの新約聖書』（1910年）。ミサ典書に従い、書簡の初めに「兄弟等よ」、福音の初めに「其時」を加える。表面の聖詠とレヴィ記の句は、ラテン語ウルガタ訳より本会報のために訳出。</p>
+  </div>
+
+</section>
+</body>
+</html>

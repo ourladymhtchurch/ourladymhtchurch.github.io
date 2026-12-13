@@ -61,7 +61,31 @@ bulletins:
     - title: "Bulletin in English"
       url: https://drive.google.com/file/d/1-WBnl0hcUqjMqTA_bMH-hJkgifI4rnrG/view
     - title: "Boletín en español"
+      lang: es
       url: https://drive.google.com/file/d/1vZBr1Lc1UNROb9M5kcGLOSErTBwB_deD/view
+    # Vietnamese and Japanese since 2026-12-12 (the user's request), made from
+    # _branding/bulletin-vi.html and bulletin-ja.html. lang: marks the button's language.
+    - title: "Bản tin tiếng Việt"
+      lang: vi
+      url: https://drive.google.com/file/d/1dMJV2Wn8tAzoeIUhOc3nLoMA-d977_h7/view
+    - title: "日本語の週報"
+      lang: ja
+      url: https://drive.google.com/file/d/18xv094JhF_Ufhr_hjIOT9qRpSykGdXb5/view
+  # Recordings of the Sunday's two hymns, as buttons under the bulletins (since
+  # 2026-12-12, the user's request): title, optional subtitle (a second line), url;
+  # &nbsp; keeps word pairs together so the buttons wrap evenly on phones.
+  # Empty list ([]) for none. December 13: "O Come, O Come, Emmanuel" sung by a LibriVox
+  # volunteer (Christmas Carol Collection 2015, track 13, public domain), and "Immaculate
+  # Mary" by the Sacred Heart Singers at the end of the December 8 Holy Latin Mass
+  # (the chapel's own video, from 5:23, where the organ begins it).
+  hymns_title: "Hymns for This Sunday"
+  hymns:
+    - title: "Opening Hymn: O&nbsp;Come, O&nbsp;Come,&nbsp;Emmanuel"
+      subtitle: "Sung by Michael&nbsp;Armenta (LibriVox, public&nbsp;domain)"
+      url: https://archive.org/download/christmascarols_2015_1512_librivox/ccc15_13_immanuel_128kb.mp3
+    - title: "Closing Hymn: Immaculate&nbsp;Mary"
+      subtitle: "The Sacred Heart Singers, December&nbsp;8,&nbsp;2026"
+      url: https://youtu.be/BOra_KwYt3Y?t=323
 
 notice: |
   On Sundays, after the Holy Latin Mass in Corpus Christi, Father travels to the new mission Our Lady of Mount Carmel Chapel (Nuestra Señora del Monte Carmelo Chapel) in San Antonio at the Candlewood Suites Airport to offer the Holy Latin Mass at 1 PM with Confessions at 12:30 PM. To confirm future dates and times, visit: [www.facebook.com/NSDMCC](https://www.facebook.com/NSDMCC) or email: <NSDMCC@proton.me>

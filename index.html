@@ -117,9 +117,18 @@ links: add buttons under it (title, optional subtitle as a second line, url), si
       {% if bulletins.title %}<p class="schedule-bulletins__for">{{ bulletins.title }}</p>{% endif %}
       <p class="button-row">
         {%- for file in bulletins.files %}
-        <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{% if file.url contains '://' %}{{ file.url }}{% else %}{{ file.url | relative_url }}{% endif %}" target="_blank" rel="noopener"{% if file.title contains "español" %} lang="es"{% endif %}>{{ file.title }}</a>
+        <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{% if file.url contains '://' %}{{ file.url }}{% else %}{{ file.url | relative_url }}{% endif %}" target="_blank" rel="noopener"{% if file.lang %} lang="{{ file.lang }}"{% endif %}>{{ file.title }}</a>
         {%- endfor %}
       </p>
+      {%- comment %} hymns: recordings of the Sunday's hymns (bulletins.hymns in _data/schedule.yml, since 2026-12-12) {% endcomment %}
+      {% if bulletins.hymns.size > 0 %}
+      <p class="schedule-bulletins__for schedule-bulletins__hymns">{{ bulletins.hymns_title | default: "Hymns" }}</p>
+      <p class="button-row">
+        {%- for hymn in bulletins.hymns %}
+        <a class="btn btn--outline" href="{% if hymn.url contains '://' %}{{ hymn.url }}{% else %}{{ hymn.url | relative_url }}{% endif %}" target="_blank" rel="noopener">{{ hymn.title }}{% if hymn.subtitle %}<br>{{ hymn.subtitle }}{% endif %}</a>
+        {%- endfor %}
+      </p>
+      {% endif %}
     </div>
     {% endif %}
     {% if site.data.schedule.notice %}
