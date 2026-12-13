@@ -110,6 +110,10 @@
   /* the Rosary and the Brown Scapular, at the foot of the middle panel (2026-12-05, the user's words) */
   .devotion { margin-top: auto; text-align: center; font-style: italic; font-size: 9.5pt; line-height: 1.32; }
   .devotion .flourish { margin: 1.4mm auto 1.2mm; }
+  /* the scapular line quotes Pope Pius XII, with an APA citation and its reference under it (since 2026-12-12) */
+  .devotion .cite { font-style: normal; }
+  .devotion p.ref { margin-top: 1.2mm; font-style: normal; font-size: 7.2pt; line-height: 1.3; color: #5a6275; }
+  .devotion p.ref i { font-style: italic; }
   /* the closing lines, at the foot of the hymns panel since 2026-12-05 (the Psalm verse and the
      tattoo rule took their room in the dress code panel, the note on Catechism and Holy Communion
      theirs in the middle panel) */
@@ -235,6 +239,8 @@
     src: url('../assets/fonts/GrenzeGotisch-600-normal-latin.woff2') format('woff2'); }
   h1.title { font-family: 'Grenze Gotisch', Baskerville, Georgia, serif; font-weight: 600;
     font-size: 22pt; line-height: 1.08; letter-spacing: 0.1pt; }
+  /* room for the Pius XII quotation and its reference (2026-12-12) */
+  .picture { width: 53mm; height: 53mm; }
 </style>
 </head>
 <body>
@@ -295,7 +301,8 @@
     <p class="contact">En cuanto al Catecismo o a recibir los Sacramentos, para usted o su familia, por favor comuníquese con el Padre. Además, a menos que haya estado asistiendo exclusivamente a la Santa Misa Tridentina en Latín, debe abstenerse de recibir la Sagrada Comunión hasta que haya tenido la oportunidad de reunirse con el Padre.</p>
     <div class="devotion">
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p>La familia que reza unida el Rosario diario, permanece unida. Lleve siempre el Escapulario Café como protección contra el mal, una <span class="nowrap">“vestidura de gracia”</span> y <span class="nowrap">“señal de salvación”.</span></p>
+      <p>La familia que reza unida el Rosario diario, permanece unida. Lleve siempre el Escapulario Café, que el Papa Pío&nbsp;XII (1950) llamó “señal y prenda de la protección de la Madre de&nbsp;Dios”&nbsp;<span class="cite">(p.&nbsp;390)</span>.</p>
+      <p class="ref">Pío XII. (1950). <i>Neminem profecto latet</i>. <i>Acta Apostolicae Sedis, 42</i>, 390–391. Cita traducida del latín.</p>
     </div>
   </div>
 
