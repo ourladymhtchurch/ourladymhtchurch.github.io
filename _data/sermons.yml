@@ -66,6 +66,15 @@ mass_videos:
 home_videos: []
 
 videos:
+  - title: "Sermon for the Third Sunday of Advent"
+    by: "Rev. Father Benedict Hughes, CMRI"
+    text: "Sunday, December 13, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    # On the chapel's YouTube channel since 2026-12-13 ("Am I Not Here, Who Am Your
+    # Mother?"); the video opens with Father's greeting, the Ember Days notice, and the
+    # Epistle and Gospel.
+    youtube: c9UcDKF66LE
+    audio: https://drive.google.com/file/d/1OWKaBx_jV94e0xEbx0V48ZQRBie-2ZUH/view
+
   - title: "Sermon for the Feast of the Immaculate Conception"
     by: "Rev. Father Thomas Netzel, CMRI"
     text: "Tuesday, December 8, 2026, at Our Lady of the Most Holy Trinity Chapel."
@@ -176,6 +185,11 @@ groups:
   - title: "Sermons at the Chapel"
     description: "Audio recordings of sermons preached at Our Lady of the Most Holy Trinity Chapel, newest first. Sermons that were also filmed are under Video Sermons."
     sermons:
+      - title: "Third Sunday of Advent"
+        by: "Father Benedict Hughes, CMRI"
+        text: "Sunday, December 13, 2026."
+        url: https://drive.google.com/file/d/1OWKaBx_jV94e0xEbx0V48ZQRBie-2ZUH/view
+
       - title: "Feast of the Immaculate Conception"
         by: "Father Thomas Netzel, CMRI"
         text: "Tuesday, December 8, 2026."
