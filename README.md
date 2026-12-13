@@ -85,16 +85,15 @@ resources exactly as written.
   and right under the schedule heading. Delete it, or leave it empty, once it no longer
   applies; both boxes disappear.
 - **Home page sections**, top to bottom: the Next Holy Latin Mass card with the chapel's
-  name, address, phone, email and a "Church Calendar" button, the "2027 Vocations Weekend"
-  button, Latest
+  name, address, phone, email and a "Church Calendar" button, Latest
   Sermon, The Liturgical Year, the Holy Latin Mass schedule, New to the Chapel?, Chapel
   News, Featured Content, Prayer Intentions, Devotions, The Papacy and Catholic Unity (the
   open letter and a True Papacy button), and a Donate band with the PayPal button.
-- **Vocations Weekend button**: in its own band near the top of `index.html`
-  (`id="home-links"`), opening the CMRI Sisters' Vocations Weekend page on cmri.org. To take
-  it down, delete that `<section>`. The "Indulgences Granted for the Faithful Departed"
-  button (a PDF on the website of Immaculate Conception Catholic Church in Sartell,
-  Minnesota) was in that band until December 1, 2026; it is now under the second prayer
+- **Vocations Weekend button**: in Chapel News in `index.html`, after the Men’s Retreat button
+  (since December 13, 2026; before that in its own band near the top of the page), opening the CMRI
+  Sisters' Vocations Weekend page on cmri.org. To take it down, delete its line. The
+  "Indulgences Granted for the Faithful Departed" button (a PDF on the website of Immaculate
+  Conception Catholic Church in Sartell, Minnesota) was in that band until December 1, 2026; it is now under the second prayer
   intention (`buttons:` in `_data/prayer.yml`: `after`, the intention's number, `title`
   and `url`).
 - **The altar photo at the top of the home page** is `assets/img/hero.jpg`. To change it,
