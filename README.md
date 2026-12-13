@@ -2,8 +2,8 @@
 
 The website of Our Lady of the Most Holy Trinity Chapel (Corpus Christi, Texas), rebuilt as a
 [Jekyll](https://jekyllrb.com) site so it can be hosted for free on GitHub Pages. The design
-follows the Chapel's existing site: brown header and hero band, Vollkorn, Archivo Black and
-Montserrat type, and the slide-in menu. Everything is plain text files; there is no database.
+follows the Chapel's existing site: brown header and hero band, the bulletins' type (PT Serif for
+text, Baskerville for headings, the Grenze Gotisch blackletter for the Chapel's name), and the slide-in menu. Everything is plain text files; there is no database.
 
 ## Preview on your Mac
 

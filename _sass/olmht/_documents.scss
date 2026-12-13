@@ -1,7 +1,7 @@
 /* Documents index */
 .page-intro { margin-bottom: 40px; }
 .doc-category { margin-bottom: 56px; }
-.doc-category__title { font-family: var(--font-display); text-transform: uppercase; font-size: 19px; color: var(--ink); padding-bottom: 12px; border-bottom: 1px solid var(--rule); margin-bottom: 8px; }
+.doc-category__title { font-family: var(--font-display); font-weight: 600; text-transform: uppercase; font-size: 19px; color: var(--ink); padding-bottom: 12px; border-bottom: 1px solid var(--rule); margin-bottom: 8px; }
 .doc-category__desc { font-size: 16px; color: var(--gray); margin-bottom: 24px; }
 .doc-grid { display: grid; gap: 32px 24px; margin-top: 24px; }
 @media (min-width: 640px)  { .doc-grid { grid-template-columns: repeat(2, 1fr); } }
@@ -23,13 +23,13 @@
 .doc-card__cover-note { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .8); }
 
 /* Media page (/sermons/): the archive heading under the latest sermon video */
-.sermon-archive__title { font-family: var(--font-display); text-transform: uppercase; font-size: 15px; letter-spacing: .06em; color: var(--brown); margin: 40px 0 16px; }
+.sermon-archive__title { font-family: var(--font-display); font-weight: 600; text-transform: uppercase; font-size: 15px; letter-spacing: .06em; color: var(--brown); margin: 40px 0 16px; }
 
 /* Resources */
 .resource-groups { display: grid; gap: 40px 48px; }
 @media (min-width: 768px) { .resource-groups { grid-template-columns: 1fr 1fr; } }
 .resource-group { min-width: 0; }
-.resource-group__title { font-family: var(--font-display); text-transform: uppercase; font-size: 17px; color: var(--ink); margin-bottom: 8px; }
+.resource-group__title { font-family: var(--font-display); font-weight: 600; text-transform: uppercase; font-size: 17px; color: var(--ink); margin-bottom: 8px; }
 .resource-group__desc { font-size: 15px; color: var(--gray); margin-bottom: 12px; line-height: 1.6; }
 .resource-group ul { list-style: none; margin: 0; padding: 0; }
 .resource-group li { padding: 8px 0; border-bottom: 1px solid #eee; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere; }

@@ -17,7 +17,10 @@
   --drawer-link:  #151515;
   --drawer-sub:   #575757;
   --rule:         #d4d4d4;
-  --font-body:    'Montserrat', Arial, sans-serif;
-  --font-display: 'Archivo Black', Arial, sans-serif;
+  /* the bulletins' fonts (since 2026-12-12, the user's request): PT Serif for text, Baskerville for
+     headings and labels (Apple's own on iPhones, iPads and Macs; elsewhere Libre Baskerville, a
+     free revival, since Apple's can't be served from a website) */
+  --font-body:    'PT Serif', Georgia, serif;
+  --font-display: Baskerville, 'Libre Baskerville', Georgia, serif;
   --font-logo:    'Grenze Gotisch', 'Vollkorn', Georgia, serif;   /* blackletter for the site title */
 }
