@@ -73,8 +73,8 @@ resources exactly as written.
   Devotion, linked to `/documents/our-ladys-fatima-message/#first-saturday-devotion`
   (item 11 of Our Lady's Fatima Message). Delete it to hide the line.
   The **Bulletins** under the Mass cards are `bulletins:` in the same file: a `title` (the
-  Sunday) and `files`, each a button with `title`, `url` and `lang` (the bulletin's language:
-  `es`, `vi`, `ja`; none for English), English first, then Spanish, Vietnamese and Japanese. Upload
+  Sunday) and `files`, each a button with `title`, `url` and `lang` (the bulletin's language,
+  such as `es`; none for English), English first, then Spanish. Upload
   each week's PDFs to the chapel's Google Drive, folder `public` → `pdf` (named like
   `bulletin-2026-11-29-english.pdf`), share them and paste their links as the `url`s (see
   "MP3s and PDFs on Google Drive" below), then remove last week's from that folder.
