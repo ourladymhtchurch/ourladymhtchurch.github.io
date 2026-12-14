@@ -15,10 +15,10 @@
 # Delete youtube (or leave it empty) to hide the whole section.
 # ---------------------------------------------------------------------------
 
-title: "Gaudete Sunday: The Third Sunday of Advent"
+title: "Seventh Day within the Octave of the Immaculate Conception (December 14)"
 by: "From Dom Guéranger's The Liturgical Year"
 text: "Video by the InPrincipio Podcast."
-youtube: ZediPvpKEO4
+youtube: Qw9RiGjy1zs
 
 # More video cards under the day's video, in the same section (since 2026-12-13, the
 # user's request): the fields of _data/featured.yml, drawn by featured-tile.html.
@@ -27,13 +27,7 @@ youtube: ZediPvpKEO4
 # at the user's request; then the Catholic Family Podcast's "Our Lady of Guadalupe"
 # (37 minutes, posted December 12, 2025; the title is the video's own), under the
 # date line on her feast day, moved here the next day.
-videos:
-  - type: video
-    wide: true
-    title: "St. Lucy (December 13)"
-    by: "From Dom Guéranger's The Liturgical Year"
-    text: "Video by the InPrincipio Podcast."
-    youtube: s1UOhstG350
+videos: []
 
 # Groups of video cards under their own heading, after the cards above (since
 # 2026-12-13, the user's request: the Our Lady of Guadalupe video "under a title:
