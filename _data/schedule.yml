@@ -63,11 +63,17 @@ bulletins:
     - title: "Boletín en español"
       lang: es
       url: https://drive.google.com/file/d/17r6p_tgGhwURWg_GmMWwzsNpzDNgsk1y/view
+    - title: "Bản tin tiếng Việt"
+      lang: vi
+      url: https://drive.google.com/file/d/1FkDW2qFdJGuqamEJRwiv028WMetZsUcO/view
     # lang: marks a button's language. Vietnamese and Japanese bulletins (made from
     # _branding/bulletin-vi.html and bulletin-ja.html, lang: vi and ja) were here for a few
     # hours on 2026-12-12; the user had them taken off until a native speaker reviews them.
     # On 2026-12-14 the user said a Vietnamese speaker had reviewed and okayed the December 13
-    # Vietnamese bulletin; the December 20 ones in Vietnamese and Japanese aren't here.
+    # Vietnamese bulletin, and then the December 20 readings (from the one-page review sheet,
+    # _branding/bulletin-vi-review.html), so the December 20 Vietnamese bulletin is here.
+    # Add a week's Vietnamese bulletin only once its new text is reviewed. The Japanese
+    # bulletins are still unreviewed and stay off.
   # Recordings of the Sunday's two hymns, as buttons under the bulletins (since
   # 2026-12-12, the user's request): title, optional subtitle (a second line), url;
   # &nbsp; keeps word pairs together so the buttons wrap evenly on phones.
