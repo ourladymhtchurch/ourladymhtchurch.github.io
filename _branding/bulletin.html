@@ -35,17 +35,27 @@
   it taken off the same night), from priests: in
   _data/schedule.yml (the website's Mass cards show the same).
 
-  The picture is the website's hero (../assets/img/hero.jpg), so the two always match. Since
-  2026-12-11 (the user's request, for both) it is the photo of the Sacred Heart Singers'
-  YouTube card for the Feast of the Immaculate Conception (BOra_KwYt3Y) without its words,
-  Father Netzel at the high altar (frame.png in Church Videos/youtube/mass-2026-12-08-netzel-
-  excerpt, 1080 x 1080, sRGB; also kept in ../Church Photos/high-altar-fr-netzel-2026-12-08.jpg),
-  in a square frame so that the statues and the servers at the sides stay in it.
+  The picture, in a square frame so that the statues and the servers at the sides stay in it,
+  was the website's hero (../assets/img/hero.jpg) until December 13: from 2026-12-11 the photo
+  of the Sacred Heart Singers' YouTube card for the Feast of the Immaculate Conception
+  (BOra_KwYt3Y), Father Netzel at the high altar. Since the December 20 bulletin (2026-12-14,
+  the user's correction: "the photo from the previous Sunday bulletin that had Father Netzel at
+  the altar") it is that same photo from the user's Church Photos folder,
+  ../../Church Photos/high-altar-fr-netzel-2026-12-08.jpg (1080 x 1080, the same file the hero
+  was), while the website's hero is the Gaudete Sunday Elevation; so the two no longer match.
+
+  The Fourth Sunday of Advent, December 20, 2026 (made 2026-12-14, the user's request, in all
+  four languages, "Use picture from top of the homepage"): the Epistle, 1 Corinthians 4:1-5,
+  and the Gospel, Luke 3:1-6, word for word from the Lasance missal, printed pp. 130-132 (PDF
+  pages 131-133; the Gospel begins "In the fifteenth year", with no "At that time", as the
+  Missal's "Anno quintodécimo"); Fr. Martin Marie Sentman and his cell phone (priests: in
+  _data/schedule.yml); the schedule from December 20 through January 3, 2027 (three priests);
+  the hymns and the picture of Father Netzel as on December 13.
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Bulletin, Third Sunday of Advent, December 13, 2026</title>
+<title>Bulletin, Fourth Sunday of Advent, December 20, 2026</title>
 <style>
   @page { size: 297mm 210mm; margin: 0; }
   :root {
@@ -237,6 +247,13 @@
   .announce { line-height: 1.33; }
   /* room for the Pius XII quotation and its reference (2026-12-12) */
   .picture { width: 56mm; height: 56mm; }
+  /* December 20, 2026: the schedule from December 20 (three priests, eight Holy Latin Masses)
+     has room for larger type; the Gospel, longer than the Epistle, must fit the right column */
+  .schedule, .schedule .note { font-size: 10.2pt; line-height: 1.3; }
+  .schedule .note { margin-bottom: 1.6mm; }
+  .schedule .priest { font-size: 11.6pt; margin: 3.6mm 0 1.2mm; padding-top: 3mm; }
+  .schedule .mass { margin-bottom: 2.6mm; }
+  .readings.reading { font-size: 12.6pt; line-height: 1.42; }
 </style>
 </head>
 <body>
@@ -291,9 +308,9 @@
     <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
     <p class="chapel-info">A Traditional Roman Catholic Chapel<span class="lines"><br>4421 Carroll Lane, Corpus Christi, TX 78411, USA<br>phone: 361-857-6279 (MARY)<br>email: info@olmhtchurch.org</span></p>
     <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
-    <div class="picture"><img src="../assets/img/hero.jpg" alt=""></div>
-    <p class="sunday">December 13<sup>th</sup>: The Third Sunday<br>of Advent, Gaudete Sunday</p>
-    <p class="celebrant">Rev. Father Benedict Hughes, CMRI<span class="cell">Cell phone: (208) 818-4943</span><span>Holy Latin Mass 8:00 AM<br>Confessions and Rosary 7:30 AM</span></p>
+    <div class="picture"><img src="../../Church%20Photos/high-altar-fr-netzel-2026-12-08.jpg" alt=""></div>
+    <p class="sunday">December 20<sup>th</sup>:<br>The Fourth Sunday of Advent</p>
+    <p class="celebrant">Rev. Father Martin Marie Sentman, CMRI<span class="cell">Cell phone: (208) 661-3973</span><span>Holy Latin Mass 8:00 AM<br>Confessions and Rosary 7:30 AM</span></p>
     <p class="contact">Concerning Catechism or receiving the Sacraments for yourself or your family, please contact Father. Also, unless you have been attending the Tridentine Holy Latin Mass exclusively, you should refrain from receiving Holy Communion until you have had an opportunity to meet with Father.</p>
     <div class="devotion">
       <svg class="flourish"><use href="#flourish"/></svg>
@@ -333,14 +350,9 @@
     <span class="crown"><svg><use href="#cross"/></svg></span>
     <h2>Holy Latin Mass Schedule</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
-    <p class="note">At 8:00 AM, except <span class="nowrap">Friday, December 18, at 6:30 PM,</span> and <span class="nowrap">Thursday, December 24, at 4:00 PM.</span><br>Confessions and Rosary 30 minutes before Holy&nbsp;Latin&nbsp;Mass.</p>
-
-    <p class="priest">Rev. Father Benedict Hughes, CMRI</p>
-    <p class="mass"><span class="when">Sunday, December 13</span><br><span class="feast">Third Sunday of Advent, Gaudete Sunday (St. Lucy, VM)</span></p>
+    <p class="note">At 8:00 AM, except <span class="nowrap">Thursday, December 24, at 4:00 PM.</span><br>Confessions and Rosary 30 minutes before Holy&nbsp;Latin&nbsp;Mass.</p>
 
     <p class="priest">Rev. Father Martin Marie Sentman, CMRI</p>
-    <p class="mass"><span class="when">Friday, December 18, 6:30 PM</span><br><span class="feast">Ember Friday of Advent (Expectation of the Blessed Virgin Mary)</span></p>
-    <p class="mass"><span class="when">Saturday, December 19</span><br><span class="feast">Ember Saturday of Advent (St. Urban V, PC)</span></p>
     <p class="mass"><span class="when">Sunday, December 20</span><br><span class="feast">Fourth Sunday of Advent (St. Dominic of Silos, Ab)</span></p>
 
     <p class="priest">Rev. Father Brendan Hughes, CMRI</p>
@@ -362,18 +374,17 @@
     <div class="head">
       <h2 class="big">The Epistle</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">Philippians 4:4–7</p>
-      <p class="lesson">Lesson from the Epistle of blessed Paul the apostle to the Philippians.</p>
+      <p class="ref">1 Corinthians 4:1–5</p>
+      <p class="lesson">Lesson from the Epistle of blessed Paul the Apostle to the Corinthians.</p>
     </div>
-    <p>Brethren: Rejoice in the Lord always: again I say, rejoice. Let your modesty be known to all men. The Lord is nigh. Be nothing solicitous; but in everything by prayer and supplication with thanksgiving let your requests be made known to God. And the peace of God, which surpasseth all understanding, keep your hearts and minds in Christ Jesus our Lord.</p>
+    <p>Brethren, let a man so account of us as of the ministers of Christ, and the dispensers of the mysteries of God. Here now it is required among the dispensers, that a man be found faithful. But to me it is a very small thing to be judged by you, or by man’s day: but neither do I judge my own self. For I am not conscious to myself of any thing, yet am I not hereby justified: but He that judgeth me is the Lord. Therefore judge not before the time, until the Lord come; Who both will bring to light the hidden things of darkness, and will make manifest the counsels of the hearts: and then shall every man have praise from God.</p>
     <div class="head">
       <h2 class="big">The Gospel</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">John 1:19–28</p>
-      <p class="lesson">✠ Continuation of the holy Gospel according to St. John.</p>
+      <p class="ref">Luke 3:1–6</p>
+      <p class="lesson">✠ Continuation of the holy Gospel according to St. Luke.</p>
     </div>
-    <p>At that time: the Jews sent from Jerusalem priests and Levites to John, to ask him, Who art thou? And he confessed, and did not deny; and he confessed, I am not the Christ. And they asked him, What then? Art thou Elias? And he said, I am not. Art thou the prophet? And he answered, No. They said therefore unto him, Who art thou, that we may give an answer to them that sent us? what sayest thou of thyself? He said, I am the voice of one crying in the wilderness, Make straight the way of the Lord, as said the prophet Isaias.</p>
-    <p>And they that were sent were of the pharisees. And they asked him, and said to him, Why, then, dost thou baptize, if thou be not Christ, nor Elias, nor the prophet? John answered them, saying, I baptize with water; but there hath stood one in the midst of you, Whom you know not; the same is He that shall come after me, Who is preferred before me, the latchet of Whose shoe I am not worthy to loose. These things were done in Bethania beyond the Jordan, where John was baptizing.</p>
+    <p>In the fifteenth year of the reign of Tiberius Cæsar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and Philip his brother tetrarch of Iturea and the country of Trachonitis, and Lysanias tetrarch of Abilina, under the high priests Annas and Caiphas; the word of the Lord came to John the son of Zachary, in the desert. And he came into all the country about the Jordan, preaching the baptism of penance for the remission of sins; as it is written in the book of the sayings of Isaias the prophet: A voice of one crying in the wilderness: Prepare ye the way of the Lord, make straight His paths. Every valley shall be filled; and every mountain and hill shall be brought low: the crooked shall be made straight, and the rough ways plain: and all flesh shall see the salvation of God.</p>
     <p class="source">The Epistle and Gospel: The New Roman Missal, Rev. F. X. Lasance (1937).</p>
   </div>
 
