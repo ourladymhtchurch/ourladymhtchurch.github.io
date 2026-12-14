@@ -1,0 +1,165 @@
+<!doctype html>
+<!--
+  Review sheet for the Japanese bulletin (bulletin-ja.html), made on 2026-12-14 at the user's
+  request, modeled on bulletin-vi-review.html. No Japanese speaker has reviewed a Japanese
+  bulletin yet, so this first sheet gives all of the bulletin's Japanese text (two pages), line
+  by line beside the English bulletin (bulletin.html): everything translated here (the dress
+  code, the Psalm 118 and Leviticus 19:28 quotations, the chapel's lines, the Catechism and Holy
+  Communion note, the devotion, the headings, the schedule) and the Epistle and Gospel, which
+  are Fr. Raguet's 1910 Catholic New Testament as published (the reviewer checks only the
+  copying and the words added from the Missal, underlined). The hymns stay in English and
+  aren't reviewed.
+
+  Once the reviewer has okayed the standing text, later sheets can be one page, like the
+  Vietnamese one: only the week's new lines, readings, names and terms. Keep every Japanese
+  line word for word the bulletin's, and every English line the English bulletin's. Render it
+  (US Letter) from this folder with:
+
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+      --no-pdf-header-footer --virtual-time-budget=3000 \
+      --print-to-pdf="bulletin-YYYY-MM-DD-japanese-review.pdf" bulletin-ja-review.html
+
+  then move the PDF out of this folder (never in the site's repository). The reviewer's
+  answers are private: don't put them in this repository or on the site.
+-->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>Japanese bulletin review, December 20, 2026</title>
+<style>
+  /* Hiragino Mincho, each weight named, as in bulletin-ja.html (Chrome took W3 for bold) */
+  @font-face { font-family: "JA Mincho"; font-weight: 400; src: local("HiraMinProN-W3"); }
+  @font-face { font-family: "JA Mincho"; font-weight: 600 700; src: local("HiraMinProN-W6"); }
+  @page { size: 8.5in 11in; margin: 0.3in 0.4in 0.3in; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "PT Serif", "JA Mincho", "Hiragino Mincho ProN", serif; color: #22314f; font-size: 8.6pt;
+         line-height: 1.32; line-break: strict; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  h1, h2 { font-family: Baskerville, "JA Mincho", "Hiragino Mincho ProN", serif; font-weight: 600; color: #a9853f; }
+  h1 { font-size: 13pt; line-height: 1.2; text-align: center; }
+  h1 .sub { display: block; font-size: 10pt; color: #22314f; margin-top: 1mm; }
+  h2 { font-size: 9.6pt; margin: 1.6mm 0 0.3mm; border-bottom: 0.3mm solid #d8c08a; padding-bottom: 0.6mm;
+       break-after: avoid; }
+  .intro { margin-top: 1mm; font-size: 7.7pt; line-height: 1.27; }
+  .intro p + p { margin-top: 0.8mm; }
+  table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+  col.n { width: 7mm; } col.ja { width: 56%; }
+  tr { break-inside: avoid; }
+  th { font-family: Baskerville, "JA Mincho", serif; font-weight: 600; font-size: 8.4pt; text-align: left; color: #5a6275;
+       padding: 0 1.6mm 0.6mm; }
+  td { vertical-align: top; padding: 0.25mm 1.3mm; border-top: 0.2mm solid #e6dcc4; }
+  td.n { color: #a9853f; font-weight: 700; padding-left: 0; padding-right: 0; text-align: center; font-size: 8pt; }
+  td.ja { font-size: 8.1pt; line-height: 1.28; }
+  td.en { color: #3b4660; font-size: 7.2pt; line-height: 1.18; }
+  td .aside { color: #7a8092; font-size: 7.6pt; }
+  .sep { color: #a9853f; padding: 0 0.6mm; }
+  u { text-decoration-color: #a9853f; text-decoration-thickness: 0.35mm; text-underline-offset: 0.6mm; }
+  .terms { font-size: 7.6pt; line-height: 1.3; }
+  .terms p + p { margin-top: 0.8mm; }
+  .terms b { font-weight: 700; }
+  .notes { margin-top: 1.6mm; border: 0.3mm solid #d8c08a; border-radius: 1.2mm; padding: 1.4mm 3mm 1.8mm; break-inside: avoid; }
+  .notes .line { border-bottom: 0.2mm solid #c9ccd6; height: 5.2mm; }
+  .notes .sign { display: flex; gap: 6mm; margin-top: 2.4mm; font-size: 8.4pt; }
+  .notes .sign span { flex: 1; border-bottom: 0.2mm solid #c9ccd6; padding-bottom: 0.6mm; }
+  .notes .sign .ok { flex: 0 0 auto; border: 0; }
+  .notes .sign .date { flex: 0 0 36mm; }
+  .notes .sign span span { border: 0; padding: 0; }
+  .box { display: inline-block; width: 3.2mm; height: 3.2mm; border: 0.3mm solid #22314f; vertical-align: -0.4mm; margin-right: 1.4mm; }
+</style>
+</head>
+<body>
+
+<h1>日本語訳の確認のお願い · Japanese translation review<span class="sub">週報　待降節第四主日　2026年12月20日 · Fourth Sunday of Advent, December 20, 2026</span></h1>
+
+<div class="intro">
+  <p>12月20日の日本語の週報の全文です。今回が初めての確認ですので、すべての文をご覧ください。左が日本語、右が英語の週報です。書簡と福音は、エミール・ラゲ神父訳『我主イエズスキリストの新約聖書』（1910年、ウルガタ訳より）をそのまま引用しています。古い文体と旧字はそのままにしますので、写し間違いだけをお知らせください。下線の語は、ミサ典書に従って補ったものです。そのほかの文は、この週報のために英語またはラテン語から訳したものです。意味が正しく、自然な日本語になっているかをご確認ください。訂正は番号でお書きください。</p>
+  <p lang="en">All the Japanese text of the December 20 bulletin: this first time, please read everything. Left: the Japanese; right: the English bulletin. The Epistle and Gospel are quoted from Fr. Émile Raguet’s 1910 Catholic New Testament (from the Vulgate), keeping its old style and old characters: please note only copying mistakes. Underlined words were added from the Missal. Everything else was translated for the bulletin from the English or the Latin: please check that it is correct and reads as natural Japanese. Please note corrections by number.</p>
+</div>
+
+<h2>第1面・左：お知らせ · Page 1, left: Announcements</h2>
+<table>
+  <colgroup><col class="n"><col class="ja"><col></colgroup>
+  <tr><td class="n">1</td><td class="ja">お知らせ</td><td class="en" lang="en">Announcements</td></tr>
+  <tr><td class="n">2</td><td class="ja">お願い<span class="sep">／</span>服装の規定</td><td class="en" lang="en">Friendly reminder <span class="sep">/</span> Dress Code</td></tr>
+  <tr><td class="n">3</td><td class="ja">「福なるかな、道に汚れなくして主の律法に歩む人。福なるかな、主の證を探りて、心を盡して之を求むる人。」〔聖詠118〕 <span class="aside">（ウルガタ訳より訳出）</span></td><td class="en" lang="en">“Blessed are the undefiled in the way, who walk in the law of the Lord. Blessed are they that search his testimonies that seek him with their whole heart.” [Psalm 118]</td></tr>
+  <tr><td class="n">4</td><td class="ja">女性・女子の方へ</td><td class="en" lang="en">Ladies and girls:</td></tr>
+  <tr><td class="n">5</td><td class="ja">ベールまたはマンティラで頭をおおってください。</td><td class="en" lang="en">Cover your head with a veil or mantilla</td></tr>
+  <tr><td class="n">6</td><td class="ja">慎み深い服装：座ったときにも膝が隠れるスカートかワンピースを着用してください。くるぶしに近い丈が望まれます。</td><td class="en" lang="en">Modest dress: Wear skirts or dresses that cover the knee, even when seated, closer to the ankles are preferable.</td></tr>
+  <tr><td class="n">7</td><td class="ja"><b>厳禁</b>：女性のあらゆる種類のズボン、袖なしの服、体にぴったりした服、透ける生地や半透明の生地、スリットの入ったスカート。袖の長さは、少なくとも七分袖をおすすめします。</td><td class="en" lang="en"><b>Strictly prohibited</b>: pants of any kind for women, sleeveless, tight or form-fitting clothing, transparent or translucent fabrics, and skirts with slits. Regarding sleeve length, at least 3/4 sleeves are recommended.</td></tr>
+  <tr><td class="n">8</td><td class="ja">肩と背中は覆い、襟元は慎み深くしてください。</td><td class="en" lang="en">Shoulders and back must remain covered, and necklines should be modest.</td></tr>
+  <tr><td class="n">9</td><td class="ja">男性・男子の方へ</td><td class="en" lang="en">Men and boys</td></tr>
+  <tr><td class="n">10</td><td class="ja">至聖なる犠牲にふさわしく、改まった敬虔な服装をしてください。</td><td class="en" lang="en">Dress formally and reverently for the Most Holy Sacrifice.</td></tr>
+  <tr><td class="n">11</td><td class="ja">スーツとネクタイをおすすめします。そうでない場合は、スラックスに襟付きのシャツを着用してください。</td><td class="en" lang="en">A suit and tie are recommended; otherwise, dress pants with a collared shirt.</td></tr>
+  <tr><td class="n">12</td><td class="ja"><b>厳禁</b>：半ズボン、カジュアルなTシャツ、運動着、ダメージジーンズ。</td><td class="en" lang="en"><b>Strictly Prohibited</b>: Shorts, casual T-shirts, athletic wear, or distressed denim jeans.</td></tr>
+  <tr><td class="n">13</td><td class="ja">「汝等死者の爲に己が肉を傷くべからず、又己が身に何の形をも印をも作るべからず。我は主なり。」〔レヴィ記19・28〕したがって、入れ墨のある方はそれを隠してください。また、顔にピアスをしている方は外してください。 <span class="aside">（聖句はウルガタ訳より訳出）</span></td><td class="en" lang="en">“You shall not make any cuttings in your flesh, for the dead; neither shall you make in yourselves any figures or marks. I am the Lord.” [Leviticus 19: 28] Therefore, if you have any tattoos please cover them, or if you have any facial piercings, please remove them.</td></tr>
+</table>
+
+<h2>第1面・中央 · Page 1, middle</h2>
+<table>
+  <colgroup><col class="n"><col class="ja"><col></colgroup>
+  <tr><td class="n">14</td><td class="ja">伝統的ローマ・カトリック礼拝堂<span class="sep">／</span>電話：361-857-6279 (MARY)<span class="sep">／</span>メール：info@olmhtchurch.org</td><td class="en" lang="en">A Traditional Roman Catholic Chapel <span class="sep">/</span> phone: 361-857-6279 (MARY) <span class="sep">/</span> email: info@olmhtchurch.org</td></tr>
+  <tr><td class="n">15</td><td class="ja">12月20日：待降節第四主日</td><td class="en" lang="en">December 20th: The Fourth Sunday of Advent</td></tr>
+  <tr><td class="n">16</td><td class="ja">マーティン・マリー・セントマン神父（CMRI）<span class="sep">／</span>携帯電話：(208) 661-3973<span class="sep">／</span>ラテン語聖ミサ　午前8時<span class="sep">／</span>告解とロザリオ　午前7時30分</td><td class="en" lang="en">Rev. Father Martin Marie Sentman, CMRI <span class="sep">/</span> Cell phone: (208) 661-3973 <span class="sep">/</span> Holy Latin Mass 8:00 AM <span class="sep">/</span> Confessions and Rosary 7:30 AM</td></tr>
+  <tr><td class="n">17</td><td class="ja">公教要理について、またご自身やご家族が秘跡を受けることについては、神父様にご連絡ください。また、トリエント式のラテン語聖ミサだけに与ってきた方を除き、神父様とお会いする機会があるまでは、聖体拝領を控えてください。</td><td class="en" lang="en">Concerning Catechism or receiving the Sacraments for yourself or your family, please contact Father. Also, unless you have been attending the Tridentine Holy Latin Mass exclusively, you should refrain from receiving Holy Communion until you have had an opportunity to meet with Father.</td></tr>
+  <tr><td class="n">18</td><td class="ja">毎日共にロザリオを祈る家族は、いつまでも共にあります。いつも茶色のスカプラリオを身に着けてください。教皇ピオ十二世（1950）は、これを「天主の御母の御保護のしるしであり、その保証である」と述べています（390頁）。</td><td class="en" lang="en">The family that prays the daily Rosary together, stays together. Always wear the Brown Scapular, which Pope Pius XII (1950) called “a sign and pledge of the protection of the Mother of God” (p. 390).</td></tr>
+  <tr><td class="n">19</td><td class="ja">ピオ十二世（1950）. <i>Neminem profecto latet</i>. <i>Acta Apostolicae Sedis, 42</i>, 390–391. 引用はラテン語より訳出。</td><td class="en" lang="en">Pius XII. (1950). <i>Neminem profecto latet</i>. <i>Acta Apostolicae Sedis, 42</i>, 390–391. Quotation translated from the Latin.</td></tr>
+</table>
+
+<h2>第1面・右 · Page 1, right <span class="aside" style="font-weight:400">（聖歌の歌詞は英語のままです · the hymns stay in English）</span></h2>
+<table>
+  <colgroup><col class="n"><col class="ja"><col></colgroup>
+  <tr><td class="n">20</td><td class="ja">入祭の聖歌<span class="sep">／</span>閉祭の聖歌</td><td class="en" lang="en">Opening Hymn <span class="sep">/</span> Closing Hymn</td></tr>
+  <tr><td class="n">21</td><td class="ja">The St. Gregory Hymnal（1920年）第2番、J. M. Neale訳。</td><td class="en" lang="en">The St. Gregory Hymnal (1920), No. 2, tr. J. M. Neale.</td></tr>
+  <tr><td class="n">22</td><td class="ja">召命の黙想会<span class="sep">／</span>2027年 召命の週末<span class="sep">／</span>2027年3月5日〜7日<span class="sep">／</span>St. Michael’s Convent<span class="sep">／</span>独身の若い女性（高校2年生から35歳まで）</td><td class="en" lang="en">Vocations Retreat <span class="sep">/</span> 2027 Vocations Weekend <span class="sep">/</span> March 5–7, 2027 <span class="sep">/</span> St. Michael’s Convent <span class="sep">/</span> Single young women: <span class="sep">/</span> juniors in high school to age 35</td></tr>
+  <tr><td class="n">23</td><td class="ja">最新のお知らせはウェブサイトをご覧ください。その他の資料もこちらにあります：<span class="sep">／</span>https://olmhtchurch.org</td><td class="en" lang="en">Please check the website for the latest updates, or view more resources at: <span class="sep">/</span> https://olmhtchurch.org</td></tr>
+</table>
+
+<h2>第2面・左：ラテン語聖ミサの予定 · Page 2, left: Holy Latin Mass Schedule</h2>
+<table>
+  <colgroup><col class="n"><col class="ja"><col></colgroup>
+  <tr><td class="n">24</td><td class="ja">ラテン語聖ミサの予定</td><td class="en" lang="en">Holy Latin Mass Schedule</td></tr>
+  <tr><td class="n">25</td><td class="ja">午前8時。ただし12月24日（木）は午後4時。<span class="sep">／</span>告解とロザリオは、ラテン語聖ミサの30分前です。</td><td class="en" lang="en">At 8:00 AM, except Thursday, December 24, at 4:00 PM. <span class="sep">/</span> Confessions and Rosary 30 minutes before Holy Latin Mass.</td></tr>
+  <tr><td class="n">26</td><td class="ja">マーティン・マリー・セントマン神父（CMRI）<span class="sep">／</span>12月20日（日）<span class="sep">／</span>待降節第四主日（修道院長シロスの聖ドミニコ）</td><td class="en" lang="en">Rev. Father Martin Marie Sentman, CMRI <span class="sep">/</span> Sunday, December 20 <span class="sep">/</span> Fourth Sunday of Advent (St. Dominic of Silos, Ab)</td></tr>
+  <tr><td class="n">27</td><td class="ja">ブレンダン・ヒューズ神父（CMRI）<span class="sep">／</span>12月24日（木）午後4時<span class="sep">／</span>我主イエズス・キリスト御降誕の前日</td><td class="en" lang="en">Rev. Father Brendan Hughes, CMRI <span class="sep">/</span> Thursday, December 24, 4:00 PM <span class="sep">/</span> Vigil of the Nativity of Our Lord Jesus Christ</td></tr>
+  <tr><td class="n">28</td><td class="ja">12月25日（金）守るべき祝日<span class="sep">／</span>我主イエズス・キリストの御降誕（殉教者聖アナスタジア）</td><td class="en" lang="en">Friday, December 25 Holy Day of Obligation <span class="sep">/</span> Nativity of Our Lord Jesus Christ (St. Anastasia, M)</td></tr>
+  <tr><td class="n">29</td><td class="ja">12月26日（土）<span class="sep">／</span>最初の殉教者聖ステファノ</td><td class="en" lang="en">Saturday, December 26 <span class="sep">/</span> St. Stephen, Protomartyr</td></tr>
+  <tr><td class="n">30</td><td class="ja">12月27日（日）<span class="sep">／</span>使徒福音史家聖ヨハネ</td><td class="en" lang="en">Sunday, December 27 <span class="sep">/</span> St. John, Apostle and Evangelist</td></tr>
+  <tr><td class="n">31</td><td class="ja">アダム・ジョセフ・クレイグ神父（CMRI）<span class="sep">／</span>2027年1月1日（金）守るべき祝日<span class="sep">／</span>主の御割礼<span class="sep">／</span>ラテン語聖ミサの後：聖体礼拝と聖体降福式。</td><td class="en" lang="en">Rev. Father Adam Joseph Craig, CMRI <span class="sep">/</span> Friday, January 1, 2027 Holy Day of Obligation <span class="sep">/</span> Circumcision of Our Lord <span class="sep">/</span> After the Holy Latin Mass: Adoration and Benediction of the Most Blessed Sacrament.</td></tr>
+  <tr><td class="n">32</td><td class="ja">1月2日（土）<span class="sep">／</span>土曜日の聖母（証聖者聖ガスパル・デル・ブファロ）<span class="sep">／</span>初土曜日の聖母の汚れなき御心への信心</td><td class="en" lang="en">Saturday, January 2 <span class="sep">/</span> Blessed Virgin Mary on Saturday (St. Gaspar del Bufalo, C) <span class="sep">/</span> First Saturday Immaculate Heart of Mary Devotion</td></tr>
+  <tr><td class="n">33</td><td class="ja">1月3日（日）<span class="sep">／</span>イエズスの至聖なる御名（童貞聖ジェノヴェファ）</td><td class="en" lang="en">Sunday, January 3 <span class="sep">/</span> Holy Name of Jesus (St. Genevieve, V)</td></tr>
+</table>
+
+<h2>第2面・右：書簡と福音 · Page 2, right: The Epistle and Gospel</h2>
+<table>
+  <colgroup><col class="n"><col class="ja"><col></colgroup>
+  <tr><td class="n">34</td><td class="ja">書簡<span class="sep">／</span>コリント前書　4・1〜5<span class="sep">／</span>使徒聖パウロがコリント人に贈りし書簡の朗読。</td><td class="en" lang="en">The Epistle <span class="sep">/</span> 1 Corinthians 4:1–5 <span class="sep">/</span> Lesson from the Epistle of blessed Paul the Apostle to the Corinthians.</td></tr>
+  <tr><td class="n">4:1</td><td class="ja"><u>兄弟等よ、</u>然れば人は宜しく、我等をキリストの僕、神の奥義の分配者と思ふべし。</td><td class="en" lang="en">Brethren, let a man so account of us as of the ministers of Christ, and the dispensers of the mysteries of God.</td></tr>
+  <tr><td class="n">4:2</td><td class="ja">然て分配者に要求する所は其忠實なる事なれど、</td><td class="en" lang="en">Here now it is required among the dispensers, that a man be found faithful.</td></tr>
+  <tr><td class="n">4:3</td><td class="ja">我は汝等により、或は人の裁判によりて是非せらるることを、聊も意と為ず、又自ら是非する事をも為ざるなり。</td><td class="en" lang="en">But to me it is a very small thing to be judged by you, or by man’s day: but neither do I judge my own self.</td></tr>
+  <tr><td class="n">4:4</td><td class="ja">蓋良心に何の咎むる事はなけれども、之に由りて義とせらるるには非ず、我を是非し給ふ者は主なり。</td><td class="en" lang="en">For I am not conscious to myself of any thing, yet am I not hereby justified: but He that judgeth me is the Lord.</td></tr>
+  <tr><td class="n">4:5</td><td class="ja">然れば汝等主の來り給ふ迄は、時に先ちて是非すること勿れ、主は暗夜の隠れたる所を照らし、心の謀を發き給ふべし、其時面々に神より誉を得ん。</td><td class="en" lang="en">Therefore judge not before the time, until the Lord come; Who both will bring to light the hidden things of darkness, and will make manifest the counsels of the hearts: and then shall every man have praise from God.</td></tr>
+  <tr><td class="n">35</td><td class="ja">福音<span class="sep">／</span>ルカ　3・1〜6<span class="sep">／</span>✠ 聖ルカによる聖福音の続き。</td><td class="en" lang="en">The Gospel <span class="sep">/</span> Luke 3:1–6 <span class="sep">/</span> ✠ Continuation of the holy Gospel according to St. Luke.</td></tr>
+  <tr><td class="n">3:1</td><td class="ja">チベリオ、セザルの在位の十五年、ポンシオ、ピラトはユデアの総督たり、ヘロデはガリレア分國の王たり、其兄弟フィリッポはイチュレア及トラコニト地方分國の王たり、リサニアはアビリナ分國の王たり、</td><td class="en" lang="en">In the fifteenth year of the reign of Tiberius Cæsar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and Philip his brother tetrarch of Iturea and the country of Trachonitis, and Lysanias tetrarch of Abilina,</td></tr>
+  <tr><td class="n">3:2</td><td class="ja">アンナとカイファとは司祭長たりし時、ザカリアの子ヨハネ、荒野に在りて主の御言を蒙り、</td><td class="en" lang="en">under the high priests Annas and Caiphas; the word of the Lord came to John the son of Zachary, in the desert.</td></tr>
+  <tr><td class="n">3:3</td><td class="ja">ヨルダン河の全地方を巡りて、罪の赦を得させん為に、改心の洗禮を宣傳へたり。</td><td class="en" lang="en">And he came into all the country about the Jordan, preaching the baptism of penance for the remission of sins;</td></tr>
+  <tr><td class="n">3:4</td><td class="ja">預言者イザヤの言の書に録して「荒野に呼はる者の聲ありて曰く、汝等主の道を備へ、其徑を直くせよ。</td><td class="en" lang="en">as it is written in the book of the sayings of Isaias the prophet: A voice of one crying in the wilderness: Prepare ye the way of the Lord, make straight His paths.</td></tr>
+  <tr><td class="n">3:5</td><td class="ja">凡ての谷は填められ、凡ての山丘は坦され、曲れるは直くせられ、険しき處は平なる路となり、</td><td class="en" lang="en">Every valley shall be filled; and every mountain and hill shall be brought low: the crooked shall be made straight, and the rough ways plain:</td></tr>
+  <tr><td class="n">3:6</td><td class="ja">人皆神の救を見ん」とあるに違はず。</td><td class="en" lang="en">and all flesh shall see the salvation of God.</td></tr>
+  <tr><td class="n">36</td><td class="ja">書簡と福音：エミール・ラゲ訳『我主イエズスキリストの新約聖書』（1910年）。ミサ典書に従い、書簡の初めに「兄弟等よ」を加える。表面の聖詠とレヴィ記の句は、ラテン語ウルガタ訳より本会報のために訳出。</td><td class="en" lang="en">The Epistle and Gospel: The New Roman Missal, Rev. F. X. Lasance (1937).</td></tr>
+</table>
+
+<h2>確認していただきたい名前と言葉 · Names and terms to check</h2>
+<div class="terms">
+  <p><b>人名 <span lang="en">(names)</span>：</b>神父様と聖人の名前は、16・26〜33番でご確認ください。<span lang="en">Please check the priests’ and saints’ names in Nos. 16 and 26–33.</span></p>
+  <p><b>用語 <span lang="en">(terms)</span>：</b>ラテン語聖ミサ <span lang="en">(Holy Latin Mass)</span>、告解 <span lang="en">(Confession)</span>、公教要理 <span lang="en">(Catechism)</span>、秘跡 <span lang="en">(Sacraments)</span>、聖体拝領 <span lang="en">(Holy Communion)</span>、守るべき祝日 <span lang="en">(Holy Day of Obligation)</span>、聖体降福式 <span lang="en">(Benediction)</span>、御降誕 <span lang="en">(Nativity)</span>、御割礼 <span lang="en">(Circumcision)</span>、茶色のスカプラリオ <span lang="en">(Brown Scapular)</span>、召命の黙想会 <span lang="en">(Vocations Retreat)</span>、聖詠 <span lang="en">(Psalms)</span>、レヴィ記 <span lang="en">(Leviticus)</span>。</p>
+  <p><b>天主と神 <span lang="en">(God)</span>：</b>18番では古いカトリックの言葉「天主」（天主の御母）を使い、ラゲ訳の書簡と福音では「神」となっています。これでよろしいでしょうか。<span lang="en">No. 18 uses the older Catholic word 天主; Raguet’s readings have 神. Is that all right?</span></p>
+  <p><b>ラゲ訳の写し <span lang="en">(the copying of Raguet)</span>：</b>4:5の「所を」は、インターネット上の翻刻では「所をを」となっているので、一つにしました。3:3の「河」は、翻刻では〔河〕と括弧付きです。<span lang="en">In 4:5 the online transcription has 所をを, written once here; in 3:3 it shows 河 in brackets.</span></p>
+</div>
+
+<div class="notes">
+  <p><b>訂正 · <span lang="en">Corrections</span></b> <span lang="en">(number and the correct wording)</span></p>
+  <div class="line"></div><div class="line"></div><div class="line"></div>
+  <p class="sign"><span class="ok"><i class="box"></i>このままで結構です · <span lang="en">Approved as is</span></span><span>確認者 · <span lang="en">Reviewed by</span>:</span><span class="date">日付 · <span lang="en">Date</span>:</span></p>
+</div>
+
+</body>
+</html>
