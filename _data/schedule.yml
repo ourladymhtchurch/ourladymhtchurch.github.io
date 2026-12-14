@@ -56,20 +56,22 @@
 confessions_rosary: "Confessions and Rosary 30 minutes before Holy Latin Mass"
 
 bulletins:
-  title: "Third Sunday of Advent, December 13, 2026"
+  title: "Fourth Sunday of Advent, December 20, 2026"
   files:
     - title: "Bulletin in English"
-      url: https://drive.google.com/file/d/1-WBnl0hcUqjMqTA_bMH-hJkgifI4rnrG/view
+      url: https://drive.google.com/file/d/1cdoeHs2sfNhAPgJ4imJE62iVS7fqY04L/view
     - title: "Boletín en español"
       lang: es
-      url: https://drive.google.com/file/d/1vZBr1Lc1UNROb9M5kcGLOSErTBwB_deD/view
+      url: https://drive.google.com/file/d/17r6p_tgGhwURWg_GmMWwzsNpzDNgsk1y/view
     # lang: marks a button's language. Vietnamese and Japanese bulletins (made from
     # _branding/bulletin-vi.html and bulletin-ja.html, lang: vi and ja) were here for a few
     # hours on 2026-12-12; the user had them taken off until a native speaker reviews them.
+    # On 2026-12-14 the user said a Vietnamese speaker had reviewed and okayed the December 13
+    # Vietnamese bulletin; the December 20 ones in Vietnamese and Japanese aren't here.
   # Recordings of the Sunday's two hymns, as buttons under the bulletins (since
   # 2026-12-12, the user's request): title, optional subtitle (a second line), url;
   # &nbsp; keeps word pairs together so the buttons wrap evenly on phones.
-  # Empty list ([]) for none. December 13: "Immaculate Mary" by the Sacred Heart Singers
+  # Empty list ([]) for none. December 13 and 20: "Immaculate Mary" by the Sacred Heart Singers
   # at the end of the December 8 Holy Latin Mass (the chapel's own video, from 5:23,
   # where the organ begins it). A LibriVox recording of "O Come, O Come, Emmanuel"
   # was there too for a few hours; the user had it removed the same day.
