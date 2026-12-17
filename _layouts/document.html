@@ -16,7 +16,22 @@ Document layout. Front matter options:
                   e.g. bishop-thuc. The page then opens with a light gray title band
                   ("About" above the title, the summary line under it), shows the
                   picture in the About page's frame, and ends with "Back to About".
+Where a document is listed: on the Resources page, in the section of _data/resources.yml
+whose items include "doc: <this file's name>" (since 2026-12-17; until then each document
+named its own "category" on the Documents page). The section's title is shown above the
+document's title, linked to that section, and the section's other cards are listed under the
+text ("More in ...").
 {%- endcomment -%}
+{%- comment %} The Resources section that lists this document {% endcomment -%}
+{%- assign home = nil -%}
+{%- for sec in site.data.resources -%}
+  {%- for it in sec.items -%}
+    {%- if it.doc -%}
+      {%- capture it_url %}/documents/{{ it.doc }}/{% endcapture -%}
+      {%- if it_url == page.url %}{% assign home = sec %}{% endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
 {%- assign title_class = "section-title" -%}
 {%- if page.title_style == "large" %}{% assign title_class = "section-title section-title--large" %}
 {%- elsif page.title_style == "plain" %}{% assign title_class = "section-title section-title--plain" %}{% endif -%}
@@ -47,7 +62,7 @@ Document layout. Front matter options:
 <section class="section{% if page.theme == 'brown' %} section--brown{% endif %}{% if page.about %} doc-about{% endif %}">
   <div class="container">
     {% unless page.about %}
-    {% if page.category %}<p class="eyebrow"><a href="{{ '/documents/' | relative_url }}#{{ page.category | slugify }}">{{ page.category }}</a></p>{% endif %}
+    {% if home %}<p class="eyebrow"><a href="{{ '/resources/' | relative_url }}#{{ home.id }}">{{ home.title }}</a></p>{% endif %}
     <h1 class="{{ title_class }}">{{ page.title }}</h1>
     {% endunless %}
 
@@ -92,16 +107,31 @@ Document layout. Front matter options:
   </div>
 </section>
 
-{%- assign related = site.documents | where: "category", page.category | sort: "order" -%}
-{%- if related.size > 1 %}
+{%- comment %} The other cards of this document's Resources section (not under a document summarized on the About page) {% endcomment -%}
+{%- if home and home.items.size > 1 %}{% unless page.about %}
 <section class="section section--related">
   <div class="container">
-    <h2 class="content-heading">More in {{ page.category }}</h2>
+    <h2 class="content-heading">More in {{ home.title }}</h2>
     <ul class="related-list">
-      {% for doc in related %}{% unless doc.url == page.url %}
-      <li><a href="{{ doc.url | relative_url }}">{{ doc.title }}</a></li>
-      {% endunless %}{% endfor %}
+      {%- for it in home.items %}
+      {%- assign r_doc = nil -%}
+      {%- if it.doc -%}
+        {%- capture r_url %}/documents/{{ it.doc }}/{% endcapture -%}
+        {%- assign r_doc = site.documents | where: "url", r_url | first -%}
+      {%- else -%}
+        {%- assign r_url = it.url -%}
+      {%- endif -%}
+      {%- assign r_title = it.title | default: r_doc.title -%}
+      {%- unless r_url == page.url %}
+      {%- if r_url contains "://" %}
+      <li><a href="{{ r_url }}" target="_blank" rel="noopener">{{ r_title }}</a></li>
+      {%- else %}
+      <li><a href="{{ r_url | relative_url }}">{{ r_title }}</a></li>
+      {%- endif %}
+      {%- endunless %}
+      {%- endfor %}
     </ul>
+    <p class="related-all"><a href="{{ '/resources/' | relative_url }}#{{ home.id }}">All of {{ home.title }} on the Resources page</a></p>
   </div>
 </section>
-{%- endif %}
+{%- endunless %}{% endif %}

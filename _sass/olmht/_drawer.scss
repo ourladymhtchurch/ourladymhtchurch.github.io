@@ -9,7 +9,6 @@
   overflow-y: auto; -webkit-overflow-scrolling: touch;
   padding: 56px 0 40px;
 }
-@media (min-width: 1024px) { .drawer { max-width: 400px; padding-top: 72px; } }
 body.drawer-open .drawer { transform: none; }
 body.drawer-open .drawer-backdrop { opacity: 1; visibility: visible; }
 .drawer__close {
@@ -19,7 +18,6 @@ body.drawer-open .drawer-backdrop { opacity: 1; visibility: visible; }
 }
 .drawer__close svg { width: 28px; height: 28px; }
 .drawer__close:hover { color: var(--brown); }
-@media (min-width: 1024px) { .drawer__close { top: 24px; left: auto; right: 24px; } .drawer__close svg { width: 30px; height: 30px; } }
 .drawer__list, .drawer__sublist { list-style: none; margin: 0; padding: 0; }
 .drawer__list { padding-top: 16px; }
 .drawer__link, .drawer__group-toggle {
@@ -30,6 +28,11 @@ body.drawer-open .drawer-backdrop { opacity: 1; visibility: visible; }
 }
 .drawer__link:hover, .drawer__group-toggle:hover { color: var(--brown-dark); }
 .drawer__link.is-active { color: var(--brown); }
+/* An item with a list under it (since 2026-12-17): its link, and beside it a button that
+   opens and closes the list. */
+.drawer__group-row { display: flex; align-items: stretch; }
+.drawer__group-row .drawer__link { flex: 1; min-width: 0; }
+.drawer__group-row .drawer__group-toggle { flex: none; width: 72px; padding: 0 24px 0 0; justify-content: flex-end; }
 .drawer__group-toggle svg { flex: none; width: 16px; height: 16px; transition: transform .2s; }
 .drawer__group-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
 .drawer__sublist { display: none; padding-bottom: 8px; }
@@ -40,8 +43,10 @@ body.drawer-open .drawer-backdrop { opacity: 1; visibility: visible; }
 }
 .drawer__sublink:hover { color: var(--brown-dark); }
 .drawer__sublink.is-active { color: var(--brown); }
+/* The ☰ menu is for narrow screens only (since 2026-12-17): from 1024px the row of links
+   under the site name has the same items, so the menu and its dimmed backdrop never show
+   there, even if it was open when the window was widened. */
 @media (min-width: 1024px) {
-  .drawer__link, .drawer__group-toggle { padding-left: 56px; }
-  .drawer__sublink { padding-left: 72px; }
+  .drawer, .drawer-backdrop { display: none; }
+  body.drawer-open { overflow: visible; }
 }
-@media (min-width: 1920px) { .drawer__link, .drawer__group-toggle { font-size: 24px; } .drawer__sublink { font-size: 18px; } }

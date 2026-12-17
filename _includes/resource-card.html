@@ -1,0 +1,54 @@
+{%- comment -%}
+One card on the Resources page (resources.html): a picture, a small line saying what it is and
+where it opens, the title and a short description. The whole card is one link.
+Usage: {% include resource-card.html item=item %}, item from _data/resources.yml:
+  doc: a document of this site (its title, picture and summary, unless the item gives its own),
+  or title + url + kind (+ source, language, summary, image + frame or image_position, youtube,
+  cover, id).
+A YouTube card shows the video's own thumbnail (from i.ytimg.com, as the home page's video
+cards do); a card with neither picture nor video gets a brown cover with its "cover" words and
+a small drawing for its kind (_includes/resource-icon.html). Styles: _sass/olmht/_documents.scss.
+{%- endcomment -%}
+{%- assign it = include.item -%}
+{%- assign d = nil -%}
+{%- if it.doc -%}
+  {%- capture doc_url %}/documents/{{ it.doc }}/{% endcapture -%}
+  {%- assign d = site.documents | where: "url", doc_url | first -%}
+{%- endif -%}
+{%- assign c_title = it.title | default: d.title -%}
+{%- assign c_summary = it.summary | default: d.summary -%}
+{%- assign c_image = it.image | default: d.image | default: d.pdf_thumb -%}
+{%- assign c_url = it.url | default: d.url -%}
+{%- assign external = false -%}
+{%- if c_url contains "://" %}{% assign external = true %}{% endif -%}
+{%- if d -%}
+  {%- if d.pdf %}{% assign c_kind = it.kind | default: "Document and PDF" %}{% else %}{% assign c_kind = it.kind | default: "Document" %}{% endif -%}
+{%- else -%}
+  {%- assign c_kind = it.kind | default: "Website" -%}
+{%- endif -%}
+{%- if external -%}
+  {%- assign url_parts = c_url | split: "/" -%}
+  {%- assign c_source = it.source | default: url_parts[2] | remove_first: "www." -%}
+{%- else -%}
+  {%- assign c_source = it.source | default: "On this site" -%}
+{%- endif -%}
+<article class="resource-card"{% if it.id %} id="{{ it.id }}"{% endif %}>
+  {%- if it.youtube %}
+  <span class="resource-card__thumb resource-card__thumb--video"><img src="https://i.ytimg.com/vi/{{ it.youtube }}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="resource-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></span></span>
+  {%- elsif c_image %}
+  <span class="resource-card__thumb{% if it.frame %} resource-card__thumb--framed{% endif %}"><img src="{{ c_image | relative_url }}" alt="" loading="lazy"{% if it.image_position %} style="object-position: {{ it.image_position }}"{% endif %}></span>
+  {%- else %}
+  <span class="resource-card__thumb resource-card__cover">{% include resource-icon.html kind=c_kind %}<span class="resource-card__cover-title">{{ it.cover | default: c_title }}</span></span>
+  {%- endif %}
+  <p class="resource-card__kind">{{ c_kind }} · {{ c_source }}{% if it.language %} · In {{ it.language }}{% endif %}</p>
+  <h3 class="resource-card__title">
+    {%- if external -%}
+    <a class="resource-card__link" href="{{ c_url }}" target="_blank" rel="noopener">{{ c_title }}<svg class="resource-card__out" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9 2h5v5h-1.6V4.7L7.6 9.5 6.5 8.4l4.8-4.8H9zM3 4h4v1.6H4.6v5.8h5.8V9H12v4H3z"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+    {%- else -%}
+    <a class="resource-card__link" href="{{ c_url | relative_url }}">{{ c_title }}</a>
+    {%- endif -%}
+  </h3>
+  {%- if c_summary %}
+  <p class="resource-card__summary">{{ c_summary }}</p>
+  {%- endif %}
+</article>

@@ -1,6 +1,7 @@
 /* Our Lady of the Most Holy Trinity Chapel — site script
-   Handles the slide-in navigation drawer, its expandable groups, highlighting the
-   current page, the (demo) contact form, the Next Holy Latin Mass card and the
+   Handles the slide-in navigation drawer (the ☰ menu, on narrow screens only since
+   2026-12-17), its expandable groups, highlighting the current page, the Resources
+   page's list of sections, the contact form, the Next Holy Latin Mass card and the
    click-to-play videos on the home page. */
 (function () {
   'use strict';
@@ -43,10 +44,26 @@
       openBtn.setAttribute('aria-expanded', 'false');
     });
 
-    /* Expandable groups (Catholic Creeds, Resources, ...) */
+    /* The ☰ menu is hidden from 1024px (CSS): if it is open when the window is widened
+       that far, close it, so the page can scroll again. */
+    if (window.matchMedia) {
+      var wide = window.matchMedia('(min-width: 1024px)');
+      var onWide = function () {
+        if (wide.matches && body.classList.contains('drawer-open')) {
+          body.classList.remove('drawer-open');
+          drawer.setAttribute('aria-hidden', 'true');
+          openBtn.setAttribute('aria-expanded', 'false');
+        }
+      };
+      if (wide.addEventListener) wide.addEventListener('change', onWide);
+      else if (wide.addListener) wide.addListener(onWide);
+    }
+
+    /* Expandable groups (True Papacy, Dress Code, Media, Resources): the button beside
+       the item's link opens and closes its list. */
     Array.prototype.forEach.call(drawer.querySelectorAll('.drawer__group-toggle'), function (btn) {
       btn.addEventListener('click', function () {
-        var isOpen = btn.parentNode.classList.toggle('drawer__group--open');
+        var isOpen = btn.closest('.drawer__group').classList.toggle('drawer__group--open');
         btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
       });
     });
@@ -66,6 +83,34 @@
         }
       }
     });
+  }
+
+  /* Resources page: in the list of sections, mark the section being read (from 1024px the
+     list stays in view beside the sections). Without JavaScript the list still works. */
+  var resNav = document.querySelector('.resource-nav');
+  if (resNav) {
+    var navLinks = Array.prototype.slice.call(resNav.querySelectorAll('a[href^="#"]'));
+    var sections = navLinks.map(function (a) {
+      return document.getElementById(decodeURIComponent(a.hash.slice(1)));
+    });
+    var current = null;
+    var markSection = function () {
+      var line = window.innerHeight * 0.3, pick = -1;
+      sections.forEach(function (s, i) { if (s && s.getBoundingClientRect().top <= line) pick = i; });
+      var link = pick >= 0 ? navLinks[pick] : null;
+      if (link === current) return;
+      if (current) { current.classList.remove('is-current'); current.removeAttribute('aria-current'); }
+      if (link) { link.classList.add('is-current'); link.setAttribute('aria-current', 'location'); }
+      current = link;
+    };
+    var ticking = false;
+    window.addEventListener('scroll', function () {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(function () { ticking = false; markSection(); });
+    }, { passive: true });
+    window.addEventListener('resize', markSection);
+    markSection();
   }
 
   /* Contact form: a static site has no mail server. Since 2026-12-04 Send opens the

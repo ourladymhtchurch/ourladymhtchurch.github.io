@@ -28,13 +28,12 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | `_data/devotions.yml` | Devotions cards: videos, prayers, the Pledge of Modesty |
 | `_data/about.yml` | The summaries below the chapel's story on the About page (Bishop Thuc, Bishop Carmona, Bishop Pivarunas, the CMRI, Submission to the Magisterium, Our Lady of Fatima) |
 | `_data/true_papacy.yml` | The three parts of the True Papacy page and the talks and writings summarized in each |
-| `_data/navigation.yml` | The menus: primary links, the ☰ drawer, footer links |
-| `_data/resources.yml` | The link groups on the Resources page (the Oath of Fidelity PDF at the bottom of that page is in `resources.html`) |
-| `_data/document_categories.yml` | Section order and descriptions on the Documents page |
-| `_documents/` | One file per document: creeds, catechisms, papal documents, Fatima, etc. |
+| `_data/navigation.yml` | The menus: the main menu (the row of links, and the ☰ menu on phones) and the footer links |
+| `_data/resources.yml` | **Resources page** (`/resources/`): its sections and their cards (documents of this site and links to other websites) |
+| `_documents/` | One file per document: creeds, catechisms, papal documents, Fatima, etc. (listed on the Resources page) |
 | `index.html` | Home page layout, the Chapel News text and the "New to the Chapel?" text |
 | `about.html`, `contact-us.html`, `donation.html`, `dress-code.html`, `parish-registration.html`, `calendar.html` | The other pages |
-| `documents.html`, `resources.html`, `sermons.html`, `404.html` | The Documents index, Resources page, Media page, not-found page |
+| `resources.html`, `sermons.html`, `404.html` | The Resources page, Media page, not-found page |
 | `_layouts/`, `_includes/`, `_sass/` | The theme: page skeletons, reusable pieces, styles |
 | `assets/img`, `assets/fonts`, `assets/js` | Images, web fonts, menu script (the PDFs and MP3s are on Google Drive, see "MP3s and PDFs on Google Drive") |
 | `.github/workflows/jekyll.yml` | Builds and publishes the site on GitHub Pages |
@@ -268,26 +267,39 @@ resources exactly as written.
   line `subtitle`, `url`; another website opens in a new tab), like the video button on the
   Saint Andrew Christmas Novena card. Write `&nbsp;` between two words to keep them together
   when a button's words wrap on a phone.
-- **Menus**: `_data/navigation.yml`. Links beginning with `http` open in a new tab. An item
-  with `children:` has a list of links under it: in the ☰ menu it opens and closes, and in
-  the row of links (True Papacy, Dress Code, Media, Resources) the list drops down when the
-  mouse is over it. Resources lists the same links in both menus; add a new one to both.
-  True Papacy, in the row of links, drops down the page's three parts; in the ☰ menu it is
-  a plain link to the page. Dress Code, in both menus, lists the five links of the
-  Resources page's Modesty section (`_data/resources.yml`; keep them the same), and in the
-  row of links it opens the Dress Code page (until November 30, 2026, Dress Code and
-  Modesty were two items). A link to one
-  section of a page is the page's address, `#` and the section's title in lower case with
-  dashes, such as `/sermons/#video-sermons`. The pages summarized on the About page
-  (including the Fatima links) are reached from there, not from the ☰ menu, and so are the
-  talks on the True Papacy page.
+- **Menus**: `_data/navigation.yml`. Since December 17, 2026 the site has one menu,
+  `primary`: on a computer or a wide tablet (1024 pixels and wider) it is the row of links
+  under the chapel's name, and on phones and narrower screens it is the ☰ menu, which shows
+  only there. Links beginning with `http` open in a new tab. An item with `children:` has a
+  list of links under it: in the row of links the list drops down when the mouse is over it,
+  and in the ☰ menu the item is a link with a small arrow beside it that opens the list.
+  True Papacy drops down the page's three parts, Media the Media page's sections, and Dress
+  Code the five links of the Resources page's Modesty section (keep them the same). Resources
+  has `sections: resources` instead of `children:`: its list is the Resources page's sections,
+  read from `_data/resources.yml`, so it never needs changing here. A link to one section of a
+  page is the page's address, `#` and the section's id, such as `/sermons/#video-sermons`.
+  Documents and links to other websites are not in the menus: they are on the Resources page
+  (until December 17, 2026 the ☰ menu also listed them, in groups). The pages summarized on
+  the About page (including the Fatima links) are reached from there, and so are the talks
+  on the True Papacy page.
+- **Resources page** (`/resources/`, since December 17, 2026 the old Documents page, the old
+  Resources page of links and the links that were only in the ☰ menu, in one): a list of its
+  sections at the top (on a computer it stays in view at the left and marks the section you
+  are reading), then each section of `_data/resources.yml` as cards, each with a picture, a
+  small line saying what it is and where it opens ("PDF · archive.org"), the title and a
+  short description of one sentence or less; the whole card is the link. `/documents/` now
+  opens this page. To add a link, add a card to a section in `_data/resources.yml`: `title`,
+  `url`, `kind` (Website, PDF, Book, Article, Video, Audio, Page, Store), `summary`, and either
+  `image` (a picture in `assets/img/`), `youtube` (a YouTube video's id: the card shows the
+  video's picture) or `cover` (the words on a brown cover). A document of this site is just
+  `doc: <its file name>`: its title, picture and summary come from the document. The comments
+  at the top of the file explain every setting, and a new section (`id`, `title`,
+  `description`, `items`) appears in the list of sections and in the menus by itself.
 - **A new document**: add a file to `_documents/`, for example `_documents/apostles-creed.md`:
 
   ```
   ---
   title: Apostles' Creed
-  category: Catholic Creeds
-  order: 3
   summary: The ancient baptismal creed of the Roman Church.
   image: /assets/img/trinity-coronation.jpg
   image_alt: Painting of the Holy Trinity
@@ -299,16 +311,14 @@ resources exactly as written.
   Markdown (`.md`) or HTML (`.html`) files both work. Optional settings: `title_style`
   (`large` or `plain`), `subtitle`, `subtitle_style` (`plain`, `plain-lg`), `image_position: right`,
   `intro`, `text_align: center`, `theme: brown`, and `pdf` (the PDF's Google Drive link) /
-  `pdf_title` / `pdf_thumb` / `pdf_link_text` to embed a PDF. The page appears at `/documents/<file-name>/` and on the
-  Documents page under its category. A document summarized on the About page also gets
+  `pdf_title` / `pdf_thumb` / `pdf_link_text` to embed a PDF. The page appears at `/documents/<file-name>/`;
+  to list it on the Resources page, add `- doc: apostles-creed` to a section of
+  `_data/resources.yml` (the document then names that section above its title, links back to
+  it, and lists the section's other cards at the end). A document summarized on the About page also gets
   `about:` with its summary's `id` in `_data/about.yml` (Bishop Thuc's declaration has
   `about: bishop-thuc`): it then opens with a light gray title band, "About" above the
   title linking back to its summary, the picture in the About page's frame, and a "Back to
   About" button at the end.
-- **A link to another website on the Documents page** (like Documents of Popes under Papal
-  Documents): add it under `links:` for that section in `_data/document_categories.yml`, with
-  `title`, `url`, `cover` (the words on its brown cover) and `summary`. It shows as a card
-  after the section's documents and opens in a new tab.
 - **A new page**: copy `dress-code.html`, change the front matter (`title`, `permalink`) and the
   content, then add a link in `_data/navigation.yml`.
 - **Videos** on other pages: `{% include video.html id="YOUTUBE_ID" title="Title" %}`. Add `start="14"`

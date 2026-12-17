@@ -1,47 +1,134 @@
-/* Documents index */
+/* Section headings: the Resources page (and, until 2026-12-17, the Documents page) and the
+   Media page's groups */
 .page-intro { margin-bottom: 40px; }
 .doc-category { margin-bottom: 56px; }
 .doc-category__title { font-family: var(--font-display); font-weight: 600; text-transform: uppercase; font-size: 19px; color: var(--ink); padding-bottom: 12px; border-bottom: 1px solid var(--rule); margin-bottom: 8px; }
 .doc-category__desc { font-size: 16px; color: var(--gray); margin-bottom: 24px; }
-.doc-grid { display: grid; gap: 32px 24px; margin-top: 24px; }
-@media (min-width: 640px)  { .doc-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1024px) { .doc-grid { grid-template-columns: repeat(3, 1fr); } }
-.doc-card { min-width: 0; }
-.doc-card__image { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; background: var(--panel); margin-bottom: 16px; }
-.doc-card__title { font-family: var(--font-body); font-size: 18px; font-weight: 700; line-height: 1.4; color: var(--ink); }
-.doc-card__title a { text-decoration: none; }
-.doc-card__title a:hover { color: var(--brown); }
-.doc-card__summary { font-size: 16px; color: var(--gray); margin-top: 6px; line-height: 1.6; }
-/* A link to another website (links: in _data/document_categories.yml) has a brown cover
-   with its name in place of a picture. */
-.doc-card__cover {
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
-  padding: 24px; text-align: center; text-decoration: none;
-  background: var(--brown); color: #fff;
-}
-.doc-card__cover-title { font-family: var(--font-logo); font-weight: 600; font-size: 36px; line-height: 1.1; }
-.doc-card__cover-note { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .8); }
-
 /* Media page (/sermons/): the archive heading under the latest sermon video */
 .sermon-archive__title { font-family: var(--font-display); font-weight: 600; text-transform: uppercase; font-size: 15px; letter-spacing: .06em; color: var(--brown); margin: 40px 0 16px; }
 
-/* Resources */
-.resource-groups { display: grid; gap: 40px 48px; }
-@media (min-width: 768px) { .resource-groups { grid-template-columns: 1fr 1fr; } }
-.resource-group { min-width: 0; }
-.resource-group__title { font-family: var(--font-display); font-weight: 600; text-transform: uppercase; font-size: 17px; color: var(--ink); margin-bottom: 8px; }
-.resource-group__desc { font-size: 15px; color: var(--gray); margin-bottom: 12px; line-height: 1.6; }
-.resource-group ul { list-style: none; margin: 0; padding: 0; }
-.resource-group li { padding: 8px 0; border-bottom: 1px solid #eee; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere; }
-.resource-group a { color: var(--link); font-weight: 700; text-decoration: none; border-bottom: 1px solid currentColor; padding-bottom: 1px; }
-.resource-group a:hover { color: var(--link-hover); }
-/* The Oath of Fidelity PDF at the bottom of the Resources page (moved from the home page on 2026-11-17) */
-.text p[id] { scroll-margin-top: 24px; }   /* a paragraph linked by its id, e.g. the Fatima Message's #first-saturday-devotion */
-.resource-pdf { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--rule); scroll-margin-top: 24px; }
-.resource-note { font-size: 14px; color: var(--gray-2); }
+/* Resources page (/resources/, since 2026-12-17 the old Documents and Resources pages in one):
+   the list of sections, then each section's cards. */
+.resource-layout { display: grid; gap: 40px; }
+@media (min-width: 1024px) {
+  .resource-layout { grid-template-columns: 220px minmax(0, 1fr); gap: 48px; align-items: start; }
+}
+/* The list of sections: buttons above the sections on narrow screens; from 1024px a column
+   beside them that stays in view, the section being read marked (main.js). */
+.resource-nav { background: var(--panel); border-radius: 10px; padding: 16px; scroll-margin-top: 16px; }
+.resource-nav__title { font-family: var(--font-display); font-weight: 600; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--brown); margin-bottom: 12px; }
+.resource-nav__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 6px; }
+.resource-nav__list a {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 8px 6px 12px;
+  border: 1px solid var(--brown); border-radius: 999px; background: #fff;
+  color: var(--brown); font-size: 14px; line-height: 1.25; text-decoration: none;
+}
+/* phones: smaller buttons, without the counts, so that most rows hold two */
+@media (max-width: 639px) {
+  .resource-nav__list a { padding: 6px 11px; }
+  .resource-nav__count { display: none; }
+}
+@media (min-width: 640px) { .resource-nav { padding: 20px; } .resource-nav__list a { font-size: 15px; padding: 8px 10px 8px 14px; } }
+.resource-nav__list a:hover, .resource-nav__list a:focus-visible { background: var(--brown); color: #fff; }
+.resource-nav__count {
+  min-width: 20px; padding: 1px 5px; border-radius: 999px; background: var(--panel);
+  color: var(--gray); font-size: 11px; line-height: 16px; text-align: center;
+}
+.resource-nav__list a:hover .resource-nav__count, .resource-nav__list a:focus-visible .resource-nav__count,
+.resource-nav__list a.is-current .resource-nav__count { background: rgba(255, 255, 255, .22); color: #fff; }
+@media (min-width: 1024px) {
+  .resource-nav { position: sticky; top: 16px; max-height: calc(100vh - 32px); overflow-y: auto; padding: 18px 12px; }
+  .resource-nav__title { padding: 0 10px; }
+  .resource-nav__list { display: block; }
+  .resource-nav__list li + li { margin-top: 2px; }
+  .resource-nav__list a {
+    display: flex; justify-content: space-between; padding: 7px 10px;
+    border: 0; border-radius: 6px; background: none; color: var(--ink);
+  }
+  .resource-nav__list a.is-current { background: var(--brown); color: #fff; }
+  .resource-nav__count { background: #fff; }
+}
+
+.resource-section { margin-bottom: 56px; scroll-margin-top: 16px; }
+.resource-section:last-child { margin-bottom: 0; }
+.resource-section__anchor { display: block; position: relative; top: -16px; }   /* an old address of the section */
+.resource-section__desc a { color: var(--link); font-weight: 700; text-decoration: none; border-bottom: 1px solid currentColor; }
+.resource-section__desc a:hover { color: var(--link-hover); }
+.resource-section__back { margin-top: 24px; font-size: 15px; }
+.resource-section__back a { color: var(--brown); text-decoration: none; border-bottom: 1px solid currentColor; }
+.resource-section__back a::before { content: "\2191\00a0"; }
+@media (min-width: 1024px) { .resource-section__back { display: none; } }   /* the list stays in view there */
+
+.resource-grid { display: grid; gap: 32px 24px; margin-top: 24px; }
+@media (min-width: 560px)  { .resource-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1280px) { .resource-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* A card is one link: the title's link covers the whole card. */
+.resource-card { position: relative; min-width: 0; scroll-margin-top: 16px; }
+.resource-card__thumb {
+  position: relative; display: block; overflow: hidden; aspect-ratio: 4 / 3;
+  margin-bottom: 14px; background: var(--panel);
+}
+.resource-card__thumb img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: opacity .2s; }
+.resource-card__thumb--framed { background: #fff; border: 1px solid var(--rule); }
+.resource-card__thumb--framed img { object-fit: contain; object-position: center; padding: 18px; }
+/* A YouTube thumbnail is 4:3 with black bands above and below the 16:9 picture: enlarged to
+   fill the frame, the bands are cut off. */
+.resource-card__thumb--video img { object-position: center; transform: scale(1.34); }
+.resource-card__play {
+  position: absolute; left: 50%; top: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 50%; background: rgba(0, 0, 0, .6); color: #fff; transition: background .2s;
+}
+.resource-card__play svg { width: 26px; height: 26px; margin-left: 3px; }
+/* No picture: a brown cover with a small drawing of the kind and the cover words. */
+.resource-card__cover {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  padding: 24px; text-align: center; background: var(--brown); color: #fff; transition: background .2s;
+}
+.resource-card__icon { width: 34px; height: 34px; color: var(--peach); }
+.resource-card__cover-title { font-family: var(--font-logo); font-weight: 600; font-size: 30px; line-height: 1.1; }
+@media (min-width: 1920px) { .resource-card__cover-title { font-size: 34px; } }
+.resource-card__kind {
+  font-family: var(--font-display); font-weight: 600; font-size: 12px; letter-spacing: .08em; line-height: 1.4;
+  text-transform: uppercase; color: var(--brown); margin-bottom: 4px; overflow-wrap: anywhere;
+}
+.resource-card__title { font-family: var(--font-body); font-size: 18px; font-weight: 700; line-height: 1.4; color: var(--ink); }
+.resource-card__link { color: inherit; text-decoration: none; }
+.resource-card__link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.resource-card__out { width: 13px; height: 13px; margin-left: 6px; vertical-align: 0; color: var(--brown); }
+.resource-card__summary { font-size: 16px; color: var(--gray); margin-top: 6px; line-height: 1.6; }
+.resource-card:hover .resource-card__link { color: var(--brown); }
+.resource-card:hover .resource-card__thumb img { opacity: .88; }
+.resource-card:hover .resource-card__cover { background: var(--brown-hover); }
+.resource-card:hover .resource-card__play { background: var(--brown); }
+.resource-card:has(.resource-card__link:focus-visible) { outline: 2px solid var(--brown); outline-offset: 6px; border-radius: 2px; }
+.resource-card__link:focus-visible { outline: none; color: var(--brown); }
+/* Phones: a small picture beside the words, so the page stays short; a cover shows only its
+   drawing there (the title is right beside it). */
+@media (max-width: 559px) {
+  .resource-grid { gap: 22px; margin-top: 20px; }
+  .resource-card { display: grid; grid-template-columns: 104px minmax(0, 1fr); grid-template-rows: auto auto 1fr; column-gap: 14px; align-items: start; }
+  .resource-card > :not(.resource-card__thumb) { grid-column: 2; }
+  .resource-card__thumb { grid-column: 1; grid-row: 1 / span 3; margin-bottom: 0; }
+  .resource-card__thumb--framed img { padding: 6px; }
+  .resource-card__cover { padding: 8px; }
+  .resource-card__cover-title { display: none; }
+  .resource-card__icon { width: 30px; height: 30px; }
+  .resource-card__play { width: 32px; height: 32px; margin: -16px 0 0 -16px; }
+  .resource-card__play svg { width: 16px; height: 16px; margin-left: 2px; }
+  .resource-card__kind { font-size: 11px; }
+  .resource-card__title { font-size: 17px; line-height: 1.35; }
+  .resource-card__summary { font-size: 15px; line-height: 1.5; margin-top: 4px; }
+}
+
+/* A paragraph linked by its id, e.g. the Fatima Message's #first-saturday-devotion */
+.text p[id] { scroll-margin-top: 24px; }
 
 /* Related documents under a document */
 .section--related { padding-top: 0; }
 .related-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .related-list a { color: var(--gray); text-decoration: none; border-bottom: 1px solid var(--brown); padding-bottom: 2px; }
 .related-list a:hover { color: var(--brown); }
+.related-all { margin-top: 20px; font-size: 15px; }
+.related-all a { color: var(--brown); text-decoration: none; border-bottom: 1px solid currentColor; }

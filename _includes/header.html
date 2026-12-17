@@ -1,3 +1,8 @@
+{%- comment -%}
+The site header: the ☰ button (narrow screens only, below 1024px, since 2026-12-17), the site
+name, and the row of links (from 1024px), both menus drawn from "primary" in
+_data/navigation.yml (the ☰ menu itself is _includes/drawer.html).
+{%- endcomment -%}
 <header class="site-header">
   <div class="container site-header__row">
     <button class="menu-button" type="button" data-open-drawer aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
@@ -15,11 +20,17 @@
           {%- if page.url == "/" %}{% assign active = true %}{% endif -%}
         {%- elsif item.url contains "#" -%}
         {%- elsif page.url contains item.url %}{% assign active = true %}{% endif -%}
-        {%- if item.children %}
-        {%- comment %} A link with a list under it (Media): the list drops down on hover or keyboard focus. {% endcomment %}
+        {%- if item.children or item.sections %}
+        {%- comment %} A link with a list under it (Media): the list drops down on hover or keyboard focus.
+           "sections: resources" lists the Resources page's sections (_data/resources.yml). {% endcomment %}
         <li class="primary-nav__menu">
           <a href="{{ item.url | relative_url }}"{% if active %} class="is-active" aria-current="page"{% endif %}>{{ item.title }}<svg class="primary-nav__caret" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2 5l6 6 6-6-1.4-1.4L8 8.2 3.4 3.6z"/></svg></a>
           <ul class="primary-nav__sub">
+            {%- if item.sections == "resources" %}
+            {%- for sec in site.data.resources %}
+            <li><a href="{{ item.url | relative_url }}#{{ sec.id }}">{{ sec.title }}</a></li>
+            {%- endfor %}
+            {%- endif %}
             {%- for child in item.children %}
             {%- if child.url contains "://" %}
             <li><a href="{{ child.url }}" target="_blank" rel="noopener">{{ child.title }}</a></li>

@@ -36,7 +36,8 @@ baseurl: ""
 theme_color: "#854204"
 
 # The "documents" collection holds creeds, papal documents, catechisms and
-# other texts. Each file in _documents/ becomes a page at /documents/<name>/.
+# other texts. Each file in _documents/ becomes a page at /documents/<name>/, listed on the
+# Resources page by its "doc:" card in _data/resources.yml (/documents/ redirects there).
 collections:
   documents:
     output: true

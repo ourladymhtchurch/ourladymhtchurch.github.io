@@ -2,26 +2,43 @@
 layout: page
 title: Resources
 permalink: /resources/
-description: Links to clergy, catechisms, papal documents, prayers, Scripture and spiritual reading recommended by Our Lady of the Most Holy Trinity Chapel.
+description: Creeds, catechisms, Holy Scripture, missals, prayers, papal documents, the message of Fatima, spiritual reading and other resources recommended by Our Lady of the Most Holy Trinity Chapel.
+redirect_from:
+  - /documents/
 ---
-<p class="narrow text text--md text--center page-intro">Links recommended by the Chapel: clergy and congregation, catechisms, papal documents, prayers, Scripture and spiritual reading. Links to other websites open in a new tab.</p>
-<div class="resource-groups">
-{%- for group in site.data.resources %}
-  <section class="resource-group" id="{{ group.title | slugify }}">
-    <h2 class="resource-group__title">{{ group.title }}</h2>
-    {% if group.description %}<p class="resource-group__desc">{{ group.description }}</p>{% endif %}
-    <ul>
-      {%- for link in group.links %}
-      {%- if link.url contains "://" %}
-      <li><a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.title }}</a>{% if link.note %} <span class="resource-note">{{ link.note }}</span>{% endif %}</li>
-      {%- else %}
-      <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a>{% if link.note %} <span class="resource-note">{{ link.note }}</span>{% endif %}</li>
-      {%- endif %}
+{%- comment -%}
+The Resources page (since 2026-12-17, the user's request, the old Documents page, the old
+Resources page of links and the links that were only in the ☰ menu, combined): a list of the
+sections (a column that stays in view from 1024px, a row of buttons above the sections on
+narrower screens; main.js marks the section being read), then each section of
+_data/resources.yml as a grid of cards (_includes/resource-card.html). /documents/ redirects
+here. Styles: _sass/olmht/_documents.scss.
+{%- endcomment -%}
+<p class="narrow text text--md text--center page-intro">The Chapel’s library of creeds, catechisms, Holy Scripture, missals, prayers, papal documents and spiritual reading. Choose a section, then click a card to open it: documents open on this site, and links to other websites open in a new tab.</p>
+<div class="resource-layout">
+  <nav class="resource-nav" id="sections" aria-label="Sections of the Resources page">
+    <p class="resource-nav__title">Sections</p>
+    <ul class="resource-nav__list">
+      {%- for sec in site.data.resources %}
+      <li><a href="#{{ sec.id }}"><span class="resource-nav__name">{{ sec.title }}</span><span class="resource-nav__count" aria-label="{{ sec.items.size }} {% if sec.items.size == 1 %}item{% else %}items{% endif %}">{{ sec.items.size }}</span></a></li>
       {%- endfor %}
     </ul>
-  </section>
-{%- endfor %}
+  </nav>
+  <div class="resource-sections">
+    {%- for sec in site.data.resources %}
+    <section class="resource-section" id="{{ sec.id }}" aria-labelledby="{{ sec.id }}-title">
+      {%- for old in sec.old_ids %}<span class="resource-section__anchor" id="{{ old }}"></span>{% endfor %}
+      <h2 class="doc-category__title resource-section__title" id="{{ sec.id }}-title">{{ sec.title }}</h2>
+      {%- if sec.description %}
+      <p class="doc-category__desc resource-section__desc">{{ sec.description | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+      {%- endif %}
+      <div class="resource-grid">
+        {%- for item in sec.items %}
+        {% include resource-card.html item=item %}
+        {%- endfor %}
+      </div>
+      <p class="resource-section__back"><a href="#sections">Back to the list of sections</a></p>
+    </section>
+    {%- endfor %}
+  </div>
 </div>
-<section class="resource-pdf" id="oath-of-fidelity">
-  {% include pdf-viewer.html file="https://drive.google.com/file/d/1xzrChW2gCrXf_J8jg4qqk-Byk5VRKDFk/view" title="The Oath of Fidelity to the Magisterium of Bergoglio?" thumb="/assets/img/pdf-oath-of-fidelity-bergoglio.png" %}
-</section>

@@ -1,35 +1,35 @@
 # ---------------------------------------------------------------------------
 # Site menus.
-#   primary: the row of links under the site name (shown on desktop)
-#   drawer:  the full menu behind the ☰ button (every page and link, except the five
-#            reached from the About page's summaries since 2026-11-19: Bishop Thuc,
-#            Bishop Carmona, Bishop Pivarunas, the CMRI and Submission to the
-#            Magisterium; their summaries are in _data/about.yml; and, since
-#            2026-11-30, the talks and writings on the True Papacy page, which used to
-#            be the "Catholic Papacy and Unity" group and five links under it; they are
-#            in _data/true_papacy.yml; and, since 2026-12-17, the five links of the
-#            "Our Lady of Fatima" group, now the About page's last summary, "Our Lady of
-#            Fatima", in _data/about.yml)
+#   primary: the site's one menu (since 2026-12-17, the user's request): the row of links
+#            under the site name from 1024px wide, and the ☰ menu on narrower screens
+#            (phones), where an item with a list under it opens and closes that list
+#            (_includes/header.html and _includes/drawer.html draw both from this list)
 #   footer:  the links in the footer
+# Until 2026-12-17 the ☰ menu had a list of its own ("drawer:"), with every document and link
+# of the site in groups, and showed on every screen. Those links are now the cards of the
+# Resources page (_data/resources.yml), so the ☰ button shows only where the row of links
+# doesn't fit. Pages reached from elsewhere and not in this menu: the About page's summaries
+# (_data/about.yml), the True Papacy page's talks and writings (_data/true_papacy.yml), the
+# documents and links of the Resources page, the Parish Registration and Church Calendar
+# pages (from the home page).
 # Links that start with http:// or https:// open in a new tab.
 # Page addresses: /about/, /true-papacy/, /contact-us/, /donation/, /dress-code/,
-# /documents/, /resources/, /sermons/ (the Media page), and /documents/<file-name>/ for anything in
-# the _documents folder. A section of a page is its address plus # and the section's
-# title in lower case with dashes, e.g. /sermons/#video-sermons.
+# /resources/, /sermons/ (the Media page), and /documents/<file-name>/ for anything in the
+# _documents folder (/documents/ itself redirects to /resources/ since 2026-12-17). A section
+# of a page is its address plus # and the section's id, e.g. /sermons/#video-sermons.
 #
-# children: a list of links under one menu item. In the drawer, the item becomes a
-# heading that opens and closes its list. In the primary row, the item keeps its own
-# url and its children drop down under it when the mouse is over it (Media lists
-# the sections of the Media page; keep both copies of that list the same).
-# True Papacy (since 2026-11-30) opens the True Papacy page in the primary row, and its
-# drop-down lists the page's three parts (the ids in _data/true_papacy.yml); the
-# drawer has a plain link to the page.
-# Dress Code lists all the links of the Resources page's Modesty section, in both menus
-# (as "Modesty" from 2026-11-22; on 2026-11-30 the user combined the Dress Code and
-# Modesty items into one "Dress Code" item, to make room for True Papacy). In the
-# primary row it opens the Dress Code page. Keep both lists in step with that section.
-# Resources (since 2026-11-27) opens the Resources page in the primary row, and its
-# drop-down lists the same links as the drawer's Resources group; keep both lists the same.
+# children: a list of links under one item: in the row of links the item keeps its own url
+# and the list drops down under it when the mouse is over it; in the ☰ menu the item is a
+# link with a button beside it that opens and closes the list.
+# sections: resources, in place of children: the list is the Resources page's sections, read
+# from _data/resources.yml, so it never needs updating here (Resources, since 2026-12-17;
+# until then it listed 18 links).
+# True Papacy (since 2026-11-30) lists the True Papacy page's three parts (the ids in
+# _data/true_papacy.yml). Media lists the sections of the Media page.
+# Dress Code lists all the links of the Resources page's Modesty section (as "Modesty" from
+# 2026-11-22; on 2026-11-30 the user combined the Dress Code and Modesty items into one
+# "Dress Code" item, to make room for True Papacy). It opens the Dress Code page. Keep it in
+# step with that section.
 # ---------------------------------------------------------------------------
 primary:
   - title: "Home"
@@ -75,181 +75,14 @@ primary:
         url: /sermons/#sermons-at-the-chapel
       - title: "Sermons of the Saints"
         url: /sermons/#sermons-of-the-saints
-  - title: "Documents"
-    url: /documents/
   - title: "Resources"
     url: /resources/
-    children:
-      - title: "Examination of Conscience"
-        url: /documents/examination-of-conscience/
-      - title: "Holy Bible - Douay-Rheims"
-        url: https://drbo.org
-      - title: "Haydock Bible Commentary"
-        url: https://web.archive.org/web/20160405100303/http://haydock1859.tripod.com/id94.html
-      - title: "Holy Rosary / Latin & Eng"
-        url: https://www.holyromancatholicchurch.org/articles/LatinRosary.htm
-      - title: "Tridentine Mass"
-        url: http://traditionalcatholic.net/Tradition/Mass/Missal/index.html
-      - title: "Liberalism is a Sin"
-        url: https://archive.org/details/whatisliberalis00pallgoog/page/n12/mode/2up?view=theater
-      - title: "Case Against Roncalli"
-        url: https://introiboadaltaredei2.blogspot.com/2019/05/the-case-against-roncalli.html?m=1
-      - title: "Destruction of..Tradition"
-        url: https://www.holyromancatholicchurch.org/CatholicWritings.htm
-      - title: "Latin / English Prayers"
-        url: https://www.holyromancatholicchurch.org/CollectionOfLatin.htm
-      - title: "My Prayer Book"
-        url: https://www.holyromancatholicchurch.org/articles/MyPrayerBook.pdf
-      - title: "Imitation of Christ"
-        url: https://www.holyromancatholicchurch.org/articles/Of_the_imitation_of_Christ.pdf
-      - title: "Intro. to the Devout Life"
-        url: https://www.holyromancatholicchurch.org/articles/devout_life.pdf
-      - title: "1937 Latin-English Missal"
-        url: https://www.ccwatershed.org/pdfs/km0_misc-tome_1937_fr_lasance_missal/download/
-      - title: "A Soul in Hell - Annette"
-        url: https://www.youtube.com/watch?v=jwBhoJSqdHI
-      - title: "The Happiness of Heaven"
-        url: https://www.google.com/books/edition/The_Happiness_of_Heaven/7bw_AAAAYAAJ?hl=en&gbpv=1&printsec=frontcover
-      - title: "VIDEO: Brown Scapular"
-        url: https://youtu.be/cqBwFHaZV0w
-      - title: "The Miraculous Medal"
-        url: https://cmri.org/articles-on-the-traditional-catholic-faith/the-miraculous-medal/
-      - title: "False Ecumenism Booklet"
-        url: https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view
+    sections: resources
   - title: "Contact"
     url: /contact-us/
   - title: "Donate"
     url: /donation/
 
-drawer:
-  - title: "Home"
-    url: /
-  - title: "About"
-    url: /about/
-  - title: "True Papacy"
-    url: /true-papacy/
-  - title: "Dress Code"
-    children:
-      - title: "Traditional Catholic Dress Code"
-        url: /dress-code/
-      - title: "Modesty in Dress"
-        url: https://www.salvemariaregina.info/Modesty.html
-      - title: "Bishop Pivarunas’ Pastoral Letter on Modesty"
-        url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/DIGITAL%20LIBRARY/Pastoral%20Letter%20on%20Modesty.pdf
-      - title: "Father Craig on Modesty (Audio)"
-        url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/SERMONS%20TALKS%20CONFERENCES/Sermons/Modesty%202025%20-Fr.%20Craig.mp3
-      - title: "Decency and Modesty (1956, May) by Archbishop Albert G. Meyer of Milwaukee"
-        url: https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf
-  - title: "Holy Latin Mass Schedule"
-    url: /#mass-schedule
-  - title: "Chapel News"
-    url: /#chapel-news
-  - title: "Media"
-    children:
-      - title: "Holy Latin Mass and Excerpts"
-        url: /sermons/#holy-latin-mass-and-excerpts
-      - title: "Video Sermons"
-        url: /sermons/#video-sermons
-      - title: "Selected Sermons or Lectures of Bishop Pivarunas"
-        url: /sermons/#selected-sermons-or-lectures-of-bishop-pivarunas
-      - title: "Sermons at the Chapel"
-        url: /sermons/#sermons-at-the-chapel
-      - title: "Sermons of the Saints"
-        url: /sermons/#sermons-of-the-saints
-  - title: "Documents"
-    url: /documents/
-  - title: "Resources"
-    url: /resources/
-  - title: "Contact Us"
-    url: /contact-us/
-  - title: "Catholic Creeds"
-    children:
-      - title: "Profession of Faith"
-        url: /documents/profession-of-faith/
-      - title: "Athanasian Creed"
-        url: /documents/athanasian-creed/
-  - title: "Catechisms / English"
-    children:
-      - title: "Baltimore Catechism No. 2"
-        url: https://www.cmri.org/baltimore-catechism-no-2/
-      - title: "Baltimore Catechism No. 3"
-        url: https://ia800308.us.archive.org/3/items/BALTIMORECATECHISM/BALTIMORE_CATECHISM.pdf
-      - title: "Penny Catechism Audio 1"
-        url: https://www.youtube.com/watch?v=HOzDn_oauKo
-      - title: "Penny Catechism Audio 2"
-        url: https://www.youtube.com/watch?v=j2XsE9p7JGo
-      - title: "Penny Catechism PDF"
-        url: /documents/penny-catechism-pdf/
-      - title: "Roman Catechism of Trent"
-        url: http://www.catholicapologetics.info/thechurch/catechism/trentc.htm
-  - title: "Catecismos / Espanol"
-    children:
-      - title: "Catecismo / Mons.Carmona"
-        url: /documents/catecismo-mons-carmona/
-      - title: "Catecismo Romano Trento"
-        url: https://www.mercaba.org/Catecismo/ROMANO/catecismo_romano_concilio_Trento.htm
-  - title: "Papal Documents"
-    children:
-      - title: "Cum ex Apostolatus"
-        url: /documents/cum-ex-apostolatus/
-      - title: "Unam Sanctam"
-        url: /documents/unam-sanctam/
-      - title: "Documents of Popes"
-        url: https://web.archive.org/web/20200225125252/http://sedevacantist.com/encyclicals/papalindex.html
-  - title: "Resources"
-    children:
-      - title: "Examination of Conscience"
-        url: /documents/examination-of-conscience/
-      - title: "Holy Bible - Douay-Rheims"
-        url: https://drbo.org
-      - title: "Haydock Bible Commentary"
-        url: https://web.archive.org/web/20160405100303/http://haydock1859.tripod.com/id94.html
-      - title: "Holy Rosary / Latin & Eng"
-        url: https://www.holyromancatholicchurch.org/articles/LatinRosary.htm
-      - title: "Tridentine Mass"
-        url: http://traditionalcatholic.net/Tradition/Mass/Missal/index.html
-      - title: "Liberalism is a Sin"
-        url: https://archive.org/details/whatisliberalis00pallgoog/page/n12/mode/2up?view=theater
-      - title: "Case Against Roncalli"
-        url: https://introiboadaltaredei2.blogspot.com/2019/05/the-case-against-roncalli.html?m=1
-      - title: "Destruction of..Tradition"
-        url: https://www.holyromancatholicchurch.org/CatholicWritings.htm
-      - title: "Latin / English Prayers"
-        url: https://www.holyromancatholicchurch.org/CollectionOfLatin.htm
-      - title: "My Prayer Book"
-        url: https://www.holyromancatholicchurch.org/articles/MyPrayerBook.pdf
-      - title: "Imitation of Christ"
-        url: https://www.holyromancatholicchurch.org/articles/Of_the_imitation_of_Christ.pdf
-      - title: "Intro. to the Devout Life"
-        url: https://www.holyromancatholicchurch.org/articles/devout_life.pdf
-      - title: "1937 Latin-English Missal"
-        url: https://www.ccwatershed.org/pdfs/km0_misc-tome_1937_fr_lasance_missal/download/
-      - title: "A Soul in Hell - Annette"
-        url: https://www.youtube.com/watch?v=jwBhoJSqdHI
-      - title: "The Happiness of Heaven"
-        url: https://www.google.com/books/edition/The_Happiness_of_Heaven/7bw_AAAAYAAJ?hl=en&gbpv=1&printsec=frontcover
-      - title: "VIDEO: Brown Scapular"
-        url: https://youtu.be/cqBwFHaZV0w
-      - title: "The Miraculous Medal"
-        url: https://cmri.org/articles-on-the-traditional-catholic-faith/the-miraculous-medal/
-      - title: "False Ecumenism Booklet"
-        url: https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view
-  - title: "St. Louis De Montfort"
-    children:
-      - title: "Secret of the Rosary"
-        url: http://www.saintsbooks.net/books/St.%20Louis%20Marie%20de%20Montfort%20-%20The%20Secret%20of%20the%20Rosary.pdf
-      - title: "Secreto del Rosario"
-        url: http://dulcecorazondemaria.com/libros/El%20Secreto%20Admirable%20del%20Santo%20Rosario.pdf
-      - title: "Secret of Mary"
-        url: http://www.catholictradition.org/Classics/secret-mary.htm
-      - title: "True Devotion to Mary"
-        url: https://knightlibrary.files.wordpress.com/2017/03/montfort_the_true_devotion_to_the_blessed_virgin.pdf
-      - title: "Friends of the Cross"
-        url: http://www.montfortian.info/writings/files/A-Letter-to-the-Friends-of-the-Cross.pdf
-      - title: "Love of Eternal Wisdom"
-        url: http://www.montfort.org/content/uploads/pdf/PDF_EN_25_1.pdf
-  - title: "Donation"
-    url: /donation/
 
 footer:
   - title: "Bishop Mark Anthony Pivarunas, CMRI"

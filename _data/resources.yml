@@ -1,91 +1,357 @@
 # ---------------------------------------------------------------------------
-# Links shown on the Resources page, in groups. Links beginning with http
-# open in a new tab; site pages are written as /documents/<name>/ etc.
+# The Resources page (resources.html, /resources/), section by section, in order.
+# Since 2026-12-17 (the user's request) it is the site's one library: the old Documents page
+# (/documents/, now a redirect here), the old Resources page of links, and the links that were
+# only in the ☰ menu were combined into these sections, each a grid of cards with a picture,
+# a title and a short description (one sentence or less). The list of sections at the top of
+# the page and the Resources menu (in the row of links and in the phone menu) are built from
+# this file.
+#
+# A section:
+#   id:          its address on the page (/resources/#catechisms); don't change it, links use it
+#   old_ids:     addresses of the old Documents and Resources pages' sections now in this one,
+#                kept so old links still land here (optional)
+#   title:       the heading
+#   description: one line under the heading (Markdown: [link](address))
+#   items:       the cards, in order
+#
+# A card is either a document of this site or a link:
+#   doc:      the file name of a document in _documents/ (without .html): its title,
+#             picture and summary come from the document; title, summary and image here
+#             replace them. The document's page then names this section above its title,
+#             links back to it, and lists the section's other cards under the text.
+#   title:    the card's title
+#   url:      where it goes; an address with :// opens in a new tab
+#   summary:  one sentence or less
+#   kind:     the small line above the title: Website, PDF, Book, Article, Video, Audio,
+#             Page, Store (a document of this site says "Document")
+#   source:   the website named after the kind (by default the address's site, without www.)
+#   language: the resource's language when it isn't English ("Spanish")
+#   image:    a picture in assets/img/; frame: true shows all of it on white (a crest);
+#             image_position: the part kept in view when it's cut to the card (default top,
+#             e.g. "center")
+#   youtube:  a YouTube video's id: the card shows the video's own thumbnail
+#   cover:    with no picture, the words on the card's brown cover (default: the title);
+#             the cover's small drawing follows the kind
+#   id:       an address for the card itself (/resources/#oath-of-fidelity), optional
+#
+# Write "Holy Latin Mass" wherever the Chapel's own words would say "Mass"; outside titles
+# ("The Tridentine Mass") keep their own words.
+# Links checked 2026-12-17: two YouTube videos were gone (below, commented out), and
+# catholictradition.org no longer answers, so "The Secret of Mary" links the Wayback
+# Machine's copy of November 4, 2026.
 # ---------------------------------------------------------------------------
-- title: Clergy and Congregation
-  description: The bishop and congregation that serve the Chapel.
-  links:
-    - { title: "Bishop Mark A. Pivarunas, CMRI", url: "https://cmri.org/priests-religious/superior-general-bishop-mark-a-pivarunas-cmri/" }
-    - { title: "Congregation of Mary Immaculate Queen (CMRI)", url: "https://cmri.org" }
 
-- title: Catholic Papacy and Unity
-  description: Talks and writings on the Papacy, the great apostasy and the call for a true Pope.
-  # Since 2026-11-30 the twelve links that were here are summarized on the True Papacy
-  # page (_data/true_papacy.yml); the group keeps its title so /resources/#catholic-papacy-and-unity still works.
-  links:
-    - { title: "True Papacy", url: "/true-papacy/", note: "(The Papacy, The Great Apostasy, Toward a True Pope)" }
+- id: catholic-creeds
+  title: Catholic Creeds
+  description: Professions of the Catholic Faith.
+  items:
+    - doc: profession-of-faith
+      summary: "The profession of faith that Pope Pius IV prescribed after the Council of Trent."
+    - doc: athanasian-creed
+      summary: "The ancient creed on the Holy Trinity and the Incarnation that begins “Whosoever will be saved.”"
 
-- title: Catechisms / English
-  links:
-    - { title: "Baltimore Catechism No. 2", url: "https://www.cmri.org/baltimore-catechism-no-2/" }
-    - { title: "Baltimore Catechism No. 3 (PDF)", url: "https://ia800308.us.archive.org/3/items/BALTIMORECATECHISM/BALTIMORE_CATECHISM.pdf" }
-    - { title: "Penny Catechism Audio 1", url: "https://www.youtube.com/watch?v=HOzDn_oauKo" }
-    - { title: "Penny Catechism Audio 2", url: "https://www.youtube.com/watch?v=j2XsE9p7JGo" }
-    - { title: "Penny Catechism (PDF on this site)", url: "/documents/penny-catechism-pdf/" }
-    - { title: "Roman Catechism of Trent", url: "http://www.catholicapologetics.info/thechurch/catechism/trentc.htm" }
+- id: catechisms
+  old_ids: [catechisms-english, catecismos-español]
+  title: Catechisms
+  description: Instruction in Christian doctrine, in English and in Spanish.
+  items:
+    - title: "Baltimore Catechism No. 2"
+      url: https://www.cmri.org/baltimore-catechism-no-2/
+      kind: Website
+      cover: "Baltimore Catechism No. 2"
+      summary: "The classic American catechism, lesson by lesson, on the CMRI's website."
+    - title: "Baltimore Catechism No. 3"
+      url: https://archive.org/download/BALTIMORECATECHISM/BALTIMORE_CATECHISM.pdf
+      kind: PDF
+      cover: "Baltimore Catechism No. 3"
+      summary: "The fullest edition of the Baltimore Catechism, as a PDF."
+    - doc: penny-catechism-pdf
+    - title: "The Penny Catechism (audiobook)"
+      url: https://www.youtube.com/watch?v=HOzDn_oauKo
+      youtube: HOzDn_oauKo
+      kind: Audio
+      source: YouTube
+      summary: "The whole Penny Catechism read aloud, a LibriVox recording."
+    # Gone from YouTube on 2026-12-17 ("Penny Catechism Audio 2"); the audiobook above is complete:
+    # - title: "Penny Catechism Audio 2"
+    #   url: https://www.youtube.com/watch?v=j2XsE9p7JGo
+    - title: "Roman Catechism of Trent"
+      url: http://www.catholicapologetics.info/thechurch/catechism/trentc.htm
+      kind: Website
+      cover: "Catechism of Trent"
+      summary: "The Catechism of the Council of Trent for parish priests, issued under Pope St. Pius V."
+    - doc: catecismo-mons-carmona
+      title: "Catecismo Católico para la Primera Comunión (Mons. Moisés Carmona)"
+      language: Spanish
+      summary: "Bishop Moisés Carmona's catechism for First Holy Communion, with the PDF."
+    - title: "Catecismo Romano del Concilio de Trento"
+      url: https://www.mercaba.org/Catecismo/ROMANO/catecismo_romano_concilio_Trento.htm
+      kind: Website
+      language: Spanish
+      cover: "Catecismo Romano"
+      summary: "The Catechism of the Council of Trent in Spanish."
 
-- title: Catecismos / Español
-  links:
-    - { title: "Catecismo Católico - Mons. Moisés Carmona (PDF en este sitio)", url: "/documents/catecismo-mons-carmona/" }
-    - { title: "Catecismo Romano del Concilio de Trento", url: "https://www.mercaba.org/Catecismo/ROMANO/catecismo_romano_concilio_Trento.htm" }
+- id: holy-scripture
+  title: Holy Scripture
+  description: The Douay-Rheims Bible and Father Haydock's commentary.
+  items:
+    - title: "Holy Bible – Douay-Rheims"
+      url: https://drbo.org
+      kind: Website
+      cover: "Holy Bible"
+      summary: "The Douay-Rheims Bible with Bishop Challoner's notes, online and searchable."
+    - title: "Haydock Bible Commentary"
+      url: https://web.archive.org/web/20160405100303/http://haydock1859.tripod.com/id94.html
+      kind: Website
+      cover: "Haydock Commentary"
+      summary: "Father George Leo Haydock's commentary on the Douay-Rheims Bible (1859 edition), an archived copy."
 
-- title: Papal Documents
-  links:
-    - { title: "Cum ex Apostolatus Officio (Pope Paul IV, 1559)", url: "/documents/cum-ex-apostolatus/" }
-    - { title: "Unam Sanctam (Pope Boniface VIII, 1302)", url: "/documents/unam-sanctam/" }
-    - { title: "Documents of the Popes", url: "https://web.archive.org/web/20200225125252/http://sedevacantist.com/encyclicals/papalindex.html" }
+- id: holy-latin-mass
+  title: The Holy Latin Mass
+  description: Missals to follow the Holy Latin Mass in Latin and English.
+  items:
+    - title: "The Tridentine Mass (Missal)"
+      url: http://traditionalcatholic.net/Tradition/Mass/Missal/index.html
+      kind: Website
+      cover: "Latin-English Missal"
+      summary: "A Latin-English missal of the Holy Latin Mass, online."
+    - title: "1937 Latin-English Missal (Fr. Lasance)"
+      url: https://www.ccwatershed.org/pdfs/km0_misc-tome_1937_fr_lasance_missal/download/
+      kind: PDF
+      cover: "1937 Missal"
+      summary: "Father F. X. Lasance's Latin-English missal of 1937, as a PDF."
 
-- title: Our Lady of Fatima
-  links:
-    - { title: "Our Lady's Fatima Message", url: "/documents/our-ladys-fatima-message/" }
-    - { title: "Was the Fatima Prayer Changed?", url: "https://christianity.stackexchange.com/questions/69083/who-changed-the-fatima-prayer" }
-    - { title: "The Sun Miracle and Josue 10:13", url: "/documents/sun-miracle-10-13/" }
-    - { title: "Pope Urban VIII and Galileo", url: "/documents/pope-urban-viii-galileo/" }
+- id: prayer-and-devotion
+  old_ids: [prayer-scripture-and-spiritual-reading]
+  title: Prayer and Devotion
+  description: Aids to confession and prayer, the Holy Rosary and the sacramentals.
+  items:
+    - doc: examination-of-conscience
+    - title: "Holy Rosary in Latin and English"
+      url: https://www.holyromancatholicchurch.org/articles/LatinRosary.htm
+      kind: Website
+      cover: "Holy Rosary"
+      summary: "The prayers of the Holy Rosary in Latin and English."
+    - title: "Latin / English Prayers"
+      url: https://www.holyromancatholicchurch.org/CollectionOfLatin.htm
+      kind: Website
+      cover: "Latin Prayers"
+      summary: "A collection of traditional Catholic prayers in Latin and English."
+    - title: "My Prayer Book"
+      url: https://www.holyromancatholicchurch.org/articles/MyPrayerBook.pdf
+      kind: PDF
+      cover: "My Prayer Book"
+      summary: "A traditional Catholic prayer book, as a PDF."
+    - title: "The Brown Scapular (video)"
+      url: https://youtu.be/cqBwFHaZV0w
+      youtube: cqBwFHaZV0w
+      kind: Video
+      source: YouTube
+      summary: "A documentary on Our Lady of Mount Carmel and the history of the Brown Scapular."
+    # Until 2026-12-17 this was a link in the ☰ menu (and the home page's Featured Content card).
+    - title: "The Miraculous Medal"
+      url: https://cmri.org/articles-on-the-traditional-catholic-faith/the-miraculous-medal/
+      kind: Article
+      image: /assets/img/miraculous-medal.jpg
+      summary: "Father Dominic Radecki, CMRI, on the medal Our Lady showed St. Catherine Labouré in 1830."
 
-- title: Bishop Thuc
-  links:
-    - { title: "Declaration of Bishop Thuc (1982)", url: "/documents/declaration-bishop-thuc/" }
-    - { title: "Bishop Thuc: Brief Biography (video)", url: "https://www.youtube.com/watch?v=ZLAGCavIYUw" }
+- id: our-lady-of-fatima
+  title: Our Lady of Fatima
+  description: "Her message of 1917 and related teaching. See also [Our Lady of Fatima](/about/#our-lady-of-fatima) on the About page."
+  items:
+    - doc: our-ladys-fatima-message
+      summary: "Twelve points of Our Lady's message at Fatima, from the daily Rosary to the First Saturdays."
+    - doc: sun-miracle-10-13
+    - doc: pope-urban-viii-galileo
+      summary: "The Holy Office's judgments against heliocentrism in the case of Galileo, quoted from Roberts (1885)."
+    - title: "Was the Fatima Prayer Changed?"
+      url: https://christianity.stackexchange.com/questions/69083/who-changed-the-fatima-prayer
+      kind: Website
+      cover: "The Fatima Prayer"
+      summary: "Questions and answers on the wording of the Fatima prayer said after each decade of the Rosary."
 
-- title: Prayer, Scripture and Spiritual Reading
-  links:
-    - { title: "Prayerful Examination of Conscience", url: "/documents/examination-of-conscience/" }
-    - { title: "Holy Bible - Douay-Rheims", url: "https://drbo.org" }
-    - { title: "Haydock Bible Commentary", url: "https://web.archive.org/web/20160405100303/http://haydock1859.tripod.com/id94.html" }
-    - { title: "Holy Rosary in Latin and English", url: "https://www.holyromancatholicchurch.org/articles/LatinRosary.htm" }
-    - { title: "The Tridentine Mass (Missal)", url: "http://traditionalcatholic.net/Tradition/Mass/Missal/index.html" }
-    - { title: "1937 Latin-English Missal (Fr. Lasance)", url: "https://www.ccwatershed.org/pdfs/km0_misc-tome_1937_fr_lasance_missal/download/" }
-    - { title: "Latin / English Prayers", url: "https://www.holyromancatholicchurch.org/CollectionOfLatin.htm" }
-    - { title: "My Prayer Book (PDF)", url: "https://www.holyromancatholicchurch.org/articles/MyPrayerBook.pdf" }
-    - { title: "The Imitation of Christ (PDF)", url: "https://www.holyromancatholicchurch.org/articles/Of_the_imitation_of_Christ.pdf" }
-    - { title: "Introduction to the Devout Life (PDF)", url: "https://www.holyromancatholicchurch.org/articles/devout_life.pdf" }
-    - { title: "Liberalism is a Sin", url: "https://archive.org/details/whatisliberalis00pallgoog/page/n12/mode/2up?view=theater" }
-    - { title: "The Case Against Roncalli", url: "https://introiboadaltaredei2.blogspot.com/2019/05/the-case-against-roncalli.html?m=1" }
-    - { title: "The Destruction of Tradition", url: "https://www.holyromancatholicchurch.org/CatholicWritings.htm" }
-    - { title: "A Soul in Hell - Annette (video)", url: "https://www.youtube.com/watch?v=jwBhoJSqdHI" }
-    - { title: "The Happiness of Heaven (book)", url: "https://www.google.com/books/edition/The_Happiness_of_Heaven/7bw_AAAAYAAJ?hl=en&gbpv=1&printsec=frontcover" }
-    - { title: "The Brown Scapular (video)", url: "https://youtu.be/cqBwFHaZV0w" }
+- id: st-louis-de-montfort
+  title: St. Louis de Montfort
+  description: His writings on true devotion to Our Lady, the Holy Rosary and the Cross.
+  items:
+    - title: "The Secret of the Rosary"
+      url: http://www.saintsbooks.net/books/St.%20Louis%20Marie%20de%20Montfort%20-%20The%20Secret%20of%20the%20Rosary.pdf
+      kind: PDF
+      cover: "Secret of the Rosary"
+      summary: "St. Louis de Montfort on the power of the Holy Rosary and how to pray it well."
+    - title: "El Secreto Admirable del Santo Rosario"
+      url: http://dulcecorazondemaria.com/libros/El%20Secreto%20Admirable%20del%20Santo%20Rosario.pdf
+      kind: PDF
+      language: Spanish
+      cover: "Secreto del Rosario"
+      summary: "The Secret of the Rosary in Spanish."
+    - title: "The Secret of Mary"
+      url: http://web.archive.org/web/20261104151111/http://www.catholictradition.org/Classics/secret-mary.htm
+      kind: Website
+      cover: "Secret of Mary"
+      summary: "His short treatise on the life of holiness through Mary, an archived copy."
+    - title: "True Devotion to Mary"
+      url: https://knightlibrary.files.wordpress.com/2017/03/montfort_the_true_devotion_to_the_blessed_virgin.pdf
+      kind: PDF
+      cover: "True Devotion"
+      summary: "His treatise on total consecration to Jesus through Mary."
+    - title: "A Letter to the Friends of the Cross"
+      url: http://www.montfortian.info/writings/files/A-Letter-to-the-Friends-of-the-Cross.pdf
+      kind: PDF
+      cover: "Friends of the Cross"
+      summary: "His letter on carrying one's cross after Our Lord."
+    - title: "The Love of Eternal Wisdom"
+      url: http://www.montfort.org/content/uploads/pdf/PDF_EN_25_1.pdf
+      kind: PDF
+      cover: "Eternal Wisdom"
+      summary: "His book on Jesus Christ, the Eternal Wisdom, and how to obtain Him."
 
-- title: St. Louis De Montfort
-  links:
-    - { title: "The Secret of the Rosary (PDF)", url: "http://www.saintsbooks.net/books/St.%20Louis%20Marie%20de%20Montfort%20-%20The%20Secret%20of%20the%20Rosary.pdf" }
-    - { title: "El Secreto Admirable del Santo Rosario (PDF)", url: "http://dulcecorazondemaria.com/libros/El%20Secreto%20Admirable%20del%20Santo%20Rosario.pdf" }
-    - { title: "The Secret of Mary", url: "http://www.catholictradition.org/Classics/secret-mary.htm" }
-    - { title: "True Devotion to Mary (PDF)", url: "https://knightlibrary.files.wordpress.com/2017/03/montfort_the_true_devotion_to_the_blessed_virgin.pdf" }
-    - { title: "A Letter to the Friends of the Cross (PDF)", url: "http://www.montfortian.info/writings/files/A-Letter-to-the-Friends-of-the-Cross.pdf" }
-    - { title: "The Love of Eternal Wisdom (PDF)", url: "http://www.montfort.org/content/uploads/pdf/PDF_EN_25_1.pdf" }
+- id: spiritual-reading
+  title: Spiritual Reading
+  description: Classic books for the soul, and on the Last Things.
+  items:
+    - title: "The Imitation of Christ"
+      url: https://www.holyromancatholicchurch.org/articles/Of_the_imitation_of_Christ.pdf
+      kind: PDF
+      cover: "Imitation of Christ"
+      summary: "Thomas à Kempis's classic on following Christ."
+    - title: "Introduction to the Devout Life"
+      url: https://www.holyromancatholicchurch.org/articles/devout_life.pdf
+      kind: PDF
+      cover: "Devout Life"
+      summary: "St. Francis de Sales's guide to holiness in everyday life."
+    - title: "The Happiness of Heaven"
+      url: https://www.google.com/books/edition/The_Happiness_of_Heaven/7bw_AAAAYAAJ?hl=en&gbpv=1&printsec=frontcover
+      kind: Book
+      source: Google Books
+      cover: "Happiness of Heaven"
+      summary: "Father F. J. Boudreaux's book (1871) on the joys of the blessed in Heaven."
+    # Gone from YouTube on 2026-12-17 ("A Soul in Hell - Annette (video)"):
+    # - title: "A Soul in Hell - Annette (video)"
+    #   url: https://www.youtube.com/watch?v=jwBhoJSqdHI
 
-- title: Modesty
-  links:
-    - { title: "Traditional Catholic Dress Code (this site)", url: "/dress-code/" }
-    - { title: "Modesty in Dress", url: "https://www.salvemariaregina.info/Modesty.html" }
-    # These two are files on Immaculate Conception Catholic Church's site (Sartell, MN), the
-    # same as the home page's "New to the Chapel?" buttons; added 2026-11-22 at the user's request.
-    - { title: "Bishop Pivarunas’ Pastoral Letter on Modesty (PDF)", url: "https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/DIGITAL%20LIBRARY/Pastoral%20Letter%20on%20Modesty.pdf" }
-    - { title: "Father Craig on Modesty (audio)", url: "https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/SERMONS%20TALKS%20CONFERENCES/Sermons/Modesty%202025%20-Fr.%20Craig.mp3" }
-    - { title: "Decency and Modesty (1956, May) by Archbishop Albert G. Meyer of Milwaukee", url: "https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf" }
+- id: papal-documents
+  title: Papal Documents
+  description: Bulls and teaching of the Roman Pontiffs.
+  items:
+    - doc: cum-ex-apostolatus
+    - doc: unam-sanctam
+    - title: "Documents of the Popes"
+      url: https://web.archive.org/web/20200225125252/http://sedevacantist.com/encyclicals/papalindex.html
+      kind: Website
+      cover: "Papal Encyclicals"
+      summary: "Encyclicals and other documents of the Popes, from Pius XII back to Gregory IX, an archived copy."
 
-# Added 2026-12-01 at the user's request.
-- title: Traditional Catholic Books, Religious Articles and Music
-  links:
-    - { title: "Mary Immaculate Queen Center", url: "https://www.miqcenter.com/" }
+- id: catholic-papacy-and-unity
+  title: Catholic Papacy and Unity
+  description: The Papacy, the great apostasy and the call for a true Pope.
+  items:
+    - title: "True Papacy"
+      url: /true-papacy/
+      kind: Page
+      cover: "True Papacy"
+      summary: "The Chapel's page on the Papacy, the great apostasy and the hope of a true Pope."
+    # Until 2026-12-17 this was a link in the ☰ menu (also on the home page and the True Papacy page).
+    - title: "False Ecumenism Booklet"
+      url: https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view
+      kind: PDF
+      source: Google Drive
+      image: /assets/img/pdf-false-ecumenism-booklet-pivarunas.png
+      summary: "Bishop Pivarunas's booklet on false ecumenism, the abandonment of the religion revealed by God."
+    # Shown under the Resources page's links in a PDF viewer until 2026-12-17.
+    - id: oath-of-fidelity
+      title: "The Oath of Fidelity to the Magisterium of Bergoglio?"
+      url: https://drive.google.com/file/d/1xzrChW2gCrXf_J8jg4qqk-Byk5VRKDFk/view
+      kind: PDF
+      source: Google Drive
+      image: /assets/img/pdf-oath-of-fidelity-bergoglio.png
+      summary: "A booklet by Franco Adessa (Editrice Civiltà, Brescia) questioning an oath of fidelity to Jorge Bergoglio's teaching."
+    - title: "Liberalism Is a Sin"
+      url: https://archive.org/details/whatisliberalis00pallgoog/page/n12/mode/2up?view=theater
+      kind: Book
+      cover: "Liberalism Is a Sin"
+      summary: "Father Félix Sardá y Salvany's book against liberalism, in Condé Pallen's English translation (1899)."
+    - title: "The Destruction of the Christian Tradition"
+      url: https://www.holyromancatholicchurch.org/CatholicWritings.htm
+      kind: Book
+      cover: "Destruction of Tradition"
+      summary: "Rama P. Coomaraswamy's book on the changes made to the Catholic Faith and worship after Vatican II."
+    - title: "The Case Against Roncalli"
+      url: https://introiboadaltaredei2.blogspot.com/2019/05/the-case-against-roncalli.html?m=1
+      kind: Article
+      source: Introibo Ad Altare Dei
+      cover: "Case Against Roncalli"
+      summary: "An article presenting the case against Angelo Roncalli, who took the name John XXIII."
+
+- id: clergy-and-congregation
+  old_ids: [bishop-thuc]
+  title: Clergy and Congregation
+  description: Archbishop Thuc, Bishop Pivarunas, and the congregation whose priests serve our Chapel.
+  items:
+    - doc: declaration-bishop-thuc
+    - title: "Bishop Thuc: Brief Biography (video)"
+      url: https://www.youtube.com/watch?v=ZLAGCavIYUw
+      youtube: ZLAGCavIYUw
+      kind: Video
+      source: YouTube
+      summary: "A short video on the life of Archbishop Peter Martin Ngo-Dinh-Thuc, who died in 1984."
+    - title: "Bishop Mark A. Pivarunas, CMRI"
+      url: https://cmri.org/priests-religious/superior-general-bishop-mark-a-pivarunas-cmri/
+      kind: Website
+      image: /assets/img/bishop-pivarunas.jpg
+      summary: "His biography and pastoral letters on cmri.org."
+    - title: "Congregation of Mary Immaculate Queen (CMRI)"
+      url: https://cmri.org
+      kind: Website
+      image: /assets/img/cmri-emblem.jpg
+      frame: true
+      summary: "The religious congregation of priests, Brothers and Sisters whose priests serve our Chapel."
+
+- id: modesty
+  title: Modesty
+  description: The Chapel's dress code and the Church's teaching on modesty in dress.
+  items:
+    - title: "Traditional Catholic Dress Code"
+      url: /dress-code/
+      kind: Page
+      image: /assets/img/dress-code.jpg
+      image_position: "50% 70%"
+      summary: "How to dress for the Holy Latin Mass at our Chapel."
+    - title: "Modesty in Dress"
+      url: https://www.salvemariaregina.info/Modesty.html
+      kind: Website
+      cover: "Modesty in Dress"
+      summary: "The Marylike Standards of Modesty in dress."
+    - title: "Bishop Pivarunas’ Pastoral Letter on Modesty"
+      url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/DIGITAL%20LIBRARY/Pastoral%20Letter%20on%20Modesty.pdf
+      kind: PDF
+      image: /assets/img/pdf-pastoral-letter-on-modesty.png
+      summary: "His pastoral letter on Christian modesty in dress."
+    - title: "Father Craig on Modesty (audio)"
+      url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/SERMONS%20TALKS%20CONFERENCES/Sermons/Modesty%202025%20-Fr.%20Craig.mp3
+      kind: Audio
+      cover: "Father Craig on Modesty"
+      summary: "A 2025 sermon on modesty by Father Adam Craig, CMRI."
+    - title: "Decency and Modesty (1956, May) by Archbishop Albert G. Meyer of Milwaukee"
+      url: https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf
+      kind: PDF
+      cover: "Decency and Modesty"
+      summary: "His pastoral letter of May 1, 1956, an archived copy of the archdiocese's PDF."
+
+- id: chapel-statements
+  title: Chapel Statements
+  description: Letters and statements from Our Lady of the Most Holy Trinity Chapel.
+  items:
+    - doc: submission-to-magisterium
+
+- id: books-religious-articles-and-music
+  old_ids: [traditional-catholic-books-religious-articles-and-music]
+  title: Books, Religious Articles and Music
+  description: Where to find traditional Catholic books, religious articles and music.
+  items:
+    - title: "Mary Immaculate Queen Center"
+      url: https://www.miqcenter.com/
+      kind: Store
+      cover: "Mary Immaculate Queen Center"
+      summary: "A Catholic store staffed by traditional Catholic Sisters: books, religious articles and music."
