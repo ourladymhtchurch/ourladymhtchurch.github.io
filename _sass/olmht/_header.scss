@@ -37,10 +37,11 @@
   border-bottom: 2px solid transparent;
 }
 .primary-nav__list a:hover, .primary-nav__list a.is-active { border-bottom-color: var(--peach); }
-/* Keeping all eleven links on one row ("Holy Latin Mass Schedule" and "Modesty in Dress" are
-   long): the row spans the whole window instead of the page container, spacing is tighter
-   below 1920px, and the text gets smaller step by step on narrower screens. Each step leaves
-   room for a 17px scrollbar at its narrowest width; recheck them when a link is added. */
+/* Keeping all ten links on one row (eleven until 2026-12-17, when Documents joined
+   Resources; "Holy Latin Mass Schedule" is long): the row spans the whole window instead of
+   the page container, spacing is tighter below 1920px, and the text gets smaller step by step
+   on narrower screens. Each step leaves room for a 17px scrollbar at its narrowest width;
+   recheck them when a link is added. */
 @media (min-width: 1024px) { .primary-nav .container { width: 100%; } }
 @media (min-width: 1440px) and (max-width: 1919px) { .primary-nav__list a { padding-left: 9px; padding-right: 9px; } }
 @media (min-width: 1280px) and (max-width: 1439px) {
