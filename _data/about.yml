@@ -100,3 +100,31 @@ summaries:
     links:
       - title: "Read the Letter"
         url: /documents/submission-to-magisterium/
+
+  # Our Lady of Fatima (since 2026-12-17, the user's request): the five links of the ☰ menu's
+  # "Our Lady of Fatima" group, gathered here as one band and taken off the menus. The picture
+  # is the Chapel's own statue of Our Lady of Fatima in white roses (also the Dress Code page's).
+  - id: our-lady-of-fatima
+    label: "Fatima, Portugal · 1917"
+    title: "Our Lady of Fatima"
+    image: /assets/img/dress-code.jpg
+    image_alt: "The statue of Our Lady of Fatima in white roses before the high altar of our Chapel"
+    text: >-
+      From May 13 to October 13, 1917, Our Lady appeared six times at Fatima, Portugal, to
+      three shepherd children, Lucia, Francisco and Jacinta. She asked for the daily Rosary,
+      prayer and sacrifice for sinners, the amendment of life and devotion to her Immaculate
+      Heart. On October 13 some 70,000 people saw the Miracle of the Sun, which reminds us of
+      the day the sun stood still for Josue, and of the Holy Office's judgment in the case of
+      Galileo. The CMRI was begun to spread her message, and holds a Fatima Conference every
+      year.
+    links:
+      - title: "Our Lady's Fatima Message"
+        url: /documents/our-ladys-fatima-message/
+      - title: "The Sun Miracle and Josue 10:13"
+        url: /documents/sun-miracle-10-13/
+      - title: "Pope Urban VIII and Galileo"
+        url: /documents/pope-urban-viii-galileo/
+      - title: "Was the Fatima Prayer Changed?"
+        url: https://christianity.stackexchange.com/questions/69083/who-changed-the-fatima-prayer
+      - title: "2026 Fatima Conference on cmri.org"
+        url: https://cmri.org/about-cmri/fatima-apostolate/annual-fatima-conference/2026-fatima-conference-lectures-and-pontifical-high-mass/

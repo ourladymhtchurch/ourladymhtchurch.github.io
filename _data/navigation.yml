@@ -7,7 +7,9 @@
 #            Magisterium; their summaries are in _data/about.yml; and, since
 #            2026-11-30, the talks and writings on the True Papacy page, which used to
 #            be the "Catholic Papacy and Unity" group and five links under it; they are
-#            in _data/true_papacy.yml)
+#            in _data/true_papacy.yml; and, since 2026-12-17, the five links of the
+#            "Our Lady of Fatima" group, now the About page's last summary, "Our Lady of
+#            Fatima", in _data/about.yml)
 #   footer:  the links in the footer
 # Links that start with http:// or https:// open in a new tab.
 # Page addresses: /about/, /true-papacy/, /contact-us/, /donation/, /dress-code/,
@@ -194,18 +196,6 @@ drawer:
         url: /documents/unam-sanctam/
       - title: "Documents of Popes"
         url: https://web.archive.org/web/20200225125252/http://sedevacantist.com/encyclicals/papalindex.html
-  - title: "Our Lady of Fatima"
-    children:
-      - title: "Our Lady's Fatima Message"
-        url: /documents/our-ladys-fatima-message/
-      - title: "2026 Fatima Conference"
-        url: https://cmri.org/about-cmri/fatima-apostolate/annual-fatima-conference/2026-fatima-conference-lectures-and-pontifical-high-mass/
-      - title: "Fatima Prayer Changed?"
-        url: https://christianity.stackexchange.com/questions/69083/who-changed-the-fatima-prayer
-      - title: "Sun Miracle 10:13"
-        url: /documents/sun-miracle-10-13/
-      - title: "Pope Urban VIII /Galileo"
-        url: /documents/pope-urban-viii-galileo/
   - title: "Resources"
     children:
       - title: "Examination of Conscience"

@@ -26,7 +26,7 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | `_data/sermons.yml` | **Media page** (`/sermons/`): recordings of the Holy Latin Mass, the chapel's sermon videos (newest first), Bishop Pivarunas' sermons and lectures, and the MP3 sermons, in groups |
 | `_data/prayer.yml` | Prayer Intentions, buttons under them (the Indulgences PDF) and the quotes under them |
 | `_data/devotions.yml` | Devotions cards: videos, prayers, the Pledge of Modesty |
-| `_data/about.yml` | The summaries below the chapel's story on the About page (Bishop Thuc, Bishop Carmona, Bishop Pivarunas, the CMRI, Submission to the Magisterium) |
+| `_data/about.yml` | The summaries below the chapel's story on the About page (Bishop Thuc, Bishop Carmona, Bishop Pivarunas, the CMRI, Submission to the Magisterium, Our Lady of Fatima) |
 | `_data/true_papacy.yml` | The three parts of the True Papacy page and the talks and writings summarized in each |
 | `_data/navigation.yml` | The menus: primary links, the ☰ drawer, footer links |
 | `_data/resources.yml` | The link groups on the Resources page (the Oath of Fidelity PDF at the bottom of that page is in `resources.html`) |
@@ -232,17 +232,23 @@ resources exactly as written.
   `audio:`, `pdf:`, `file=`). It looks like `https://drive.google.com/file/d/…/view?usp=sharing`
   and opens Drive's player or PDF viewer, which has a download button. Don't put MP3s or PDFs
   in `assets/` (the one exception is the home page's background music, above).
-- **About page** (`/about/`): the chapel's story is written in `about.html`, beside the mural.
-  Below it, each summary in `_data/about.yml` is its own band (light gray and white in turn)
-  with its picture on the left, then the right: Bishop Thuc, Bishop Moisés Carmona, Bishop
-  Pivarunas, the CMRI and Submission to the Magisterium. Each has an `id` (its address,
+- **About page** (`/about/`): the chapel's story is written in `about.html`, beside the
+  photo of the Sacred Heart statue in roses. Below it, each summary in `_data/about.yml` is
+  its own band (light gray and white in turn) with its picture on the left, then the right:
+  Bishop Thuc, Bishop Moisés Carmona, Bishop Pivarunas, the CMRI, Submission to the
+  Magisterium and Our Lady of Fatima. Each has an `id` (its address,
   such as `/about/#bishop-thuc`), an optional `label` (the small brown line), a `title`, an
   `image` with `image_alt`, the summary `text`, and `links` (buttons: the first brown, the
   rest outlined; web addresses open in a new tab). `frame: true` shows the whole picture on
   white with a thin border, for a crest or a letter's first page. Bishop Carmona's letter,
   Bishop Pivarunas's biography and the CMRI's history are on cmri.org; Bishop Thuc's
   declaration and the Submission letter are documents on this site (see `about:` under
-  "A new document"). Since November 19, 2026 these five are not in the ☰ menu.
+  "A new document"). Since November 19, 2026 these five are not in the ☰ menu. The last
+  band, Our Lady of Fatima (since December 17, 2026), gathers the five links that were the
+  ☰ menu's "Our Lady of Fatima" group: Our Lady's Fatima Message, the Sun Miracle and
+  Josue 10:13, Pope Urban VIII and Galileo (documents on this site), "Was the Fatima Prayer
+  Changed?" and the CMRI's 2026 Fatima Conference; its picture is the Dress Code page's
+  statue of Our Lady of Fatima.
 - **True Papacy page** (`/true-papacy/`, since November 30, 2026): built the same way as
   the About page. The chapel's position, beside the picture of Pope Boniface VIII, is
   written in `true-papacy.html`. Below it come three parts from `_data/true_papacy.yml`:
@@ -272,8 +278,9 @@ resources exactly as written.
   row of links it opens the Dress Code page (until November 30, 2026, Dress Code and
   Modesty were two items). A link to one
   section of a page is the page's address, `#` and the section's title in lower case with
-  dashes, such as `/sermons/#video-sermons`. The pages summarized on the About page are
-  reached from there, not from the ☰ menu, and so are the talks on the True Papacy page.
+  dashes, such as `/sermons/#video-sermons`. The pages summarized on the About page
+  (including the Fatima links) are reached from there, not from the ☰ menu, and so are the
+  talks on the True Papacy page.
 - **A new document**: add a file to `_documents/`, for example `_documents/apostles-creed.md`:
 
   ```
