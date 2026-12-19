@@ -55,8 +55,6 @@
 
 confessions_rosary: "Confessions and Rosary 30 minutes before Holy Latin Mass"
 
-alert: "Sorry for today's Holy Latin Mass cancellation."
-
 bulletins:
   title: "Fourth Sunday of Advent, December 20, 2026"
   files:
