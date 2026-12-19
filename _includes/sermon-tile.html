@@ -2,14 +2,23 @@
 One MP3 sermon card, used on the Media page (and by any type: audio card in
 _data/featured.yml). Pass the sermon as item: title, by, text, url (an MP3's
 Google Drive link or another web address) and an optional label (default "Sermon").
+On the Spanish pages (since 2026-12-15): Spanish buttons, the Spanish twins label_es, title_es,
+text_es when there are any, "Father" becomes "Padre", and "(en inglés)" after the label when there is no label_es.
 {%- endcomment -%}
+{%- include lang.html -%}
 {%- assign s = include.item -%}
+{%- assign s_label = s.label | default: t.sermon %}{% assign s_title = s.title %}{% assign s_by = s.by %}{% assign s_text = s.text -%}
+{%- if lang != "en" -%}
+{%- assign s_label = s[k_label] | default: s_label %}{% if s_label == "Sermon" %}{% assign s_label = t.sermon %}{% endif -%}
+{%- unless s[k_label] %}{% assign s_label = s_label | append: " (" | append: t.in_english | append: ")" %}{% endunless -%}
+{%- assign s_title = s[k_title] | default: s_title %}{% assign s_text = s[k_text] | default: s_text %}{% assign s_by = s[k_by] | default: s_by %}{% for r in t.titles %}{% assign s_by = s_by | replace: r.from, r.to %}{% endfor %}
+{%- endif -%}
 <article class="tile tile--audio">
   <div class="tile__body">
-    <p class="tile__label"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-9 9v6a3 3 0 0 0 3 3h1a1 1 0 0 0 1-1v-6a1 1 0 0 0-1-1H5v-1a7 7 0 0 1 14 0v1h-2a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h1a3 3 0 0 0 3-3v-6a9 9 0 0 0-9-9z"/></svg>{{ s.label | default: "Sermon" }}</p>
-    <h3 class="tile__title">{{ s.title }}</h3>
-    {% if s.by %}<p class="tile__by">{{ s.by }}</p>{% endif %}
-    {% if s.text %}<p class="tile__text">{{ s.text }}</p>{% endif %}
-    <p class="tile__actions"><a class="btn btn--outline" href="{% if s.url contains '://' %}{{ s.url }}{% else %}{{ s.url | relative_url }}{% endif %}" target="_blank" rel="noopener">Listen (MP3)</a></p>
+    <p class="tile__label"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 0 0-9 9v6a3 3 0 0 0 3 3h1a1 1 0 0 0 1-1v-6a1 1 0 0 0-1-1H5v-1a7 7 0 0 1 14 0v1h-2a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h1a3 3 0 0 0 3-3v-6a9 9 0 0 0-9-9z"/></svg>{{ s_label }}</p>
+    <h3 class="tile__title">{{ s_title }}</h3>
+    {% if s_by %}<p class="tile__by">{{ s_by }}</p>{% endif %}
+    {% if s_text %}<p class="tile__text">{{ s_text }}</p>{% endif %}
+    <p class="tile__actions"><a class="btn btn--outline" href="{% if s.url contains '://' %}{{ s.url }}{% else %}{{ s.url | relative_url }}{% endif %}" target="_blank" rel="noopener">{{ t.listen_mp3 }}</a></p>
   </div>
 </article>

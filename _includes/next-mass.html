@@ -7,30 +7,44 @@ Each Mass has its own "Next Holy Latin Mass" heading, so a Mass with label: in
 schedule.yml (e.g. "UPDATE:", since 2026-11-27) shows that word in front of it, in red,
 only while it is the next Mass.
 {%- endcomment -%}
+{%- comment -%}
+On the Spanish home page (since 2026-12-15) the words come from _data/i18n.yml (es:), the date is
+written in Spanish (_includes/fecha.html), and a Mass's Spanish twins are shown when it has them:
+feast_es, label_es, highlight_es, devotion title_es / url_es; "Father" becomes "Padre".
+{%- endcomment -%}
+{%- include lang.html -%}
 {%- assign masses = site.data.schedule.masses -%}
 {%- capture maps_url %}https://www.google.com/maps/search/?api=1&query={{ site.chapel.address | url_encode }}{% endcapture -%}
-<aside class="next-mass" aria-label="Next Holy Latin Mass" data-next-mass>
+<aside class="next-mass" aria-label="{{ t.next_mass }}" data-next-mass>
   {%- for mass in masses %}
   {%- assign starts = mass.date | append: " " | append: mass.time | date: "%Y-%m-%dT%H:%M:%S%:z" %}
+  {%- assign m_label = mass.label %}{% assign m_highlight = mass.highlight %}{% assign m_feast = mass.feast %}{% assign m_devotion = mass.devotion.title %}{% assign m_devotion_url = mass.devotion.url %}
+  {%- assign celebrant = mass.celebrant | default: site.data.schedule.celebrant %}
+  {%- assign m_rosary_line = site.data.schedule.confessions_rosary %}
+  {%- if lang != "en" %}
+  {%- assign m_label = mass[k_label] | default: t.terms[mass.label] | default: mass.label %}{% assign m_highlight = mass[k_highlight] | default: t.terms[mass.highlight] | default: mass.highlight %}{% assign m_feast = mass[k_feast] | default: mass.feast %}{% assign m_devotion = mass.devotion[k_title] | default: m_devotion %}{% assign m_devotion_url = mass.devotion[k_url] | default: m_devotion_url %}
+  {%- for r in t.titles %}{% assign celebrant = celebrant | replace: r.from, r.to %}{% endfor %}
+  {%- assign m_rosary_line = site.data.schedule[k_confessions_rosary] | default: m_rosary_line %}
+  {%- endif %}
   <div class="next-mass__item" data-start="{{ starts }}"{% unless forloop.first %} hidden{% endunless %}>
-    <p class="next-mass__eyebrow">{% if mass.label %}<span class="next-mass__label">{{ mass.label }}</span> {% endif %}Next Holy Latin Mass</p>
-    {% if mass.highlight %}<p class="next-mass__highlight">{{ mass.highlight }}</p>{% endif %}
-    <p class="next-mass__when"><span class="next-mass__date">{{ mass.date }}</span> <span class="next-mass__time">{{ mass.time }}</span></p>
-    {% if mass.feast %}<p class="next-mass__feast">{{ mass.feast }}</p>{% endif %}
-    {% if mass.devotion.title %}<p class="next-mass__devotion">{% if mass.devotion.url %}<a href="{% if mass.devotion.url contains '://' %}{{ mass.devotion.url }}" target="_blank" rel="noopener{% else %}{{ mass.devotion.url | relative_url }}{% endif %}">{{ mass.devotion.title }}</a>{% else %}{{ mass.devotion.title }}{% endif %}</p>{% endif %}
-    {%- assign celebrant = mass.celebrant | default: site.data.schedule.celebrant %}
+    <p class="next-mass__eyebrow">{% if m_label %}<span class="next-mass__label">{{ m_label }}</span> {% endif %}{{ t.next_mass }}</p>
+    {% if m_highlight %}<p class="next-mass__highlight">{{ m_highlight }}</p>{% endif %}
+    <p class="next-mass__when"><span class="next-mass__date">{% if lang != "en" %}{% if mass[k_date] %}{{ mass[k_date] }}{% else %}{% include fecha.html date=mass.date %}{% endif %}{% else %}{{ mass.date }}{% endif %}</span> <span class="next-mass__time">{% include time.html time=mass.time %}</span></p>
+    {% if m_feast %}<p class="next-mass__feast">{{ m_feast }}</p>{% endif %}
+    {% if m_devotion %}<p class="next-mass__devotion">{% if m_devotion_url %}<a href="{% if m_devotion_url contains '://' %}{{ m_devotion_url }}" target="_blank" rel="noopener{% else %}{{ m_devotion_url | relative_url }}{% endif %}">{{ m_devotion }}</a>{% else %}{{ m_devotion }}{% endif %}</p>{% endif %}
     {% if celebrant %}<p class="next-mass__celebrant">{{ celebrant }}</p>{% endif %}
-    {% if mass.confessions or mass.rosary %}<p class="next-mass__meta">{% if mass.confessions and mass.confessions == mass.rosary %}Confessions and Rosary {{ mass.confessions }}{% else %}{% if mass.confessions %}Confessions {{ mass.confessions }}{% endif %}{% if mass.confessions and mass.rosary %} &middot; {% endif %}{% if mass.rosary %}Rosary {{ mass.rosary }}{% endif %}{% endif %}</p>{% elsif site.data.schedule.confessions_rosary %}<p class="next-mass__meta">{{ site.data.schedule.confessions_rosary }}</p>{% endif %}
+    {%- capture c_time %}{% include time.html time=mass.confessions %}{% endcapture %}{% capture r_time %}{% include time.html time=mass.rosary %}{% endcapture %}
+    {% if mass.confessions or mass.rosary %}<p class="next-mass__meta">{% if mass.confessions and mass.confessions == mass.rosary %}{{ t.confessions_rosary }} {{ c_time }}{% else %}{% if mass.confessions %}{{ t.confessions }} {{ c_time }}{% endif %}{% if mass.confessions and mass.rosary %} &middot; {% endif %}{% if mass.rosary %}{{ t.rosary }} {{ r_time }}{% endif %}{% endif %}</p>{% elsif m_rosary_line %}<p class="next-mass__meta">{{ m_rosary_line }}</p>{% endif %}
   </div>
   {%- endfor %}
   <div class="next-mass__item" data-next-mass-none{% if masses.size > 0 %} hidden{% endif %}>
-    <p class="next-mass__eyebrow">Next Holy Latin Mass</p>
-    <p class="next-mass__when">This week's Holy Latin Mass times are being updated.</p>
-    <p class="next-mass__meta">Please call <a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }} for the schedule.</p>
+    <p class="next-mass__eyebrow">{{ t.next_mass }}</p>
+    <p class="next-mass__when">{{ t.being_updated }}</p>
+    <p class="next-mass__meta">{{ t.please_call }} <a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }} {{ t.for_schedule }}</p>
   </div>
   <div class="next-mass__actions">
-    <a class="next-mass__button" href="{{ maps_url }}" target="_blank" rel="noopener">Directions</a>
-    <a class="next-mass__button next-mass__button--outline next-mass__call" href="{{ site.chapel.phone_link }}">Call</a>
-    <a class="next-mass__link" href="#mass-schedule">Full schedule</a>
+    <a class="next-mass__button" href="{{ maps_url }}" target="_blank" rel="noopener">{{ t.directions }}</a>
+    <a class="next-mass__button next-mass__button--outline next-mass__call" href="{{ site.chapel.phone_link }}">{{ t.call }}</a>
+    <a class="next-mass__link" href="#mass-schedule">{{ t.full_schedule }}</a>
   </div>
 </aside>

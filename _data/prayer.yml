@@ -5,6 +5,11 @@
 #   buttons:    buttons shown under an intention (since 2026-12-01): after (the
 #               intention's number, counting from 1), title and url. A url with
 #               "://" (another website) opens in a new tab.
+# The Spanish home page (/es/, since 2026-12-15) shows intentions_es, the same intentions in
+# Spanish, in the same order (keep the two lists in step), each quote's text_es and
+# attribution_es, and each button's title_es; without them, the English.
+# Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
+# place of _es (title_vi, text_vi …); keep them in step with the English too.
 # ---------------------------------------------------------------------------
 
 intentions:
@@ -12,11 +17,20 @@ intentions:
   - "Please pray, especially the Holy Rosary daily for: an increase in the members and families of Our Lady of the Most Holy Trinity Chapel and that we all grow in grace and virtue, and eventually have a Catholic school soon. In addition, please pray for all the graces that we and our families need to become the saints that we are called to be, that we may have the grace of final perseverance, and for the conversion and sanctification of sinners, including the poor, the homeless, and the imprisoned, and the health of soul and body of the ill and dying, and the relief of the poor souls in Purgatory, especially the soul of + Rosa Esparza Macias, TOSF [09-04-1933 + 10-08-2026], and the relief of all our faithful departed relatives and friends."
   - "Please pray, especially the Holy Rosary daily for: true devotion to the Immaculate Heart of Mary for the reign of Our Lord Jesus Christ the King over our God-given bodies and souls, families, communities, cities, states, nation, and all nations, peoples, and leaders...+"
 
+intentions_vi:
+  - "Xin hãy cầu nguyện: cho một vị Giáo Hoàng chân chính, cho Đức Cha Pivarunas và CMRI, cho tất cả các tu sĩ và hàng giáo sĩ Công giáo, kể cả Đức Cha Davila và SST, và xin cầu nguyện cho có thêm nhiều giáo sĩ thánh thiện và ơn gọi tu trì, cho các thành viên Dòng Ba, và cho các cuộc hôn nhân và gia đình Công giáo thánh thiện."
+  - "Xin hãy cầu nguyện, nhất là lần hạt Mân Côi mỗi ngày, cho: số thành viên và gia đình của Our Lady of the Most Holy Trinity Chapel được gia tăng, cho tất cả chúng ta được lớn lên trong ân sủng và nhân đức, và chẳng bao lâu nữa có được một trường học Công giáo. Ngoài ra, xin cầu nguyện cho mọi ơn mà chúng ta và gia đình chúng ta cần để trở nên những vị thánh mà chúng ta được mời gọi trở nên, để chúng ta được ơn bền đỗ đến cùng, cho sự hoán cải và thánh hóa các tội nhân, kể cả những người nghèo, những người không nhà và những người bị tù đày, cho sức khỏe hồn xác của những người đau yếu và hấp hối, và cho các linh hồn nơi Luyện Ngục được giải thoát, nhất là linh hồn + Rosa Esparza Macias, TOSF [ngày 4 tháng 9 năm 1933 + ngày 8 tháng 10 năm 2026], và cho tất cả các thân nhân và bạn hữu đã qua đời trong đức tin của chúng ta được giải thoát."
+  - "Xin hãy cầu nguyện, nhất là lần hạt Mân Côi mỗi ngày, cho: lòng sùng kính chân thật Trái Tim Vô Nhiễm Đức Mẹ Maria, để Chúa Giêsu Kitô Vua hiển trị trên thân xác và linh hồn mà Thiên Chúa đã ban cho chúng ta, trên các gia đình, cộng đoàn, thành phố, tiểu bang, quốc gia của chúng ta, và trên mọi quốc gia, mọi dân tộc và mọi nhà lãnh đạo...+"
+
 quotes:
   - text: "\"One day through the Rosary and Scapular, I will save the world.\" +"
     attribution: "Blessed Virgin Mary to Saint Dominic"
+    text_vi: "\"Một ngày kia, nhờ Kinh Mân Côi và Áo Đức Bà, Ta sẽ cứu thế gian.\" +"
+    attribution_vi: "Đức Trinh Nữ Maria nói với Thánh Đaminh"
   - text: "\"Pray the Rosary daily... God wishes to establish in the world devotion to my Immaculate Heart. If people do what I tell you, many souls will be saved and there will be peace.\""
     attribution: "Our Lady of the Rosary to the three shepherd children (Lucia, Jacinta, and Francisco) during the apparitions in Fatima, Portugal in 1917"
+    text_vi: "\"Hãy lần hạt Mân Côi mỗi ngày... Thiên Chúa muốn thiết lập trên thế gian lòng sùng kính Trái Tim Vô Nhiễm của Mẹ. Nếu người ta làm điều Mẹ nói với các con, nhiều linh hồn sẽ được cứu rỗi và sẽ có hòa bình.\""
+    attribution_vi: "Đức Mẹ Mân Côi nói với ba trẻ chăn chiên (Lucia, Giaxinta và Phanxicô) trong các lần hiện ra tại Fatima, Bồ Đào Nha, năm 1917"
 
 # A PDF on the website of Immaculate Conception Catholic Church, Sartell, MN; at the top of
 # the home page from 2026-11-21 until 2026-12-01, when the user asked to put it after the
@@ -24,4 +38,5 @@ quotes:
 buttons:
   - after: 2
     title: "Indulgences Granted for the Faithful Departed"
+    title_vi: "Các ân xá ban cho các tín hữu đã qua đời (tiếng Anh)"
     url: "https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/CALENDAR/Yearly%20Devotionals/Indulgences%20for%20the%20Faithful%20Departed.pdf"

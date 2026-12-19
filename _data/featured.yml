@@ -35,6 +35,13 @@
 # (useful when there is an odd number of large cards).
 #
 # On the site, always write "Holy Latin Mass", not "Mass" (see README.md).
+#
+# The Spanish home page (/es/, since 2026-12-15) shows the same cards. A card can have Spanish
+# twins, shown there in place of the English: label_es, title_es, by_es, text_es, button_es,
+# url_es. Without them it shows the English. Say "en inglés" in label_es (or text_es) when the
+# video, article or page is in English.
+# Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
+# place of _es (title_vi, text_vi …); keep them in step with the English too.
 # ---------------------------------------------------------------------------
 
 items:
@@ -49,6 +56,10 @@ items:
     title: "Feast of the Immaculate Conception"
     by: "The Sacred Heart Singers, at the Holy Latin Mass offered by Rev. Father Thomas Netzel, CMRI"
     text: "A hymn to Our Lady as the Holy Latin Mass begins, the Ave Maria at the Offertory and again at Holy Communion, and “Immaculate Mary” at the end. Tuesday, December 8, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    label_vi: "Thánh Lễ Latinh"
+    title_vi: "Lễ Đức Mẹ Vô Nhiễm Nguyên Tội"
+    by_vi: "Ca đoàn Sacred Heart Singers, trong Thánh Lễ Latinh do Cha Thomas Netzel, CMRI dâng"
+    text_vi: "Một bài thánh ca kính Đức Mẹ khi Thánh Lễ Latinh bắt đầu, kinh Ave Maria lúc Dâng Lễ và một lần nữa lúc Rước Lễ, và bài “Immaculate Mary” lúc kết lễ. Thứ Ba, ngày 8 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     youtube: BOra_KwYt3Y
     audio: https://drive.google.com/file/d/1gDU4xelD2GKiUn9f92tSvq0SclcAlwUp/view
 
@@ -62,6 +73,10 @@ items:
     title: "Second Sunday of Advent"
     by: "The Sacred Heart Singers, at the Holy Latin Mass offered by Rev. Father Thomas Netzel, CMRI"
     text: "“Come, Thou Long-Expected Jesus”, “O Sanctissima” at the Offertory, and their hymns at Holy Communion and at the end of the Holy Latin Mass. Sunday, December 6, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    label_vi: "Thánh Lễ Latinh"
+    title_vi: "Chúa Nhật thứ Hai Mùa Vọng"
+    by_vi: "Ca đoàn Sacred Heart Singers, trong Thánh Lễ Latinh do Cha Thomas Netzel, CMRI dâng"
+    text_vi: "Bài “Come, Thou Long-Expected Jesus”, bài “O Sanctissima” lúc Dâng Lễ, và các bài thánh ca lúc Rước Lễ và lúc kết thúc Thánh Lễ Latinh. Chúa Nhật, ngày 6 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     youtube: ghBkkhXShpo
     audio: https://drive.google.com/file/d/1NMpXk7k18VHxA4Z9NtdWQcz1_X8DHECO/view
 
@@ -74,6 +89,10 @@ items:
     title: "The Miraculous Medal"
     by: "Rev. Fr. Dominic Radecki, CMRI"
     text: "The medal Our Lady showed St. Catherine Labouré in 1830: its history, the meaning of each side, and the graces she promised to those who wear it."
+    label_vi: "Bài viết, tiếng Anh"
+    title_vi: "Mề Đay Phép Lạ"
+    text_vi: "Chiếc mề đay Đức Mẹ đã cho Thánh Catarina Labouré thấy năm 1830: lịch sử của nó, ý nghĩa của mỗi mặt, và những ơn Đức Mẹ đã hứa ban cho những ai đeo nó."
+    button_vi: "Đọc bài viết"
     url: https://cmri.org/articles-on-the-traditional-catholic-faith/the-miraculous-medal/
     image: /assets/img/miraculous-medal.jpg
     image_alt: "The front and back of the Miraculous Medal"
@@ -88,6 +107,10 @@ items:
     by: "Excerpt of the Holy Latin Mass offered by Rev. Father Brendan Hughes, CMRI"
     text: "Sunday, October 25, 2026, at Our Lady of the Most Holy Trinity Chapel, with singing by the Sacred Heart Singers."
     youtube: T1iqo-P0lz8
+    label_vi: "Thánh Lễ Latinh"
+    title_vi: "Lễ Chúa Kitô Vua"
+    by_vi: "Đoạn trích Thánh Lễ Latinh do Cha Brendan Hughes, CMRI dâng"
+    text_vi: "Chúa Nhật, ngày 25 tháng 10 năm 2026, tại Our Lady of the Most Holy Trinity Chapel, với phần hát của ca đoàn Sacred Heart Singers."
 
   # The sermon of that Holy Latin Mass, on the chapel's YouTube channel (uploaded
   # 2026-11-19; taken off this list on 2026-11-21 with the other sermon cards,
@@ -98,6 +121,9 @@ items:
     title: "The Kingship of Christ"
     by: "Rev. Father Brendan Hughes, CMRI"
     text: "Sermon for the Feast of Christ the King, Sunday, October 25, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    label_vi: "Bài giảng, tiếng Anh"
+    title_vi: "Vương Quyền của Chúa Kitô"
+    text_vi: "Bài giảng Lễ Chúa Kitô Vua, Chúa Nhật, ngày 25 tháng 10 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     youtube: 6-WruuWnCNw
     audio: https://drive.google.com/file/d/1gcyQvHNW4ZtiKbu1F1n0dLZPcmi9SKGi/view
 
@@ -106,6 +132,10 @@ items:
     label: "CMRI Fatima Conference"
     title: "2026 Fatima Conference Recordings"
     text: "Watch the ten lectures, the keynote address, the Day of Recollection and the Pontifical Holy Latin Mass from the CMRI's 2026 Fatima Conference."
+    label_vi: "Hội nghị Fatima của CMRI"
+    title_vi: "Các bản ghi hình Hội nghị Fatima 2026"
+    text_vi: "Xem mười bài thuyết trình, bài diễn văn chính, Ngày Tĩnh Tâm và Thánh Lễ Latinh Đại Trào do Đức Giám Mục cử hành trong Hội nghị Fatima 2026 của CMRI (tiếng Anh)."
+    button_vi: "Xem các bản ghi hình"
     url: https://cmri.org/about-cmri/fatima-apostolate/annual-fatima-conference/2026-fatima-conference-lectures-and-pontifical-high-mass/
     image: /assets/img/fatima.jpg
     image_alt: "The chapel's mural of Our Lady holding the Rosary and the Brown Scapular, crowned by the Most Holy Trinity"

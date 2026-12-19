@@ -9,8 +9,10 @@ video's picture and a play button, and only loads Rumble's player when clicked
   title   the video's title
 Usage: {% include rumble-facade.html id="v2us13d" url="https://rumble.com/…" poster="https://…jpg" title="Video title" %}
 {%- endcomment -%}
+{%- assign lang = page.lang | default: site.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] | default: site.data.i18n.en -%}
 <a class="yt" href="{{ include.url }}" target="_blank" rel="noopener" data-rumble="{{ include.id }}" data-title="{{ include.title | escape }}">
   {% if include.poster %}<img src="{{ include.poster }}" alt="" width="1280" height="720" loading="lazy">{% endif %}
   <span class="yt__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></span>
-  <span class="visually-hidden">Play video: {{ include.title }}</span>
+  <span class="visually-hidden">{{ t.play_video }} {{ include.title }}</span>
 </a>

@@ -73,3 +73,29 @@
 }
 .primary-nav__list .primary-nav__sub a:hover,
 .primary-nav__list .primary-nav__sub a:focus-visible { background: rgba(255, 255, 255, .14); }
+
+/* The language switch at the right of the header (since 2026-12-15): a pill with a link to each
+   of the site's other languages ("ES", or "ES | VI", on phones; the same width as the ☰ button
+   on the left when there is one, so the chapel's name stays centered), and the whole word
+   ("Español", "English") from 768px. */
+.lang-switch {
+  flex: none; display: inline-flex; align-items: stretch; height: 32px; margin-right: -6px;
+  border: 1px solid rgba(255, 255, 255, .55); border-radius: 16px; overflow: hidden;
+}
+.lang-switch__link {
+  display: inline-flex; align-items: center; justify-content: center; min-width: 34px; padding: 0 4px;
+  color: #fff; text-decoration: none; font-size: 12px; letter-spacing: .08em; font-weight: 700;
+}
+.lang-switch__link + .lang-switch__link { border-left: 1px solid rgba(255, 255, 255, .4); }
+.lang-switch__link:hover, .lang-switch__link:focus-visible { background: rgba(255, 255, 255, .14); }
+.lang-switch__link:focus-visible { outline: 2px solid #fff; outline-offset: -3px; border-radius: 16px; }
+.lang-switch__long { display: none; }
+@media (min-width: 768px) {
+  .lang-switch { margin-right: 0; }
+  .lang-switch__link { padding: 0 14px; font-size: 13px; letter-spacing: .04em; font-weight: 400; }
+  .lang-switch__short { display: none; }
+  .lang-switch__long { display: inline; }
+}
+@media (min-width: 1024px) {
+  .lang-switch { position: absolute; right: 24px; top: 50%; transform: translateY(-50%); }
+}

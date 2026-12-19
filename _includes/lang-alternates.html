@@ -1,0 +1,38 @@
+{%- comment -%}
+This page in the site's other languages (since 2026-12-15), for the language switch (header.html),
+"English · Español" (lang-links.html) and the hreflang links (head.html). Run once, by
+_layouts/default.html, after lang.html. Sets:
+  en_url      this page's English address (a translated page names it with en_url: in its front matter)
+  lang_links  one "code|address" per language whose pages are on the site, in the order of
+              _data/i18n.yml: this page itself, its twin in that language, or, when it has none,
+              that language's home page (for a document, its Resources page, resources_url;
+              its Documents page until 2026-12-17)
+  hreflang    the same, but only real twins (written only when there are two or more)
+A language counts only when its home page is built, so pages with published: false keep their
+language off the site (the Vietnamese pages until 2026-12-19, when the user had them published).
+{%- endcomment -%}
+{%- if lang == "en" -%}{%- assign en_url = page.url -%}{%- else -%}{%- assign en_url = page.en_url -%}{%- endif -%}
+{%- assign lang_links = "" | split: "" -%}
+{%- assign hreflang = "" | split: "" -%}
+{%- for pair in site.data.i18n -%}
+  {%- assign code = pair[0] -%}{%- assign lt = pair[1] -%}
+  {%- assign live = site.pages | where: "url", lt.home_url | first -%}
+  {%- if code == "en" or live -%}
+    {%- assign twin_url = nil -%}
+    {%- if code == lang -%}
+      {%- assign twin_url = page.url -%}
+    {%- elsif code == "en" -%}
+      {%- assign twin_url = en_url -%}
+    {%- elsif en_url -%}
+      {%- assign twin = site.pages | where: "en_url", en_url | where: "lang", code | first -%}
+      {%- assign twin_url = twin.url -%}
+    {%- endif -%}
+    {%- if twin_url -%}
+      {%- assign hreflang = hreflang | push: code | push: twin_url -%}
+    {%- else -%}
+      {%- assign twin_url = lt.home_url -%}
+      {%- if page.collection == "documents" and lt.resources_url -%}{%- assign twin_url = lt.resources_url -%}{%- endif -%}
+    {%- endif -%}
+    {%- assign lang_links = lang_links | push: code | push: twin_url -%}
+  {%- endif -%}
+{%- endfor -%}

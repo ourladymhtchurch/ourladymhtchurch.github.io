@@ -14,17 +14,39 @@
 #            with title (the button's words), subtitle (optional, a second line)
 #            and url. Another website opens in a new tab.
 # "intro" is the quotation shown under the section heading.
+# The Spanish home page (/es/, since 2026-12-15) shows the same cards with their Spanish twins
+# when they have them: group_es, title_es, text_es, image_alt_es, a button's title_es and
+# subtitle_es, and the intro's text_es and attribution_es. Without them, the English. The
+# Spanish texts are translations made here from the English sources (each says so).
+# Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
+# place of _es (title_vi, text_vi …); keep them in step with the English too.
 # ---------------------------------------------------------------------------
 
 intro:
   text: "\"There has been no other name given under heaven, except the name of Jesus, by which we can be saved. God has laid no other foundation of our salvation, of our perfection, and of our glory, except Jesus Christ. [...] If, then, we establish the solid devotion to our Blessed Lady, it is only to establish more perfectly the devotion to Jesus Christ, and to put forward an easy and secure means for finding Jesus Christ\""
   attribution: "Treatise on True Devotion to the Blessed Virgin, De Montfort, 1863, p. 38"
+  text_vi: "\"Dưới gầm trời này, không có danh nào khác được ban cho để chúng ta phải nhờ vào danh đó mà được cứu độ, ngoài danh Chúa Giêsu. Thiên Chúa đã không đặt nền móng nào khác cho ơn cứu độ, cho sự trọn lành và cho vinh quang của chúng ta, ngoài Chúa Giêsu Kitô. [...] Vậy, nếu chúng ta thiết lập lòng sùng kính vững chắc đối với Đức Mẹ, thì chỉ là để thiết lập cách hoàn hảo hơn lòng sùng kính đối với Chúa Giêsu Kitô, và để đưa ra một phương thế dễ dàng và chắc chắn để gặp được Chúa Giêsu Kitô\""
+  attribution_vi: "Khảo luận về Lòng Sùng Kính Chân Thật Đối Với Đức Trinh Nữ Maria, Thánh Louis Marie de Montfort (bản dịch tiếng Anh năm 1863, tr. 38; dịch từ tiếng Anh)"
 
 items:
   - group: "Advent"
     title: "Saint Andrew Christmas Novena"
     id: st-andrew-christmas-novena
     wide: true
+    group_vi: "Mùa Vọng"
+    title_vi: "Tuần Cửu Nhật Giáng Sinh kính Thánh Anrê"
+    text_vi: |
+      **Lời nguyện tắt**
+
+      Kính chào và chúc tụng giờ phút Con Thiên Chúa đã sinh ra bởi Đức Trinh Nữ Maria rất thanh sạch, lúc nửa đêm, tại Bêlem, trong giá lạnh buốt thấu xương. Trong giờ phút ấy, lạy Chúa con, xin đoái nghe lời con cầu nguyện và ban cho con những điều con ước nguyện, nhờ công nghiệp của Chúa Giêsu Kitô Đấng Cứu Thế, và của Đức Mẹ rất thánh của Người. Amen.
+
+      *Người ta đạo đức tin rằng ai đọc lời nguyện trên đây mười lăm lần mỗi ngày, từ lễ Thánh Anrê (ngày 30 tháng 11) cho đến Lễ Giáng Sinh, sẽ được điều mình xin.* (Lings, 1897, [tr. 29](https://archive.org/details/ourfavoritenoven0000revd/page/29/mode/1up))
+
+      **Nihil Obstat:** Thomas L. Kinkead, *Censor Librorum*<br>
+      **Imprimatur:** +Michael Augustine, *Tổng Giám mục New York*<br>
+      New York, [ngày 6 tháng 2 năm 1897](https://archive.org/details/ourfavoritenoven0000revd/page/n7/mode/1up)
+
+      Nguồn: Lings, A. A. (Comp.). (1897). *Our favorite novenas*. Benziger Brothers. [https://archive.org/details/ourfavoritenoven0000revd](https://archive.org/details/ourfavoritenoven0000revd). Lời nguyện và lời chú thích được dịch từ tiếng Anh.
     text: |
       **Aspiration**
 
@@ -42,10 +64,20 @@ items:
       - title: "St Andrew and the Christmas&nbsp;Novena"
         subtitle: "Video by the Catholic Family&nbsp;Podcast"
         url: "https://www.youtube.com/watch?v=K-m813WPz0U"
+        title_vi: "Thánh Anrê và Tuần Cửu Nhật Giáng&nbsp;Sinh"
+        subtitle_vi: "Video của Catholic Family&nbsp;Podcast, tiếng&nbsp;Anh"
 
   - group: "The Holy Rosary"
     title: "The Importance of the Daily Rosary for Our Times"
     youtube: eWWGWhkJ8BQ
+    group_vi: "Kinh Mân Côi"
+    title_vi: "Tầm quan trọng của việc lần hạt Mân Côi mỗi ngày trong thời đại chúng ta"
+    text_vi: |
+      **Tại sao Trận Lepanto quan trọng cho thời đại chúng ta: Đức Mẹ Chiến Thắng và Trận Lepanto**
+
+      Ngày 7 tháng 10, lễ Đức Mẹ Mân Côi Rất Thánh, Đức Nữ Đồng Trinh Maria diễm phúc (Đức Mẹ Chiến Thắng tại Lepanto, 1571)
+
+      *Video tiếng Anh.*
     text: |
       **Why the Battle of Lepanto is important for our times: Our Lady of Victory and the Battle of Lepanto**
 
@@ -55,19 +87,36 @@ items:
     title: "The Secret of the Rosary (Full Audiobook)"
     youtube: Gv3wN35c1qc
     text: "By St. Louis Marie de Montfort"
+    group_vi: "Kinh Mân Côi"
+    title_vi: "Bí Mật Kinh Mân Côi (trọn bộ sách nói, tiếng Anh)"
+    text_vi: "Của Thánh Louis Marie Grignion de Montfort. *Sách nói tiếng Anh.*"
 
   - group: "Our Lady"
     title: "Prophecy and Message from Our Lady of La Salette"
     youtube: 9iIuaEVrnZQ
+    group_vi: "Đức Mẹ"
+    title_vi: "Lời tiên báo và sứ điệp của Đức Mẹ La Salette"
+    text_vi: "*Video tiếng Anh.*"
 
   - group: "Our Lady"
     title: "True Devotion to Mary"
     youtube: dLBic3P1yLg
     text: "By St. Louis Marie de Montfort"
+    group_vi: "Đức Mẹ"
+    title_vi: "Lòng Sùng Kính Chân Thật Đối Với Đức Mẹ"
+    text_vi: "Của Thánh Louis Marie Grignion de Montfort. *Video tiếng Anh.*"
 
   - group: "Our Lady"
     title: "History of the Brown Scapular of Our Lady of Mount Carmel"
     youtube: cqBwFHaZV0w
+    group_vi: "Đức Mẹ"
+    title_vi: "Lịch sử Áo Đức Bà Núi Cát Minh (áo nâu)"
+    text_vi: |
+      **“Ai chết mà mang áo này sẽ không phải chịu lửa đời đời!”** *(Đức Mẹ nói với Thánh Simon Stock)*
+
+      “Hãy mang áo này cách sốt sắng và bền đỗ: đó là y phục của Mẹ. Được mặc áo này có nghĩa là con luôn nghĩ đến Mẹ, và về phần Mẹ, Mẹ cũng luôn nghĩ đến con và giúp con bảo đảm ơn cứu rỗi đời đời.”
+
+      *Dịch từ tiếng Anh. Video tiếng Anh.*
     text: |
       **"Those who die wearing this scapular shall not suffer eternal fire!"** *(Our Lady to St. Simon Stock)*
 
@@ -76,6 +125,14 @@ items:
   - group: "The Holy Face"
     title: "The 8 Promises of Jesus to Devotees of His Most Holy Face"
     youtube: NpObk_ItTkA
+    group_vi: "Thánh Nhan"
+    title_vi: "8 lời hứa của Chúa Giêsu cho những ai sùng kính Thánh Nhan Cực Thánh của Người"
+    text_vi: |
+      **Lời nguyện tắt dâng lên Chúa Cha Hằng Hữu, nên đọc nhiều lần trong ngày**
+
+      Lạy Chúa Cha Hằng Hữu, chúng con dâng lên Cha Thánh Nhan Chúa Giêsu, đầy máu, mồ hôi, bụi đất và nước bọt, để đền tạ những tội ác của những người cộng sản, của những kẻ phạm thượng, và của những kẻ xúc phạm Thánh Danh và Ngày của Chúa. Amen.
+
+      Nguồn: Scanlan, (2012). *The Golden Arrow*. TAN Books. Dịch từ tiếng Anh. *Video tiếng Anh.*
     text: |
       **An Aspiration to the Eternal Father to be Frequently Recited during the Day**
 
@@ -92,6 +149,17 @@ items:
     wide: true
     image: /assets/img/maria-bambina.jpg
     image_alt: "Statue of Santa Maria Bambina, the infant Mary, resting among white flowers before the altar"
+    group_vi: "Nết na và trong sạch"
+    title_vi: "Bảo vệ đức trong sạch bằng sự nết na: Lời Hứa Nết Na"
+    image_alt_vi: "Tượng Santa Maria Bambina, Đức Trinh Nữ Maria lúc còn thơ ấu, nằm giữa những bông hoa trắng trước bàn thờ"
+    text_vi: |
+      **Lạy Đức Trinh Nữ Nữ Vương và là Mẹ diễm phúc của chúng con, Đấng VÔ NHIỄM NGUYÊN TỘI, Santa Maria Bambina, cầu cho chúng con...**
+
+      “Tôi tin vào nhân đức nết na như người canh giữ đức khiết tịnh. Tôi hứa sống và chiến đấu cho những lý tưởng của nhân đức trong sạch và cho việc giữ sự nết na. Đặc biệt, tôi hứa sống và chiến đấu cho sự đứng đắn hơn trong lời viết và lời nói, và cho sự nết na giống như Đức Maria trong cách ăn mặc và cách cư xử. Tôi cũng hứa nêu gương cho gia đình và bạn bè, và cho người khác biết lập trường của tôi về những điều này, với hy vọng đưa họ đến một đời sống trong sạch hơn. Tôi hy vọng giữ được những lý tưởng này bằng cách vun trồng lòng sùng kính cá nhân mạnh mẽ đối với Thánh Tâm Chúa Giêsu và Trái Tim Vô Nhiễm Đức Mẹ Maria.” (Meyer, 1956, tr. 42; dịch từ tiếng Anh)
+
+      Amen +
+
+      Nguồn: Meyer, A. G. (1956, ngày 1 tháng 5). *Decency and modesty* [Thư mục vụ]. Archdiocese of Milwaukee. [https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
     text: |
       **Our Blessed Ever-Virgin Queen Mother, The IMMACULATE CONCEPTION, Santa Maria Bambina, pray for us...**
 

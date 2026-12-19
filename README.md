@@ -29,11 +29,14 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | `_data/about.yml` | The summaries below the chapel's story on the About page (Bishop Thuc, Bishop Carmona, Bishop Pivarunas, the CMRI, Submission to the Magisterium, Our Lady of Fatima) |
 | `_data/true_papacy.yml` | The three parts of the True Papacy page and the talks and writings summarized in each |
 | `_data/navigation.yml` | The menus: the main menu (the row of links, and the ☰ menu on phones) and the footer links |
+| `_data/navigation_vi.yml` | The same menus for the Vietnamese pages (keep them in step) |
+| `_data/i18n.yml` | The small words of the layout (buttons, labels, "Next Holy Latin Mass" …) in English and Vietnamese |
 | `_data/resources.yml` | **Resources page** (`/resources/`): its sections and their cards (documents of this site and links to other websites) |
 | `_documents/` | One file per document: creeds, catechisms, papal documents, Fatima, etc. (listed on the Resources page) |
 | `index.html` | Home page layout, the Chapel News text and the "New to the Chapel?" text |
 | `about.html`, `contact-us.html`, `donation.html`, `dress-code.html`, `parish-registration.html`, `calendar.html` | The other pages |
 | `resources.html`, `sermons.html`, `404.html` | The Resources page, Media page, not-found page |
+| `vi/` | The Vietnamese pages (`/vi/`): the home page and the Vietnamese twins of the pages above; see "The Vietnamese pages" |
 | `_layouts/`, `_includes/`, `_sass/` | The theme: page skeletons, reusable pieces, styles |
 | `assets/img`, `assets/fonts`, `assets/js` | Images, web fonts, menu script (the PDFs and MP3s are on Google Drive, see "MP3s and PDFs on Google Drive") |
 | `.github/workflows/jekyll.yml` | Builds and publishes the site on GitHub Pages |
@@ -334,6 +337,51 @@ resources exactly as written.
   it shows the PDF in Drive's own viewer, with a download link above it.
 - **Colors and fonts**: `_sass/olmht/_variables.scss` (the main brown can also be set with
   `theme_color` in `_config.yml`).
+
+## The Vietnamese pages
+
+Since December 19, 2026 the site has Vietnamese pages under **olmhtchurch.org/vi/**: the home
+page (`vi/index.html`) and Vietnamese twins of About (`/vi/gioi-thieu/`), True Papacy
+(`/vi/ngoi-giao-hoang/`), Dress Code (`/vi/trang-phuc/`), Media (`/vi/da-phuong-tien/`),
+Resources (`/vi/tham-khao/`; the old address of the Vietnamese Documents page, `/vi/tai-lieu/`,
+leads there), Contact Us (`/vi/lien-he/`), Donation (`/vi/dang-cung/`), Parish Registration
+(`/vi/ghi-danh/`) and the Church Calendar (`/vi/lich-giao-hoi/`). Every page has an
+**English · Tiếng Việt** switch in the header, the ☰ menu and the footer, and the English home
+page has a **Trang tiếng Việt** button (with a small flag) beside Church Calendar. In
+Vietnamese, "Holy Latin Mass" is always **Thánh Lễ Latinh**.
+
+The Vietnamese pages use the **same data files** as the English ones, so a schedule change or a
+new video is made once. For the Vietnamese words, a line gets a twin with `_vi` added to its
+name, beside it in the same block. Where the twin is missing, the English shows on the
+Vietnamese page, so nothing breaks if you forget. For example:
+
+```yaml
+  - date: "Sunday, December 20, 2026"
+    time: "8:00 AM"
+    feast: "Fourth Sunday of Advent (St. Dominic of Silos, Ab)"
+    feast_vi: "Chúa Nhật thứ Tư Mùa Vọng (Thánh Đaminh thành Silos, Viện phụ)"
+```
+
+Dates, days, times and "Father" are put into Vietnamese by themselves. With the daily and
+weekly updates:
+
+- `_data/notices.yml`: the date line (`updated`) has no Vietnamese twin: the Vietnamese home
+  page shows the English line, which the nightly update changes every day.
+- `_data/liturgical_year.yml`: the same for the video's `title` (its `by_vi` and `text_vi` stay).
+- `_data/schedule.yml`: each Mass's `feast` has a `feast_vi` (and a `note` a `note_vi`).
+- `_data/sermons.yml`: a new sermon gets `title_vi` and `text_vi`.
+- New cards in `featured.yml`, `devotions.yml`, `about.yml`, `true_papacy.yml` get `title_vi`,
+  `text_vi` and so on; each file's top comment lists its twins.
+- `_data/resources.yml`: a new section gets `title_vi` and `description_vi`, a new card
+  `title_vi`, `summary_vi` and `cover_vi` (and `url_vi` when it goes to a page that has a
+  Vietnamese twin).
+
+Text written straight into a page (New to the Chapel?, Chapel News, the About story, the Dress
+Code page …) is written in Vietnamese in its twin in `vi/`: when you change the English page,
+change the Vietnamese one too. Each English page names its twin in a comment at its top. Menus:
+`_data/navigation_vi.yml` (keep it in step with `navigation.yml`). The documents themselves
+(papal documents, Bishop Thuc's declaration …) are not translated; the Vietnamese Resources page
+lists them with Vietnamese titles, marked "Tiếng Anh".
 
 ## Publishing on GitHub Pages (free hosting)
 

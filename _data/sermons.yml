@@ -38,17 +38,33 @@
 # (see README.md, "Sermon MP3s") or another web address. It opens in a new tab. Put a new chapel sermon at the top of
 # the first group.
 #
+# Spanish (since 2026-12-15): the Spanish Media page (/es/multimedia/, es/multimedia.html) and
+# the Spanish home page show these same entries. Each can have Spanish twins shown there in
+# place of the English: title_es, text_es, by_es, label_es, and a group's title_es,
+# description_es and id_es (its #anchor on the Spanish page). "Father" becomes "Padre" by
+# itself. An entry with no label_es gets "(en inglés)" after its label, since the sermons and
+# talks are in English. For a new sermon, add title_es and text_es beside title and text.
+#
 # On the site, always write "Holy Latin Mass", not "Mass" (see README.md).
+# Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
+# place of _es (title_vi, text_vi …); keep them in step with the English too.
 # ---------------------------------------------------------------------------
 
 mass_videos:
   title: "Holy Latin Mass and Excerpts"
+  title_vi: "Thánh Lễ Latinh và các đoạn trích"
+  id_vi: thanh-le-latinh
   description: "Recordings of the Holy Latin Mass at Our Lady of the Most Holy Trinity Chapel, whole or in part, newest first."
+  description_vi: "Các bản ghi hình Thánh Lễ Latinh tại Our Lady of the Most Holy Trinity Chapel, trọn vẹn hoặc một phần, từ mới nhất đến cũ nhất."
   videos:
     - label: "Excerpt"
       title: "Feast of Christ the King"
       by: "Holy Latin Mass offered by Rev. Father Brendan Hughes, CMRI"
       text: "Sunday, October 25, 2026, at Our Lady of the Most Holy Trinity Chapel, with singing by the Sacred Heart Singers."
+      label_vi: "Đoạn trích"
+      title_vi: "Lễ Chúa Kitô Vua"
+      by_vi: "Thánh Lễ Latinh do Cha Brendan Hughes, CMRI dâng"
+      text_vi: "Chúa Nhật, ngày 25 tháng 10 năm 2026, tại Our Lady of the Most Holy Trinity Chapel, với phần hát của ca đoàn Sacred Heart Singers."
       # On the chapel's YouTube channel since 2026-11-17 (16:9, with the opening and
       # closing cards); the self-hosted upright MP4 was removed then.
       youtube: T1iqo-P0lz8
@@ -69,6 +85,8 @@ videos:
   - title: "Sermon for the Third Sunday of Advent"
     by: "Rev. Father Benedict Hughes, CMRI"
     text: "Sunday, December 13, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    title_vi: "Bài giảng Chúa Nhật thứ Ba Mùa Vọng"
+    text_vi: "Chúa Nhật, ngày 13 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-12-13 ("Am I Not Here, Who Am Your
     # Mother?"); the video opens with Father's greeting, the Ember Days notice, and the
     # Epistle and Gospel.
@@ -78,6 +96,8 @@ videos:
   - title: "Sermon for the Feast of the Immaculate Conception"
     by: "Rev. Father Thomas Netzel, CMRI"
     text: "Tuesday, December 8, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    title_vi: "Bài giảng Lễ Đức Mẹ Vô Nhiễm Nguyên Tội"
+    text_vi: "Thứ Ba, ngày 8 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-12-08 ("All Fair, Without Stain");
     # the video opens with Father reading the Lesson and Gospel.
     youtube: 6eL4ljwEIRA
@@ -86,6 +106,8 @@ videos:
   - title: "Sermon for the Second Sunday of Advent"
     by: "Rev. Father Thomas Netzel, CMRI"
     text: "Sunday, December 6, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    title_vi: "Bài giảng Chúa Nhật thứ Hai Mùa Vọng"
+    text_vi: "Chúa Nhật, ngày 6 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-12-06 ("Zeal Like St. John the Baptist");
     # the video opens with Father reading the Epistle and Gospel.
     youtube: 52vH6gFCZcw
@@ -94,6 +116,8 @@ videos:
   - title: "Sermon for the First Sunday of Advent"
     by: "Rev. Father Adam Joseph Craig, CMRI"
     text: "Sunday, November 29, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    title_vi: "Bài giảng Chúa Nhật thứ Nhất Mùa Vọng"
+    text_vi: "Chúa Nhật, ngày 29 tháng 11 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-29 ("Put On the Armor of Light");
     # the video opens with Father reading the Epistle and Gospel.
     youtube: 44L4F5ykirk
@@ -102,6 +126,8 @@ videos:
   - title: "Sermon for the Last Sunday after Pentecost"
     by: "Rev. Father Brendan Hughes, CMRI"
     text: "Sunday, November 22, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    title_vi: "Bài giảng Chúa Nhật cuối cùng sau Lễ Hiện Xuống"
+    text_vi: "Chúa Nhật, ngày 22 tháng 11 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-22 ("Our End of the World").
     youtube: 43em923Zbks
     audio: https://drive.google.com/file/d/1RsK3f3E7NQzF4toHBYP5yXr1WopQS3xa/view
@@ -109,6 +135,8 @@ videos:
   - title: "Sermon for the 25th Sunday after Pentecost"
     by: "Rev. Father Adam Joseph Craig, CMRI"
     text: "Sunday, November 15, 2026, 8:00 AM, at Our Lady of the Most Holy Trinity Chapel."
+    title_vi: "Bài giảng Chúa Nhật thứ 25 sau Lễ Hiện Xuống"
+    text_vi: "Chúa Nhật, ngày 15 tháng 11 năm 2026, 8:00 sáng, tại Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-20 ("Mustard Seed: True Church");
     # the self-hosted MP4 and its poster were removed then, at the user's request.
     youtube: Iyhg2ummA8o
@@ -117,6 +145,8 @@ videos:
   - title: "Sermon for the 24th Sunday after Pentecost (Resumed Fifth Sunday after Epiphany)"
     by: "Father Martin Sentman, CMRI"
     text: "Sunday, November 8, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    title_vi: "Bài giảng Chúa Nhật thứ 24 sau Lễ Hiện Xuống (Chúa Nhật thứ 5 sau Lễ Hiển Linh, được dời lại)"
+    text_vi: "Chúa Nhật, ngày 8 tháng 11 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-19 ("Seeing Souls as God Sees
     # Them"); the self-hosted MP4 and its poster were removed then, at the user's request.
     youtube: NGYm8lWSghI
@@ -125,6 +155,8 @@ videos:
   - title: "Sermon for the Feast of All Saints"
     by: "Rev. Father Adam Joseph Craig, CMRI"
     text: "Sunday, November 1, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    title_vi: "Bài giảng Lễ Các Thánh"
+    text_vi: "Chúa Nhật, ngày 1 tháng 11 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-19 ("Called to Become Saints").
     youtube: cicsNVla_YQ
     audio: https://drive.google.com/file/d/1LwWQSv8LhA5QL7QK_XQqKYAIv8SnQRmS/view
@@ -132,6 +164,8 @@ videos:
   - title: "Sermon for the Feast of Christ the King"
     by: "Rev. Father Brendan Hughes, CMRI"
     text: "Sunday, October 25, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    title_vi: "Bài giảng Lễ Chúa Kitô Vua"
+    text_vi: "Chúa Nhật, ngày 25 tháng 10 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-19 ("The Kingship of Christ").
     youtube: 6-WruuWnCNw
   # Father Martin Sentman's "First Sermon (after ordination April 28, 2025)"
@@ -140,115 +174,173 @@ videos:
 
 video_groups:
   - title: "Selected Sermons or Lectures of Bishop Pivarunas"
+    title_vi: "Các bài giảng hoặc bài thuyết trình chọn lọc của Đức Cha Pivarunas"
+    id_vi: duc-cha-pivarunas
     description: "Talks by His Excellency Bishop Mark A. Pivarunas, CMRI, Superior General of the Congregation of Mary Immaculate Queen, newest first. The videos play from YouTube."
+    description_vi: "Các bài nói chuyện của Đức Cha Mark A. Pivarunas, CMRI, Bề trên Tổng quyền Hội Dòng Đức Maria Vô Nhiễm Nữ Vương, từ mới nhất đến cũ nhất, bằng tiếng Anh. Các video được phát từ YouTube."
     videos:
       - label: "Lecture"
         title: "“Strike the Shepherd and the Sheep Shall Be Scattered” (Zach. 13:7)"
         by: "His Excellency Bishop Mark Pivarunas, CMRI"
         text: "October 9, 2026. The 7th Lecture of the 2026 Fatima Conference."
+        label_vi: "Bài thuyết trình, tiếng Anh"
+        by_vi: "Đức Cha Mark Pivarunas, CMRI"
+        text_vi: "Ngày 9 tháng 10 năm 2026. Bài thuyết trình thứ 7 của Hội nghị Fatima 2026."
         youtube: v6ElD6rhY74
         links:
           - title: "False Ecumenism Booklet"
+            title_vi: "Tập sách về thuyết đại kết sai lạc (tiếng Anh)"
             url: https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view
 
       - label: "Talk"
         title: "An Imperfect General Council Is the Answer, But We Need to Have Unity First"
         by: "His Excellency Bishop Mark Pivarunas, CMRI"
         text: "A short talk on Catholic unity (3 minutes), posted April 13, 2026, by Traditional Catholic Sermons."
+        label_vi: "Bài nói chuyện, tiếng Anh"
+        by_vi: "Đức Cha Mark Pivarunas, CMRI"
+        text_vi: "Một bài nói chuyện ngắn về sự hiệp nhất Công giáo (3 phút), do Traditional Catholic Sermons đăng ngày 13 tháng 4 năm 2026."
         youtube: VijomUKdPpw
 
       - label: "Interview"
         title: "SSPX, Sedevacantism and Authority"
         by: "His Excellency Bishop Mark Pivarunas, CMRI"
         text: "March 3, 2026, on the Catholic Family Podcast."
+        label_vi: "Phỏng vấn, tiếng Anh"
+        by_vi: "Đức Cha Mark Pivarunas, CMRI"
+        text_vi: "Ngày 3 tháng 3 năm 2026, trên Catholic Family Podcast."
         youtube: mqegmBCrYSI
 
       - label: "Lecture"
         title: "“Defense of the Catholic Church in Our Times”"
         by: "His Excellency Bishop Mark Pivarunas, CMRI"
         text: "October 10, 2025. The 7th Lecture of the 2025 Fatima Conference."
+        label_vi: "Bài thuyết trình, tiếng Anh"
+        by_vi: "Đức Cha Mark Pivarunas, CMRI"
+        text_vi: "Ngày 10 tháng 10 năm 2025. Bài thuyết trình thứ 7 của Hội nghị Fatima 2025."
         youtube: egYmct__sBU
 
       - label: "Interview"
         title: "Bishop Pivarunas Tells His Story"
         by: "His Excellency Bishop Mark Pivarunas, CMRI"
         text: "January 11, 2023, on the Catholic Family Podcast."
+        label_vi: "Phỏng vấn, tiếng Anh"
+        by_vi: "Đức Cha Mark Pivarunas, CMRI"
+        text_vi: "Ngày 11 tháng 1 năm 2023, trên Catholic Family Podcast."
         youtube: cpnvANWHNDQ
 
       - label: "Lecture"
         title: "The Case for Sedevacantism: An Apologetic for Traditional Catholicism"
         by: "His Excellency Bishop Mark Pivarunas, CMRI"
         text: "October 2012."
+        label_vi: "Bài thuyết trình, tiếng Anh"
+        by_vi: "Đức Cha Mark Pivarunas, CMRI"
+        text_vi: "Tháng 10 năm 2012."
         youtube: nqgIlh5PGuE
 
 groups:
   - title: "Sermons at the Chapel"
+    title_vi: "Các bài giảng tại Nhà Nguyện"
+    id_vi: bai-giang-tai-nha-nguyen
     description: "Audio recordings of sermons preached at Our Lady of the Most Holy Trinity Chapel, newest first. Sermons that were also filmed are under Video Sermons."
+    description_vi: "Bản ghi âm các bài giảng tại Our Lady of the Most Holy Trinity Chapel, bằng tiếng Anh, từ mới nhất đến cũ nhất. Các bài giảng có ghi hình nằm trong mục Bài Giảng Video."
     sermons:
       - title: "Third Sunday of Advent"
         by: "Father Benedict Hughes, CMRI"
         text: "Sunday, December 13, 2026."
+        title_vi: "Chúa Nhật thứ Ba Mùa Vọng"
+        text_vi: "Chúa Nhật, ngày 13 tháng 12 năm 2026."
         url: https://drive.google.com/file/d/1OWKaBx_jV94e0xEbx0V48ZQRBie-2ZUH/view
 
       - title: "Feast of the Immaculate Conception"
         by: "Father Thomas Netzel, CMRI"
         text: "Tuesday, December 8, 2026."
+        title_vi: "Lễ Đức Mẹ Vô Nhiễm Nguyên Tội"
+        text_vi: "Thứ Ba, ngày 8 tháng 12 năm 2026."
         url: https://drive.google.com/file/d/1m6e54KNWkc0oJ9-cwxUJSgJtjm61c3wp/view
 
       - title: "Second Sunday of Advent"
         by: "Father Thomas Netzel, CMRI"
         text: "Sunday, December 6, 2026."
+        title_vi: "Chúa Nhật thứ Hai Mùa Vọng"
+        text_vi: "Chúa Nhật, ngày 6 tháng 12 năm 2026."
         url: https://drive.google.com/file/d/1PZNbWxZ42kzffI_UALdCMMyO7t5KvkUY/view
 
       - title: "First Sunday of Advent"
         by: "Father Adam Craig, CMRI"
         text: "Sunday, November 29, 2026."
+        title_vi: "Chúa Nhật thứ Nhất Mùa Vọng"
+        text_vi: "Chúa Nhật, ngày 29 tháng 11 năm 2026."
         url: https://drive.google.com/file/d/19CkoS1oxcD95toAewaKqE1F5JR_tme7f/view
 
       - title: "Last Sunday after Pentecost"
         by: "Father Brendan Hughes, CMRI"
         text: "Sunday, November 22, 2026."
+        title_vi: "Chúa Nhật cuối cùng sau Lễ Hiện Xuống"
+        text_vi: "Chúa Nhật, ngày 22 tháng 11 năm 2026."
         url: https://drive.google.com/file/d/1RsK3f3E7NQzF4toHBYP5yXr1WopQS3xa/view
 
       - title: "25th Sunday after Pentecost"
         by: "Father Adam Craig, CMRI"
         text: "Sunday, November 15, 2026."
+        title_vi: "Chúa Nhật thứ 25 sau Lễ Hiện Xuống"
+        text_vi: "Chúa Nhật, ngày 15 tháng 11 năm 2026."
         url: https://drive.google.com/file/d/113ijeotb0Wg7jBieGPhMtU2Jh3uQ-D_y/view
 
       - title: "24th Sunday after Pentecost (Resumed Fifth Sunday after Epiphany)"
         by: "Father Martin Sentman, CMRI"
         text: "Sunday, November 8, 2026."
+        title_vi: "Chúa Nhật thứ 24 sau Lễ Hiện Xuống (Chúa Nhật thứ 5 sau Lễ Hiển Linh, được dời lại)"
+        text_vi: "Chúa Nhật, ngày 8 tháng 11 năm 2026."
         url: https://drive.google.com/file/d/12izjGcIvGBjWpP90cO-l4Oz696S8REk3/view
 
       - title: "Feast of All Saints"
         by: "Father Adam Craig, CMRI"
         text: "Sunday, November 1, 2026."
+        title_vi: "Lễ Các Thánh"
+        text_vi: "Chúa Nhật, ngày 1 tháng 11 năm 2026."
         url: https://drive.google.com/file/d/1LwWQSv8LhA5QL7QK_XQqKYAIv8SnQRmS/view
 
       - title: "Feast of Christ the King"
         by: "Father Brendan Hughes, CMRI"
         text: "Sunday, October 25, 2026, at Our Lady of the Most Holy Trinity Chapel."
+        title_vi: "Lễ Chúa Kitô Vua"
+        text_vi: "Chúa Nhật, ngày 25 tháng 10 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
         url: https://drive.google.com/file/d/1gcyQvHNW4ZtiKbu1F1n0dLZPcmi9SKGi/view
 
   - title: "Sermons of the Saints"
+    title_vi: "Các bài giảng của các Thánh"
+    id_vi: bai-giang-cua-cac-thanh
     description: "Sermons by St. Alphonsus Maria de Liguori and St. John Marie Vianney, recorded by other websites."
+    description_vi: "Các bài giảng của Thánh Anphongsô Ligôri và Thánh Gioan Maria Vianney, do các trang web khác ghi âm bằng tiếng Anh."
     sermons:
       - title: "On the Death of the Just"
         by: "St. Alphonsus Maria de Liguori"
         text: "Sermon for the 25th Sunday after Pentecost (Resumed Sixth Sunday after Epiphany)"
+        title_vi: "Về cái chết của người công chính"
+        by_vi: "Thánh Anphongsô Ligôri"
+        text_vi: "Bài giảng Chúa Nhật thứ 25 sau Lễ Hiện Xuống (Chúa Nhật thứ 6 sau Lễ Hiển Linh, được dời lại)"
         url: https://traditionalcatholicsermons.org/index_files/StAlphonsus_ForTheSixthSundayAfterEpiphany_OnTheDeathOfTheJust.mp3
 
       - title: "On Blasphemy"
         by: "St. Alphonsus Maria de Liguori"
         text: "Sermon for the 24th Sunday after Pentecost"
+        title_vi: "Về tội phạm thượng"
+        by_vi: "Thánh Anphongsô Ligôri"
+        text_vi: "Bài giảng Chúa Nhật thứ 24 sau Lễ Hiện Xuống"
         url: https://traditionalcatholicsermons.org/index_files/StAlphonsus_TwentyFourthSundayAfterPentecost_OnBlasphemy.mp3
 
       - title: "On Impurity"
         by: "St. Alphonsus Maria de Liguori"
         text: "Sermon for the 16th Sunday after Pentecost"
+        title_vi: "Về tội ô uế"
+        by_vi: "Thánh Anphongsô Ligôri"
+        text_vi: "Bài giảng Chúa Nhật thứ 16 sau Lễ Hiện Xuống"
         url: https://traditionalcatholicsermons.org/index_files/StAlphonsus_SixteenthSundayAfterPentecost_OnImpurity.mp3
 
       - title: "The Holy Family"
         by: "St. John Marie Vianney"
         text: "Family life in a disturbed and wavering condition; Example of the Holy Family; Threefold mission of the family"
+        title_vi: "Thánh Gia"
+        by_vi: "Thánh Gioan Maria Vianney"
+        text_vi: "Đời sống gia đình trong hoàn cảnh xáo trộn và chao đảo; gương mẫu của Thánh Gia; sứ mạng ba mặt của gia đình"
         url: https://www.jmjsite.com/ars/14_3Epiphany_Holy_Family.mp3

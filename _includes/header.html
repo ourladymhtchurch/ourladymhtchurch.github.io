@@ -1,23 +1,36 @@
 {%- comment -%}
 The site header: the ☰ button (narrow screens only, below 1024px, since 2026-12-17), the site
-name, and the row of links (from 1024px), both menus drawn from "primary" in
-_data/navigation.yml (the ☰ menu itself is _includes/drawer.html).
+name, the language switch, and the row of links (from 1024px), both menus drawn from "primary"
+in _data/navigation.yml or this language's _data/navigation_<lang>.yml (the ☰ menu itself is
+_includes/drawer.html).
 {%- endcomment -%}
 <header class="site-header">
   <div class="container site-header__row">
-    <button class="menu-button" type="button" data-open-drawer aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
+    <button class="menu-button" type="button" data-open-drawer aria-label="{{ t.open_menu }}" aria-controls="drawer" aria-expanded="false">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
     </button>
-    <a class="logo" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <a class="logo" href="{{ t.home_url | relative_url }}">{{ site.title }}</a>
+    {%- comment %} The language switch (since 2026-12-15): the site's other languages ("Español" on the English
+       pages, "English" on the Spanish ones; ES / EN on phones), each to this page's twin in that language,
+       or to that language's home page (lang-alternates.html sets lang_links). {% endcomment %}
+    <span class="lang-switch">
+      {%- for x in lang_links %}{% assign i = forloop.index0 | modulo: 2 %}{% if i == 0 %}{% assign l_code = x %}{% elsif l_code != lang %}{% assign l_t = site.data.i18n[l_code] %}
+      <a class="lang-switch__link" href="{{ x | relative_url }}" hreflang="{{ l_code }}" lang="{{ l_code }}" aria-label="{{ l_t.lang_name }}"><span class="lang-switch__short" aria-hidden="true">{{ l_code | upcase }}</span><span class="lang-switch__long" aria-hidden="true">{{ l_t.lang_name }}</span></a>
+      {%- endif %}{% endfor %}
+    </span>
   </div>
-  {% if site.data.navigation.primary %}
-  <nav class="primary-nav" aria-label="Main">
+  {%- comment %} The Spanish pages use the Spanish menus, _data/navigation_es.yml (since 2026-12-15), the
+     Vietnamese pages _data/navigation_vi.yml; any
+     language its own _data/navigation_<lang>.yml (lang.html sets nav). {% endcomment %}
+  {% if nav.primary %}
+  <nav class="primary-nav" aria-label="{{ t.main_nav }}">
     <div class="container">
       <ul class="primary-nav__list">
-        {% for item in site.data.navigation.primary %}
+        {% for item in nav.primary %}
         {%- assign active = false -%}
-        {%- if item.url == "/" -%}
-          {%- if page.url == "/" %}{% assign active = true %}{% endif -%}
+        {%- comment %} The home page (/, /es/, /vi/: t.home_url) is marked only on itself. {% endcomment -%}
+        {%- if item.url == "/" or item.url == t.home_url -%}
+          {%- if page.url == item.url %}{% assign active = true %}{% endif -%}
         {%- elsif item.url contains "#" -%}
         {%- elsif page.url contains item.url %}{% assign active = true %}{% endif -%}
         {%- if item.children or item.sections %}
@@ -28,7 +41,7 @@ _data/navigation.yml (the ☰ menu itself is _includes/drawer.html).
           <ul class="primary-nav__sub">
             {%- if item.sections == "resources" %}
             {%- for sec in site.data.resources %}
-            <li><a href="{{ item.url | relative_url }}#{{ sec.id }}">{{ sec.title }}</a></li>
+            <li><a href="{{ item.url | relative_url }}#{{ sec.id }}">{{ sec[k_title] | default: sec.title }}</a></li>
             {%- endfor %}
             {%- endif %}
             {%- for child in item.children %}

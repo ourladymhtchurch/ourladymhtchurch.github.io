@@ -1,0 +1,38 @@
+{%- comment -%}
+The page's language (since 2026-12-15; any number of languages since the same day). Sets:
+  lang   "en", "es", "vi" ... (a page under es/ or vi/ gets it from _config.yml's defaults)
+  t      the words of _data/i18n.yml in that language
+  sfx    "_" + lang: the ending of a data field's twin in this language (title_es, title_vi)
+  k_...  the twin's name for each field the shared includes use, so they read item[k_title]
+         and fall back to item.title (on English pages k_title is "title_en", which no file has)
+  nav    the menus: _data/navigation_<lang>.yml when there is one, else _data/navigation.yml
+Included by _layouts/default.html and by every include that shows words in the page's language
+(a Liquid assign in an include is global, but a page's content is rendered before its layout).
+A new language needs: its words in _data/i18n.yml, _data/navigation_<lang>.yml, a folder of
+pages with lang: <lang> in _config.yml's defaults, and <lang> twins in the data files.
+{%- endcomment -%}
+{%- assign lang = page.lang | default: site.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] | default: site.data.i18n.en -%}
+{%- assign sfx = "_" | append: lang -%}
+{%- assign k_title = "title" | append: sfx -%}
+{%- assign k_subtitle = "subtitle" | append: sfx -%}
+{%- assign k_text = "text" | append: sfx -%}
+{%- assign k_label = "label" | append: sfx -%}
+{%- assign k_by = "by" | append: sfx -%}
+{%- assign k_button = "button" | append: sfx -%}
+{%- assign k_url = "url" | append: sfx -%}
+{%- assign k_id = "id" | append: sfx -%}
+{%- assign k_description = "description" | append: sfx -%}
+{%- assign k_image_alt = "image_alt" | append: sfx -%}
+{%- assign k_date = "date" | append: sfx -%}
+{%- assign k_feast = "feast" | append: sfx -%}
+{%- assign k_note = "note" | append: sfx -%}
+{%- assign k_highlight = "highlight" | append: sfx -%}
+{%- assign k_hymns_title = "hymns_title" | append: sfx -%}
+{%- assign k_confessions_rosary = "confessions_rosary" | append: sfx -%}
+{%- assign k_notice = "notice" | append: sfx -%}
+{%- assign k_alert = "alert" | append: sfx -%}
+{%- assign k_credit = "credit" | append: sfx -%}
+{%- assign k_occasion = "occasion" | append: sfx -%}
+{%- assign nav_key = "navigation" | append: sfx -%}
+{%- assign nav = site.data[nav_key] | default: site.data.navigation -%}

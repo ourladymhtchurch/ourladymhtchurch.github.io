@@ -1,5 +1,8 @@
 # ---------------------------------------------------------------------------
 # Site menus.
+# The Spanish pages (/es/, since 2026-12-15) use the same menus in Spanish, in
+# _data/navigation_es.yml, and the Vietnamese pages (/vi/, on the live site since 2026-12-19) in
+# _data/navigation_vi.yml: keep the files in step (add, move or remove a link in all three).
 #   primary: the site's one menu (since 2026-12-17, the user's request): the row of links
 #            under the site name from 1024px wide, and the ☰ menu on narrower screens
 #            (phones), where an item with a list under it opens and closes that list

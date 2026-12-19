@@ -3,9 +3,11 @@
 home, About and Contact Us pages. The button and appeal are in paypal-donate.html, which the
 Donation page (donation.html) uses too.
 {%- endcomment -%}
+{%- assign lang = page.lang | default: site.lang | default: "en" -%}
+{%- assign t = site.data.i18n[lang] | default: site.data.i18n.en -%}
 <section class="section section--panel donate-band" id="donate">
   <div class="container">
-    <h2 class="section-title">Donate</h2>
+    <h2 class="section-title">{{ t.donate }}</h2>
     {% include paypal-donate.html %}
   </div>
 </section>

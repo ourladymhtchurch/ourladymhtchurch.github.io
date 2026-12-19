@@ -1,0 +1,15 @@
+{%- comment -%}
+A date from _data/schedule.yml ("Friday, December 18, 2026") in the page's language (since
+2026-12-15): the pattern date_long (or date_short, with year=false) of _data/i18n.yml, with the
+language's days and months. Spanish "Viernes 18 de diciembre de 2026", Vietnamese "Thứ Sáu, ngày
+18 tháng 12 năm 2026". Text that isn't a date is shown as it is.
+Usage: {% include fecha.html date=mass.date %} (lang.html must have run, for t)
+{%- endcomment -%}
+{%- assign fecha_y = include.date | date: "%Y" | append: "" -%}
+{%- if fecha_y.size == 4 and fecha_y != include.date and t.date_long -%}
+{%- assign fecha_w = include.date | date: "%w" | plus: 0 -%}
+{%- assign fecha_m = include.date | date: "%-m" | plus: 0 -%}
+{%- assign fecha_d = include.date | date: "%-d" | append: "" -%}
+{%- if include.year == false %}{% assign fecha_p = t.date_short %}{% else %}{% assign fecha_p = t.date_long %}{% endif -%}
+{{ fecha_p | replace: "[dow]", t.days[fecha_w] | replace: "[d]", fecha_d | replace: "[month]", t.months[fecha_m] | replace: "[m]", fecha_m | replace: "[y]", fecha_y }}
+{%- else -%}{{ include.date }}{%- endif -%}

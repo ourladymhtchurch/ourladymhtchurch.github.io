@@ -1,0 +1,246 @@
+---
+layout: "default"
+title: "Trang chủ"
+permalink: "/vi/"
+en_url: "/"
+description: "Our Lady of the Most Holy Trinity Chapel là một nhà nguyện Công giáo Rôma truyền thống tại Corpus Christi, Texas, nơi cử hành Thánh Lễ Latinh Truyền Thống."
+---
+{% comment %}
+The Vietnamese home page (since 2026-12-15, the user's request "create a Vietnamese version";
+on the live site since 2026-12-19, the user's request). Built like the Spanish home page (es/index.html): the same sections, in the
+same order, as the English home page (index.html), from the same data files, so the daily and
+weekly updates are made once:
+  hero (Thánh Lễ Latinh Kế Tiếp) · Bài Giảng Mới Nhất · Năm Phụng Vụ ·
+  Lịch Thánh Lễ Latinh Truyền Thống · Quý Vị Mới Đến? · Tin Tức Nhà Nguyện ·
+  Nội Dung Nổi Bật · Ý Chỉ Cầu Nguyện · Việc Sùng Kính · Ngôi Giáo Hoàng · Dâng Cúng
+The words of buttons and labels are in _data/i18n.yml (vi:); an entry in _data/ shows its
+Vietnamese twin (title_vi, text_vi, feast_vi, updated_vi ...) when it has one, else the English.
+The text written here is the English page's, translated: when the English changes, change it
+here too (and in es/index.html). Wording from the reviewed Vietnamese bulletin
+(_branding/bulletin-vi.html) where it fits. The sections keep the English page's ids.
+{% endcomment %}
+{% include hero.html %}
+
+{% if site.data.sermons.videos.size > 0 %}
+<section class="section section--panel" id="latest-sermon">
+  <div class="container">
+    {%- assign updated = site.data.notices.updated_vi | default: site.data.notices.updated %}
+    {% if updated %}<p class="news-updated news-updated--top">{{ updated }}</p>{% endif %}
+    {% if site.data.notices.updated_videos.size > 0 %}<div class="tiles tiles--two news-top-videos">
+      {% for item in site.data.notices.updated_videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>{% endif %}
+    {%- assign article = site.data.notices.article %}
+    {%- assign a_url = article.url_vi | default: article.url %}{% assign a_by = article.by_vi | default: article.by %}
+    {% if a_url %}<p class="news-article rich">{% if a_url contains '://' %}<a href="{{ a_url }}" target="_blank" rel="noopener">{% else %}<a href="{{ a_url | relative_url }}">{% endif %}{{ article.title_vi | default: article.title }}</a>{% if a_by %}, của {{ a_by }}{% endif %}{% if article.note %}, {{ article.note_vi | default: article.note }}{% endif %}
+      {%- for l in article.links %}<span class="news-article__button">{% if l.url contains '://' %}<a class="btn" href="{{ l.url }}" target="_blank" rel="noopener">{% else %}<a class="btn" href="{{ l.url | relative_url }}">{% endif %}{{ l.title_vi | default: l.title }}{% assign l_sub = l.subtitle_vi | default: l.subtitle %}{% if l_sub %}<br>{{ l_sub }}{% endif %}</a></span>{% endfor %}</p>{% endif %}
+    <h2 class="section-title">Bài Giảng Mới Nhất</h2>
+    <div class="tiles tiles--two">
+      {% include sermon-video-tile.html item=site.data.sermons.videos.first wide=true more=true %}
+      {% for item in site.data.sermons.home_videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{%- assign ly = site.data.liturgical_year -%}
+{% if ly.youtube %}
+{%- assign ly_title = ly.title_vi | default: ly.title %}{% assign ly_by = ly.by_vi | default: ly.by %}{% assign ly_text = ly.text_vi | default: ly.text %}
+<section class="section section--panel" id="liturgical-year">
+  <div class="container">
+    <h2 class="section-title">Năm Phụng Vụ</h2>
+    <div class="tiles tiles--two">
+      <article class="tile tile--wide">
+        {% include youtube-facade.html id=ly.youtube start=ly.start title=ly_title %}
+        <div class="tile__body">
+          <h3 class="tile__title">{{ ly_title }}</h3>
+          {% if ly_by %}<p class="tile__by">{{ ly_by }}</p>{% endif %}
+          {% if ly_text %}<p class="tile__text">{{ ly_text }}</p>{% endif %}
+        </div>
+      </article>
+      {% for item in ly.videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% for group in ly.groups %}{% if group.videos.size > 0 %}
+    <h3 class="content-heading liturgical-year__group">{{ group.title_vi | default: group.title }}</h3>
+    <div class="tiles tiles--two">
+      {% for item in group.videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% endif %}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% include schedule.html %}
+
+<section class="section section--panel" id="new-here">
+  <div class="container">
+    <h2 class="section-title">Quý Vị Mới Đến Nhà Nguyện?</h2>
+    <div class="narrow">
+      <div class="new-here rich text--slate">
+        <p class="new-here__welcome">Chúng tôi vui mừng chào đón quý khách và những người mới đến!</p>
+        <p>Đồng thời, chúng tôi xin kính cẩn nhắc nhở rằng, để rước Chúa trong Bí tích Thánh Thể, cần phải:</p>
+        <ul class="new-here__list">
+          <li>Là người Công giáo đã chịu Phép Rửa, sạch tội trọng, trong ơn nghĩa Chúa.</li>
+          <li>Ăn mặc nết na theo tiêu chuẩn Công giáo truyền thống.</li>
+          <li>Giữ chay 3 giờ, không ăn bất cứ thức ăn nào và không uống bất cứ thức uống có cồn nào.</li>
+          <li>Và 1 giờ không uống bất cứ thức uống nào khác, trừ nước lã.</li>
+          <li>Chỉ tham dự duy nhất tại một nơi cử hành Thánh Lễ Latinh truyền thống (nghĩa là sedevacantist).</li>
+          <li>Người rước lễ KHÔNG thưa “Amen”.</li>
+        </ul>
+        <hr class="new-here__rule">
+        <h3 class="new-here__question">Tại sao chúng tôi tin rằng Tòa Thánh Phêrô hiện đang trống ngôi (sedevacante)?</h3>
+        <p>Vì các giáo huấn, các nghi lễ phụng vụ và các kỷ luật của Công đồng Vaticanô II chứa đựng những lạc giáo trái ngược với điều Giáo Hội Công Giáo đã luôn giảng dạy suốt 2.000 năm, chúng tôi đi đến kết luận hợp lý duy nhất: những người sau đây là những kẻ chiếm đoạt bất hợp pháp chức vụ giáo hoàng, đã không có, hiện không có và không thể có quyền giáo hoàng, cũng không được Chúa Thánh Thần hướng dẫn trong các vấn đề đức tin và luân lý:</p>
+        <p class="new-here__names">Gioan XXIII, Phaolô VI, Gioan Phaolô I, Gioan Phaolô II, Bênêđictô XVI, Phanxicô I và Lêô XIV</p>
+        <p>Xin vui lòng xem…</p>
+        <ul class="new-here__list new-here__links">
+          <li><a href="https://cmri.org/about-cmri/theological-position-sede-vacante-2/" target="_blank" rel="noopener">Lập trường thần học của CMRI (tiếng Anh)</a></li>
+          <li><a href="https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view" target="_blank" rel="noopener">Tập sách về thuyết đại kết sai lạc, của Đức Cha Pivarunas (tiếng Anh)</a></li>
+        </ul>
+        <p>…để hiểu cuộc khủng hoảng hiện nay trong Giáo Hội, và cách chúng tôi cố gắng gìn giữ Đức Tin Công Giáo chân thật trong thời buổi khó khăn này.</p>
+      </div>
+      <p class="button-row">
+        <a class="btn" href="{{ '/vi/trang-phuc/' | relative_url }}">Quy định về trang phục</a>
+        <a class="btn btn--outline" href="https://www.salvemariaregina.info/Modesty.html" target="_blank" rel="noopener">Ăn mặc nết na (tiếng Anh)</a>
+        <a class="btn btn--outline" href="https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/SERMONS%20TALKS%20CONFERENCES/Sermons/Modesty%202025%20-Fr.%20Craig.mp3" target="_blank" rel="noopener">Cha Craig nói về sự nết na (bản ghi âm, tiếng Anh)</a>
+        <a class="btn btn--outline" href="https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/DIGITAL%20LIBRARY/Pastoral%20Letter%20on%20Modesty.pdf" target="_blank" rel="noopener">Thư mục vụ của Đức Cha Pivarunas về sự nết na (tiếng Anh)</a>
+        <a class="btn btn--outline" href="{{ '/documents/profession-of-faith/' | relative_url }}">Kinh Tuyên Xưng Đức Tin (tiếng Anh)</a>
+        <a class="btn btn--outline" href="https://www.cmri.org/baltimore-catechism-no-2/" target="_blank" rel="noopener">Sách Giáo Lý Baltimore (tiếng Anh)</a>
+        <a class="btn btn--outline" href="{{ '/vi/ghi-danh/' | relative_url }}">Ghi danh giáo xứ</a>
+        <a class="btn btn--outline" href="{{ site.chapel.phone_link }}">Gọi số {{ site.chapel.phone }}</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="chapel-news">
+  <div class="container">
+    <h2 class="section-title">Tin Tức Nhà Nguyện</h2>
+    {% if site.data.notices.videos.size > 0 %}
+    <div class="tiles tiles--two news-videos">
+      {% for item in site.data.notices.videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% endif %}
+    <div class="news-text">
+      <div class="rich text text--slate">
+{% comment %} The English Chapel News (index.html), translated. Keep the two in step. {% endcomment %}
+<p><strong>Ghi Danh Giáo Xứ</strong></p>
+<p><strong>Nếu quý vị vẫn tham dự tại Our Lady of the Most Holy Trinity Chapel và muốn trở thành giáo dân, xin vui lòng điền một </strong><a href="https://drive.google.com/file/d/12IwiS2egteNQNzO6RWHsdvJL3TLHemqC/view" target="_blank" rel="noopener"><strong>Mẫu Thông Tin Giáo Dân</strong></a><strong> (tiếng Anh).</strong></p>
+<p><br></p>
+<p><strong>Các mẫu đơn có sẵn tại quầy để bản tin ở tiền đường.</strong></p>
+<p><br></p>
+<p><strong>Thông tin này được giữ kín, và cha xứ dùng nó để bảo đảm rằng quý vị và con cái quý vị được chăm sóc về các Bí tích, nhất là khi có trường hợp khẩn cấp.</strong></p>
+<p><br></p>
+<p><strong>Deo gratias...+ Gloria in Excelsis Deo...+ Mọi lời tạ ơn, ngợi khen và vinh quang dâng lên Chúa Giêsu Kitô, Chúa và Đấng Cứu Chuộc Chí Thánh của chúng ta, Vua các vua, và Thánh Tâm Rất Thánh của Người hiển trị qua Trái Tim Vô Nhiễm Đức Mẹ Maria, Mẹ và Nữ Vương chúng ta, và Thánh Tâm Thánh Giuse, và qua chuỗi Mân Côi hằng ngày... Xin cám ơn quý vị rất nhiều vì chuỗi Mân Côi hằng ngày và những lời cầu nguyện của quý vị!...+</strong></p>
+<p><br></p>
+<p><strong>Chúng tôi hết lòng biết ơn Đức Cha Mark Anthony Pivarunas, CMRI (Hội Dòng Đức Maria Vô Nhiễm Nữ Vương), là đấng đã ân cần nhận lời giúp chúng tôi có các linh mục Công giáo, và trước tiên đã gửi đến chúng tôi Cha Brendan Hughes, CMRI, vào đại lễ Chúa Kitô Vua, Chúa Nhật, ngày 25 tháng 10 năm 2026! Bài giảng của Cha Brendan về vương quyền của Chúa Kitô (tiếng Anh) có thể nghe trong video sau đây hoặc trong mục </strong><a href="#featured"><strong>Nội Dung Nổi Bật</strong></a><strong> của chúng tôi:</strong></p>
+<p class="rich__button"><a class="btn" href="https://www.youtube.com/watch?v=6-WruuWnCNw" target="_blank" rel="noopener">Xem bài giảng trên YouTube</a></p>
+<p><br></p>
+<p><strong>Sau đây là một đoạn trích của Thánh Lễ Latinh đầu tiên này của CMRI, với phần hát của ca đoàn Sacred Heart Singers, tại Our Lady of the Most Holy Trinity Chapel:</strong></p>
+<p class="rich__button"><a class="btn" href="https://www.youtube.com/watch?v=T1iqo-P0lz8&amp;t=1s" target="_blank" rel="noopener">Xem trên YouTube</a></p>
+<p><br></p>
+<p><strong>Xin vui lòng bấm vào đường dẫn dưới đây để nghe Đức Cha Pivarunas giải thích người Công giáo, những Kitô hữu trung tín, phải đáp lại cuộc bội giáo lớn của “Vaticanô II” như thế nào (tiếng Anh):</strong></p>
+<p><br></p>
+<p><a href="https://www.youtube.com/watch?v=v6ElD6rhY74" target="_blank" rel="noopener"><strong>Ngày 9 tháng 10 năm 2026, Đức Cha Mark Pivarunas: <span lang="en">“Strike the Shepherd and the Sheep Shall Be Scattered”</span> (Dacaria 13, 7), bài thuyết trình thứ 7, Hội nghị Fatima 2026</strong></a><strong>.</strong></p>
+<p class="rich__button"><a class="btn" href="https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view" target="_blank" rel="noopener">Tập sách về thuyết đại kết sai lạc, của Đức Cha Pivarunas (tiếng Anh)</a></p>
+<p class="rich__button"><a class="btn" href="{{ '/vi/da-phuong-tien/#duc-cha-pivarunas' | relative_url }}">Thêm bài giảng và bài thuyết trình của Đức Cha Pivarunas</a></p>
+<p class="rich__button"><a class="btn" href="https://cmri.org/about-cmri/fatima-apostolate/annual-fatima-conference/2026-fatima-conference-lectures-and-pontifical-high-mass/" target="_blank" rel="noopener">Tất cả các bài thuyết trình của Hội nghị Fatima 2026 (tiếng Anh)</a></p>
+<p><br></p>
+<p class="rich__button"><a class="btn" href="https://www.stmichaels.org/media/retreat-talks/" target="_blank" rel="noopener">Tĩnh tâm nam giới 2026, do Cha Carlos Zepeda, CMRI (tiếng Anh)</a></p>
+{% comment %} The Vocations Weekend in the Vietnamese bulletin's words (bulletin-vi.html, "Tĩnh Tâm Ơn Gọi"). {% endcomment %}
+<p class="rich__button"><a class="btn" href="https://cmri.org/vocations-weekend/" target="_blank" rel="noopener"><span>Cuối Tuần Ơn Gọi 2027, ngày 5–7 tháng&nbsp;3<br><span lang="en">St. Michael’s Convent</span><br>Dành cho thiếu nữ độc thân: từ học sinh lớp&nbsp;11 đến 35&nbsp;tuổi</span></a></p>
+<p class="rich__button"><a class="btn" href="https://www.miqcenter.com/" target="_blank" rel="noopener">Mary Immaculate Queen&nbsp;Center<br>Sách Công giáo truyền thống, đồ đạo và âm&nbsp;nhạc (tiếng&nbsp;Anh)</a></p>
+      </div>
+    </div>
+    {% if site.data.notices.items.size > 0 %}
+    {% capture hrefbase %}href="{{ site.baseurl }}/{% endcapture %}
+    <ul class="news-list">
+      {% for item in site.data.notices.items %}<li class="rich">{{ item.text_vi | default: item.text | markdownify | replace: 'href="/', hrefbase }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</section>
+
+{%- assign featured_large = site.data.featured.items | where_exp: "item", "item.type != 'audio'" -%}
+{%- assign featured_audio = site.data.featured.items | where: "type", "audio" %}
+<section class="section section--panel" id="featured">
+  <div class="container">
+    <h2 class="section-title">Nội Dung Nổi Bật</h2>
+    {% if featured_large.size > 0 %}
+    <div class="tiles tiles--two">
+      {% for item in featured_large %}
+      {% if item.type == "sermon" %}{% if site.data.sermons.videos.size > 0 %}{% include sermon-video-tile.html item=site.data.sermons.videos.first label=item.label label_vi=item.label_vi wide=item.wide more=true %}{% endif %}
+      {% else %}{% include featured-tile.html item=item %}
+      {% endif %}
+      {% endfor %}
+    </div>
+    {% endif %}
+    {% if featured_audio.size > 0 %}
+    <div class="tiles tiles--three">
+      {% for item in featured_audio %}{% include sermon-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section" id="prayer">
+  <div class="container">
+    <h2 class="section-title">Ý Chỉ Cầu Nguyện</h2>
+    <div class="prayer">
+      {%- assign intentions = site.data.prayer.intentions_vi | default: site.data.prayer.intentions %}
+      {% if intentions %}
+      <ul class="intentions">
+        {% for item in intentions %}{% assign n = forloop.index %}<li>{{ item }}
+          {%- for b in site.data.prayer.buttons %}{% if b.after == n %}<span class="intentions__button"><a class="btn" href="{% if b.url contains '://' %}{{ b.url }}" target="_blank" rel="noopener{% else %}{{ b.url | relative_url }}{% endif %}">{{ b.title_vi | default: b.title }}</a></span>{% endif %}{% endfor -%}
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      {% for quote in site.data.prayer.quotes %}
+      <p class="quote">{{ quote.text_vi | default: quote.text }} <span class="quote__attribution">{{ quote.attribution_vi | default: quote.attribution }}</span></p>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--panel" id="devotions">
+  <div class="container">
+    <h2 class="section-title">Việc Sùng Kính</h2>
+    {% assign intro = site.data.devotions.intro %}
+    {% if intro %}<p class="devotions-intro">{{ intro.text_vi | default: intro.text }} <span class="quote__attribution">{{ intro.attribution_vi | default: intro.attribution }}</span></p>{% endif %}
+    <div class="tiles tiles--three">
+      {% for item in site.data.devotions.items %}
+      {%- assign d_title = item.title_vi | default: item.title %}{% assign d_group = item.group_vi | default: item.group %}{% assign d_text = item.text_vi | default: item.text %}
+      <article class="tile{% if item.wide %} tile--wide{% endif %}"{% if item.id %} id="{{ item.id }}"{% endif %}>
+        {% if item.youtube %}{% include youtube-facade.html id=item.youtube start=item.start title=d_title %}
+        {% elsif item.image %}<div class="tile__media"><img src="{{ item.image | relative_url }}" alt="{{ item.image_alt_vi | default: item.image_alt | escape }}" loading="lazy"></div>{% endif %}
+        <div class="tile__body">
+          {% if d_group %}<p class="tile__label">{{ d_group }}</p>{% endif %}
+          <h3 class="tile__title">{{ d_title }}</h3>
+          {% if d_text %}<div class="tile__text rich">{{ d_text | markdownify }}</div>{% endif %}
+          {% if item.buttons %}<p class="tile__actions tile__actions--row">
+            {%- for b in item.buttons %}{% if b.url contains '://' %}<a class="btn btn--outline" href="{{ b.url }}" target="_blank" rel="noopener">{% else %}<a class="btn btn--outline" href="{{ b.url | relative_url }}">{% endif %}{{ b.title_vi | default: b.title }}{% assign b_sub = b.subtitle_vi | default: b.subtitle %}{% if b_sub %}<br>{{ b_sub }}{% endif %}</a>{% endfor -%}
+          </p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="papacy">
+  <div class="container">
+    <h2 class="section-title">Ngôi Giáo Hoàng và Sự Hiệp Nhất Công Giáo</h2>
+    <div class="narrow">
+      <p class="text text--slate text--center">Vì một vị Giáo Hoàng chân chính và vì sự hiệp nhất Công giáo, xin vui lòng đọc “Thư ngỏ của giáo dân gửi các Giám mục và hàng Giáo sĩ của họ” sau đây (tiếng Anh).</p>
+      <p class="button-row"><a class="btn btn--outline" href="https://www.unamsanctam.org/open-letter" target="_blank" rel="noopener">Đọc thư ngỏ (tiếng Anh)</a> <a class="btn btn--outline" href="{{ '/vi/ngoi-giao-hoang/' | relative_url }}">Ngôi Giáo Hoàng Chân Chính</a></p>
+    </div>
+  </div>
+</section>
+
+{% include donate-band.html %}

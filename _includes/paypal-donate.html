@@ -4,10 +4,16 @@ paypal_button_id in _config.yml), with the appeal the user asked for above every
 (2026-11-18; the user's longer wording since 2026-11-19; "may want to make", not "wish to make",
 since 2026-11-20). Used by donate-band.html (home,
 About, Contact Us) and donation.html.
+On the Spanish pages (since 2026-12-15) the appeal is in Spanish and the button is PayPal's
+Spanish one ("Donar"): donate_appeal and paypal_image in _data/i18n.yml, as for any other
+language; keep the appeals in step with the English one here.
 {%- endcomment -%}
-<p class="donate-appeal text text--md text--slate">For the greater love and glory of Almighty God, the Most Holy Trinity, through true devotion to the Immaculate Heart of Mary Our Queen Mother for the reign of Our Divine Lord and Savior Jesus Christ the King and the salvation of souls, will you please help us at Our Lady of the Most Holy Trinity Church, also known as Our Lady of the Most Holy Trinity Chapel in Corpus Christi, with your prayers and any donation that you may want to make for this holy mission? Regardless of your donation or not, please be assured of our prayers for you and your intentions. May Almighty God bless you even more abundantly now and always... +</p>
+{%- include lang.html -%}
+{% if t.donate_appeal %}<p class="donate-appeal text text--md text--slate">{{ t.donate_appeal }}</p>
+{% else %}<p class="donate-appeal text text--md text--slate">For the greater love and glory of Almighty God, the Most Holy Trinity, through true devotion to the Immaculate Heart of Mary Our Queen Mother for the reign of Our Divine Lord and Savior Jesus Christ the King and the salvation of souls, will you please help us at Our Lady of the Most Holy Trinity Church, also known as Our Lady of the Most Holy Trinity Chapel in Corpus Christi, with your prayers and any donation that you may want to make for this holy mission? Regardless of your donation or not, please be assured of our prayers for you and your intentions. May Almighty God bless you even more abundantly now and always... +</p>
+{% endif -%}
 <form class="paypal-donate" action="https://www.paypal.com/donate" method="post" target="_top">
   <input type="hidden" name="hosted_button_id" value="{{ site.chapel.paypal_button_id }}">
-  <input type="image" src="https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif" name="submit" title="PayPal - The safer, easier way to pay online!" alt="Donate with PayPal button">
+  <input type="image" src="{{ t.paypal_image }}" name="submit" title="{{ t.paypal_title }}" alt="{{ t.paypal_alt }}">
   <img alt="" src="https://www.paypal.com/en_US/i/scr/pixel.gif" width="1" height="1">
 </form>

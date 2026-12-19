@@ -48,6 +48,12 @@ defaults:
     values: { layout: document }
   - scope: { path: "" }
     values: { layout: default }
+  # The Vietnamese pages (since 2026-12-15; on the live site since 2026-12-19, the user's
+  # request): every page in the vi/ folder is in Vietnamese. Each names its English twin with
+  # en_url:. "published: false" in a page's own front matter keeps it off the live site (a
+  # default here doesn't hide a page); the Vietnamese pages had it until 2026-12-19.
+  - scope: { path: "vi" }
+    values: { lang: vi }
 
 plugins:
   - jekyll-seo-tag

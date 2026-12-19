@@ -1,3 +1,9 @@
+{%- comment -%}
+The top of the home page. On the Spanish home page (since 2026-12-15) the words come from
+_data/i18n.yml (es:), the photo has its Spanish description (change both when the photo changes),
+and the music's credit and occasion their Spanish twins in _data/music.yml (credit_es, occasion_es).
+{%- endcomment -%}
+{%- include lang.html -%}
 <section class="hero">
   <div class="container">
   {% include alert.html modifier="hero" %}
@@ -5,33 +11,42 @@
     {% include next-mass.html %}
     {% comment %} When you replace hero.jpg, change the v= after it (to that day's date, say), so browsers
        that saved the old photo fetch the new one (2026-12-01: phones kept showing the old photo). {% endcomment %}
-    <img class="hero-image" src="{{ '/assets/img/hero.jpg' | relative_url }}?v=2026-12-14-elevation" alt="Father Thomas Netzel in violet vestments at the high altar on the Second Sunday of Advent, elevating the Sacred Host while a kneeling server lifts his chasuble, beneath the mural of Our Lady crowned by the Most Holy Trinity, with statues of St. Michael and Our Lady on the left">
+    <img class="hero-image" src="{{ '/assets/img/hero.jpg' | relative_url }}?v=2026-12-14-elevation" alt="{% if t.hero_alt %}{{ t.hero_alt }}{% else %}Father Thomas Netzel in violet vestments at the high altar on the Second Sunday of Advent, elevating the Sacred Host while a kneeling server lifts his chasuble, beneath the mural of Our Lady crowned by the Most Holy Trinity, with statues of St. Michael and Our Lady on the left{% endif %}">
     <div class="hero-text">
       <h1 class="tagline">{{ site.title }}</h1>
       <div class="subtagline">
-        <p><strong>{{ site.tagline }}</strong></p>
+        <p><strong>{{ t.tagline | default: site.tagline }}</strong></p>
         <p>{{ site.chapel.address }}</p>
-        <p>phone: <a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }}</p>
-        {% if site.chapel.email %}<p class="hero-email">email: <a href="mailto:{{ site.chapel.email }}">{{ site.chapel.email | replace: "@", "<wbr>@" }}</a></p>{% endif %}
+        <p>{{ t.phone }} <a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }}</p>
+        {% if site.chapel.email %}<p class="hero-email">{{ t.email }} <a href="mailto:{{ site.chapel.email }}">{{ site.chapel.email | replace: "@", "<wbr>@" }}</a></p>{% endif %}
       </div>
       {% comment %} The Church Calendar page (calendar.html); this button was in the white band of buttons under the hero until 2026-12-01, when the user asked to move it up here. {% endcomment %}
-      <p class="hero-links"><a class="btn btn--light" href="{{ '/calendar/' | relative_url }}">Church Calendar</a></p>
+      {% comment %} Beside it, on the English home page, a button to each other language's home page (since
+         2026-12-15, the user's request "a separate button for the Spanish version", with its flag as on
+         unamsanctam.org): home_button and flag in _data/i18n.yml; only for a language whose pages are
+         on the site (the Vietnamese ones wait for their review). {% endcomment %}
+      <p class="hero-links"><a class="btn btn--light" href="{{ t.calendar_url | relative_url }}">{{ t.calendar }}</a>
+        {%- if lang == "en" %}{% for pair in site.data.i18n %}{% assign o_t = pair[1] %}{% if pair[0] != "en" and o_t.home_button %}{% assign o_live = site.pages | where: "url", o_t.home_url | first %}{% if o_live %}
+        <a class="btn btn--light btn--lang" href="{{ o_t.home_url | relative_url }}" hreflang="{{ pair[0] }}" lang="{{ pair[0] }}">{% if o_t.flag %}<span class="flag flag--{{ o_t.flag }}" aria-hidden="true"></span>{% endif %}{{ o_t.home_button }}</a>
+        {%- endif %}{% endif %}{% endfor %}{% endif %}</p>
       {% comment %} The home page's background music and its credit (since 2026-12-07, the user's request):
          settings in _data/music.yml, the player in assets/js/main.js, the MP3 in assets/music/. Without
          JavaScript the MP3 button opens the MP3's Google Drive page. {% endcomment %}
       {% assign music = site.data.music %}
+      {%- assign music_credit = music.credit %}{% assign music_occasion = music.occasion %}
+      {%- assign music_credit = music[k_credit] | default: music_credit %}{% assign music_occasion = music[k_occasion] | default: music_occasion %}
       {% if music.file and music.file != "" %}
       <div class="hero-music" data-music>
-        <p class="hero-music__credit"><strong>{{ music.credit }}</strong>{% if music.occasion %}<br>{{ music.occasion }}{% endif %}</p>
+        <p class="hero-music__credit"><strong>{{ music_credit }}</strong>{% if music_occasion %}<br>{{ music_occasion }}{% endif %}</p>
         <p class="hero-music__buttons">
           {% comment %} YouTube first, then the MP3 (the user's order, 2026-12-07) {% endcomment %}
-          {% if music.youtube %}<a class="btn btn--light-outline" href="https://www.youtube.com/watch?v={{ music.youtube }}" target="_blank" rel="noopener" data-music-youtube>Play on YouTube</a>{% endif %}
+          {% if music.youtube %}<a class="btn btn--light-outline" href="https://www.youtube.com/watch?v={{ music.youtube }}" target="_blank" rel="noopener" data-music-youtube>{{ t.play_youtube }}</a>{% endif %}
           <a class="btn btn--light-outline" href="https://drive.google.com/file/d/{{ music.drive_id }}/view" target="_blank" rel="noopener"
              data-music-toggle data-src="{{ music.file | relative_url }}"
-             data-volume="{{ music.volume | default: 0.6 }}" data-play-text="Play MP3" data-pause-text="Pause MP3">
+             data-volume="{{ music.volume | default: 0.6 }}" data-play-text="{{ t.play_mp3 }}" data-pause-text="{{ t.pause_mp3 }}">
             <svg class="btn__icon btn__icon--play" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 1.2v9.6L10.6 6z"/></svg>
             <svg class="btn__icon btn__icon--pause" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1.2h3v9.6H2zM7 1.2h3v9.6H7z"/></svg>
-            <span data-music-label>Play MP3</span>
+            <span data-music-label>{{ t.play_mp3 }}</span>
           </a>
         </p>
       </div>

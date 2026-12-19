@@ -25,7 +25,7 @@
 @media (max-width: 767px) { .subtagline .hero-email { font-size: 20px; } }
 /* The Church Calendar button under the phone and email (since 2026-12-01): a white pill on the
    brown (.hero raises it over .btn, which loads later in _components.scss) */
-.hero-links { margin-top: 20px; }
+.hero-links { margin-top: 20px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
 .hero .btn--light { background: #fff; border-color: #fff; color: var(--brown); }
 .hero .btn--light:hover { background: var(--peach); border-color: var(--peach); color: var(--ink); }
 .hero .btn--light:focus-visible { outline-color: #fff; }
@@ -47,6 +47,7 @@
 @media (min-width: 768px) {
   .hero-music__credit { font-size: 17px; }
   .hero-music__buttons { justify-content: flex-start; }
+  .hero-links { justify-content: flex-start; }
 }
 
 @media (min-width: 768px) {

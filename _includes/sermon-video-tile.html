@@ -11,24 +11,38 @@ Options: label (or the item's own label; default "Sermon"), wide=true (fills the
 more=true (adds a "More sermons" button to the Video Sermons section of the Media page),
 no_mp3=true (leaves out the "Listen (MP3)" button; the Media page lists every chapel
 sermon MP3 in its "Sermons at the Chapel" section instead, the user's choice on 2026-11-19).
+On the Spanish pages (since 2026-12-15) the buttons are in Spanish (_data/i18n.yml), the card
+shows the item's Spanish twins when it has them (label_es, title_es, by_es, text_es, a link's
+title_es; and the include's label_es), "Father" becomes "Padre", and a card with no label_es
+gets "(en inglés)" after its label (the sermons and talks are in English).
 {%- endcomment -%}
+{%- include lang.html -%}
+{%- assign k_label_inc = "label" | append: sfx -%}
 {%- assign s = include.item -%}
+{%- assign s_label = include.label | default: s.label | default: t.sermon %}{% assign s_title = s.title %}{% assign s_by = s.by %}{% assign s_text = s.text -%}
+{%- if lang != "en" -%}
+{%- assign s_label = include[k_label_inc] | default: s[k_label] | default: s_label -%}
+{%- if s_label == "Sermon" %}{% assign s_label = t.sermon %}{% endif -%}
+{%- unless s[k_label] or include[k_label_inc] %}{% assign s_label = s_label | append: " (" | append: t.in_english | append: ")" %}{% endunless -%}
+{%- assign s_title = s[k_title] | default: s_title %}{% assign s_text = s[k_text] | default: s_text -%}
+{%- assign s_by = s[k_by] | default: s_by %}{% for r in t.titles %}{% assign s_by = s_by | replace: r.from, r.to %}{% endfor %}
+{%- endif -%}
 {%- assign mp3 = s.audio -%}{%- if include.no_mp3 -%}{%- assign mp3 = nil -%}{%- endif -%}
 <article class="tile{% if include.wide %} tile--wide{% endif %}{% if s.portrait %} tile--portrait{% endif %}">
-  {% if s.file %}<video class="tile__video" controls preload="none" playsinline{% if s.poster %} poster="{{ s.poster | relative_url }}"{% endif %} aria-label="{{ s.title | escape }}">
+  {% if s.file %}<video class="tile__video" controls preload="none" playsinline{% if s.poster %} poster="{{ s.poster | relative_url }}"{% endif %} aria-label="{{ s_title | escape }}">
     <source src="{{ s.file | relative_url }}" type="video/mp4">
-    <a href="{{ s.file | relative_url }}">Download the video</a>
+    <a href="{{ s.file | relative_url }}">{{ t.download_video }}</a>
   </video>
-  {% elsif s.youtube %}{% include youtube-facade.html id=s.youtube start=s.start title=s.title %}{% endif %}
+  {% elsif s.youtube %}{% include youtube-facade.html id=s.youtube start=s.start title=s_title %}{% endif %}
   <div class="tile__body">
-    <p class="tile__label">{{ include.label | default: s.label | default: "Sermon" }}</p>
-    <h3 class="tile__title">{{ s.title }}</h3>
-    {% if s.by %}<p class="tile__by">{{ s.by }}</p>{% endif %}
-    {% if s.text %}<p class="tile__text">{{ s.text }}</p>{% endif %}
+    <p class="tile__label">{{ s_label }}</p>
+    <h3 class="tile__title">{{ s_title }}</h3>
+    {% if s_by %}<p class="tile__by">{{ s_by }}</p>{% endif %}
+    {% if s_text %}<p class="tile__text">{{ s_text }}</p>{% endif %}
     {% if mp3 or include.more or s.links %}<p class="tile__actions tile__actions--row">
-      {%- if mp3 %}<a class="btn btn--outline" href="{% if mp3 contains '://' %}{{ mp3 }}{% else %}{{ mp3 | relative_url }}{% endif %}" target="_blank" rel="noopener">Listen (MP3)</a>{% endif -%}
-      {%- if include.more %}<a class="btn btn--outline" href="{{ '/sermons/#video-sermons' | relative_url }}">More sermons</a>{% endif -%}
-      {%- for link in s.links %}<a class="btn btn--outline" href="{% if link.url contains '://' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}" target="_blank" rel="noopener">{{ link.title }}</a>{% endfor -%}
+      {%- if mp3 %}<a class="btn btn--outline" href="{% if mp3 contains '://' %}{{ mp3 }}{% else %}{{ mp3 | relative_url }}{% endif %}" target="_blank" rel="noopener">{{ t.listen_mp3 }}</a>{% endif -%}
+      {%- if include.more %}<a class="btn btn--outline" href="{{ t.more_sermons_url | relative_url }}">{{ t.more_sermons }}</a>{% endif -%}
+      {%- for link in s.links %}<a class="btn btn--outline" href="{% if link.url contains '://' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}" target="_blank" rel="noopener">{{ link[k_title] | default: link.title }}</a>{% endfor -%}
     </p>{% endif %}
   </div>
 </article>

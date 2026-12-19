@@ -1,0 +1,48 @@
+---
+layout: page
+title: Tài liệu tham khảo
+permalink: /vi/tham-khao/
+en_url: /resources/
+description: Các Kinh Tin Kính, sách giáo lý, Thánh Kinh, sách lễ, kinh nguyện, văn kiện Giáo Hoàng, sứ điệp Fatima, sách thiêng liêng và các tài liệu khác được Our Lady of the Most Holy Trinity Chapel giới thiệu.
+redirect_from:
+  - /vi/tai-lieu/
+---
+{%- comment -%}
+The Vietnamese Resources page (since 2026-12-15; on the live site since 2026-12-19;
+since 2026-12-17 the Vietnamese Documents page, /vi/tai-lieu/, now a redirect here, and the
+Vietnamese Resources page in one, like the English page, resources.html): the sections of
+_data/resources.yml in the English page's order, with their Vietnamese twins (title_vi,
+description_vi) and their cards (_includes/resource-card.html shows each card's title_vi,
+summary_vi, cover_vi, url_vi, and "Tiếng Anh" or "Tiếng Tây Ban Nha" in the kind line of a card
+in another language).
+{%- endcomment -%}
+{%- include lang.html -%}
+<p class="narrow text text--md text--center page-intro">Thư viện của Nhà Nguyện: các Kinh Tin Kính, sách giáo lý, Thánh Kinh, sách lễ, kinh nguyện, văn kiện Giáo Hoàng và sách thiêng liêng. Hãy chọn một phần, rồi bấm vào tài liệu muốn xem: tài liệu của trang này mở ngay tại đây, còn liên kết đến trang web khác mở trong một thẻ mới. Phần lớn bằng tiếng Anh và được ghi chú như vậy.</p>
+<div class="resource-layout">
+  <nav class="resource-nav" id="sections" aria-label="{{ t.resources_sections_label }}">
+    <p class="resource-nav__title">{{ t.resources_sections }}</p>
+    <ul class="resource-nav__list">
+      {%- for sec in site.data.resources %}
+      <li><a href="#{{ sec.id }}"><span class="resource-nav__name">{{ sec.title_vi | default: sec.title }}</span><span class="resource-nav__count" aria-label="{{ sec.items.size }} {% if sec.items.size == 1 %}{{ t.item_one }}{% else %}{{ t.item_many }}{% endif %}">{{ sec.items.size }}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </nav>
+  <div class="resource-sections">
+    {%- for sec in site.data.resources %}
+    <section class="resource-section" id="{{ sec.id }}" aria-labelledby="{{ sec.id }}-title">
+      {%- for old in sec.old_ids %}<span class="resource-section__anchor" id="{{ old }}"></span>{% endfor %}
+      <h2 class="doc-category__title resource-section__title" id="{{ sec.id }}-title">{{ sec.title_vi | default: sec.title }}</h2>
+      {%- assign desc = sec.description_vi | default: sec.description %}
+      {%- if desc %}
+      <p class="doc-category__desc resource-section__desc">{{ desc | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+      {%- endif %}
+      <div class="resource-grid">
+        {%- for item in sec.items %}
+        {% include resource-card.html item=item %}
+        {%- endfor %}
+      </div>
+      <p class="resource-section__back"><a href="#sections">{{ t.back_to_sections }}</a></p>
+    </section>
+    {%- endfor %}
+  </div>
+</div>

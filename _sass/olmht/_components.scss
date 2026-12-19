@@ -123,3 +123,12 @@
 /* The appeal above every donate button (_includes/paypal-donate.html) */
 .donate-appeal { line-height: 1.7; margin: 16px 0 20px; }
 .donate-band .donate-appeal { max-width: 760px; margin: 0 auto 24px; text-align: center; }
+
+/* A round flag in a language button (since 2026-12-15: "Página en español" beside the Church
+   Calendar button on the English home page, the user's request, as on unamsanctam.org). Drawn
+   in CSS, no picture: Spain's red and yellow (the civil flag, without the arms). */
+.btn--lang .flag { width: 20px; height: 20px; margin: -2px 9px -2px -4px; flex: none; border-radius: 50%; box-shadow: 0 0 0 1px rgba(0, 0, 0, .18); }
+.flag--es { background: linear-gradient(#aa151b 0 25%, #f1bf00 25% 75%, #aa151b 75%); }
+/* Vietnamese: the yellow heritage flag with three red stripes across its middle third (each
+   stripe and gap a fifth of it), the user's choice on 2026-12-16. */
+.flag--vi { background: linear-gradient(#ffd100 0 33.33%, #da251d 33.33% 40%, #ffd100 40% 46.67%, #da251d 46.67% 53.33%, #ffd100 53.33% 60%, #da251d 60% 66.67%, #ffd100 66.67%); }

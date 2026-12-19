@@ -4,7 +4,10 @@ The home page shows it twice: at the top of the hero, above the Next Holy Latin 
 (include it with modifier="hero"), and under the Holy Latin Mass Schedule heading.
 Nothing is shown when "alert" is missing or empty.
 {%- endcomment -%}
-{%- assign alert_text = site.data.schedule.alert | strip -%}
+{%- comment %} On a translated home page, its twin (alert_es, alert_vi) when there is one (since 2026-12-15). {% endcomment -%}
+{%- include lang.html -%}
+{%- assign alert_text = site.data.schedule[k_alert] | default: site.data.schedule.alert -%}
+{%- assign alert_text = alert_text | strip -%}
 {%- if alert_text != "" -%}
 <div class="alert{% if include.modifier %} alert--{{ include.modifier }}{% endif %}">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-1.25 5h2.5v7h-2.5V7zm0 9h2.5v2.5h-2.5V16z"/></svg>

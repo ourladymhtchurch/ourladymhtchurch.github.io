@@ -1,0 +1,10 @@
+{%- comment -%}
+A time from _data/schedule.yml ("8:00 AM") in the page's language (since 2026-12-15): as written
+in English and Spanish; with the words am / pm / evening of _data/i18n.yml when the language has
+them (Vietnamese, as in its bulletin: "8:00 sáng", "4:00 chiều", from 6 PM "6:30 tối").
+Usage: {% include time.html time=mass.time %}
+{%- endcomment -%}
+{%- assign tm = include.time | strip -%}
+{%- if t.am and tm contains "AM" -%}{{ tm | remove: "AM" | strip }} {{ t.am }}
+{%- elsif t.pm and tm contains "PM" -%}{%- assign tm_h = tm | split: ":" | first | plus: 0 -%}{{ tm | remove: "PM" | strip }} {% if t.evening and tm_h >= 6 and tm_h < 12 %}{{ t.evening }}{% else %}{{ t.pm }}{% endif %}
+{%- else -%}{{ tm }}{%- endif -%}

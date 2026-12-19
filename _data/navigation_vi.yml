@@ -1,0 +1,84 @@
+# ---------------------------------------------------------------------------
+# The Vietnamese menus (since 2026-12-15), for the pages under /vi/ (on the live site since
+# 2026-12-19): the same menus as _data/navigation.yml
+# (primary, footer) and the same rules, in the English menus' order. Keep them in step with the
+# English menus: when a link is added or removed there, do the same here (and in
+# navigation_es.yml). Since 2026-12-17 the ☰ menu (phones only) shows the primary items too,
+# with drawer_title in place of a title shortened for the row of links ("Lịch Lễ"), and the
+# Resources item lists the sections of _data/resources.yml (their title_vi); the drawer's own
+# list and Tài liệu were removed then (/vi/tai-lieu/ redirects to /vi/tham-khao/).
+# A link to a page that has a Vietnamese version goes to the Vietnamese page
+# (/vi/...); a link to something only in English (a document, a talk, another website) keeps its
+# English address and says "(tiếng Anh)". The Vietnamese pages: /vi/ (Trang chủ),
+# /vi/gioi-thieu/, /vi/ngoi-giao-hoang/, /vi/trang-phuc/, /vi/da-phuong-tien/,
+# /vi/tham-khao/, /vi/lien-he/, /vi/dang-cung/, /vi/ghi-danh/, /vi/lich-giao-hoi/.
+# The home page's sections keep their English names after # (/vi/#mass-schedule).
+# ---------------------------------------------------------------------------
+primary:
+  - title: "Trang chủ"
+    url: /vi/
+  - title: "Giới thiệu"
+    url: /vi/gioi-thieu/
+  - title: "Giáo Hoàng"
+    url: /vi/ngoi-giao-hoang/
+    drawer_title: "Ngôi Giáo Hoàng Chân Chính"
+    children:
+      - title: "Ngôi Giáo Hoàng"
+        url: /vi/ngoi-giao-hoang/#the-papacy
+      - title: "Cuộc Đại Bội Giáo"
+        url: /vi/ngoi-giao-hoang/#the-great-apostasy
+      - title: "Hướng tới một vị Giáo Hoàng chân chính"
+        url: /vi/ngoi-giao-hoang/#toward-a-true-pope
+  - title: "Trang phục"
+    url: /vi/trang-phuc/
+    drawer_title: "Quy định về trang phục"
+    children:
+      - title: "Quy định về trang phục Công giáo truyền thống"
+        url: /vi/trang-phuc/
+      - title: "Ăn mặc nết na (tiếng Anh)"
+        url: https://www.salvemariaregina.info/Modesty.html
+      - title: "Thư mục vụ của Đức Cha Pivarunas về sự nết na (tiếng Anh)"
+        url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/DIGITAL%20LIBRARY/Pastoral%20Letter%20on%20Modesty.pdf
+      - title: "Cha Craig nói về sự nết na (bản ghi âm tiếng Anh)"
+        url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/SERMONS%20TALKS%20CONFERENCES/Sermons/Modesty%202025%20-Fr.%20Craig.mp3
+      - title: "Decency and Modesty (tháng 5 năm 1956), của Đức Tổng Giám mục Albert G. Meyer của Milwaukee (tiếng Anh)"
+        url: https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf
+  # Short words in the row, so the Vietnamese row fits on one line at 1024px like the English one;
+  # the drawer has the full titles.
+  - title: "Lịch Lễ"
+    url: /vi/#mass-schedule
+    drawer_title: "Lịch Thánh Lễ Latinh"
+  - title: "Tin tức"
+    url: /vi/#chapel-news
+    drawer_title: "Tin tức Nhà Nguyện"
+  - title: "Đa phương tiện"
+    url: /vi/da-phuong-tien/
+    children:
+      - title: "Thánh Lễ Latinh và các đoạn trích"
+        url: /vi/da-phuong-tien/#thanh-le-latinh
+      - title: "Bài giảng video"
+        url: /vi/da-phuong-tien/#bai-giang-video
+      - title: "Các bài giảng hoặc bài thuyết trình chọn lọc của Đức Cha Pivarunas"
+        url: /vi/da-phuong-tien/#duc-cha-pivarunas
+      - title: "Các bài giảng tại Nhà Nguyện"
+        url: /vi/da-phuong-tien/#bai-giang-tai-nha-nguyen
+      - title: "Các bài giảng của các Thánh"
+        url: /vi/da-phuong-tien/#bai-giang-cua-cac-thanh
+  - title: "Tham khảo"
+    url: /vi/tham-khao/
+    drawer_title: "Tài liệu tham khảo"
+    sections: resources
+  - title: "Liên hệ"
+    url: /vi/lien-he/
+  - title: "Dâng cúng"
+    url: /vi/dang-cung/
+
+footer:
+  - title: "Đức Cha Mark Anthony Pivarunas, CMRI (tiếng Anh)"
+    url: https://cmri.org/priests-religious/superior-general-bishop-mark-a-pivarunas-cmri/
+  - title: "Hội Dòng Đức Maria Vô Nhiễm Nữ Vương – CMRI (tiếng Anh)"
+    url: https://cmri.org
+  - title: "Ngôi Giáo Hoàng Chân Chính"
+    url: /vi/ngoi-giao-hoang/
+  - title: "Quy định về trang phục"
+    url: /vi/trang-phuc/

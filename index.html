@@ -3,6 +3,7 @@ layout: "default"
 title: "Home"
 permalink: "/"
 ---
+{%- comment -%} Vietnamese twin (since 2026-12-15): vi/index.html (/vi/). When this page's text, sections or pictures change, change the Vietnamese page too (see README.md, "The Vietnamese pages"). {%- endcomment -%}
 {% comment %}
 Home page sections, top to bottom:
   hero (Next Holy Latin Mass card) · Indulgences button · Latest Sermon · The Liturgical Year ·
@@ -77,62 +78,8 @@ links: add buttons under it (title, optional subtitle as a second line, url), si
 </section>
 {% endif %}
 
-<section class="section" id="mass-schedule">
-  <div class="container">
-    <h2 class="section-title">Traditional Holy Latin Mass Schedule</h2>
-    {% include alert.html %}
-    {% if site.data.schedule.celebrant %}<p class="schedule-celebrant">{{ site.data.schedule.celebrant }}</p>{% endif %}
-    <div class="schedule">
-      {% for mass in site.data.schedule.masses %}
-      <div class="schedule__item">
-        {% if mass.highlight %}<p class="schedule__highlight">{{ mass.highlight }}</p>{% endif %}
-        <p class="schedule__date">{{ mass.date }}</p>
-        <p class="schedule__time">{{ mass.time }}</p>
-        {% if mass.feast %}<p class="schedule__feast">{{ mass.feast }}</p>{% endif %}
-        {% if mass.devotion.title %}<p class="schedule__devotion">{% if mass.devotion.url %}<a href="{% if mass.devotion.url contains '://' %}{{ mass.devotion.url }}" target="_blank" rel="noopener{% else %}{{ mass.devotion.url | relative_url }}{% endif %}">{{ mass.devotion.title }}</a>{% else %}{{ mass.devotion.title }}{% endif %}</p>{% endif %}
-        {% if mass.celebrant %}<p class="schedule__celebrant">{{ mass.celebrant }}</p>{% endif %}
-        {%- assign contact = nil %}{% if mass.celebrant %}{% assign contact = site.data.schedule.priests | where: "name", mass.celebrant | first %}{% endif %}
-        {% if contact.email or contact.phone %}<p class="schedule__contact">{% if contact.email %}{% if contact.email contains '://' %}<a href="{{ contact.email }}" target="_blank" rel="noopener">Email</a>{% else %}<a href="mailto:{{ contact.email }}">Email</a>{% endif %}{% endif %}{% if contact.email and contact.phone %} &middot; {% endif %}{% if contact.phone %}Cell phone: <a href="tel:+1{{ contact.phone | remove: '(' | remove: ')' | remove: ' ' | remove: '-' }}">{{ contact.phone }}</a>{% endif %}</p>{% endif %}
-        {% if mass.confessions or mass.rosary %}<p class="schedule__meta">{% if mass.confessions and mass.confessions == mass.rosary %}Confessions and Rosary at {{ mass.confessions }}{% else %}{% if mass.confessions %}Confessions at {{ mass.confessions }}{% endif %}{% if mass.confessions and mass.rosary %} &middot; {% endif %}{% if mass.rosary %}Rosary at {{ mass.rosary }}{% endif %}{% endif %}</p>{% elsif site.data.schedule.confessions_rosary %}<p class="schedule__meta">{{ site.data.schedule.confessions_rosary }}</p>{% endif %}
-        {% if mass.note %}<p class="schedule__note">{{ mass.note }}</p>{% endif %}
-        {% for sermon in mass.sermons %}
-        <div class="schedule__sermon">
-          <p class="schedule__sermon-label">Sermon</p>
-          <p class="schedule__sermon-title">{{ sermon.title }}</p>
-          {% if sermon.by %}<p class="schedule__sermon-by">{{ sermon.by }}</p>{% endif %}
-          {% if sermon.text %}<p class="schedule__sermon-text">{{ sermon.text }}</p>{% endif %}
-          <p class="schedule__sermon-actions"><a class="btn btn--outline" href="{% if sermon.url contains '://' %}{{ sermon.url }}{% else %}{{ sermon.url | relative_url }}{% endif %}" target="_blank" rel="noopener">Listen (MP3)</a></p>
-        </div>
-        {% endfor %}
-      </div>
-      {% endfor %}
-    </div>
-    {%- assign bulletins = site.data.schedule.bulletins %}
-    {% if bulletins.files.size > 0 %}
-    <div class="schedule-bulletins" id="bulletins">
-      <h3 class="content-heading">Bulletins</h3>
-      {% if bulletins.title %}<p class="schedule-bulletins__for">{{ bulletins.title }}</p>{% endif %}
-      <p class="button-row">
-        {%- for file in bulletins.files %}
-        <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{% if file.url contains '://' %}{{ file.url }}{% else %}{{ file.url | relative_url }}{% endif %}" target="_blank" rel="noopener"{% if file.lang %} lang="{{ file.lang }}"{% endif %}>{{ file.title }}</a>
-        {%- endfor %}
-      </p>
-      {%- comment %} hymns: recordings of the Sunday's hymns (bulletins.hymns in _data/schedule.yml, since 2026-12-12) {% endcomment %}
-      {% if bulletins.hymns.size > 0 %}
-      <p class="schedule-bulletins__for schedule-bulletins__hymns">{{ bulletins.hymns_title | default: "Hymns" }}</p>
-      <p class="button-row">
-        {%- for hymn in bulletins.hymns %}
-        <a class="btn btn--outline" href="{% if hymn.url contains '://' %}{{ hymn.url }}{% else %}{{ hymn.url | relative_url }}{% endif %}" target="_blank" rel="noopener">{{ hymn.title }}{% if hymn.subtitle %}<br>{{ hymn.subtitle }}{% endif %}</a>
-        {%- endfor %}
-      </p>
-      {% endif %}
-    </div>
-    {% endif %}
-    {% if site.data.schedule.notice %}
-    <div class="schedule-notice rich">{{ site.data.schedule.notice | markdownify | replace: '<a href="http', '<a target="_blank" rel="noopener" href="http' }}</div>
-    {% endif %}
-  </div>
-</section>
+{% comment %} The Holy Latin Mass Schedule, its Bulletins box and notice: _includes/schedule.html (shared with the Vietnamese home page since 2026-12-15). {% endcomment %}
+{% include schedule.html %}
 
 <section class="section section--panel" id="new-here">
   <div class="container">

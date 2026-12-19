@@ -24,3 +24,12 @@
   --font-display: Baskerville, 'Libre Baskerville', Georgia, serif;
   --font-logo:    'Grenze Gotisch', 'Vollkorn', Georgia, serif;   /* blackletter for the site title */
 }
+/* The Vietnamese pages (/vi/, since 2026-12-15): PT Serif and Libre Baskerville have no Vietnamese
+   letters (ơ, ư, ạ, ế ...), so a word would mix two fonts. Georgia has them all (Apple's and
+   Windows'; Android has no Georgia and uses Noto Serif, which has them too), as in the Vietnamese
+   bulletin; headings keep Apple's Baskerville, which has them too (checked 2026-12-15), but not
+   Libre Baskerville, so other devices get Georgia. */
+:root:lang(vi) {
+  --font-body:    Georgia, 'Noto Serif', serif;
+  --font-display: Baskerville, Georgia, 'Noto Serif', serif;
+}

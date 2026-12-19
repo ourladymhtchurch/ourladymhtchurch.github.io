@@ -1,0 +1,42 @@
+---
+layout: "default"
+title: "Liên hệ"
+permalink: "/vi/lien-he/"
+en_url: "/contact-us/"
+description: "Liên hệ với Our Lady of the Most Holy Trinity Chapel, ở Corpus Christi, Texas."
+---
+{% comment %} The Vietnamese Contact Us page (since 2026-12-15; on the live site since 2026-12-19),
+the English one (contact-us.html) translated. The form works the same way (assets/js/main.js): Send opens
+the visitor's email app with a message to site.chapel.email; data-subject and data-visitor give the
+subject line in Vietnamese. {% endcomment %}
+<section class="section">
+  <div class="container">
+    <h1 class="section-title section-title--plain">Liên hệ</h1>
+    <div class="grid grid--6-6">
+      <div>
+        <form id="contact-form" class="contact-form" data-mailto="{{ site.chapel.email }}" data-subject="Tin nhắn của" data-visitor="một người khách" novalidate>
+          <h2 class="heading-minor form-label">Tin nhắn:</h2>
+          <div class="field"><label class="visually-hidden" for="contact-name">Họ tên</label><input id="contact-name" name="name" type="text" placeholder="Họ tên*" required autocomplete="name"></div>
+          <div class="field"><label class="visually-hidden" for="contact-email">Email</label><input id="contact-email" name="email" type="email" placeholder="Email*" required autocomplete="email"></div>
+          <div class="field"><label class="visually-hidden" for="contact-message">Tin nhắn</label><textarea id="contact-message" name="message" rows="4" placeholder="Tin nhắn"></textarea></div>
+          <button class="button button--block" type="submit">Gửi</button>
+          <p class="form-note">Nút Gửi sẽ mở ứng dụng email của quý vị với tin nhắn gửi đến <a href="mailto:{{ site.chapel.email }}">{{ site.chapel.email }}</a>.</p>
+          <p class="form-success" hidden>Xin cám ơn. Xin vui lòng bấm Gửi trong ứng dụng email của quý vị để gửi tin nhắn đến Nhà Nguyện. Nếu không có ứng dụng email nào mở ra, xin viết đến <a href="mailto:{{ site.chapel.email }}">{{ site.chapel.email }}</a> hoặc gọi số <a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }}.</p>
+        </form>
+      </div>
+      <div>
+        <h2 class="heading-logo">{{ site.title }}</h2>
+        <div class="rich text text--lg">
+<p>{{ site.chapel.address }}</p>
+<p><br></p>
+<p>Điện thoại: <a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }}</p>
+<p>Email: <a href="mailto:{{ site.chapel.email }}">{{ site.chapel.email }}</a></p>
+<p><br></p>
+<p>Chúng tôi tuyên xưng Đức Tin Công Giáo, cần thiết cho ơn cứu rỗi, như có trong Kinh Tin Kính các Tông Đồ và trong các Kinh Tin Kính Triđentinô, Nixêa và Athanasiô.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include donate-band.html %}

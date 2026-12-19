@@ -8,21 +8,28 @@ Usage: {% include resource-card.html item=item %}, item from _data/resources.yml
 A YouTube card shows the video's own thumbnail (from i.ytimg.com, as the home page's video
 cards do); a card with neither picture nor video gets a brown cover with its "cover" words and
 a small drawing for its kind (_includes/resource-icon.html). Styles: _sass/olmht/_documents.scss.
+On the Spanish and Vietnamese pages (es/recursos.html, vi/tham-khao.html) the card shows its
+twins (title_es, summary_es, cover_es, url_es; a document's own title_es and summary_es), the
+kind and "On this site" in that language (kinds, on_this_site in _data/i18n.yml), and, in the
+kind line, the resource's language when it isn't the page's (in_language: "En inglés").
 A document written in another language (content_lang: ja or vi in its front matter, since
 2026-12-19: the Penny Catechism in Japanese and Vietnamese) gives its title and cover that
 language, so browsers use its letters and the styles its fonts; title_lang does the same for
 any other card.
 {%- endcomment -%}
+{%- include lang.html -%}
 {%- assign it = include.item -%}
+{%- assign k_summary = "summary" | append: sfx -%}
+{%- assign k_cover = "cover" | append: sfx -%}
 {%- assign d = nil -%}
 {%- if it.doc -%}
   {%- capture doc_url %}/documents/{{ it.doc }}/{% endcapture -%}
   {%- assign d = site.documents | where: "url", doc_url | first -%}
 {%- endif -%}
-{%- assign c_title = it.title | default: d.title -%}
-{%- assign c_summary = it.summary | default: d.summary -%}
+{%- assign c_title = it[k_title] | default: d[k_title] | default: it.title | default: d.title -%}
+{%- assign c_summary = it[k_summary] | default: d[k_summary] | default: it.summary | default: d.summary -%}
 {%- assign c_image = it.image | default: d.image | default: d.pdf_thumb -%}
-{%- assign c_url = it.url | default: d.url -%}
+{%- assign c_url = it[k_url] | default: it.url | default: d.url -%}
 {%- assign external = false -%}
 {%- if c_url contains "://" %}{% assign external = true %}{% endif -%}
 {%- if d -%}
@@ -34,23 +41,36 @@ any other card.
   {%- assign url_parts = c_url | split: "/" -%}
   {%- assign c_source = it.source | default: url_parts[2] | remove_first: "www." -%}
 {%- else -%}
-  {%- assign c_source = it.source | default: "On this site" -%}
+  {%- assign c_source = it.source | default: t.on_this_site -%}
 {%- endif -%}
+{%- comment %} The resource's language, named when it isn't the page's; a card with a url twin
+   in this language goes to a page in this language. {% endcomment -%}
+{%- assign c_lang_note = nil -%}
+{%- unless it[k_url] -%}
+  {%- assign c_language = it.language | default: "English" -%}
+  {%- assign c_lang_note = t.in_language[c_language] -%}
+{%- endunless -%}
 {%- assign c_title_lang = it.title_lang | default: d.content_lang -%}
+{%- case it.language -%}
+  {%- when "Spanish" %}{% assign c_hreflang = "es" -%}
+  {%- when "Japanese" %}{% assign c_hreflang = "ja" -%}
+  {%- when "Vietnamese" %}{% assign c_hreflang = "vi" -%}
+  {%- else %}{% assign c_hreflang = "en" -%}
+{%- endcase -%}
 <article class="resource-card"{% if it.id %} id="{{ it.id }}"{% endif %}>
   {%- if it.youtube %}
   <span class="resource-card__thumb resource-card__thumb--video"><img src="https://i.ytimg.com/vi/{{ it.youtube }}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="resource-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></span></span>
   {%- elsif c_image %}
   <span class="resource-card__thumb{% if it.frame %} resource-card__thumb--framed{% endif %}"><img src="{{ c_image | relative_url }}" alt="" loading="lazy"{% if it.image_position %} style="object-position: {{ it.image_position }}"{% endif %}></span>
   {%- else %}
-  <span class="resource-card__thumb resource-card__cover">{% include resource-icon.html kind=c_kind %}<span class="resource-card__cover-title"{% if c_title_lang %} lang="{{ c_title_lang }}"{% endif %}>{{ it.cover | default: c_title }}</span></span>
+  <span class="resource-card__thumb resource-card__cover">{% include resource-icon.html kind=c_kind %}<span class="resource-card__cover-title"{% if c_title_lang %} lang="{{ c_title_lang }}"{% endif %}>{{ it[k_cover] | default: it.cover | default: c_title }}</span></span>
   {%- endif %}
-  <p class="resource-card__kind">{{ c_kind }} · {{ c_source }}{% if it.language %} · In {{ it.language }}{% endif %}</p>
+  <p class="resource-card__kind">{{ t.kinds[c_kind] | default: c_kind }} · {{ c_source }}{% if c_lang_note %} · {{ c_lang_note }}{% endif %}</p>
   <h3 class="resource-card__title"{% if c_title_lang %} lang="{{ c_title_lang }}"{% endif %}>
     {%- if external -%}
-    <a class="resource-card__link" href="{{ c_url }}" target="_blank" rel="noopener">{{ c_title }}<svg class="resource-card__out" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9 2h5v5h-1.6V4.7L7.6 9.5 6.5 8.4l4.8-4.8H9zM3 4h4v1.6H4.6v5.8h5.8V9H12v4H3z"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
+    <a class="resource-card__link" href="{{ c_url }}" target="_blank" rel="noopener"{% if c_lang_note and lang != "en" %} hreflang="{{ c_hreflang }}"{% endif %}>{{ c_title }}<svg class="resource-card__out" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9 2h5v5h-1.6V4.7L7.6 9.5 6.5 8.4l4.8-4.8H9zM3 4h4v1.6H4.6v5.8h5.8V9H12v4H3z"/></svg><span class="visually-hidden"> {{ t.new_tab_note }}</span></a>
     {%- else -%}
-    <a class="resource-card__link" href="{{ c_url | relative_url }}">{{ c_title }}</a>
+    <a class="resource-card__link" href="{{ c_url | relative_url }}"{% if c_lang_note and lang != "en" %} hreflang="{{ c_hreflang }}"{% endif %}>{{ c_title }}</a>
     {%- endif -%}
   </h3>
   {%- if c_summary %}

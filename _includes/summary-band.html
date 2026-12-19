@@ -13,8 +13,13 @@ Usage: {% include summary-band.html item=item panel=true reverse=false heading="
   heading:  the title's tag (default h2)
 Buttons: the first is brown, the rest outlined. An address with :// or ending in .pdf
 opens in a new tab.
+On the Spanish pages (since 2026-12-15) the band shows the item's Spanish twins when it has them:
+label_es, title_es, text_es, image_alt_es, and each link's title_es and url_es.
 {%- endcomment -%}
+{%- include lang.html -%}
 {%- assign s = include.item -%}
+{%- assign s_label = s.label %}{% assign s_title = s.title %}{% assign s_text = s.text %}{% assign s_alt = s.image_alt -%}
+{%- if lang != "en" %}{% assign s_label = s[k_label] | default: s_label %}{% assign s_title = s[k_title] | default: s_title %}{% assign s_text = s[k_text] | default: s_text %}{% assign s_alt = s[k_image_alt] | default: s_alt %}{% endif -%}
 {%- assign tag = include.heading | default: "h2" -%}
 {%- assign media = "image" -%}
 {%- if s.youtube -%}{%- assign media = "video" -%}{%- elsif s.image == nil -%}{%- assign media = "none" -%}{%- endif -%}
@@ -23,27 +28,28 @@ opens in a new tab.
     <div class="about-summary__grid{% if include.reverse %} about-summary__grid--reverse{% endif %}{% if media == 'video' %} about-summary__grid--video{% elsif media == 'none' %} about-summary__grid--text{% endif %}">
       {%- if media == "image" %}
       <div class="about-summary__media{% if s.frame %} about-summary__media--framed{% endif %}">
-        <img src="{{ s.image | relative_url }}" alt="{{ s.image_alt | escape }}" loading="lazy">
+        <img src="{{ s.image | relative_url }}" alt="{{ s_alt | escape }}" loading="lazy">
       </div>
       {%- elsif media == "video" %}
       <div class="about-summary__media about-summary__media--video">
-        {% include youtube-facade.html id=s.youtube start=s.start title=s.title %}
+        {% include youtube-facade.html id=s.youtube start=s.start title=s_title %}
       </div>
       {%- endif %}
       <div class="about-summary__body">
-        {% if s.label %}<p class="about-summary__label">{{ s.label }}</p>{% endif %}
-        <{{ tag }} class="content-heading content-heading--lg">{{ s.title }}</{{ tag }}>
-        <div class="rich text text--md text--slate">{{ s.text | markdownify }}</div>
+        {% if s_label %}<p class="about-summary__label">{{ s_label }}</p>{% endif %}
+        <{{ tag }} class="content-heading content-heading--lg">{{ s_title }}</{{ tag }}>
+        <div class="rich text text--md text--slate">{{ s_text | markdownify }}</div>
         {% if s.links %}
         <p class="about-summary__actions">
           {%- for link in s.links %}
-          {%- assign ext = link.url | split: "." | last | downcase %}
-          {%- if link.url contains "://" %}
-          <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.title }}</a>
+          {%- assign l_title = link.title %}{% assign l_url = link.url %}{% if lang != "en" %}{% assign l_title = link[k_title] | default: l_title %}{% assign l_url = link[k_url] | default: l_url %}{% endif %}
+          {%- assign ext = l_url | split: "." | last | downcase %}
+          {%- if l_url contains "://" %}
+          <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{{ l_url }}" target="_blank" rel="noopener">{{ l_title }}</a>
           {%- elsif ext == "pdf" %}
-          <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{{ link.url | relative_url }}" target="_blank" rel="noopener">{{ link.title }}</a>
+          <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{{ l_url | relative_url }}" target="_blank" rel="noopener">{{ l_title }}</a>
           {%- else %}
-          <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{{ link.url | relative_url }}">{{ link.title }}</a>
+          <a class="btn{% unless forloop.first %} btn--outline{% endunless %}" href="{{ l_url | relative_url }}">{{ l_title }}</a>
           {%- endif %}
           {%- endfor %}
         </p>

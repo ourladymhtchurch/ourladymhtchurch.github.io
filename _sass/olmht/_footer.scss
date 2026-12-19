@@ -10,3 +10,9 @@
 }
 .footer-nav a:hover { color: var(--brown); }
 @media (min-width: 1920px) { .footer-copy, .footer-nav a { font-size: 18px; } }
+
+/* English · Español under the footer's links (since 2026-12-15) */
+.footer-lang { margin-top: 18px; font-size: 16px; color: var(--gray-2); }
+.footer-lang a { color: var(--gray); text-decoration: none; }
+.footer-lang a[aria-current] { color: var(--brown); font-weight: 700; }
+.footer-lang a:hover { color: var(--brown); text-decoration: underline; }

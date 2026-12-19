@@ -1,0 +1,168 @@
+# ---------------------------------------------------------------------------
+# The words of the site's buttons, labels and headings, in English (en) and Vietnamese (vi).
+# The Vietnamese pages (since 2026-12-15; on the live site since 2026-12-19) live under /vi/
+# (vi/ folder; _config.yml gives every file there lang: vi). The shared parts of the site
+# (header, menu, footer, the Next Holy Latin Mass card, the schedule, the cards, the Donate
+# band) take their words from here: en: for the English pages, vi: for the Vietnamese ones.
+# Change a word in every language. The English words must stay exactly as they were, so the
+# English pages don't change.
+#
+# A language is another block here with the same keys, plus its menus
+# (_data/navigation_<lang>.yml), its pages (a folder, <lang>/, given lang: <lang> in
+# _config.yml's defaults, each page naming its English twin with en_url:) and twins with
+# _<lang> at the end in the data files. Its language links (the header switch, the drawer, the
+# footer, hreflang, the home page button) appear only once its home_url page is built, so a
+# language whose pages say published: false stays off the live site.
+#
+# Text in the other data files (feasts, titles, ...) is English; an entry can have a twin with
+# _vi at the end of its name (feast_vi:, title_vi:, text_vi: ...), which the Vietnamese pages
+# show in its place. Without a twin, the Vietnamese pages show the English.
+#
+# Wording: in Vietnamese "Holy Latin Mass" is "Thánh Lễ Latinh" and "Holy Day of Obligation"
+# "Lễ buộc", as in the reviewed Vietnamese bulletins.
+# ---------------------------------------------------------------------------
+
+en:
+  lang_name: "English"
+  home_url: /
+  resources_url: /resources/
+  # the Resources page and its cards (resources.html, _includes/resource-card.html; since 2026-12-17)
+  show_links_under: "Show the links under"
+  resources_sections: "Sections"
+  resources_sections_label: "Sections of the Resources page"
+  item_one: "item"
+  item_many: "items"
+  back_to_sections: "Back to the list of sections"
+  on_this_site: "On this site"
+  new_tab_note: "(opens in a new tab)"
+  kinds: { Website: "Website", PDF: "PDF", Book: "Book", Article: "Article", Video: "Video", Audio: "Audio", Page: "Page", Store: "Store", Document: "Document", "Document and PDF": "Document and PDF" }
+  in_language: { Spanish: "In Spanish", Japanese: "In Japanese", Vietnamese: "In Vietnamese" }
+  open_menu: "Open menu"
+  close_menu: "Close menu"
+  main_nav: "Main"
+  site_menu: "Site menu"
+  language: "Language"
+  rights: "All Rights Reserved."
+  # hero (_includes/hero.html)
+  phone: "phone:"
+  email: "email:"
+  calendar: "Church Calendar"
+  calendar_url: /calendar/
+  play_youtube: "Play on YouTube"
+  play_mp3: "Play MP3"
+  pause_mp3: "Pause MP3"
+  # Next Holy Latin Mass card (_includes/next-mass.html)
+  next_mass: "Next Holy Latin Mass"
+  being_updated: "This week's Holy Latin Mass times are being updated."
+  please_call: "Please call"
+  for_schedule: "for the schedule."
+  directions: "Directions"
+  call: "Call"
+  full_schedule: "Full schedule"
+  confessions_rosary: "Confessions and Rosary"
+  confessions: "Confessions"
+  rosary: "Rosary"
+  # schedule cards (_includes/schedule.html)
+  schedule_title: "Traditional Holy Latin Mass Schedule"
+  at: "at"
+  contact_email: "Email"
+  cell_phone: "Cell phone:"
+  sermon: "Sermon"
+  listen_mp3: "Listen (MP3)"
+  bulletins: "Bulletins"
+  hymns: "Hymns"
+  # cards
+  more_sermons: "More sermons"
+  more_sermons_url: /sermons/#video-sermons
+  download_video: "Download the video"
+  play_video: "Play video:"
+  open: "Open"
+  # Donate band and PayPal button
+  donate: "Donate"
+  paypal_image: "https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif"
+  paypal_title: "PayPal - The safer, easier way to pay online!"
+  paypal_alt: "Donate with PayPal button"
+
+# Vietnamese (since 2026-12-15, the user's request "create a Vietnamese version"): the pages in
+# vi/ (on the live site since 2026-12-19, the user's request). Wording from the reviewed
+# Vietnamese bulletin (_branding/bulletin-vi.html) where it fits: "Thánh Lễ Latinh", "Xưng tội
+# và Kinh Mân Côi", "Lễ buộc", "Cha", the chapel's lines. Dates as in the bulletin ("Thứ Sáu,
+# ngày 18 tháng 12 năm 2026") and times ("8:00 sáng", "4:00 chiều", "6:30 tối"). No PayPal
+# button in Vietnamese exists: the English picture is used.
+vi:
+  lang_name: "Tiếng Việt"
+  home_url: /vi/
+  open_menu: "Mở trình đơn"
+  close_menu: "Đóng trình đơn"
+  main_nav: "Chính"
+  site_menu: "Trình đơn của trang"
+  language: "Ngôn ngữ"
+  rights: "Bảo lưu mọi quyền."
+  date_long: "[dow], ngày [d] tháng [m] năm [y]"
+  date_short: "[dow], ngày [d] tháng [m]"
+  days: ["Chúa Nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"]
+  am: "sáng"
+  pm: "chiều"
+  evening: "tối"
+  titles:
+    - { from: "Rev. Father ", to: "Cha " }
+    - { from: "Rev. Fr. ", to: "Cha " }
+    - { from: "Father ", to: "Cha " }
+  terms:
+    "Holy Day of Obligation": "Lễ buộc"
+    "UPDATE:": "CẬP NHẬT:"
+  tagline: "Nhà Nguyện Công Giáo Rôma Truyền Thống"
+  phone: "điện thoại:"
+  email: "email:"
+  calendar: "Lịch Giáo Hội"
+  calendar_url: /vi/lich-giao-hoi/
+  play_youtube: "Phát trên YouTube"
+  play_mp3: "Phát MP3"
+  pause_mp3: "Tạm dừng MP3"
+  next_mass: "Thánh Lễ Latinh Kế Tiếp"
+  being_updated: "Giờ Thánh Lễ Latinh tuần này đang được cập nhật."
+  please_call: "Xin vui lòng gọi số"
+  for_schedule: "để biết lịch Thánh Lễ."
+  directions: "Chỉ đường"
+  call: "Gọi điện"
+  full_schedule: "Xem cả lịch"
+  confessions_rosary: "Xưng tội và Kinh Mân Côi"
+  confessions: "Xưng tội"
+  rosary: "Kinh Mân Côi"
+  schedule_title: "Lịch Thánh Lễ Latinh Truyền Thống"
+  at: "lúc"
+  contact_email: "Email"
+  cell_phone: "Điện thoại di động:"
+  sermon: "Bài giảng"
+  listen_mp3: "Nghe (MP3)"
+  bulletins: "Bản tin"
+  hymns: "Thánh ca"
+  more_sermons: "Thêm bài giảng"
+  more_sermons_url: /vi/da-phuong-tien/#bai-giang-video
+  download_video: "Tải video xuống"
+  play_video: "Phát video:"
+  open: "Mở"
+  in_english: "tiếng Anh"
+  in_spanish: "tiếng Tây Ban Nha"
+  donate: "Dâng cúng"
+  paypal_image: "https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif"
+  paypal_title: "PayPal, cách thanh toán trực tuyến an toàn và dễ dàng hơn"
+  paypal_alt: "Nút dâng cúng qua PayPal"
+  resources_url: /vi/tham-khao/
+  # trang Tài liệu tham khảo và các thẻ của nó (từ 2026-12-17)
+  show_links_under: "Hiện các liên kết của"
+  resources_sections: "Các phần"
+  resources_sections_label: "Các phần của trang Tài liệu tham khảo"
+  item_one: "mục"
+  item_many: "mục"
+  back_to_sections: "Trở lại danh sách các phần"
+  on_this_site: "Trên trang này"
+  new_tab_note: "(mở trong thẻ mới)"
+  kinds: { Website: "Trang web", PDF: "PDF", Book: "Sách", Article: "Bài viết", Video: "Video", Audio: "Âm thanh", Page: "Trang", Store: "Cửa hàng", Document: "Tài liệu", "Document and PDF": "Tài liệu và PDF" }
+  in_language: { English: "Tiếng Anh", Spanish: "Tiếng Tây Ban Nha", Japanese: "Tiếng Nhật" }
+  home_button: "Trang tiếng Việt"
+  # The heritage flag (yellow, three red stripes), the user's choice on 2026-12-16: many
+  # Vietnamese Catholics in the United States use it, not the red flag with the yellow star.
+  flag: vi
+  hero_alt: "Cha Thomas Netzel, mặc áo lễ màu tím, tại bàn thờ chính vào Chúa Nhật thứ Hai Mùa Vọng, đang nâng Mình Thánh Chúa lên trong khi một em giúp lễ quỳ nâng áo lễ của Cha, bên dưới bức tranh tường Đức Mẹ được Thiên Chúa Ba Ngôi Chí Thánh đội triều thiên, với tượng Thánh Micae và tượng Đức Mẹ ở bên trái"
+  donate_appeal: "Vì lòng yêu mến và vinh quang lớn hơn của Thiên Chúa Toàn Năng, Ba Ngôi Chí Thánh, nhờ lòng sùng kính chân thật Trái Tim Vô Nhiễm Đức Mẹ Maria, Mẹ và Nữ Vương chúng ta, cho triều đại của Chúa Giêsu Kitô Vua, Chúa và Đấng Cứu Chuộc Chí Thánh của chúng ta, và cho phần rỗi các linh hồn, xin quý vị vui lòng giúp đỡ chúng tôi tại Our Lady of the Most Holy Trinity Church, cũng gọi là Our Lady of the Most Holy Trinity Chapel, ở Corpus Christi, bằng lời cầu nguyện và bất cứ sự đóng góp nào quý vị muốn dâng cho sứ mạng thánh này. Dù quý vị có đóng góp hay không, xin hãy tin chắc rằng chúng tôi luôn cầu nguyện cho quý vị và các ý chỉ của quý vị. Nguyện xin Thiên Chúa Toàn Năng chúc lành cho quý vị cách dồi dào hơn nữa, bây giờ và mãi mãi... +"

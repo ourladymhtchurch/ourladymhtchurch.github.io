@@ -1,0 +1,55 @@
+---
+layout: "default"
+title: "Ngôi Giáo Hoàng Chân Chính"
+permalink: "/vi/ngoi-giao-hoang/"
+en_url: "/true-papacy/"
+description: "Tại sao Our Lady of the Most Holy Trinity Chapel cho rằng Ngai Tòa Thánh Phêrô đang trống, với các bài nói chuyện và bài viết về Ngôi Giáo Hoàng, cuộc đại bội giáo và lời kêu gọi có một vị Giáo Hoàng chân chính."
+---
+{%- comment -%}
+The Vietnamese True Papacy page (since 2026-12-15; on the live site since 2026-12-19):
+the English page (true-papacy.html) in Vietnamese, like the Spanish one (es/verdadero-papado.html),
+with the same picture and the same parts and items from _data/true_papacy.yml, shown with their
+Vietnamese twins (eyebrow_vi, title_vi, intro_vi; label_vi, title_vi, text_vi ...). The parts keep
+their English ids (#the-papacy ...). The intro below is the English page's, translated: when it
+changes there, change it here. Unam Sanctam is given in its own words, with the Latin; Luke 22:32
+is only cited.
+{%- endcomment -%}
+{%- assign parts = site.data.true_papacy.parts -%}
+<section class="section">
+  <div class="container">
+    <h1 class="section-title">Ngôi Giáo Hoàng Chân Chính</h1>
+    <div class="grid grid--4-8 about-intro">
+      <img src="{{ '/assets/img/boniface-viii.jpg' | relative_url }}" alt="Đức Giáo Hoàng Bônifaciô VIII đội mũ ba tầng của Giáo Hoàng">
+      <div>
+        <h2 class="content-heading content-heading--lg">Nơi nào có Phêrô, nơi đó có Giáo Hội</h2>
+        <p class="about-summary__label">Ubi Petrus, ibi Ecclesia · Thánh Ambrôsiô</p>
+        <div class="rich text text--md text--slate papacy-intro">
+<p>Chúng tôi là người Công giáo Rôma, và chúng tôi tin vào Ngôi Giáo Hoàng như Chúa Giêsu Kitô đã thiết lập. Đức Giáo Hoàng Rôma là đấng kế vị Thánh Phêrô, Đại Diện của Chúa Kitô và vị đứng đầu hữu hình của Giáo Hội, là tảng đá trên đó Giáo Hội được xây dựng, và Chúa chúng ta đã cầu nguyện cho ngài để đức tin của ngài không bị lung lay (Luca 22, 32). Đức Giáo Hoàng Bônifaciô VIII, được vẽ ở đây, đã định tín trong sắc chỉ <a href="{{ '/documents/unam-sanctam/' | relative_url }}"><em>Unam Sanctam</em></a> (1302; văn bản tiếng Anh) rằng việc phục tùng Đức Giáo Hoàng Rôma là điều tuyệt đối cần thiết để mọi người được cứu rỗi (<em>omnino esse de necessitate salutis</em>).</p>
+<p>Chính vì tin như thế, chúng tôi không thể chấp nhận là Giáo Hoàng những người đã tự xưng là giáo hoàng từ khi Đức Giáo Hoàng Piô XII qua đời năm 1958. Vì các giáo huấn, các nghi lễ phụng vụ và các kỷ luật của Công đồng Vaticanô II chứa đựng những lạc giáo trái ngược với điều Giáo Hội Công Giáo đã luôn giảng dạy suốt 2.000 năm, chúng tôi đi đến kết luận hợp lý duy nhất: Gioan XXIII, Phaolô VI, Gioan Phaolô I, Gioan Phaolô II, Bênêđictô XVI, Phanxicô I và Lêô XIV là những kẻ chiếm đoạt bất hợp pháp chức vụ giáo hoàng, đã không có, hiện không có và không thể có quyền giáo hoàng. Ngai Tòa Thánh Phêrô đang trống (<em>sede vacante</em>).</p>
+<p>Nhà Nguyện chúng tôi được các linh mục của Hội Dòng Đức Maria Vô Nhiễm Nữ Vương (CMRI) phục vụ, do Đức Cha Mark A. Pivarunas, CMRI, gửi đến, và Lập trường Thần học của CMRI giải thích cuộc khủng hoảng hiện nay trong Giáo Hội. Chúng tôi cầu nguyện cho sớm có một vị Giáo Hoàng chân chính và thánh thiện.</p>
+<p>Dưới đây, chia làm ba phần, là những bài nói chuyện và bài viết chúng tôi giới thiệu về Ngôi Giáo Hoàng, về cuộc đại bội giáo đã được tiên báo cho thời sau hết, và về cách Giáo Hội có thể lại có một vị Giáo Hoàng chân chính. Các tài liệu này bằng tiếng Anh; ở đây mỗi tài liệu được tóm tắt bằng tiếng Việt.</p>
+        </div>
+        <p class="about-summary__actions">
+          <a class="btn" href="https://cmri.org/about-cmri/theological-position-sede-vacante-2/" target="_blank" rel="noopener">Lập trường thần học của CMRI (tiếng Anh)</a>
+          {%- for part in parts %}
+          <a class="btn btn--outline" href="#{{ part.id }}">{{ part.eyebrow_vi | default: part.eyebrow }}: {{ part.title_vi | default: part.title }}</a>
+          {%- endfor %}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{% for part in parts %}
+<section class="section section--brown papacy-part" id="{{ part.id }}">
+  <div class="container">
+    <p class="eyebrow">{{ part.eyebrow_vi | default: part.eyebrow }}</p>
+    <h2 class="section-title">{{ part.title_vi | default: part.title }}</h2>
+    <div class="rich text text--md papacy-part__intro">{{ part.intro_vi | default: part.intro | markdownify }}</div>
+  </div>
+</section>
+{% for item in part.items %}
+{%- assign odd = forloop.index0 | modulo: 2 %}
+{% if odd == 0 %}{% include summary-band.html item=item panel=true heading="h3" %}{% else %}{% include summary-band.html item=item reverse=true heading="h3" %}{% endif %}
+{% endfor %}
+{% endfor %}
+{% include donate-band.html %}

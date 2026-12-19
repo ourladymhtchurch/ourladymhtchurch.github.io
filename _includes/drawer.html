@@ -1,25 +1,32 @@
 {%- comment -%}
 The ☰ menu: since 2026-12-17 (the user's request) it shows only on narrow screens (phones and
 small tablets, below 1024px, where the row of links under the site name is hidden), and it
-holds the same items as that row ("primary" in _data/navigation.yml). An item with a list
-under it is a link with a button beside it that opens and closes the list; "sections:
-resources" lists the Resources page's sections (_data/resources.yml).
+holds the same items as that row ("primary" in _data/navigation.yml, or this language's
+_data/navigation_<lang>.yml). An item with a list under it is a link with a button beside it
+that opens and closes the list; "sections: resources" lists the Resources page's sections
+(_data/resources.yml, with their title_es / title_vi twins). An item's drawer_title, if any,
+is shown here in place of its title (the Spanish and Vietnamese rows use short titles, such as
+"Horario", to fit on one line).
 {%- endcomment -%}
 <div class="drawer-backdrop"></div>
-<nav class="drawer" id="drawer" aria-label="Site menu" aria-hidden="true">
-  <button class="drawer__close" type="button" data-close-drawer aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.3 5.7L12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7l-1.4-1.4L9.2 12 2.9 5.7l1.4-1.4 6.3 6.3 6.3-6.3z"/></svg></button>
+{%- comment %} nav: this language's menus (lang.html) {% endcomment -%}
+<nav class="drawer" id="drawer" aria-label="{{ t.site_menu }}" aria-hidden="true">
+  <button class="drawer__close" type="button" data-close-drawer aria-label="{{ t.close_menu }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.3 5.7L12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7l-1.4-1.4L9.2 12 2.9 5.7l1.4-1.4 6.3 6.3 6.3-6.3z"/></svg></button>
+  {%- comment %} English / Español, at the top of the menu (since 2026-12-15) {% endcomment %}
+  <p class="drawer__lang" aria-label="{{ t.language }}">{% include lang-links.html %}</p>
   <ul class="drawer__list">
-  {%- for item in site.data.navigation.primary %}
+  {%- for item in nav.primary %}
+    {%- assign d_title = item.drawer_title | default: item.title %}
     {%- if item.children or item.sections %}
     <li class="drawer__group">
       <div class="drawer__group-row">
-        <a class="drawer__link" href="{{ item.url | relative_url }}">{{ item.title }}</a>
-        <button class="drawer__group-toggle" type="button" aria-expanded="false" aria-label="Show the links under {{ item.title }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2 5l6 6 6-6-1.4-1.4L8 8.2 3.4 3.6z"/></svg></button>
+        <a class="drawer__link" href="{{ item.url | relative_url }}">{{ d_title }}</a>
+        <button class="drawer__group-toggle" type="button" aria-expanded="false" aria-label="{{ t.show_links_under }} {{ d_title }}"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M2 5l6 6 6-6-1.4-1.4L8 8.2 3.4 3.6z"/></svg></button>
       </div>
       <ul class="drawer__sublist">
         {%- if item.sections == "resources" %}
         {%- for sec in site.data.resources %}
-        <li><a class="drawer__sublink" href="{{ item.url | relative_url }}#{{ sec.id }}">{{ sec.title }}</a></li>
+        <li><a class="drawer__sublink" href="{{ item.url | relative_url }}#{{ sec.id }}">{{ sec[k_title] | default: sec.title }}</a></li>
         {%- endfor %}
         {%- endif %}
         {%- for child in item.children %}
@@ -32,9 +39,9 @@ resources" lists the Resources page's sections (_data/resources.yml).
       </ul>
     </li>
     {%- elsif item.url contains "://" %}
-    <li><a class="drawer__link" href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a></li>
+    <li><a class="drawer__link" href="{{ item.url }}" target="_blank" rel="noopener">{{ d_title }}</a></li>
     {%- else %}
-    <li><a class="drawer__link" href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+    <li><a class="drawer__link" href="{{ item.url | relative_url }}">{{ d_title }}</a></li>
     {%- endif %}
   {%- endfor %}
   </ul>

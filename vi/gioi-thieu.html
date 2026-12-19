@@ -1,0 +1,42 @@
+---
+layout: "default"
+title: "Giới thiệu"
+permalink: "/vi/gioi-thieu/"
+en_url: "/about/"
+description: "Giới thiệu Our Lady of the Most Holy Trinity Chapel, một nhà nguyện Công giáo Rôma truyền thống được thành lập tại Texas năm 1993."
+---
+{%- comment -%}
+The Vietnamese About page (since 2026-12-15; on the live site since 2026-12-19): the
+English About page (about.html) translated, with the same picture and the same summaries
+(_data/about.yml, shown with their Vietnamese twins label_vi, title_vi, text_vi, image_alt_vi and
+each link's title_vi by summary-band.html). When the English story changes, change it here too
+(and in es/acerca-de.html). Ephesians 4:5 translated here from the Vulgate ("Unus Dominus, una
+fides, unum baptisma"), as the Vietnamese bulletin's readings are.
+{%- endcomment -%}
+<section class="section">
+  <div class="container">
+    <h1 class="section-title about-title">Giới thiệu</h1>
+    <h2 class="heading-logo about-name">{{ site.title }}</h2>
+    <div class="grid grid--4-8 about-intro">
+      <img src="{{ '/assets/img/sacred-heart-roses.jpg' | relative_url }}" alt="Tượng Thánh Tâm Chúa Giêsu giữa những bông hồng đỏ và trắng trước bàn thờ chính của Our Lady of the Most Holy Trinity Chapel">
+      <div>
+        <div class="rich text text--md text--slate">
+<p><strong>Chúng tôi được cấp giấy phép thành lập với tư cách là một Giáo Hội Công Giáo Rôma Truyền Thống, với tên pháp lý là Our Lady of the Most Holy Trinity Church, tại tiểu bang Texas vào ngày 13 tháng 5 năm 1993; tuy nhiên, ngày 7 tháng 7 năm 2026, chúng tôi được Tổng Thư ký Tiểu bang Texas chấp thuận cho dùng tên thương mại Our Lady of the Most Holy Trinity Chapel. Chúng tôi không thuộc về Giáo Hội của Công đồng Vaticanô II. Chúng tôi tạ ơn Chúa Quan Phòng vì trước đây chúng tôi đã ở dưới quyền Đức Cha Martín Dávila Gándara của </strong><em><strong>Sociedad Sacerdotal Trento (SST)</strong></em><strong>, cho đến ngày 20 tháng 10 năm 2026, khi ngài và Cha Lamberto Melchor Moreno, SST, báo cho chúng tôi biết các ngài vô cùng tiếc vì không thể tiếp tục giúp đỡ chúng tôi nữa, do vấn đề sức khỏe của một số linh mục của các ngài. Chúng tôi rất biết ơn vì đã có Thừa tác vụ Linh mục của SST tại Nhà Nguyện chúng tôi ở Corpus Christi, bắt đầu với chuyến viếng thăm đầu tiên của Cha Dámaso Ruiz Loya (RIP) vào tháng 6 năm 2009, mỗi lần khoảng hai đến ba tuần, nhiều lần trong năm, cho đến tháng 12 năm 2013, trước khi ngài qua đời ngày 21 tháng 2 năm 2014 tại Mễ Tây Cơ. Ngoài ra, chúng tôi biết ơn vì từ đó đã có sự giúp đỡ của các linh mục khác của SST, cùng với vị linh mục hưu trí, Cha John Akito Nariai (RIP), qua đời tại Tokyo vào tháng 1 năm 2020. Chúng tôi sẽ nhớ đến tất cả các ngài trong lời cầu nguyện.</strong></p>
+<p><br></p>
+<p><strong>Vì thế, sau khi cầu nguyện và tìm kiếm những giáo sĩ Công giáo khác để phục vụ chúng tôi, những chuỗi Mân Côi hằng ngày và những lời cầu nguyện của chúng tôi đã được nhậm lời vào ngày 22 tháng 10 năm 2026, khi Đức Cha Mark Anthony Pivarunas, CMRI, đã ân cần nhận lời giúp chúng tôi có các linh mục Công giáo, bắt đầu từ đại lễ Chúa Kitô Vua, ngày 25 tháng 10, và chúng tôi hết lòng biết ơn ngài! Deo gratias...+</strong></p>
+<p><br></p>
+<p><strong>Chúng tôi tuyên xưng mọi tín điều và giáo lý của Giáo Hội Công Giáo, như các Đức Giáo Hoàng chân chính đã giảng dạy cho đến khi Đức Giáo Hoàng Piô XII qua đời năm 1958, trước khi Giáo Hội Mới hay Giáo Hội của Công đồng Vaticanô II được thiết lập. Chúng tôi cầu nguyện cho sớm có một vị Giáo Hoàng chân chính và thánh thiện, và chúng tôi cầu nguyện và khuyến khích người khác lần hạt Mân Côi mỗi ngày và mang Áo Đức Bà Núi Cát Minh (áo nâu): một y phục ân sủng cho phần rỗi các linh hồn trong Giáo Hội Công Giáo của Chúa Giêsu Kitô, Đấng hiển trị nhờ lòng sùng kính chân thật Trái Tim Vô Nhiễm Đức Mẹ Maria và Thánh Giuse...+</strong></p>
+<p><br></p>
+<p><strong>“Một Chúa, một đức tin, một phép rửa” [Êphêsô 4, 5]</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% for item in site.data.about.summaries %}
+{%- assign odd = forloop.index0 | modulo: 2 %}
+{% if odd == 0 %}{% include summary-band.html item=item panel=true %}{% else %}{% include summary-band.html item=item reverse=true %}{% endif %}
+{% endfor %}
+
+{% include donate-band.html %}

@@ -1,9 +1,10 @@
 <footer class="site-footer">
   <div class="container">
-    <p class="footer-copy">Copyright &copy; {{ site.time | date: "%Y" }} {{ site.chapel.legal_name }} - All Rights Reserved.</p>
+    <p class="footer-copy">Copyright &copy; {{ site.time | date: "%Y" }} {{ site.chapel.legal_name }} - {{ t.rights }}</p>
     <p class="footer-address">{{ site.chapel.address }} &middot; <a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }}</p>
     <ul class="footer-nav">
-      {%- for item in site.data.navigation.footer %}
+      {%- comment %} nav: this language's menus (lang.html) {% endcomment %}
+      {%- for item in nav.footer %}
       {%- if item.url contains "://" %}
       <li><a href="{{ item.url }}" target="_blank" rel="noopener">{{ item.title }}</a></li>
       {%- else %}
@@ -11,5 +12,7 @@
       {%- endif %}
       {%- endfor %}
     </ul>
+    {%- comment %} English / Español (since 2026-12-15) {% endcomment %}
+    <p class="footer-lang" aria-label="{{ t.language }}">{% include lang-links.html %}</p>
   </div>
 </footer>

@@ -15,6 +15,12 @@
 #              opens in a new tab (other websites).
 #
 # Write "Holy Latin Mass" wherever the chapel's own words would say "Mass".
+#
+# The Spanish About page (/es/acerca-de/, since 2026-12-15) shows the same summaries with
+# their Spanish twins: label_es, title_es, text_es, image_alt_es, and each link's title_es
+# (and url_es, if the Spanish page should link elsewhere). Change a twin with its English.
+# Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
+# place of _es (title_vi, text_vi …); keep them in step with the English too.
 # ---------------------------------------------------------------------------
 summaries:
   - id: bishop-thuc
@@ -31,8 +37,15 @@ summaries:
     links:
       - title: "Read the Declaration"
         url: /documents/declaration-bishop-thuc/
+        title_vi: "Đọc bản tuyên bố (tiếng Anh)"
       - title: "Brief Biography (video)"
         url: https://www.youtube.com/watch?v=ZLAGCavIYUw
+        title_vi: "Tiểu sử vắn tắt (video tiếng Anh)"
+    label_vi: "Tuyên bố · München, 1982"
+    title_vi: "Đức Tổng Giám mục Ngô Đình Thục"
+    image_alt_vi: "Đức Tổng Giám mục Phêrô Máctinô Ngô Đình Thục cầm gậy và thánh giá"
+    text_vi: >-
+      Ngày 25 tháng 2 năm 1982, tại München, Đức Tổng Giám mục Phêrô Máctinô Ngô Đình Thục, Tổng Giám mục Huế, Việt Nam, đã tuyên bố Tòa Thánh của Giáo Hội Công Giáo tại Rôma đang trống ngôi. Ngài bác bỏ các nghi lễ mới được đưa vào sau Công đồng Vaticanô II, giữ vững Thánh Lễ Latinh của Thánh Piô V, và cam kết, với tư cách là một giám mục Công giáo, làm mọi điều cần thiết để Giáo Hội Công Giáo tồn tại vì phần rỗi đời đời của các linh hồn.
 
   - id: bishop-carmona
     label: "Letter · May 18, 1982"
@@ -49,6 +62,14 @@ summaries:
     links:
       - title: "Read His Letter on cmri.org"
         url: https://cmri.org/articles-on-the-traditional-catholic-faith/bishop-carmonas-defense-of-his-acceptance-of-episcopal-consecration/
+        title_vi: "Đọc thư của ngài trên cmri.org (tiếng Anh)"
+    # The Spanish summary doesn't quote the letter: it was written in Spanish, and cmri.org
+    # gives it in English; "necessity makes licit what is illicit" is said here without quotation marks.
+    label_vi: "Thư · Ngày 18 tháng 5 năm 1982"
+    title_vi: "Đức Cha Moisés Carmona"
+    image_alt_vi: "Đức Cha Moisés Carmona trong lễ phục ca đoàn, đeo thánh giá trước ngực"
+    text_vi: >-
+      Đức Cha Moisés Carmona, người Mễ Tây Cơ, được Đức Tổng Giám mục Thục tấn phong giám mục ngày 17 tháng 10 năm 1981. Trong lá thư “Bênh vực việc tấn phong giám mục của tôi”, ngài giải thích tại sao ngài đã nhận lãnh: Tòa Thánh trống ngôi từ khi Đức Giáo Hoàng Piô XII qua đời, các tín hữu xin các Bí tích Công giáo, và “sự cần thiết làm cho điều bất hợp lệ trở thành hợp lệ”, để việc kế vị tông đồ của các giám mục được tiếp nối. Năm 1991, ngài tấn phong giám mục cho Đức Cha Mark A. Pivarunas.
 
   - id: bishop-pivarunas
     label: "Superior General of the CMRI"
@@ -66,6 +87,12 @@ summaries:
     links:
       - title: "Biography and Pastoral Letters on cmri.org"
         url: https://cmri.org/priests-religious/superior-general-bishop-mark-a-pivarunas-cmri/
+        title_vi: "Tiểu sử và các thư mục vụ trên cmri.org (tiếng Anh)"
+    label_vi: "Bề trên Tổng quyền của CMRI"
+    title_vi: "Đức Cha Mark A. Pivarunas, CMRI"
+    image_alt_vi: "Đức Cha Mark A. Pivarunas đang thuyết trình, phía sau ngài là tượng Đức Mẹ Fatima"
+    text_vi: >-
+      Đức Cha Mark Anthony Pivarunas gia nhập Hội Dòng Đức Maria Vô Nhiễm Nữ Vương năm 1974, được thụ phong linh mục năm 1985, được bầu làm Bề trên Tổng quyền năm 1989, và được Đức Cha Moisés Carmona tấn phong giám mục ngày 24 tháng 9 năm 1991. Ngài đã sáng lập Chủng viện Mater Dei ở Omaha và đi khắp thế giới để ban Bí tích Thêm Sức và truyền chức, trung thành với khẩu hiệu của ngài *Animam pro ovibus ponere*, “Hy sinh mạng sống vì đoàn chiên”. Từ tháng 10 năm 2026, ngài đã ân cần gửi các linh mục Công giáo đến Nhà Nguyện chúng tôi.
 
   - id: cmri
     label: "Religious Congregation"
@@ -82,8 +109,15 @@ summaries:
     links:
       - title: "History of the CMRI on cmri.org"
         url: https://cmri.org/about-cmri/history-of-cmri/
+        title_vi: "Lịch sử CMRI trên cmri.org (tiếng Anh)"
       - title: "Visit cmri.org"
         url: https://cmri.org/
+        title_vi: "Truy cập cmri.org (tiếng Anh)"
+    label_vi: "Hội dòng"
+    title_vi: "CMRI"
+    image_alt_vi: "Huy hiệu của Hội Dòng Đức Maria Vô Nhiễm Nữ Vương: một tấm khiên trắng và xanh có vương miện, với các ngôi sao và chữ lồng tên Đức Maria dưới thánh giá"
+    text_vi: >-
+      Hội Dòng Đức Maria Vô Nhiễm Nữ Vương (CMRI) là một hội dòng gồm các linh mục, tu sĩ nam và nữ tu, được thành lập năm 1967 tại Coeur d’Alene, Idaho, để truyền bá sứ điệp của Đức Mẹ Fatima. Các linh mục của hội dòng phục vụ hơn 120 nơi cử hành Thánh Lễ Latinh tại Hoa Kỳ và ở nước ngoài, và các nữ tu dạy học trong các trường của hội dòng, tất cả để gìn giữ Đức Tin Công Giáo như đã được giảng dạy suốt 2.000 năm.
 
   - id: submission-to-the-magisterium
     label: "Letter to the Members · February 2026"
@@ -100,6 +134,12 @@ summaries:
     links:
       - title: "Read the Letter"
         url: /documents/submission-to-magisterium/
+        title_vi: "Đọc lá thư (tiếng Anh)"
+    label_vi: "Thư gửi các thành viên · Tháng 2 năm 2026"
+    title_vi: "Vâng phục Huấn Quyền"
+    image_alt_vi: "Trang đầu của lá thư “Dear Concerned Souls” ngày 6 tháng 2 năm 2026"
+    text_vi: >-
+      Vào lễ Đức Mẹ Dâng Chúa Giêsu trong Đền Thánh, ngày 2 tháng 2 năm 2026, Nhà Nguyện chúng tôi đã từ chối những điều kiện buộc phải bác bỏ Phép Rửa bằng lòng ước muốn, Phép Rửa bằng máu và việc tiết dục định kỳ, và đã vâng phục Huấn Quyền của Giáo Hội Công Giáo, trong khiêm nhường và noi gương Đức Mẹ. Lá thư này gửi các thành viên của Nhà Nguyện giải thích lý do, và xin quý vị cầu nguyện.
 
   # Our Lady of Fatima (since 2026-12-17, the user's request): the five links of the ☰ menu's
   # "Our Lady of Fatima" group, gathered here as one band and taken off the menus. The picture
@@ -120,11 +160,21 @@ summaries:
     links:
       - title: "Our Lady's Fatima Message"
         url: /documents/our-ladys-fatima-message/
+        title_vi: "Sứ điệp của Đức Mẹ tại Fatima (tiếng Anh)"
       - title: "The Sun Miracle and Josue 10:13"
         url: /documents/sun-miracle-10-13/
+        title_vi: "Phép Lạ Mặt Trời và Giôsuê 10, 13 (tiếng Anh)"
       - title: "Pope Urban VIII and Galileo"
         url: /documents/pope-urban-viii-galileo/
+        title_vi: "Đức Giáo Hoàng Urbanô VIII và Galilêô (tiếng Anh)"
       - title: "Was the Fatima Prayer Changed?"
         url: https://christianity.stackexchange.com/questions/69083/who-changed-the-fatima-prayer
+        title_vi: "Lời nguyện Fatima có bị thay đổi không? (tiếng Anh)"
       - title: "2026 Fatima Conference on cmri.org"
         url: https://cmri.org/about-cmri/fatima-apostolate/annual-fatima-conference/2026-fatima-conference-lectures-and-pontifical-high-mass/
+        title_vi: "Hội nghị Fatima 2026 trên cmri.org (tiếng Anh)"
+    label_vi: "Fatima, Bồ Đào Nha · 1917"
+    title_vi: "Đức Mẹ Fatima"
+    image_alt_vi: "Tượng Đức Mẹ Fatima giữa hoa hồng trắng trước bàn thờ chính của Nhà Nguyện chúng tôi"
+    text_vi: >-
+      Từ ngày 13 tháng 5 đến ngày 13 tháng 10 năm 1917, Đức Mẹ đã hiện ra sáu lần tại Fatima, Bồ Đào Nha, với ba trẻ chăn chiên: Lucia, Phanxicô và Giaxinta. Đức Mẹ xin lần chuỗi Mân Côi mỗi ngày, cầu nguyện và hy sinh cho các tội nhân, sửa đổi đời sống, và sùng kính Trái Tim Vô Nhiễm của Mẹ. Ngày 13 tháng 10, khoảng 70.000 người đã chứng kiến Phép Lạ Mặt Trời, nhắc nhở chúng ta về ngày mặt trời đứng yên theo lời Giôsuê, và về phán quyết của Tòa Thánh Vụ trong vụ Galilêô. CMRI được thành lập để truyền bá sứ điệp của Đức Mẹ, và hằng năm tổ chức Hội nghị Fatima.

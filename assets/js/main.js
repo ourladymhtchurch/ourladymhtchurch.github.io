@@ -128,7 +128,9 @@
         var name = (form.elements.name && form.elements.name.value || '').trim();
         var email = (form.elements.email && form.elements.email.value || '').trim();
         var message = (form.elements.message && form.elements.message.value || '').trim();
-        var subject = 'Message from ' + (name || 'a visitor') + ' (olmhtchurch.org)';
+        /* the subject's words: data-subject and data-visitor on the Spanish page (since 2026-12-15) */
+        var subject = (form.getAttribute('data-subject') || 'Message from') + ' ' +
+          (name || form.getAttribute('data-visitor') || 'a visitor') + ' (olmhtchurch.org)';
         var text = (message ? message + '\n\n' : '') + name + (email ? '\n' + email : '');
         var link = document.createElement('a');
         link.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);

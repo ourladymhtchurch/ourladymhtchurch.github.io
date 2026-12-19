@@ -1,0 +1,23 @@
+---
+layout: "default"
+title: "Dâng cúng"
+permalink: "/vi/dang-cung/"
+en_url: "/donation/"
+description: "Giúp đỡ Our Lady of the Most Holy Trinity Chapel."
+---
+{% comment %} The Vietnamese Donation page (since 2026-12-15; on the live site since 2026-12-19):
+the same picture and the same PayPal button as donation.html, with the appeal in Vietnamese
+(_includes/paypal-donate.html, donate_appeal in _data/i18n.yml). PayPal has no Vietnamese button,
+so its picture is the English one. {% endcomment %}
+<section class="section">
+  <div class="container">
+    <div class="grid grid--6-6">
+      <img src="{{ '/assets/img/donation-thanks.jpg' | relative_url }}" alt="“Thank you for your charity! May Almighty God the Most Holy Trinity bless you...+” (Cám ơn lòng bác ái của quý vị! Nguyện xin Thiên Chúa Toàn Năng, Ba Ngôi Chí Thánh, chúc lành cho quý vị...+)">
+      <div>
+        <h1 class="heading-logo">{{ site.chapel.legal_name }}</h1>
+        <h2 class="heading-middle heading-middle--display">Dâng cúng</h2>
+        {% include paypal-donate.html %}
+      </div>
+    </div>
+  </div>
+</section>

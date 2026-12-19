@@ -6,22 +6,31 @@ _data/notices.yml), and since 2026-12-01 by the videos under the latest sermon o
 home page (home_videos: in _data/sermons.yml). The fields are described at the top of
 _data/featured.yml.
   item  the card's entry
+On the Spanish pages (since 2026-12-15) the buttons are in Spanish (_data/i18n.yml) and the card
+shows the entry's Spanish twins when it has them: label_es, title_es, by_es, text_es, button_es,
+url_es; "Father" becomes "Padre".
 {%- endcomment -%}
+{%- include lang.html -%}
 {%- assign featured_item = include.item -%}
+{%- assign f_label = featured_item.label %}{% assign f_title = featured_item.title %}{% assign f_by = featured_item.by %}{% assign f_text = featured_item.text %}{% assign f_button = featured_item.button | default: t.open %}{% assign f_url = featured_item.url -%}
+{%- if lang != "en" -%}
+{%- assign f_label = featured_item[k_label] | default: f_label %}{% assign f_title = featured_item[k_title] | default: f_title %}{% assign f_text = featured_item[k_text] | default: f_text %}{% assign f_button = featured_item[k_button] | default: t.open %}{% assign f_url = featured_item[k_url] | default: f_url -%}
+{%- assign f_by = featured_item[k_by] | default: f_by %}{% for r in t.titles %}{% assign f_by = f_by | replace: r.from, r.to %}{% endfor %}
+{%- endif -%}
       <article class="tile{% if featured_item.wide %} tile--wide{% endif %}">
-        {% if featured_item.type == "video" and featured_item.file %}<video class="tile__video" controls preload="none" playsinline{% if featured_item.poster %} poster="{{ featured_item.poster | relative_url }}"{% endif %} aria-label="{{ featured_item.title | escape }}">
+        {% if featured_item.type == "video" and featured_item.file %}<video class="tile__video" controls preload="none" playsinline{% if featured_item.poster %} poster="{{ featured_item.poster | relative_url }}"{% endif %} aria-label="{{ f_title | escape }}">
           <source src="{{ featured_item.file | relative_url }}" type="video/mp4">
-          <a href="{{ featured_item.file | relative_url }}">Download the video</a>
+          <a href="{{ featured_item.file | relative_url }}">{{ t.download_video }}</a>
         </video>
-        {% elsif featured_item.type == "video" and featured_item.rumble_id %}{% include rumble-facade.html id=featured_item.rumble_id url=featured_item.rumble poster=featured_item.poster title=featured_item.title %}
-        {% elsif featured_item.type == "video" %}{% include youtube-facade.html id=featured_item.youtube start=featured_item.start title=featured_item.title %}
+        {% elsif featured_item.type == "video" and featured_item.rumble_id %}{% include rumble-facade.html id=featured_item.rumble_id url=featured_item.rumble poster=featured_item.poster title=f_title %}
+        {% elsif featured_item.type == "video" %}{% include youtube-facade.html id=featured_item.youtube start=featured_item.start title=f_title %}
         {% elsif featured_item.image %}<div class="tile__media"><img src="{{ featured_item.image | relative_url }}" alt="{{ featured_item.image_alt | escape }}" loading="lazy"></div>{% endif %}
         <div class="tile__body">
-          {% if featured_item.label %}<p class="tile__label">{{ featured_item.label }}</p>{% endif %}
-          <h3 class="tile__title">{{ featured_item.title }}</h3>
-          {% if featured_item.by %}<p class="tile__by">{{ featured_item.by }}</p>{% endif %}
-          {% if featured_item.text %}<p class="tile__text">{{ featured_item.text }}</p>{% endif %}
-          {% if featured_item.type == "video" and featured_item.audio %}<p class="tile__actions"><a class="btn btn--outline" href="{% if featured_item.audio contains '://' %}{{ featured_item.audio }}{% else %}{{ featured_item.audio | relative_url }}{% endif %}" target="_blank" rel="noopener">Listen (MP3)</a></p>{% endif %}
-          {% if featured_item.type == "link" and featured_item.url %}<p class="tile__actions"><a class="btn" href="{% if featured_item.url contains '://' %}{{ featured_item.url }}{% else %}{{ featured_item.url | relative_url }}{% endif %}"{% if featured_item.url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ featured_item.button | default: "Open" }}</a></p>{% endif %}
+          {% if f_label %}<p class="tile__label">{{ f_label }}</p>{% endif %}
+          <h3 class="tile__title">{{ f_title }}</h3>
+          {% if f_by %}<p class="tile__by">{{ f_by }}</p>{% endif %}
+          {% if f_text %}<p class="tile__text">{{ f_text }}</p>{% endif %}
+          {% if featured_item.type == "video" and featured_item.audio %}<p class="tile__actions"><a class="btn btn--outline" href="{% if featured_item.audio contains '://' %}{{ featured_item.audio }}{% else %}{{ featured_item.audio | relative_url }}{% endif %}" target="_blank" rel="noopener">{{ t.listen_mp3 }}</a></p>{% endif %}
+          {% if featured_item.type == "link" and f_url %}<p class="tile__actions"><a class="btn" href="{% if f_url contains '://' %}{{ f_url }}{% else %}{{ f_url | relative_url }}{% endif %}"{% if f_url contains '://' %} target="_blank" rel="noopener"{% endif %}>{{ f_button }}</a></p>{% endif %}
         </div>
       </article>

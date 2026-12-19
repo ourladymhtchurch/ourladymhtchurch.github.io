@@ -1,0 +1,6 @@
+{%- comment -%}
+"English · Español": the site's languages, each to this page in that language (or that
+language's home page), the current one marked (since 2026-12-15). Used in the menu
+(drawer.html) and the footer; lang-alternates.html sets lang_links.
+{%- endcomment -%}
+{%- for x in lang_links %}{% assign i = forloop.index0 | modulo: 2 %}{% if i == 0 %}{% assign l_code = x %}{% else %}{% unless forloop.index == 2 %} <span aria-hidden="true">&middot;</span> {% endunless %}<a href="{{ x | relative_url }}" hreflang="{{ l_code }}" lang="{{ l_code }}"{% if l_code == lang %} aria-current="true"{% endif %}>{{ site.data.i18n[l_code].lang_name }}</a>{% endif %}{% endfor -%}

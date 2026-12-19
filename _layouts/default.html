@@ -1,5 +1,7 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'en' }}">
+{% include lang.html -%}
+{% include lang-alternates.html -%}
+<html lang="{{ lang }}">
 {% include head.html %}
 <body>
 {% include header.html %}

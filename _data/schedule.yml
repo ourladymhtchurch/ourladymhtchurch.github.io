@@ -51,12 +51,26 @@
 #
 # Other sermons are in _data/sermons.yml; prayer intentions and quotes are in
 # _data/prayer.yml.
+#
+# The Spanish home page (/es/, since 2026-12-15) shows this same schedule in Spanish: the
+# dates, "Father" (Padre), "Holy Day of Obligation" (Día de precepto) and the buttons are
+# translated by themselves. For the rest, a line can have a Spanish twin, the same name with
+# _es at the end, which the Spanish page shows in its place: feast_es, note_es, highlight_es,
+# label_es, date_es, devotion title_es / url_es, a sermon's title_es / text_es, and
+# confessions_rosary_es, notice_es, alert_es, bulletins title_es and hymns_title_es, a hymn's
+# title_es / subtitle_es. When a line changes, change or delete its twin with it; without a
+# twin the Spanish page shows the English. The Spanish bulletin (_branding/bulletin-es.html)
+# has each week's feasts in Spanish.
+# Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
+# place of _es (title_vi, text_vi …); keep them in step with the English too.
 # ---------------------------------------------------------------------------
 
 confessions_rosary: "Confessions and Rosary 30 minutes before Holy Latin Mass"
+confessions_rosary_vi: "Xưng tội và Kinh Mân Côi 30 phút trước Thánh Lễ Latinh"
 
 bulletins:
   title: "Fourth Sunday of Advent, December 20, 2026"
+  title_vi: "Chúa Nhật thứ Tư Mùa Vọng, ngày 20 tháng 12 năm 2026"
   files:
     - title: "Bulletin in English"
       url: https://drive.google.com/file/d/1cdoeHs2sfNhAPgJ4imJE62iVS7fqY04L/view
@@ -82,13 +96,18 @@ bulletins:
   # where the organ begins it). A LibriVox recording of "O Come, O Come, Emmanuel"
   # was there too for a few hours; the user had it removed the same day.
   hymns_title: "Hymn for This Sunday"
+  hymns_title_vi: "Thánh ca cho Chúa Nhật này"
   hymns:
     - title: "Closing Hymn: Immaculate&nbsp;Mary"
       subtitle: "The Sacred Heart Singers, December&nbsp;8,&nbsp;2026"
+      title_vi: "Ca Kết Lễ: Immaculate&nbsp;Mary"
+      subtitle_vi: "Ca đoàn Sacred Heart Singers, ngày&nbsp;8 tháng&nbsp;12 năm&nbsp;2026"
       url: https://youtu.be/BOra_KwYt3Y?t=323
 
 notice: |
   On Sundays, after the Holy Latin Mass in Corpus Christi, Father travels to the new mission Our Lady of Mount Carmel Chapel (Nuestra Señora del Monte Carmelo Chapel) in San Antonio at the Candlewood Suites Airport to offer the Holy Latin Mass at 1 PM with Confessions at 12:30 PM. To confirm future dates and times, visit: [www.facebook.com/NSDMCC](https://www.facebook.com/NSDMCC) or email: <NSDMCC@proton.me>
+notice_vi: |
+  Vào các ngày Chúa Nhật, sau Thánh Lễ Latinh ở Corpus Christi, Cha đi đến họ đạo mới Our Lady of Mount Carmel Chapel (Nuestra Señora del Monte Carmelo Chapel) ở San Antonio, tại khách sạn Candlewood Suites Airport, để dâng Thánh Lễ Latinh lúc 1 giờ chiều, với Xưng tội lúc 12:30 trưa. Để biết chắc ngày giờ sắp tới, xin xem: [www.facebook.com/NSDMCC](https://www.facebook.com/NSDMCC) hoặc gửi email: <NSDMCC@proton.me>
 
 priests:
   - name: "Rev. Father Adam Joseph Craig, CMRI"
@@ -112,42 +131,53 @@ masses:
     time: "6:00 PM"
     label: "UPDATE:"
     feast: "Ember Saturday of Advent (St. Urban V, PC)"
+    feast_vi: "Thứ Bảy Bốn Mùa trong Mùa Vọng (Thánh Urbanô V, Giáo hoàng, Hiển tu)"
     celebrant: "Rev. Father Martin Marie Sentman, CMRI"
   - date: "Sunday, December 20, 2026"
     time: "8:00 AM"
     feast: "Fourth Sunday of Advent (St. Dominic of Silos, Ab)"
+    feast_vi: "Chúa Nhật thứ Tư Mùa Vọng (Thánh Đaminh thành Silos, Viện phụ)"
     celebrant: "Rev. Father Martin Marie Sentman, CMRI"
   - date: "Thursday, December 24, 2026"
     time: "4:00 PM"
     feast: "Vigil of the Nativity of Our Lord Jesus Christ"
+    feast_vi: "Vọng Lễ Giáng Sinh của Chúa Giêsu Kitô"
     celebrant: "Rev. Father Brendan Hughes, CMRI"
   - date: "Friday, December 25, 2026"
     highlight: "Holy Day of Obligation"
     time: "8:00 AM"
     feast: "Nativity of Our Lord Jesus Christ (St. Anastasia, M)"
+    feast_vi: "Lễ Chúa Giêsu Kitô Giáng Sinh (Thánh Anastasia, Tử đạo)"
     celebrant: "Rev. Father Brendan Hughes, CMRI"
   - date: "Saturday, December 26, 2026"
     time: "8:00 AM"
     feast: "St. Stephen, Protomartyr"
+    feast_vi: "Thánh Têphanô, Tử đạo Tiên khởi"
     celebrant: "Rev. Father Brendan Hughes, CMRI"
   - date: "Sunday, December 27, 2026"
     time: "8:00 AM"
     feast: "St. John, Apostle and Evangelist"
+    feast_vi: "Thánh Gioan, Tông đồ và Thánh sử"
     celebrant: "Rev. Father Brendan Hughes, CMRI"
   - date: "Friday, January 1, 2027"
     highlight: "Holy Day of Obligation"
     time: "8:00 AM"
     feast: "Circumcision of Our Lord"
+    feast_vi: "Lễ Chúa Chịu Cắt Bì"
     celebrant: "Rev. Father Adam Joseph Craig, CMRI"
     note: "After the Holy Latin Mass: Adoration and Benediction of the Most Blessed Sacrament."
+    note_vi: "Sau Thánh Lễ Latinh: Chầu và Phép Lành Mình Thánh Chúa."
   - date: "Saturday, January 2, 2027"
     time: "8:00 AM"
     feast: "Blessed Virgin Mary on Saturday (St. Gaspar del Bufalo, C)"
+    feast_vi: "Đức Mẹ ngày thứ Bảy (Thánh Gaspar del Bufalo, Hiển tu)"
     devotion:
       title: "First Saturday Immaculate Heart of Mary Devotion"
+      title_vi: "Việc sùng kính Trái Tim Vô Nhiễm Đức Mẹ ngày Thứ Bảy Đầu Tháng"
       url: "/documents/our-ladys-fatima-message/#first-saturday-devotion"
     celebrant: "Rev. Father Adam Joseph Craig, CMRI"
   - date: "Sunday, January 3, 2027"
     time: "8:00 AM"
     feast: "Holy Name of Jesus (St. Genevieve, V)"
+    feast_vi: "Thánh Danh Chúa Giêsu (Thánh Genoveva, Đồng trinh)"
     celebrant: "Rev. Father Adam Joseph Craig, CMRI"
