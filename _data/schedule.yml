@@ -55,6 +55,8 @@
 
 confessions_rosary: "Confessions and Rosary 30 minutes before Holy Latin Mass"
 
+alert: "Sorry for today's Holy Latin Mass cancellation."
+
 bulletins:
   title: "Fourth Sunday of Advent, December 20, 2026"
   files:
@@ -108,10 +110,6 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
-  - date: "Friday, December 18, 2026"
-    time: "6:30 PM"
-    feast: "Ember Friday of Advent (Expectation of the Blessed Virgin Mary)"
-    celebrant: "Rev. Father Martin Marie Sentman, CMRI"
   - date: "Saturday, December 19, 2026"
     time: "8:00 AM"
     feast: "Ember Saturday of Advent (St. Urban V, PC)"
