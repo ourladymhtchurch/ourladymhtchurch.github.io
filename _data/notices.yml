@@ -33,7 +33,18 @@ updated: "Updated 12.18.26, Ember Friday, Expectation of the Blessed Virgin Mary
 # _data/featured.yml. Empty list ([]) for none. The first: the Catholic Family
 # Podcast's "Our Lady of Guadalupe", for her feast day; on December 13 the user had it
 # moved under The Liturgical Year card (videos: in _data/liturgical_year.yml).
-updated_videos: []
+updated_videos:
+  # Added 2026-12-18 at the user's request ("Please put this under the dateline: Christ Renews
+  # His Life in the Mass — Fr. Martin von Cochem (Audiobook, Ch. 6)"): the sixth video of the
+  # InPrincipio Podcast's audiobook playlist of Fr. Cochem's book (list
+  # PLZKdyYnV_bkgm1BUAsp5JndFfo4WZABrF); "Mass" is the chapter's own title.
+  - type: video
+    wide: true
+    label: "Audiobook, Ch. 6"
+    title: "Christ Renews His Life in the Mass"
+    by: "Fr. Martin von Cochem"
+    text: "Video by the InPrincipio Podcast."
+    youtube: Ipf8ZsnSEc0
 
 article:
   title: "Saint Andrew Christmas Novena"
