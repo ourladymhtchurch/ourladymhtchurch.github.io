@@ -8,6 +8,10 @@ Usage: {% include resource-card.html item=item %}, item from _data/resources.yml
 A YouTube card shows the video's own thumbnail (from i.ytimg.com, as the home page's video
 cards do); a card with neither picture nor video gets a brown cover with its "cover" words and
 a small drawing for its kind (_includes/resource-icon.html). Styles: _sass/olmht/_documents.scss.
+A document written in another language (content_lang: ja or vi in its front matter, since
+2026-12-19: the Penny Catechism in Japanese and Vietnamese) gives its title and cover that
+language, so browsers use its letters and the styles its fonts; title_lang does the same for
+any other card.
 {%- endcomment -%}
 {%- assign it = include.item -%}
 {%- assign d = nil -%}
@@ -32,16 +36,17 @@ a small drawing for its kind (_includes/resource-icon.html). Styles: _sass/olmht
 {%- else -%}
   {%- assign c_source = it.source | default: "On this site" -%}
 {%- endif -%}
+{%- assign c_title_lang = it.title_lang | default: d.content_lang -%}
 <article class="resource-card"{% if it.id %} id="{{ it.id }}"{% endif %}>
   {%- if it.youtube %}
   <span class="resource-card__thumb resource-card__thumb--video"><img src="https://i.ytimg.com/vi/{{ it.youtube }}/hqdefault.jpg" alt="" width="480" height="360" loading="lazy"><span class="resource-card__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg></span></span>
   {%- elsif c_image %}
   <span class="resource-card__thumb{% if it.frame %} resource-card__thumb--framed{% endif %}"><img src="{{ c_image | relative_url }}" alt="" loading="lazy"{% if it.image_position %} style="object-position: {{ it.image_position }}"{% endif %}></span>
   {%- else %}
-  <span class="resource-card__thumb resource-card__cover">{% include resource-icon.html kind=c_kind %}<span class="resource-card__cover-title">{{ it.cover | default: c_title }}</span></span>
+  <span class="resource-card__thumb resource-card__cover">{% include resource-icon.html kind=c_kind %}<span class="resource-card__cover-title"{% if c_title_lang %} lang="{{ c_title_lang }}"{% endif %}>{{ it.cover | default: c_title }}</span></span>
   {%- endif %}
   <p class="resource-card__kind">{{ c_kind }} · {{ c_source }}{% if it.language %} · In {{ it.language }}{% endif %}</p>
-  <h3 class="resource-card__title">
+  <h3 class="resource-card__title"{% if c_title_lang %} lang="{{ c_title_lang }}"{% endif %}>
     {%- if external -%}
     <a class="resource-card__link" href="{{ c_url }}" target="_blank" rel="noopener">{{ c_title }}<svg class="resource-card__out" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9 2h5v5h-1.6V4.7L7.6 9.5 6.5 8.4l4.8-4.8H9zM3 4h4v1.6H4.6v5.8h5.8V9H12v4H3z"/></svg><span class="visually-hidden"> (opens in a new tab)</span></a>
     {%- else -%}

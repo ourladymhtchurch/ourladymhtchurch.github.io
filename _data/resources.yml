@@ -54,7 +54,7 @@
 - id: catechisms
   old_ids: [catechisms-english, catecismos-español]
   title: Catechisms
-  description: Instruction in Christian doctrine, in English and in Spanish.
+  description: Instruction in Christian doctrine, in English, Spanish, Japanese and Vietnamese.
   items:
     - title: "Baltimore Catechism No. 2"
       url: https://www.cmri.org/baltimore-catechism-no-2/
@@ -73,6 +73,14 @@
       kind: Audio
       source: YouTube
       summary: "The whole Penny Catechism read aloud, a LibriVox recording."
+    # The Penny Catechism translated for the chapel (2026-12-19, the user's request): documents of
+    # this site whose title and text are in Japanese and Vietnamese (content_lang in their front matter)
+    - doc: penny-catechism-japanese
+      language: Japanese
+      cover: "公教要理"
+    - doc: penny-catechism-vietnamese
+      language: Vietnamese
+      cover: "Sách Giáo Lý"
     # Gone from YouTube on 2026-12-17 ("Penny Catechism Audio 2"); the audiobook above is complete:
     # - title: "Penny Catechism Audio 2"
     #   url: https://www.youtube.com/watch?v=j2XsE9p7JGo

@@ -12,6 +12,9 @@ Document layout. Front matter options:
   text_align:     center (optional)
   theme:          brown (optional colored section)
   pdf / pdf_title / pdf_thumb / pdf_link_text: embedded PDF viewer
+  content_lang:   the language of the title and text when it isn't English, as a language code
+                  (ja, vi), so browsers and the styles use that language's letters and fonts (the
+                  Penny Catechism in Japanese and Vietnamese, since 2026-12-19)
   about:          the id of this document's summary on the About page (_data/about.yml),
                   e.g. bishop-thuc. The page then opens with a light gray title band
                   ("About" above the title, the summary line under it), shows the
@@ -32,6 +35,8 @@ text ("More in ...").
     {%- endif -%}
   {%- endfor -%}
 {%- endfor -%}
+{%- assign lang_attr = "" -%}
+{%- if page.content_lang %}{% capture lang_attr %} lang="{{ page.content_lang }}"{% endcapture %}{% endif -%}
 {%- assign title_class = "section-title" -%}
 {%- if page.title_style == "large" %}{% assign title_class = "section-title section-title--large" %}
 {%- elsif page.title_style == "plain" %}{% assign title_class = "section-title section-title--plain" %}{% endif -%}
@@ -53,7 +58,7 @@ text ("More in ...").
 <section class="section section--panel doc-header">
   <div class="container">
     <p class="eyebrow"><a href="{{ about_url }}">About</a></p>
-    <h1 class="section-title doc-header__title">{{ page.title }}</h1>
+    <h1 class="section-title doc-header__title"{{ lang_attr }}>{{ page.title }}</h1>
     {% if page.summary %}<p class="doc-header__summary">{{ page.summary }}</p>{% endif %}
   </div>
 </section>
@@ -63,7 +68,7 @@ text ("More in ...").
   <div class="container">
     {% unless page.about %}
     {% if home %}<p class="eyebrow"><a href="{{ '/resources/' | relative_url }}#{{ home.id }}">{{ home.title }}</a></p>{% endif %}
-    <h1 class="{{ title_class }}">{{ page.title }}</h1>
+    <h1 class="{{ title_class }}"{{ lang_attr }}>{{ page.title }}</h1>
     {% endunless %}
 
     {% if page.about and page.image %}
@@ -72,7 +77,7 @@ text ("More in ...").
       <div>
         {% if page.subtitle %}<h2 class="{{ subtitle_class }}">{{ page.subtitle }}</h2>{% endif %}
         {% if page.intro %}<p class="text text--md text--ink document-intro">{{ page.intro }}</p>{% endif %}
-        <div class="{{ text_class }}">
+        <div class="{{ text_class }}"{{ lang_attr }}>
 {{ content }}
         </div>
       </div>
@@ -83,7 +88,7 @@ text ("More in ...").
       <div>
         {% if page.subtitle %}<h2 class="{{ subtitle_class }}">{{ page.subtitle }}</h2>{% endif %}
         {% if page.intro %}<p class="text text--md text--ink document-intro">{{ page.intro }}</p>{% endif %}
-        <div class="{{ text_class }}">
+        <div class="{{ text_class }}"{{ lang_attr }}>
 {{ content }}
         </div>
       </div>
@@ -93,7 +98,7 @@ text ("More in ...").
     <div class="narrow">
       {% if page.subtitle %}<h2 class="{{ subtitle_class }}">{{ page.subtitle }}</h2>{% endif %}
       {% if page.intro %}<p class="text text--md text--ink document-intro">{{ page.intro }}</p>{% endif %}
-      <div class="{{ text_class }}">
+      <div class="{{ text_class }}"{{ lang_attr }}>
 {{ content }}
       </div>
     </div>
@@ -126,7 +131,7 @@ text ("More in ...").
       {%- if r_url contains "://" %}
       <li><a href="{{ r_url }}" target="_blank" rel="noopener">{{ r_title }}</a></li>
       {%- else %}
-      <li><a href="{{ r_url | relative_url }}">{{ r_title }}</a></li>
+      <li><a href="{{ r_url | relative_url }}"{% if r_doc.content_lang %} lang="{{ r_doc.content_lang }}"{% endif %}>{{ r_title }}</a></li>
       {%- endif %}
       {%- endunless %}
       {%- endfor %}

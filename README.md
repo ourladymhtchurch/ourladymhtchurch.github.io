@@ -311,7 +311,9 @@ resources exactly as written.
   Markdown (`.md`) or HTML (`.html`) files both work. Optional settings: `title_style`
   (`large` or `plain`), `subtitle`, `subtitle_style` (`plain`, `plain-lg`), `image_position: right`,
   `intro`, `text_align: center`, `theme: brown`, and `pdf` (the PDF's Google Drive link) /
-  `pdf_title` / `pdf_thumb` / `pdf_link_text` to embed a PDF. The page appears at `/documents/<file-name>/`;
+  `pdf_title` / `pdf_thumb` / `pdf_link_text` to embed a PDF, and `content_lang` for a document
+  written in another language (`ja` or `vi`, as the Japanese and Vietnamese Penny Catechisms
+  have), so its title and text show in that language's letters and fonts. The page appears at `/documents/<file-name>/`;
   to list it on the Resources page, add `- doc: apostles-creed` to a section of
   `_data/resources.yml` (the document then names that section above its title, links back to
   it, and lists the section's other cards at the end). A document summarized on the About page also gets

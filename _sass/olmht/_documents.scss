@@ -132,3 +132,52 @@
 .related-list a:hover { color: var(--brown); }
 .related-all { margin-top: 20px; font-size: 15px; }
 .related-all a { color: var(--brown); text-decoration: none; border-bottom: 1px solid currentColor; }
+
+/* Words in Japanese or Vietnamese on the English pages (lang="ja" / lang="vi": the Penny
+   Catechism translations and their cards, since 2026-12-19). The site's fonts have no Japanese,
+   and PT Serif and Libre Baskerville no Vietnamese letters (as on the Vietnamese pages, in
+   _variables.scss). :where() keeps these rules weaker than any class, so a heading keeps its
+   own size and weight and only its font changes. */
+:where([lang="ja"]) {   /* the site's own font first, for the Latin letters and numbers in the text */
+  --font-body:    'PT Serif', 'Hiragino Mincho ProN', 'Yu Mincho', YuMincho, 'Noto Serif JP', serif;
+  --font-display: Baskerville, 'Libre Baskerville', 'Hiragino Mincho ProN', 'Yu Mincho', YuMincho, 'Noto Serif JP', serif;
+  font-family: var(--font-body);
+}
+:where([lang="vi"]) {
+  --font-body:    Georgia, 'Noto Serif', serif;
+  --font-display: Baskerville, Georgia, 'Noto Serif', serif;
+  font-family: var(--font-body);
+}
+
+/* The Penny Catechism in Japanese and Vietnamese (_documents/penny-catechism-japanese.html and
+   penny-catechism-vietnamese.html): the title page, a box listing the chapters, the chapter and
+   section headings, and each question with its number, "問"/"Hỏi:" and "答"/"Thưa:". */
+.catechism-title { text-align: center; margin-bottom: 32px; }
+.catechism-title p + p { margin-top: 6px; }
+.catechism-title__name { font-size: 1.3em; font-weight: 700; color: var(--ink); }
+.catechism-title p.catechism-title__verse { margin-top: 20px; }
+.catechism-title p.catechism-title__approval { margin-top: 20px; font-size: 15px; line-height: 1.7; }
+.catechism-note { font-size: 16px; line-height: 1.8; background: var(--panel); border-radius: 10px; padding: 16px 20px; margin-bottom: 32px; }
+.catechism-toc { border: 1px solid var(--rule); border-radius: 10px; padding: 18px 22px; margin-bottom: 16px; }
+.catechism-toc__title { font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+.rich .catechism-toc ol { list-style: none; padding: 0; }
+.catechism-toc li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 5px 0; border-bottom: 1px dotted var(--rule); }
+.catechism-toc li:last-child { border-bottom: 0; }
+.catechism-toc__range { font-size: 15px; color: var(--gray); white-space: nowrap; }
+.rich .catechism-chapter {
+  font-size: 24px; font-weight: 700; text-align: center; color: var(--brown);
+  border-top: 1px solid var(--rule); padding-top: 36px; margin: 48px 0 24px; scroll-margin-top: 16px;
+}
+.catechism-chapter__n { display: block; font-size: 16px; color: var(--gray); margin-bottom: 2px; }
+.rich .catechism-section { font-size: 20px; text-align: center; color: var(--ink); margin: 36px 0 16px; scroll-margin-top: 16px; }
+.qa { position: relative; padding-left: 3.4em; margin-bottom: 18px; scroll-margin-top: 16px; }
+.qa__n { position: absolute; left: 0; width: 2.8em; text-align: right; font-weight: 700; color: var(--brown); font-variant-numeric: tabular-nums; }
+.qa__q { font-weight: 700; color: var(--ink); }
+.qa__a { margin-top: 2px; }
+.qa__label { font-weight: 700; color: var(--brown); margin-right: .45em; }
+@media (max-width: 559px) {
+  .catechism-note { padding: 14px 16px; }
+  .catechism-toc { padding: 14px 16px; }
+  .qa { padding-left: 2.9em; }
+  .qa__n { width: 2.4em; }
+}
