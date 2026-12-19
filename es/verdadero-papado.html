@@ -1,0 +1,54 @@
+---
+layout: "default"
+title: "Verdadero Papado"
+permalink: "/es/verdadero-papado/"
+en_url: "/true-papacy/"
+description: "Por qué Our Lady of the Most Holy Trinity Chapel sostiene que la Cátedra de San Pedro está vacante, con pláticas y escritos sobre el Papado, la gran apostasía y el llamado a un verdadero Papa."
+---
+{%- comment -%}
+The Spanish True Papacy page (since 2026-12-15): the English page (true-papacy.html) in Spanish,
+with the same picture and the same parts and items from _data/true_papacy.yml, shown with their
+Spanish twins (eyebrow_es, title_es, intro_es; label_es, title_es, text_es ...). The parts keep
+their English ids (#the-papacy ...), which the Spanish menus link to. The intro below is the
+English page's, translated: when it changes there, change it here. It doesn't quote Unam Sanctam
+in Spanish (it gives the definition in its own words, with the Latin); Luke 22:32 is only cited.
+{%- endcomment -%}
+{%- assign parts = site.data.true_papacy.parts -%}
+<section class="section">
+  <div class="container">
+    <h1 class="section-title">Verdadero Papado</h1>
+    <div class="grid grid--4-8 about-intro">
+      <img src="{{ '/assets/img/boniface-viii.jpg' | relative_url }}" alt="El Papa Bonifacio VIII con la tiara papal">
+      <div>
+        <h2 class="content-heading content-heading--lg">Donde está Pedro, allí está la Iglesia</h2>
+        <p class="about-summary__label">Ubi Petrus, ibi Ecclesia · San Ambrosio</p>
+        <div class="rich text text--md text--slate papacy-intro">
+<p>Somos católicos romanos, y creemos en el Papado tal como lo estableció Nuestro Señor Jesucristo. El Romano Pontífice es el sucesor de San Pedro, el Vicario de Cristo y la cabeza visible de la Iglesia, la roca sobre la cual Ella está edificada, y Nuestro Señor rogó por él para que no faltara su fe (Lucas 22, 32). El Papa Bonifacio VIII, aquí representado, definió en su bula <a href="{{ '/documents/unam-sanctam/' | relative_url }}"><em>Unam Sanctam</em></a> (1302; texto en inglés) que estar sometida al Romano Pontífice es absolutamente necesario para la salvación de toda criatura humana (<em>omnino esse de necessitate salutis</em>).</p>
+<p>Precisamente porque creemos esto, no podemos aceptar como Papas a los hombres que han pretendido el papado desde la muerte del Papa Pío XII en 1958. Porque las enseñanzas, los ritos litúrgicos y las disciplinas del Vaticano II contienen herejías contrarias a lo que la Iglesia Católica ha enseñado siempre durante 2,000 años, llegamos a la única conclusión lógica: Juan XXIII, Pablo VI, Juan Pablo I, Juan Pablo II, Benedicto XVI, Francisco I y León XIV son usurpadores ilegítimos del oficio papal, que no tuvieron, no tienen ni pueden tener autoridad papal. La Cátedra de San Pedro está vacante (<em>sede vacante</em>).</p>
+<p>Nuestra Capilla es atendida por sacerdotes de la Congregación María Reina Inmaculada (CMRI), enviados por Su Excelencia el Obispo Mark A. Pivarunas, CMRI, y la Posición Teológica de la CMRI explica la crisis actual en la Iglesia. Rezamos por que pronto haya un verdadero y santo Papa.</p>
+<p>A continuación, en tres partes, están las pláticas y los escritos que recomendamos sobre el Papado, sobre la gran apostasía anunciada para los últimos tiempos y sobre cómo la Iglesia puede volver a tener un verdadero Papa. Están en inglés; aquí se resume cada uno en español.</p>
+        </div>
+        <p class="about-summary__actions">
+          <a class="btn" href="https://www.cmri.org/about-cmri/theological-position-sede-vacante-span/" target="_blank" rel="noopener">La posición teológica de la CMRI</a>
+          {%- for part in parts %}
+          <a class="btn btn--outline" href="#{{ part.id }}">{{ part.eyebrow_es | default: part.eyebrow }}: {{ part.title_es | default: part.title }}</a>
+          {%- endfor %}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{% for part in parts %}
+<section class="section section--brown papacy-part" id="{{ part.id }}">
+  <div class="container">
+    <p class="eyebrow">{{ part.eyebrow_es | default: part.eyebrow }}</p>
+    <h2 class="section-title">{{ part.title_es | default: part.title }}</h2>
+    <div class="rich text text--md papacy-part__intro">{{ part.intro_es | default: part.intro | markdownify }}</div>
+  </div>
+</section>
+{% for item in part.items %}
+{%- assign odd = forloop.index0 | modulo: 2 %}
+{% if odd == 0 %}{% include summary-band.html item=item panel=true heading="h3" %}{% else %}{% include summary-band.html item=item reverse=true heading="h3" %}{% endif %}
+{% endfor %}
+{% endfor %}
+{% include donate-band.html %}

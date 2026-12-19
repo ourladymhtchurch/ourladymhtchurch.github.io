@@ -25,7 +25,9 @@
 intro:
   text: "\"There has been no other name given under heaven, except the name of Jesus, by which we can be saved. God has laid no other foundation of our salvation, of our perfection, and of our glory, except Jesus Christ. [...] If, then, we establish the solid devotion to our Blessed Lady, it is only to establish more perfectly the devotion to Jesus Christ, and to put forward an easy and secure means for finding Jesus Christ\""
   attribution: "Treatise on True Devotion to the Blessed Virgin, De Montfort, 1863, p. 38"
+  text_es: "\"No se nos ha dado bajo el cielo otro nombre, sino el nombre de Jesús, por el cual podamos ser salvos. Dios no ha puesto otro fundamento de nuestra salvación, de nuestra perfección y de nuestra gloria, sino a Jesucristo. [...] Si, pues, establecemos la sólida devoción a la Santísima Virgen, es solo para establecer más perfectamente la devoción a Jesucristo, y para proponer un medio fácil y seguro de hallar a Jesucristo\""
   text_vi: "\"Dưới gầm trời này, không có danh nào khác được ban cho để chúng ta phải nhờ vào danh đó mà được cứu độ, ngoài danh Chúa Giêsu. Thiên Chúa đã không đặt nền móng nào khác cho ơn cứu độ, cho sự trọn lành và cho vinh quang của chúng ta, ngoài Chúa Giêsu Kitô. [...] Vậy, nếu chúng ta thiết lập lòng sùng kính vững chắc đối với Đức Mẹ, thì chỉ là để thiết lập cách hoàn hảo hơn lòng sùng kính đối với Chúa Giêsu Kitô, và để đưa ra một phương thế dễ dàng và chắc chắn để gặp được Chúa Giêsu Kitô\""
+  attribution_es: "Tratado de la verdadera devoción a la Santísima Virgen, San Luis María de Montfort (traducción inglesa de 1863, p. 38; traducido del inglés)"
   attribution_vi: "Khảo luận về Lòng Sùng Kính Chân Thật Đối Với Đức Trinh Nữ Maria, Thánh Louis Marie de Montfort (bản dịch tiếng Anh năm 1863, tr. 38; dịch từ tiếng Anh)"
 
 items:
@@ -33,8 +35,22 @@ items:
     title: "Saint Andrew Christmas Novena"
     id: st-andrew-christmas-novena
     wide: true
+    group_es: "Adviento"
     group_vi: "Mùa Vọng"
+    title_es: "Novena de Navidad de San Andrés"
     title_vi: "Tuần Cửu Nhật Giáng Sinh kính Thánh Anrê"
+    text_es: |
+      **Aspiración**
+
+      Salve y bendita sea la hora y el momento en que el Hijo de Dios nació de la purísima Virgen María, a medianoche, en Belén, en el frío penetrante. En esa hora dígnate, ¡oh Dios mío!, oír mi oración y conceder mis deseos, por los méritos de Nuestro Salvador Jesucristo y de Su bendita Madre. Amén.
+
+      *Se cree piadosamente que quien rece la oración anterior quince veces al día, desde la fiesta de San Andrés (30 de noviembre) hasta la Navidad, obtendrá lo que pide.* (Lings, 1897, [p. 29](https://archive.org/details/ourfavoritenoven0000revd/page/29/mode/1up))
+
+      **Nihil Obstat:** Thomas L. Kinkead, *Censor Librorum*<br>
+      **Imprimatur:** +Michael Augustine, *Arzobispo de Nueva York*<br>
+      Nueva York, [6 de febrero de 1897](https://archive.org/details/ourfavoritenoven0000revd/page/n7/mode/1up)
+
+      Fuente: Lings, A. A. (Comp.). (1897). *Our favorite novenas*. Benziger Brothers. [https://archive.org/details/ourfavoritenoven0000revd](https://archive.org/details/ourfavoritenoven0000revd). La oración y la nota, traducidas del inglés.
     text_vi: |
       **Lời nguyện tắt**
 
@@ -64,14 +80,24 @@ items:
       - title: "St Andrew and the Christmas&nbsp;Novena"
         subtitle: "Video by the Catholic Family&nbsp;Podcast"
         url: "https://www.youtube.com/watch?v=K-m813WPz0U"
+        title_es: "San Andrés y la Novena de&nbsp;Navidad"
         title_vi: "Thánh Anrê và Tuần Cửu Nhật Giáng&nbsp;Sinh"
+        subtitle_es: "Video del Catholic Family&nbsp;Podcast, en&nbsp;inglés"
         subtitle_vi: "Video của Catholic Family&nbsp;Podcast, tiếng&nbsp;Anh"
 
   - group: "The Holy Rosary"
     title: "The Importance of the Daily Rosary for Our Times"
     youtube: eWWGWhkJ8BQ
+    group_es: "El santo rosario"
     group_vi: "Kinh Mân Côi"
+    title_es: "La importancia del rosario diario para nuestros tiempos"
     title_vi: "Tầm quan trọng của việc lần hạt Mân Côi mỗi ngày trong thời đại chúng ta"
+    text_es: |
+      **Por qué la Batalla de Lepanto es importante para nuestros tiempos: Nuestra Señora de las Victorias y la Batalla de Lepanto**
+
+      7 de octubre, fiesta del Santísimo Rosario de la Bienaventurada siempre Virgen María (Nuestra Señora de las Victorias en Lepanto, 1571)
+
+      *Video en inglés.*
     text_vi: |
       **Tại sao Trận Lepanto quan trọng cho thời đại chúng ta: Đức Mẹ Chiến Thắng và Trận Lepanto**
 
@@ -87,30 +113,47 @@ items:
     title: "The Secret of the Rosary (Full Audiobook)"
     youtube: Gv3wN35c1qc
     text: "By St. Louis Marie de Montfort"
+    group_es: "El santo rosario"
     group_vi: "Kinh Mân Côi"
+    title_es: "El Secreto del Rosario (audiolibro completo, en inglés)"
     title_vi: "Bí Mật Kinh Mân Côi (trọn bộ sách nói, tiếng Anh)"
+    text_es: "Por San Luis María Grignion de Montfort. En español: [El Secreto Admirable del Santísimo Rosario](http://dulcecorazondemaria.com/libros/El%20Secreto%20Admirable%20del%20Santo%20Rosario.pdf)."
     text_vi: "Của Thánh Louis Marie Grignion de Montfort. *Sách nói tiếng Anh.*"
 
   - group: "Our Lady"
     title: "Prophecy and Message from Our Lady of La Salette"
     youtube: 9iIuaEVrnZQ
+    group_es: "Nuestra Señora"
     group_vi: "Đức Mẹ"
+    title_es: "Profecía y mensaje de Nuestra Señora de La Salette"
     title_vi: "Lời tiên báo và sứ điệp của Đức Mẹ La Salette"
+    text_es: "*Video en inglés.*"
     text_vi: "*Video tiếng Anh.*"
 
   - group: "Our Lady"
     title: "True Devotion to Mary"
     youtube: dLBic3P1yLg
     text: "By St. Louis Marie de Montfort"
+    group_es: "Nuestra Señora"
     group_vi: "Đức Mẹ"
+    title_es: "La verdadera devoción a María"
     title_vi: "Lòng Sùng Kính Chân Thật Đối Với Đức Mẹ"
+    text_es: "Por San Luis María Grignion de Montfort. *Video en inglés.*"
     text_vi: "Của Thánh Louis Marie Grignion de Montfort. *Video tiếng Anh.*"
 
   - group: "Our Lady"
     title: "History of the Brown Scapular of Our Lady of Mount Carmel"
     youtube: cqBwFHaZV0w
+    group_es: "Nuestra Señora"
     group_vi: "Đức Mẹ"
+    title_es: "Historia del escapulario café de Nuestra Señora del Carmen"
     title_vi: "Lịch sử Áo Đức Bà Núi Cát Minh (áo nâu)"
+    text_es: |
+      **“¡Quien muera con este escapulario no padecerá el fuego eterno!”** *(Nuestra Señora a San Simón Stock)*
+
+      “Llévalo con devoción y con perseverancia: es mi vestido. Estar revestido de él significa que piensas continuamente en mí, y yo, a mi vez, siempre pienso en ti y te ayudo a asegurar la salvación eterna.”
+
+      *Traducido del inglés. Video en inglés.*
     text_vi: |
       **“Ai chết mà mang áo này sẽ không phải chịu lửa đời đời!”** *(Đức Mẹ nói với Thánh Simon Stock)*
 
@@ -125,8 +168,16 @@ items:
   - group: "The Holy Face"
     title: "The 8 Promises of Jesus to Devotees of His Most Holy Face"
     youtube: NpObk_ItTkA
+    group_es: "La Santa Faz"
     group_vi: "Thánh Nhan"
+    title_es: "Las 8 promesas de Jesús a los devotos de Su Santísima Faz"
     title_vi: "8 lời hứa của Chúa Giêsu cho những ai sùng kính Thánh Nhan Cực Thánh của Người"
+    text_es: |
+      **Aspiración al Padre Eterno, para rezarse con frecuencia durante el día**
+
+      Padre Eterno, te ofrecemos la Santa Faz de Jesús, cubierta de sangre, sudor, polvo y salivazos, en reparación por los crímenes de los comunistas, de los blasfemos y de los profanadores del Santo Nombre y del Día del Señor. Amén.
+
+      Fuente: Scanlan, (2012). *The Golden Arrow*. TAN Books. Traducida del inglés. *Video en inglés.*
     text_vi: |
       **Lời nguyện tắt dâng lên Chúa Cha Hằng Hữu, nên đọc nhiều lần trong ngày**
 
@@ -149,9 +200,20 @@ items:
     wide: true
     image: /assets/img/maria-bambina.jpg
     image_alt: "Statue of Santa Maria Bambina, the infant Mary, resting among white flowers before the altar"
+    group_es: "Modestia y pureza"
     group_vi: "Nết na và trong sạch"
+    title_es: "Proteger la pureza con la modestia: el Compromiso de Modestia"
     title_vi: "Bảo vệ đức trong sạch bằng sự nết na: Lời Hứa Nết Na"
+    image_alt_es: "La imagen de Santa María Bambina, la Virgen María niña, recostada entre flores blancas ante el altar"
     image_alt_vi: "Tượng Santa Maria Bambina, Đức Trinh Nữ Maria lúc còn thơ ấu, nằm giữa những bông hoa trắng trước bàn thờ"
+    text_es: |
+      **Nuestra Bendita siempre Virgen Reina y Madre, la INMACULADA CONCEPCIÓN, Santa María Bambina, ruega por nosotros...**
+
+      “Creo en la virtud de la modestia como guardiana de la castidad. Me comprometo a vivir y a luchar por los ideales de la virtud de la pureza y por la observancia de la modestia. En particular, me comprometo a vivir y a luchar por más decencia en la palabra impresa y hablada, y por una modestia semejante a la de María en el vestir y en el obrar. Prometo también dar ejemplo a mi familia y a mis compañeros, y hacer saber a los demás cuál es mi postura en estos asuntos, con la esperanza de llevarlos a una mayor pureza de vida. Espero mantener estos ideales cultivando una fuerte devoción personal al Sagrado Corazón de Jesús y al Inmaculado Corazón de María.” (Meyer, 1956, p. 42; traducido del inglés)
+
+      Amén +
+
+      Fuente: Meyer, A. G. (1956, 1 de mayo). *Decency and modesty* [Carta pastoral]. Archdiocese of Milwaukee. [https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
     text_vi: |
       **Lạy Đức Trinh Nữ Nữ Vương và là Mẹ diễm phúc của chúng con, Đấng VÔ NHIỄM NGUYÊN TỘI, Santa Maria Bambina, cầu cho chúng con...**
 

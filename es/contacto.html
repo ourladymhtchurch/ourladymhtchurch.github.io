@@ -1,0 +1,41 @@
+---
+layout: "default"
+title: "Contáctenos"
+permalink: "/es/contacto/"
+en_url: "/contact-us/"
+description: "Comuníquese con Our Lady of the Most Holy Trinity Chapel, en Corpus Christi, Texas."
+---
+{% comment %} The Spanish Contact Us page (since 2026-12-15), the English one (contact-us.html) translated.
+The form works the same way (assets/js/main.js): Send opens the visitor's email app with a message to
+site.chapel.email; data-subject and data-visitor give the subject line in Spanish. {% endcomment %}
+<section class="section">
+  <div class="container">
+    <h1 class="section-title section-title--plain">Contáctenos</h1>
+    <div class="grid grid--6-6">
+      <div>
+        <form id="contact-form" class="contact-form" data-mailto="{{ site.chapel.email }}" data-subject="Mensaje de" data-visitor="un visitante" novalidate>
+          <h2 class="heading-minor form-label">Mensaje:</h2>
+          <div class="field"><label class="visually-hidden" for="contact-name">Nombre</label><input id="contact-name" name="name" type="text" placeholder="Nombre*" required autocomplete="name"></div>
+          <div class="field"><label class="visually-hidden" for="contact-email">Correo electrónico</label><input id="contact-email" name="email" type="email" placeholder="Correo electrónico*" required autocomplete="email"></div>
+          <div class="field"><label class="visually-hidden" for="contact-message">Mensaje</label><textarea id="contact-message" name="message" rows="4" placeholder="Mensaje"></textarea></div>
+          <button class="button button--block" type="submit">Enviar</button>
+          <p class="form-note">El botón Enviar abre su aplicación de correo electrónico con su mensaje para <a href="mailto:{{ site.chapel.email }}">{{ site.chapel.email }}</a>.</p>
+          <p class="form-success" hidden>Gracias. Por favor, presione Enviar en su aplicación de correo electrónico para enviar su mensaje a la Capilla. Si no se abrió ninguna aplicación de correo, escriba a <a href="mailto:{{ site.chapel.email }}">{{ site.chapel.email }}</a> o llame al <a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }}.</p>
+        </form>
+      </div>
+      <div>
+        <h2 class="heading-logo">{{ site.title }}</h2>
+        <div class="rich text text--lg">
+<p>{{ site.chapel.address }}</p>
+<p><br></p>
+<p>Teléfono: <a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }}</p>
+<p>Correo electrónico: <a href="mailto:{{ site.chapel.email }}">{{ site.chapel.email }}</a></p>
+<p><br></p>
+<p>Profesamos la Fe católica, necesaria para la salvación, tal como se encuentra en el Credo de los Apóstoles y en los Credos Tridentino, Niceno y Atanasiano.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include donate-band.html %}

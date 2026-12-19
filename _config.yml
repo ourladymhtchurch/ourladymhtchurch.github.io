@@ -48,6 +48,10 @@ defaults:
     values: { layout: document }
   - scope: { path: "" }
     values: { layout: default }
+  # The Spanish pages (since 2026-12-15): every page in the es/ folder is in Spanish. Each
+  # names its English twin with en_url: (see _includes/lang.html and _data/i18n.yml).
+  - scope: { path: "es" }
+    values: { lang: es }
   # The Vietnamese pages (since 2026-12-15; on the live site since 2026-12-19, the user's
   # request): every page in the vi/ folder is in Vietnamese. Each names its English twin with
   # en_url:. "published: false" in a page's own front matter keeps it off the live site (a

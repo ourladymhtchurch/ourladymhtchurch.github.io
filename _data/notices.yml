@@ -61,8 +61,11 @@ article:
   url: "/#st-andrew-christmas-novena"
   # Spanish twins for the Spanish home page (since 2026-12-15): title_es, note_es, by_es,
   # url_es (the Spanish page's own card, /es/#…), and a link's title_es / subtitle_es.
+  title_es: "Novena de Navidad de San Andrés"
   title_vi: "Tuần Cửu Nhật Giáng Sinh kính Thánh Anrê"
+  note_es: "del 30 de noviembre hasta la Navidad"
   note_vi: "từ ngày 30 tháng 11 đến Lễ Giáng Sinh"
+  url_es: "/es/#st-andrew-christmas-novena"
   url_vi: /vi/#st-andrew-christmas-novena
   # A video to go with it, as a button under it (added 2026-12-01 at the user's
   # request, a link at first, then a button): the Catholic Family Podcast's
@@ -73,7 +76,9 @@ article:
     - title: "St Andrew and the Christmas&nbsp;Novena"
       subtitle: "Video by the Catholic Family&nbsp;Podcast"
       url: "https://www.youtube.com/watch?v=K-m813WPz0U"
+      title_es: "San Andrés y la Novena de&nbsp;Navidad"
       title_vi: "Thánh Anrê và Tuần Cửu Nhật Giáng&nbsp;Sinh"
+      subtitle_es: "Video del Catholic Family&nbsp;Podcast, en&nbsp;inglés"
       subtitle_vi: "Video của Catholic Family&nbsp;Podcast, tiếng&nbsp;Anh"
 
 # Father Netzel's sermon at his First Solemn High Mass (qKzSS7ftpis) and that

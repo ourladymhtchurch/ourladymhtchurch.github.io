@@ -29,13 +29,14 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | `_data/about.yml` | The summaries below the chapel's story on the About page (Bishop Thuc, Bishop Carmona, Bishop Pivarunas, the CMRI, Submission to the Magisterium, Our Lady of Fatima) |
 | `_data/true_papacy.yml` | The three parts of the True Papacy page and the talks and writings summarized in each |
 | `_data/navigation.yml` | The menus: the main menu (the row of links, and the ☰ menu on phones) and the footer links |
-| `_data/navigation_vi.yml` | The same menus for the Vietnamese pages (keep them in step) |
-| `_data/i18n.yml` | The small words of the layout (buttons, labels, "Next Holy Latin Mass" …) in English and Vietnamese |
+| `_data/navigation_es.yml`, `_data/navigation_vi.yml` | The same menus for the Spanish and Vietnamese pages (keep them in step) |
+| `_data/i18n.yml` | The small words of the layout (buttons, labels, "Next Holy Latin Mass" …) in English, Spanish and Vietnamese |
 | `_data/resources.yml` | **Resources page** (`/resources/`): its sections and their cards (documents of this site and links to other websites) |
 | `_documents/` | One file per document: creeds, catechisms, papal documents, Fatima, etc. (listed on the Resources page) |
 | `index.html` | Home page layout, the Chapel News text and the "New to the Chapel?" text |
 | `about.html`, `contact-us.html`, `donation.html`, `dress-code.html`, `parish-registration.html`, `calendar.html` | The other pages |
 | `resources.html`, `sermons.html`, `404.html` | The Resources page, Media page, not-found page |
+| `es/` | The Spanish pages (`/es/`): the home page and the Spanish twins of the pages above; see "The Spanish pages" |
 | `vi/` | The Vietnamese pages (`/vi/`): the home page and the Vietnamese twins of the pages above; see "The Vietnamese pages" |
 | `_layouts/`, `_includes/`, `_sass/` | The theme: page skeletons, reusable pieces, styles |
 | `assets/img`, `assets/fonts`, `assets/js` | Images, web fonts, menu script (the PDFs and MP3s are on Google Drive, see "MP3s and PDFs on Google Drive") |
@@ -337,6 +338,57 @@ resources exactly as written.
   it shows the PDF in Drive's own viewer, with a download link above it.
 - **Colors and fonts**: `_sass/olmht/_variables.scss` (the main brown can also be set with
   `theme_color` in `_config.yml`).
+
+## The Spanish pages
+
+Since December 19, 2026 the site has Spanish pages under **olmhtchurch.org/es/**: the home
+page (`es/index.html`) and Spanish twins of About (`/es/acerca-de/`), True Papacy
+(`/es/verdadero-papado/`), Dress Code (`/es/codigo-de-vestimenta/`), Media (`/es/multimedia/`),
+Resources (`/es/recursos/`; the Spanish Documents page, `/es/documentos/`, was merged into it on
+December 17, 2026, like the English one), Contact Us (`/es/contacto/`), Donation
+(`/es/donativos/`), Parish Registration (`/es/registro-parroquial/`) and the Church Calendar
+(`/es/calendario/`). Every page has an **English · Español** switch in the header,
+the ☰ menu and the footer, and the English home page has a **Página en español** button (with
+a small Spanish flag) beside Church Calendar. In Spanish, "Holy Latin Mass" is always
+**Santa Misa en latín** (since 2026-12-19, with "latín" in lowercase, as cmri.org writes "la Misa
+en latín").
+
+The Spanish pages use the **same data files** as the English ones, so a schedule change or a
+new video is made once. For the Spanish words, a line gets a twin with `_es` added to its
+name, beside it in the same block. Where the twin is missing, the English shows on the Spanish
+page, so nothing breaks if you forget. For example:
+
+```yaml
+  - date: "Sunday, December 20, 2026"
+    time: "8:00 AM"
+    feast: "Fourth Sunday of Advent"
+    feast_es: "Cuarto Domingo de Adviento"
+```
+
+Dates, days and priests' titles ("Rev. Father" becomes "Rvdo. P.", "Father" "Padre") are put
+into Spanish by themselves. With the daily and weekly updates:
+
+- `_data/notices.yml`: the date line (`updated`) has no Spanish twin: the Spanish home page
+  shows the English line, which the nightly update changes every day.
+- `_data/liturgical_year.yml`: the same for the video's `title` (its `by_es` and `text_es` stay).
+- `_data/schedule.yml`: each Mass's `feast` has a `feast_es` (and a `note` a `note_es`).
+- `_data/sermons.yml`: a new sermon gets `title_es` and `text_es`.
+- New cards in `featured.yml`, `devotions.yml`, `about.yml`, `true_papacy.yml` get `title_es`, `text_es` and so on;
+  each file's top comment lists its Spanish fields.
+- `_data/resources.yml`: a new section gets `title_es` and `description_es`, a new card
+  `title_es`, `summary_es` and `cover_es` (and `url_es` when it goes to a page that has a Spanish twin).
+
+Text written straight into a page (New to the Chapel?, Chapel News, the About story, the Dress
+Code page …) is written in Spanish in its twin in `es/`: when you change the English page,
+change the Spanish one too. Each English page names its twin in a comment at its top. Menus:
+`_data/navigation_es.yml` (keep it in step with `navigation.yml`).
+
+The documents themselves (papal documents, Bishop Thuc's declaration …) are not translated; the
+Spanish Resources page lists them with Spanish titles, marked "En inglés", or links cmri.org's
+own Spanish text where it has one (`url_es`: Archbishop Thuc's declaration, the Athanasian Creed,
+Bishop Pivarunas's pastoral letter on modesty, the Miraculous Medal). The Spanish follows the
+wording of cmri.org's Spanish pages ("Rvdo. P.", "Congregación María Reina Inmaculada", "Santa
+Misa en latín"), checked against them on December 19, 2026.
 
 ## The Vietnamese pages
 

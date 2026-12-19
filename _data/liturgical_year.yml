@@ -19,11 +19,12 @@ title: "Third Great Antiphon of Advent (December 19)"
 by: "From Dom Guéranger's The Liturgical Year"
 text: "Video by the InPrincipio Podcast."
 youtube: f2iBt-Lu-i8
-# Spanish and Vietnamese twins (since 2026-12-15; the Vietnamese pages on the live site since
-# 2026-12-19): by_es / by_vi and text_es / text_vi stay. The title has no twin, so those home
+# Spanish and Vietnamese twins (since 2026-12-15; on the live site since 2026-12-19): by_es / by_vi and text_es / text_vi stay. The title has no twin, so those home
 # pages show the English title, which the nightly update changes every day (it deletes a
 # title_es or title_vi left here, which would go stale).
+by_es: "Del Año Litúrgico de Dom Guéranger"
 by_vi: "Trích từ bộ Năm Phụng Vụ của Dom Guéranger"
+text_es: "Video del InPrincipio Podcast, en inglés."
 text_vi: "Video của InPrincipio Podcast, tiếng Anh."
 
 # More video cards under the day's video, in the same section (since 2026-12-13, the
@@ -47,7 +48,10 @@ groups:
         title: "Our Lady of Guadalupe"
         by: "Video by the Catholic Family Podcast"
         text: "For the Feast of Our Lady of Guadalupe, December 12."
+        title_es: "Nuestra Señora de Guadalupe"
         title_vi: "Đức Mẹ Guadalupe"
+        by_es: "Video del Catholic Family Podcast, en inglés"
         by_vi: "Video của Catholic Family Podcast, tiếng Anh"
+        text_es: "Para la fiesta de Nuestra Señora de Guadalupe, 12 de diciembre."
         text_vi: "Mừng Lễ Đức Mẹ Guadalupe, ngày 12 tháng 12."
         youtube: d8O5zd3Ry3Q

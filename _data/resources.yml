@@ -35,9 +35,10 @@
 #             the cover's small drawing follows the kind
 #   id:       an address for the card itself (/resources/#oath-of-fidelity), optional
 #
-# Spanish and Vietnamese (the /es/ and /vi/ Resources pages; /vi/ on the live site since 2026-12-19, /es/ held until reviewed): a section's
+# Spanish and Vietnamese (the /es/ and /vi/ Resources pages, on the live site since 2026-12-19): a section's
 # title_es / title_vi and description_es / description_vi; a card's title_es, summary_es,
-# cover_es and url_es (its Spanish twin page) and the same with _vi. A document's own
+# cover_es and url_es (its Spanish twin page, or since 2026-12-19 the same text in Spanish on
+# cmri.org, with kind_es when that is another kind of page) and the same with _vi. A document's own
 # title_es / summary_es (in its front matter) are used unless the card gives its own. Words
 # in another language than the page's are marked by the card's kind line ("En inglés",
 # "Tiếng Anh"): language is English unless the card says otherwise, and a card with a url_es /
@@ -53,21 +54,28 @@
 - id: catholic-creeds
   title: Catholic Creeds
   description: Professions of the Catholic Faith.
+  title_es: "Credos católicos"
   title_vi: "Các Kinh Tin Kính Công Giáo"
+  description_es: "Profesiones de la fe católica."
   description_vi: "Những lời tuyên xưng Đức Tin Công Giáo."
   items:
     - doc: profession-of-faith
       summary: "The profession of faith that Pope Pius IV prescribed after the Council of Trent."
+      summary_es: "La profesión de fe que el Papa Pío IV prescribió después del Concilio de Trento."
       summary_vi: "Bản tuyên xưng đức tin mà Đức Giáo Hoàng Piô IV truyền dạy sau Công đồng Triđentinô."
     - doc: athanasian-creed
+      url_es: https://www.cmri.org/indice-en-espanol/el-credo-atanasiano/
       summary: "The ancient creed on the Holy Trinity and the Incarnation that begins “Whosoever will be saved.”"
+      summary_es: "El antiguo credo sobre la Santísima Trinidad y la Encarnación que comienza “Todo el que quiera salvarse”."
       summary_vi: "Kinh Tin Kính cổ xưa về Chúa Ba Ngôi và mầu nhiệm Nhập Thể, bắt đầu bằng chữ Latinh “Quicumque vult”."
 
 - id: catechisms
   old_ids: [catechisms-english, catecismos-español]
   title: Catechisms
   description: Instruction in Christian doctrine, in English, Spanish, Japanese and Vietnamese.
+  title_es: "Catecismos"
   title_vi: "Sách Giáo Lý"
+  description_es: "Instrucción en la doctrina cristiana, en español, inglés, japonés y vietnamita."
   description_vi: "Học hỏi giáo lý Kitô giáo, bằng tiếng Việt, tiếng Anh, tiếng Tây Ban Nha và tiếng Nhật."
   items:
     - title: "Baltimore Catechism No. 2"
@@ -75,16 +83,22 @@
       kind: Website
       cover: "Baltimore Catechism No. 2"
       summary: "The classic American catechism, lesson by lesson, on the CMRI's website."
+      title_es: "Catecismo de Baltimore n.º 2"
       title_vi: "Sách Giáo Lý Baltimore số 2"
+      cover_es: "Catecismo de Baltimore n.º 2"
       cover_vi: "Giáo Lý Baltimore số 2"
+      summary_es: "El clásico catecismo estadounidense, lección por lección, en el sitio de la CMRI."
       summary_vi: "Sách giáo lý cổ điển của Hoa Kỳ, từng bài một, trên trang web của CMRI."
     - title: "Baltimore Catechism No. 3"
       url: https://archive.org/download/BALTIMORECATECHISM/BALTIMORE_CATECHISM.pdf
       kind: PDF
       cover: "Baltimore Catechism No. 3"
       summary: "The fullest edition of the Baltimore Catechism, as a PDF."
+      title_es: "Catecismo de Baltimore n.º 3"
       title_vi: "Sách Giáo Lý Baltimore số 3"
+      cover_es: "Catecismo de Baltimore n.º 3"
       cover_vi: "Giáo Lý Baltimore số 3"
+      summary_es: "La edición más completa del Catecismo de Baltimore, en PDF."
       summary_vi: "Ấn bản đầy đủ nhất của Sách Giáo Lý Baltimore, dạng PDF."
     - doc: penny-catechism-pdf
     - title: "The Penny Catechism (audiobook)"
@@ -93,7 +107,9 @@
       kind: Audio
       source: YouTube
       summary: "The whole Penny Catechism read aloud, a LibriVox recording."
+      title_es: "Penny Catechism (audiolibro)"
       title_vi: "Penny Catechism (sách nói)"
+      summary_es: "Todo el Penny Catechism leído en voz alta, una grabación de LibriVox."
       summary_vi: "Toàn bộ sách Penny Catechism được đọc thành tiếng, bản ghi âm của LibriVox."
     # The Penny Catechism translated for the chapel (2026-12-19, the user's request): documents of
     # this site whose title and text are in Japanese and Vietnamese (content_lang in their front matter)
@@ -111,14 +127,18 @@
       kind: Website
       cover: "Catechism of Trent"
       summary: "The Catechism of the Council of Trent for parish priests, issued under Pope St. Pius V."
+      title_es: "Catecismo Romano del Concilio de Trento"
       title_vi: "Sách Giáo Lý Rôma của Công đồng Triđentinô"
+      cover_es: "Catecismo de Trento"
       cover_vi: "Giáo Lý Triđentinô"
+      summary_es: "El Catecismo del Concilio de Trento para los párrocos, publicado bajo el Papa San Pío V."
       summary_vi: "Sách Giáo Lý của Công đồng Triđentinô dành cho các cha xứ, được ban hành dưới thời Đức Giáo Hoàng Thánh Piô V."
     - doc: catecismo-mons-carmona
       title: "Catecismo Católico para la Primera Comunión (Mons. Moisés Carmona)"
       language: Spanish
       summary: "Bishop Moisés Carmona's catechism for First Holy Communion, with the PDF."
       title_vi: "Sách Giáo Lý Công Giáo cho Lễ Rước Lễ Lần Đầu (Đức Cha Moisés Carmona)"
+      summary_es: "El catecismo de Mons. Moisés Carmona para la Primera Comunión, con el PDF."
       summary_vi: "Sách giáo lý của Đức Cha Moisés Carmona để dọn mình Rước Lễ Lần Đầu, kèm bản PDF."
     - title: "Catecismo Romano del Concilio de Trento"
       url: https://www.mercaba.org/Catecismo/ROMANO/catecismo_romano_concilio_Trento.htm
@@ -127,12 +147,15 @@
       cover: "Catecismo Romano"
       summary: "The Catechism of the Council of Trent in Spanish."
       title_vi: "Sách Giáo Lý Rôma của Công đồng Triđentinô"
+      summary_es: "El Catecismo del Concilio de Trento en español."
       summary_vi: "Sách Giáo Lý của Công đồng Triđentinô bằng tiếng Tây Ban Nha."
 
 - id: holy-scripture
   title: Holy Scripture
   description: The Douay-Rheims Bible and Father Haydock's commentary.
+  title_es: "Sagrada Escritura"
   title_vi: "Thánh Kinh"
+  description_es: "La Biblia Douay-Rheims y el comentario del Padre Haydock."
   description_vi: "Bản Thánh Kinh Douay-Rheims và bản chú giải của Cha Haydock."
   items:
     - title: "Holy Bible – Douay-Rheims"
@@ -140,22 +163,30 @@
       kind: Website
       cover: "Holy Bible"
       summary: "The Douay-Rheims Bible with Bishop Challoner's notes, online and searchable."
+      title_es: "Santa Biblia, versión Douay-Rheims"
       title_vi: "Thánh Kinh, bản Douay-Rheims"
+      cover_es: "Santa Biblia"
       cover_vi: "Thánh Kinh"
+      summary_es: "La Biblia Douay-Rheims con las notas del Obispo Challoner, en línea y con buscador."
       summary_vi: "Thánh Kinh Douay-Rheims với các chú thích của Đức Giám mục Challoner, đọc trực tuyến và có thể tìm kiếm."
     - title: "Haydock Bible Commentary"
       url: https://web.archive.org/web/20160405100303/http://haydock1859.tripod.com/id94.html
       kind: Website
       cover: "Haydock Commentary"
       summary: "Father George Leo Haydock's commentary on the Douay-Rheims Bible (1859 edition), an archived copy."
+      title_es: "Comentario bíblico de Haydock"
       title_vi: "Chú giải Thánh Kinh của Haydock"
+      cover_es: "Comentario de Haydock"
       cover_vi: "Chú Giải Haydock"
+      summary_es: "El comentario del Padre George Leo Haydock sobre la Biblia Douay-Rheims (edición de 1859), copia archivada."
       summary_vi: "Bản chú giải Thánh Kinh Douay-Rheims của Cha George Leo Haydock (ấn bản năm 1859), bản lưu trữ."
 
 - id: holy-latin-mass
   title: The Holy Latin Mass
   description: Missals to follow the Holy Latin Mass in Latin and English.
+  title_es: "La Santa Misa en latín"
   title_vi: "Thánh Lễ Latinh"
+  description_es: "Misales en latín y en inglés para seguir la Santa Misa en latín."
   description_vi: "Sách lễ bằng tiếng Latinh và tiếng Anh để theo dõi Thánh Lễ Latinh."
   items:
     - title: "The Tridentine Mass (Missal)"
@@ -163,23 +194,31 @@
       kind: Website
       cover: "Latin-English Missal"
       summary: "A Latin-English missal of the Holy Latin Mass, online."
+      title_es: "Misal tridentino"
       title_vi: "Sách lễ Triđentinô"
+      cover_es: "Misal latín-inglés"
       cover_vi: "Sách Lễ Latinh-Anh"
+      summary_es: "Un misal latín-inglés de la Santa Misa en latín, en línea."
       summary_vi: "Sách lễ Latinh-Anh của Thánh Lễ Latinh, đọc trực tuyến."
     - title: "1937 Latin-English Missal (Fr. Lasance)"
       url: https://www.ccwatershed.org/pdfs/km0_misc-tome_1937_fr_lasance_missal/download/
       kind: PDF
       cover: "1937 Missal"
       summary: "Father F. X. Lasance's Latin-English missal of 1937, as a PDF."
+      title_es: "Misal latín-inglés de 1937 (P. Lasance)"
       title_vi: "Sách lễ Latinh-Anh năm 1937 (Cha Lasance)"
+      cover_es: "Misal de 1937"
       cover_vi: "Sách Lễ 1937"
+      summary_es: "El misal latín-inglés del Padre F. X. Lasance, de 1937, en PDF."
       summary_vi: "Sách lễ Latinh-Anh năm 1937 của Cha F. X. Lasance, dạng PDF."
 
 - id: prayer-and-devotion
   old_ids: [prayer-scripture-and-spiritual-reading]
   title: Prayer and Devotion
   description: Aids to confession and prayer, the Holy Rosary and the sacramentals.
+  title_es: "Oración y devoción"
   title_vi: "Cầu nguyện và sùng kính"
+  description_es: "Ayudas para la confesión y la oración, el santo rosario y los sacramentales."
   description_vi: "Những trợ giúp cho việc xưng tội và cầu nguyện, Kinh Mân Côi và các á bí tích."
   items:
     - doc: examination-of-conscience
@@ -188,24 +227,33 @@
       kind: Website
       cover: "Holy Rosary"
       summary: "The prayers of the Holy Rosary in Latin and English."
+      title_es: "El santo rosario en latín y en inglés"
       title_vi: "Kinh Mân Côi bằng tiếng Latinh và tiếng Anh"
+      cover_es: "Santo Rosario"
       cover_vi: "Kinh Mân Côi"
+      summary_es: "Las oraciones del santo rosario en latín y en inglés."
       summary_vi: "Các kinh của chuỗi Mân Côi bằng tiếng Latinh và tiếng Anh."
     - title: "Latin / English Prayers"
       url: https://www.holyromancatholicchurch.org/CollectionOfLatin.htm
       kind: Website
       cover: "Latin Prayers"
       summary: "A collection of traditional Catholic prayers in Latin and English."
+      title_es: "Oraciones en latín y en inglés"
       title_vi: "Kinh nguyện bằng tiếng Latinh và tiếng Anh"
+      cover_es: "Oraciones en latín"
       cover_vi: "Kinh Latinh"
+      summary_es: "Una colección de oraciones católicas tradicionales en latín y en inglés."
       summary_vi: "Tuyển tập các kinh nguyện Công giáo truyền thống bằng tiếng Latinh và tiếng Anh."
     - title: "My Prayer Book"
       url: https://www.holyromancatholicchurch.org/articles/MyPrayerBook.pdf
       kind: PDF
       cover: "My Prayer Book"
       summary: "A traditional Catholic prayer book, as a PDF."
+      title_es: "Mi libro de oraciones"
       title_vi: "Sách kinh của tôi"
+      cover_es: "Libro de oraciones"
       cover_vi: "Sách Kinh"
+      summary_es: "Un libro de oraciones católico tradicional, en PDF."
       summary_vi: "Một cuốn sách kinh Công giáo truyền thống, dạng PDF."
     - title: "The Brown Scapular (video)"
       url: https://youtu.be/cqBwFHaZV0w
@@ -213,7 +261,9 @@
       kind: Video
       source: YouTube
       summary: "A documentary on Our Lady of Mount Carmel and the history of the Brown Scapular."
+      title_es: "El escapulario café (video)"
       title_vi: "Áo Đức Bà Núi Cát Minh (video)"
+      summary_es: "Un documental sobre Nuestra Señora del Monte Carmelo y la historia del escapulario café."
       summary_vi: "Phim tài liệu về Đức Mẹ Núi Cát Minh và lịch sử của Áo Đức Bà."
     # Until 2026-12-17 this was a link in the ☰ menu (and the home page's Featured Content card).
     - title: "The Miraculous Medal"
@@ -221,35 +271,47 @@
       kind: Article
       image: /assets/img/miraculous-medal.jpg
       summary: "Father Dominic Radecki, CMRI, on the medal Our Lady showed St. Catherine Labouré in 1830."
+      title_es: "La Medalla Milagrosa"
+      url_es: https://www.cmri.org/indice-en-espanol/la-medalla-milagrosa/
       title_vi: "Mề Đay Phép Lạ"
+      summary_es: "El Rvdo. P. Dominic Radecki, CMRI, sobre la medalla que Nuestra Señora mostró a Santa Catalina Labouré en 1830."
       summary_vi: "Cha Dominic Radecki, CMRI, viết về chiếc mề đay Đức Mẹ đã cho Thánh Catarina Labouré thấy năm 1830."
 
 - id: our-lady-of-fatima
   title: Our Lady of Fatima
   description: "Her message of 1917 and related teaching. See also [Our Lady of Fatima](/about/#our-lady-of-fatima) on the About page."
+  title_es: "Nuestra Señora de Fátima"
   title_vi: "Đức Mẹ Fatima"
+  description_es: "Su mensaje de 1917 y enseñanzas relacionadas. Vea también [Nuestra Señora de Fátima](/es/acerca-de/#our-lady-of-fatima) en la página Acerca de."
   description_vi: "Sứ điệp của Đức Mẹ năm 1917 và các giáo huấn liên quan. Xem thêm [Đức Mẹ Fatima](/vi/gioi-thieu/#our-lady-of-fatima) trên trang Giới thiệu."
   items:
     - doc: our-ladys-fatima-message
       summary: "Twelve points of Our Lady's message at Fatima, from the daily Rosary to the First Saturdays."
+      summary_es: "Doce puntos del mensaje de Nuestra Señora en Fátima, desde el rosario diario hasta los primeros sábados."
       summary_vi: "Mười hai điểm trong sứ điệp của Đức Mẹ tại Fatima, từ việc lần hạt Mân Côi hằng ngày đến việc sùng kính các Thứ Bảy đầu tháng."
     - doc: sun-miracle-10-13
     - doc: pope-urban-viii-galileo
       summary: "The Holy Office's judgments against heliocentrism in the case of Galileo, quoted from Roberts (1885)."
+      summary_es: "Los juicios del Santo Oficio contra el heliocentrismo en el caso de Galileo, citados de Roberts (1885)."
       summary_vi: "Các phán quyết của Tòa Thánh Vụ chống lại thuyết nhật tâm trong vụ Galilêô, trích từ Roberts (1885)."
     - title: "Was the Fatima Prayer Changed?"
       url: https://christianity.stackexchange.com/questions/69083/who-changed-the-fatima-prayer
       kind: Website
       cover: "The Fatima Prayer"
       summary: "Questions and answers on the wording of the Fatima prayer said after each decade of the Rosary."
+      title_es: "¿Se cambió la oración de Fátima?"
       title_vi: "Lời nguyện Fatima có bị thay đổi không?"
+      cover_es: "La oración de Fátima"
       cover_vi: "Kinh Fatima"
+      summary_es: "Preguntas y respuestas sobre el texto de la oración de Fátima que se reza después de cada misterio del rosario."
       summary_vi: "Hỏi đáp về lời của kinh Fatima được đọc sau mỗi chục kinh Mân Côi."
 
 - id: st-louis-de-montfort
   title: St. Louis de Montfort
   description: His writings on true devotion to Our Lady, the Holy Rosary and the Cross.
+  title_es: "San Luis María Grignion de Montfort"
   title_vi: "Thánh Louis Marie Grignion de Montfort"
+  description_es: "Sus escritos sobre la verdadera devoción a Nuestra Señora, el santo rosario y la Cruz."
   description_vi: "Các tác phẩm của ngài về lòng sùng kính chân thật đối với Đức Mẹ, Kinh Mân Côi và Thánh Giá."
   items:
     - title: "The Secret of the Rosary"
@@ -257,8 +319,11 @@
       kind: PDF
       cover: "Secret of the Rosary"
       summary: "St. Louis de Montfort on the power of the Holy Rosary and how to pray it well."
+      title_es: "El secreto admirable del Santísimo Rosario"
       title_vi: "Bí Mật Kinh Mân Côi"
+      cover_es: "Secreto del Rosario"
       cover_vi: "Bí Mật Kinh Mân Côi"
+      summary_es: "San Luis María de Montfort sobre el poder del santo rosario y cómo rezarlo bien."
       summary_vi: "Thánh Louis de Montfort viết về sức mạnh của Kinh Mân Côi và cách lần hạt cho sốt sắng."
     - title: "El Secreto Admirable del Santo Rosario"
       url: http://dulcecorazondemaria.com/libros/El%20Secreto%20Admirable%20del%20Santo%20Rosario.pdf
@@ -267,44 +332,59 @@
       cover: "Secreto del Rosario"
       summary: "The Secret of the Rosary in Spanish."
       title_vi: "Bí Mật Kinh Mân Côi"
+      summary_es: "El secreto admirable del Santísimo Rosario, en español."
       summary_vi: "Bí Mật Kinh Mân Côi, bằng tiếng Tây Ban Nha."
     - title: "The Secret of Mary"
       url: http://web.archive.org/web/20261104151111/http://www.catholictradition.org/Classics/secret-mary.htm
       kind: Website
       cover: "Secret of Mary"
       summary: "His short treatise on the life of holiness through Mary, an archived copy."
+      title_es: "El secreto de María"
       title_vi: "Bí Mật của Đức Maria"
+      cover_es: "Secreto de María"
       cover_vi: "Bí Mật Đức Maria"
+      summary_es: "Su breve tratado sobre la vida de santidad por medio de María, copia archivada."
       summary_vi: "Khảo luận ngắn của ngài về đời sống thánh thiện nhờ Đức Maria, bản lưu trữ."
     - title: "True Devotion to Mary"
       url: https://knightlibrary.files.wordpress.com/2017/03/montfort_the_true_devotion_to_the_blessed_virgin.pdf
       kind: PDF
       cover: "True Devotion"
       summary: "His treatise on total consecration to Jesus through Mary."
+      title_es: "Tratado de la verdadera devoción a la Santísima Virgen"
       title_vi: "Khảo luận về Lòng Sùng Kính Chân Thật Đối Với Đức Trinh Nữ Maria"
+      cover_es: "Verdadera Devoción"
       cover_vi: "Lòng Sùng Kính Chân Thật"
+      summary_es: "Su tratado sobre la consagración total a Jesús por medio de María."
       summary_vi: "Khảo luận của ngài về việc tận hiến trọn vẹn cho Chúa Giêsu nhờ Đức Maria."
     - title: "A Letter to the Friends of the Cross"
       url: http://www.montfortian.info/writings/files/A-Letter-to-the-Friends-of-the-Cross.pdf
       kind: PDF
       cover: "Friends of the Cross"
       summary: "His letter on carrying one's cross after Our Lord."
+      title_es: "Carta a los Amigos de la Cruz"
       title_vi: "Thư gửi các Bạn của Thánh Giá"
+      cover_es: "Amigos de la Cruz"
       cover_vi: "Bạn của Thánh Giá"
+      summary_es: "Su carta sobre llevar la propia cruz en pos de Nuestro Señor."
       summary_vi: "Lá thư của ngài về việc vác thập giá mình mà theo Chúa."
     - title: "The Love of Eternal Wisdom"
       url: http://www.montfort.org/content/uploads/pdf/PDF_EN_25_1.pdf
       kind: PDF
       cover: "Eternal Wisdom"
       summary: "His book on Jesus Christ, the Eternal Wisdom, and how to obtain Him."
+      title_es: "El amor de la Sabiduría eterna"
       title_vi: "Tình yêu của Đức Khôn Ngoan Hằng Hữu"
+      cover_es: "Sabiduría Eterna"
       cover_vi: "Đức Khôn Ngoan Hằng Hữu"
+      summary_es: "Su libro sobre Jesucristo, la Sabiduría eterna, y cómo adquirirla."
       summary_vi: "Cuốn sách của ngài về Chúa Giêsu Kitô, Đức Khôn Ngoan Hằng Hữu, và cách đạt được Ngài."
 
 - id: spiritual-reading
   title: Spiritual Reading
   description: Classic books for the soul, and on the Last Things.
+  title_es: "Lectura espiritual"
   title_vi: "Sách thiêng liêng"
+  description_es: "Libros clásicos para el alma y sobre las postrimerías."
   description_vi: "Những cuốn sách kinh điển cho linh hồn và về Bốn Sự Sau Cùng."
   items:
     - title: "The Imitation of Christ"
@@ -312,16 +392,22 @@
       kind: PDF
       cover: "Imitation of Christ"
       summary: "Thomas à Kempis's classic on following Christ."
+      title_es: "La imitación de Cristo"
       title_vi: "Gương Chúa Giêsu"
+      cover_es: "Imitación de Cristo"
       cover_vi: "Gương Chúa Giêsu"
+      summary_es: "El clásico de Tomás de Kempis sobre el seguimiento de Cristo."
       summary_vi: "Tác phẩm kinh điển của Tôma Kempis về việc bước theo Chúa Kitô."
     - title: "Introduction to the Devout Life"
       url: https://www.holyromancatholicchurch.org/articles/devout_life.pdf
       kind: PDF
       cover: "Devout Life"
       summary: "St. Francis de Sales's guide to holiness in everyday life."
+      title_es: "Introducción a la vida devota"
       title_vi: "Dẫn vào đời sống đạo đức"
+      cover_es: "Vida Devota"
       cover_vi: "Đời Sống Đạo Đức"
+      summary_es: "La guía de San Francisco de Sales para la santidad en la vida diaria."
       summary_vi: "Sách hướng dẫn của Thánh Phanxicô Salêsiô để nên thánh trong đời sống hằng ngày."
     - title: "The Happiness of Heaven"
       url: https://www.google.com/books/edition/The_Happiness_of_Heaven/7bw_AAAAYAAJ?hl=en&gbpv=1&printsec=frontcover
@@ -329,8 +415,11 @@
       source: Google Books
       cover: "Happiness of Heaven"
       summary: "Father F. J. Boudreaux's book (1871) on the joys of the blessed in Heaven."
+      title_es: "La felicidad del Cielo"
       title_vi: "Hạnh phúc Thiên Đàng"
+      cover_es: "Felicidad del Cielo"
       cover_vi: "Hạnh Phúc Thiên Đàng"
+      summary_es: "El libro del Padre F. J. Boudreaux (1871) sobre los gozos de los bienaventurados en el Cielo."
       summary_vi: "Cuốn sách của Cha F. J. Boudreaux (1871) về niềm vui của các thánh trên Thiên Đàng."
     # Gone from YouTube on 2026-12-17 ("A Soul in Hell - Annette (video)"):
     # - title: "A Soul in Hell - Annette (video)"
@@ -339,7 +428,9 @@
 - id: papal-documents
   title: Papal Documents
   description: Bulls and teaching of the Roman Pontiffs.
+  title_es: "Documentos papales"
   title_vi: "Văn kiện Giáo Hoàng"
+  description_es: "Bulas y enseñanzas de los Romanos Pontífices."
   description_vi: "Các sắc chỉ và giáo huấn của các Đức Giáo Hoàng Rôma."
   items:
     - doc: cum-ex-apostolatus
@@ -349,14 +440,19 @@
       kind: Website
       cover: "Papal Encyclicals"
       summary: "Encyclicals and other documents of the Popes, from Pius XII back to Gregory IX, an archived copy."
+      title_es: "Documentos de los Papas"
       title_vi: "Văn kiện của các Đức Giáo Hoàng"
+      cover_es: "Encíclicas papales"
       cover_vi: "Thông điệp Giáo Hoàng"
+      summary_es: "Encíclicas y otros documentos de los Papas, desde Pío XII hasta Gregorio IX, copia archivada."
       summary_vi: "Các thông điệp và văn kiện khác của các Đức Giáo Hoàng, từ Đức Piô XII trở về trước đến Đức Grêgôriô IX, bản lưu trữ."
 
 - id: catholic-papacy-and-unity
   title: Catholic Papacy and Unity
   description: The Papacy, the great apostasy and the call for a true Pope.
+  title_es: "Papado católico y unidad"
   title_vi: "Ngôi Giáo Hoàng Công Giáo và sự hiệp nhất"
+  description_es: "El Papado, la gran apostasía y el llamado a un verdadero Papa."
   description_vi: "Ngôi Giáo Hoàng, cuộc đại bội giáo và lời kêu gọi có một vị Giáo Hoàng chân chính."
   items:
     - title: "True Papacy"
@@ -364,9 +460,13 @@
       kind: Page
       cover: "True Papacy"
       summary: "The Chapel's page on the Papacy, the great apostasy and the hope of a true Pope."
+      title_es: "Verdadero Papado"
       title_vi: "Ngôi Giáo Hoàng Chân Chính"
+      url_es: "/es/verdadero-papado/"
       url_vi: "/vi/ngoi-giao-hoang/"
+      cover_es: "Verdadero Papado"
       cover_vi: "Ngôi Giáo Hoàng Chân Chính"
+      summary_es: "La página de la Capilla sobre el Papado, la gran apostasía y la esperanza de un verdadero Papa."
       summary_vi: "Trang của Nhà Nguyện về Ngôi Giáo Hoàng, cuộc đại bội giáo và niềm hy vọng có một vị Giáo Hoàng chân chính."
     # Until 2026-12-17 this was a link in the ☰ menu (also on the home page and the True Papacy page).
     - title: "False Ecumenism Booklet"
@@ -375,7 +475,9 @@
       source: Google Drive
       image: /assets/img/pdf-false-ecumenism-booklet-pivarunas.png
       summary: "Bishop Pivarunas's booklet on false ecumenism, the abandonment of the religion revealed by God."
+      title_es: "Folleto sobre el falso ecumenismo"
       title_vi: "Tập sách về thuyết đại kết sai lạc"
+      summary_es: "El folleto del Obispo Pivarunas sobre el falso ecumenismo, el abandono de la religión revelada por Dios."
       summary_vi: "Tập sách của Đức Cha Pivarunas về thuyết đại kết sai lạc, tức là việc từ bỏ tôn giáo do Thiên Chúa mạc khải."
     # Shown under the Resources page's links in a PDF viewer until 2026-12-17.
     - id: oath-of-fidelity
@@ -385,23 +487,31 @@
       source: Google Drive
       image: /assets/img/pdf-oath-of-fidelity-bergoglio.png
       summary: "A booklet by Franco Adessa (Editrice Civiltà, Brescia) questioning an oath of fidelity to Jorge Bergoglio's teaching."
+      title_es: "¿El juramento de fidelidad al magisterio de Bergoglio?"
       title_vi: "Lời thề trung thành với huấn quyền của Bergoglio?"
+      summary_es: "Un folleto de Franco Adessa (Editrice Civiltà, Brescia) que cuestiona un juramento de fidelidad a la enseñanza de Jorge Bergoglio."
       summary_vi: "Tập sách của Franco Adessa (Editrice Civiltà, Brescia) đặt vấn đề về lời thề trung thành với giáo huấn của Jorge Bergoglio."
     - title: "Liberalism Is a Sin"
       url: https://archive.org/details/whatisliberalis00pallgoog/page/n12/mode/2up?view=theater
       kind: Book
       cover: "Liberalism Is a Sin"
       summary: "Father Félix Sardá y Salvany's book against liberalism, in Condé Pallen's English translation (1899)."
+      title_es: "El liberalismo es pecado"
       title_vi: "Chủ nghĩa tự do là tội"
+      cover_es: "El liberalismo es pecado"
       cover_vi: "Tự Do Là Tội"
+      summary_es: "El libro del Padre Félix Sardá y Salvany contra el liberalismo, en la traducción inglesa de Condé Pallen (1899)."
       summary_vi: "Cuốn sách của Cha Félix Sardá y Salvany chống lại chủ nghĩa tự do, theo bản dịch tiếng Anh của Condé Pallen (1899)."
     - title: "The Destruction of the Christian Tradition"
       url: https://www.holyromancatholicchurch.org/CatholicWritings.htm
       kind: Book
       cover: "Destruction of Tradition"
       summary: "Rama P. Coomaraswamy's book on the changes made to the Catholic Faith and worship after Vatican II."
+      title_es: "La destrucción de la Tradición cristiana"
       title_vi: "Sự phá hủy Truyền Thống Kitô giáo"
+      cover_es: "Destrucción de la Tradición"
       cover_vi: "Phá Hủy Truyền Thống"
+      summary_es: "El libro de Rama P. Coomaraswamy sobre los cambios hechos a la fe y al culto católicos después del Vaticano II."
       summary_vi: "Cuốn sách của Rama P. Coomaraswamy về những thay đổi đối với Đức Tin và việc thờ phượng Công giáo sau Công đồng Vaticanô II."
     - title: "The Case Against Roncalli"
       url: https://introiboadaltaredei2.blogspot.com/2019/05/the-case-against-roncalli.html?m=1
@@ -409,32 +519,43 @@
       source: Introibo Ad Altare Dei
       cover: "Case Against Roncalli"
       summary: "An article presenting the case against Angelo Roncalli, who took the name John XXIII."
+      title_es: "El caso contra Roncalli"
       title_vi: "Hồ sơ chống lại Roncalli"
+      cover_es: "Caso contra Roncalli"
       cover_vi: "Hồ Sơ Roncalli"
+      summary_es: "Un artículo que expone el caso contra Angelo Roncalli, quien tomó el nombre de Juan XXIII."
       summary_vi: "Bài viết trình bày hồ sơ chống lại Angelo Roncalli, người đã lấy tên là Gioan XXIII."
 
 - id: clergy-and-congregation
   old_ids: [bishop-thuc]
   title: Clergy and Congregation
   description: Archbishop Thuc, Bishop Pivarunas, and the congregation whose priests serve our Chapel.
+  title_es: "Clero y congregación"
   title_vi: "Giáo sĩ và hội dòng"
+  description_es: "El Arzobispo Thuc, el Obispo Pivarunas y la congregación cuyos sacerdotes atienden nuestra Capilla."
   description_vi: "Đức Tổng Giám mục Ngô Đình Thục, Đức Cha Pivarunas và hội dòng có các linh mục phục vụ Nhà Nguyện chúng tôi."
   items:
     - doc: declaration-bishop-thuc
+      url_es: https://www.cmri.org/indice-en-espanol/declaracion-del-arzobispo-ngo-dinh-thuc/
     - title: "Bishop Thuc: Brief Biography (video)"
       url: https://www.youtube.com/watch?v=ZLAGCavIYUw
       youtube: ZLAGCavIYUw
       kind: Video
       source: YouTube
       summary: "A short video on the life of Archbishop Peter Martin Ngo-Dinh-Thuc, who died in 1984."
+      title_es: "El Arzobispo Thuc: breve biografía (video)"
       title_vi: "Đức Tổng Giám mục Ngô Đình Thục: tiểu sử vắn tắt (video)"
+      summary_es: "Un breve video sobre la vida del Arzobispo Pedro Martín Ngo-Dinh-Thuc, quien murió en 1984."
       summary_vi: "Video ngắn về cuộc đời Đức Tổng Giám mục Phêrô Máctinô Ngô Đình Thục, qua đời năm 1984."
     - title: "Bishop Mark A. Pivarunas, CMRI"
       url: https://cmri.org/priests-religious/superior-general-bishop-mark-a-pivarunas-cmri/
       kind: Website
       image: /assets/img/bishop-pivarunas.jpg
       summary: "His biography and pastoral letters on cmri.org."
+      title_es: "Obispo Mark A. Pivarunas, CMRI"
+      url_es: https://cmri.org/indice-en-espanol/superior-general-obispo-mark-pivarunas-cmri/
       title_vi: "Đức Cha Mark A. Pivarunas, CMRI"
+      summary_es: "Su biografía, en la página en español de cmri.org."
       summary_vi: "Tiểu sử và các thư mục vụ của ngài trên cmri.org."
     - title: "Congregation of Mary Immaculate Queen (CMRI)"
       url: https://cmri.org
@@ -442,13 +563,18 @@
       image: /assets/img/cmri-emblem.jpg
       frame: true
       summary: "The religious congregation of priests, Brothers and Sisters whose priests serve our Chapel."
+      title_es: "Congregación María Reina Inmaculada (CMRI)"
+      url_es: https://www.cmri.org/indice-en-espanol/
       title_vi: "Hội Dòng Đức Maria Vô Nhiễm Nữ Vương (CMRI)"
+      summary_es: "La congregación religiosa de sacerdotes, Hermanos y Hermanas cuyos sacerdotes atienden nuestra Capilla."
       summary_vi: "Hội dòng gồm các linh mục, tu sĩ nam và nữ tu, có các linh mục phục vụ Nhà Nguyện chúng tôi."
 
 - id: modesty
   title: Modesty
   description: The Chapel's dress code and the Church's teaching on modesty in dress.
+  title_es: "Modestia"
   title_vi: "Nết na"
+  description_es: "El código de vestimenta de la Capilla y la enseñanza de la Iglesia sobre la modestia en el vestir."
   description_vi: "Quy định về trang phục của Nhà Nguyện và giáo huấn của Giáo Hội về sự nết na trong cách ăn mặc."
   items:
     - title: "Traditional Catholic Dress Code"
@@ -457,45 +583,63 @@
       image: /assets/img/dress-code.jpg
       image_position: "50% 70%"
       summary: "How to dress for the Holy Latin Mass at our Chapel."
+      title_es: "Código de vestimenta católico tradicional"
       title_vi: "Quy định về trang phục Công giáo truyền thống"
+      url_es: "/es/codigo-de-vestimenta/"
       url_vi: "/vi/trang-phuc/"
+      summary_es: "Cómo vestirse para la Santa Misa en latín en nuestra Capilla."
       summary_vi: "Cách ăn mặc khi dự Thánh Lễ Latinh tại Nhà Nguyện chúng tôi."
     - title: "Modesty in Dress"
       url: https://www.salvemariaregina.info/Modesty.html
       kind: Website
       cover: "Modesty in Dress"
       summary: "The Marylike Standards of Modesty in dress."
+      title_es: "La modestia en el vestir"
       title_vi: "Ăn mặc nết na"
+      cover_es: "Modestia en el vestir"
       cover_vi: "Ăn Mặc Nết Na"
+      summary_es: "Las normas marianas de modestia en el vestir (Marylike Standards)."
       summary_vi: "Các tiêu chuẩn nết na theo gương Đức Maria trong cách ăn mặc (Marylike Standards)."
     - title: "Bishop Pivarunas’ Pastoral Letter on Modesty"
       url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/DIGITAL%20LIBRARY/Pastoral%20Letter%20on%20Modesty.pdf
       kind: PDF
       image: /assets/img/pdf-pastoral-letter-on-modesty.png
       summary: "His pastoral letter on Christian modesty in dress."
+      title_es: "El recato en el modo de vestir: carta pastoral del Obispo Pivarunas"
+      url_es: https://www.cmri.org/indice-en-espanol/el-recato-en-el-modo-de-vestir/
+      kind_es: Article
       title_vi: "Thư mục vụ của Đức Cha Pivarunas về sự nết na"
+      summary_es: "Su carta pastoral de 1996 sobre el recato cristiano en el vestir, en cmri.org."
       summary_vi: "Thư mục vụ của ngài về sự nết na Kitô giáo trong cách ăn mặc."
     - title: "Father Craig on Modesty (audio)"
       url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/SERMONS%20TALKS%20CONFERENCES/Sermons/Modesty%202025%20-Fr.%20Craig.mp3
       kind: Audio
       cover: "Father Craig on Modesty"
       summary: "A 2025 sermon on modesty by Father Adam Craig, CMRI."
+      title_es: "El Padre Craig sobre la modestia (audio)"
       title_vi: "Cha Craig nói về sự nết na (bản ghi âm)"
+      cover_es: "El Padre Craig sobre la modestia"
       cover_vi: "Cha Craig về Nết Na"
+      summary_es: "Un sermón de 2025 sobre la modestia del Padre Adam Craig, CMRI."
       summary_vi: "Bài giảng năm 2025 về sự nết na của Cha Adam Craig, CMRI."
     - title: "Decency and Modesty (1956, May) by Archbishop Albert G. Meyer of Milwaukee"
       url: https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf
       kind: PDF
       cover: "Decency and Modesty"
       summary: "His pastoral letter of May 1, 1956, an archived copy of the archdiocese's PDF."
+      title_es: "Decencia y modestia (mayo de 1956), del Arzobispo Albert G. Meyer de Milwaukee"
       title_vi: "Đứng đắn và nết na (tháng 5 năm 1956), của Đức Tổng Giám mục Albert G. Meyer của Milwaukee"
+      cover_es: "Decencia y modestia"
       cover_vi: "Đứng Đắn và Nết Na"
+      summary_es: "Su carta pastoral del 1 de mayo de 1956, copia archivada del PDF de la arquidiócesis."
       summary_vi: "Thư mục vụ của ngài ngày 1 tháng 5 năm 1956, bản lưu trữ của tập tin PDF của tổng giáo phận."
 
 - id: chapel-statements
   title: Chapel Statements
   description: Letters and statements from Our Lady of the Most Holy Trinity Chapel.
+  title_es: "Declaraciones de la Capilla"
   title_vi: "Tuyên bố của Nhà Nguyện"
+  description_es: "Cartas y declaraciones de Our Lady of the Most Holy Trinity Chapel."
   description_vi: "Các lá thư và tuyên bố của Our Lady of the Most Holy Trinity Chapel."
   items:
     - doc: submission-to-magisterium
@@ -504,7 +648,9 @@
   old_ids: [traditional-catholic-books-religious-articles-and-music]
   title: Books, Religious Articles and Music
   description: Where to find traditional Catholic books, religious articles and music.
+  title_es: "Libros, artículos religiosos y música"
   title_vi: "Sách, đồ đạo và âm nhạc"
+  description_es: "Dónde encontrar libros católicos tradicionales, artículos religiosos y música."
   description_vi: "Nơi tìm sách Công giáo truyền thống, đồ đạo và âm nhạc."
   items:
     - title: "Mary Immaculate Queen Center"
@@ -512,4 +658,5 @@
       kind: Store
       cover: "Mary Immaculate Queen Center"
       summary: "A Catholic store staffed by traditional Catholic Sisters: books, religious articles and music."
+      summary_es: "Una tienda católica atendida por Hermanas católicas tradicionales: libros, artículos religiosos y música."
       summary_vi: "Cửa hàng Công giáo do các nữ tu Công giáo truyền thống phụ trách: sách, đồ đạo và âm nhạc."

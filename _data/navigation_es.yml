@@ -1,0 +1,81 @@
+# ---------------------------------------------------------------------------
+# The Spanish menus (since 2026-12-15), for the pages under /es/: the same menus as
+# _data/navigation.yml (primary, footer) and the same rules. Keep them in step with the
+# English menus: when a link is added or removed there, do the same here. Since 2026-12-17 the
+# ☰ menu (phones only) shows the primary items too, with drawer_title in place of a short title
+# shortened for the row of links ("Horario"), and the Resources item lists the sections of
+# _data/resources.yml (their title_es); the drawer's own list and Documentos were removed then
+# (/es/documentos/ redirects to /es/recursos/).
+# A link to a page that has a Spanish version goes to the Spanish page (/es/...); a link to
+# something only in English (a document, a talk, another website) keeps its English address
+# and says "(en inglés)". The Spanish pages: /es/ (Inicio), /es/acerca-de/,
+# /es/verdadero-papado/, /es/codigo-de-vestimenta/, /es/multimedia/,
+# /es/recursos/, /es/contacto/, /es/donativos/, /es/registro-parroquial/, /es/calendario/.
+# The home page's sections keep their English names after # (/es/#mass-schedule).
+# ---------------------------------------------------------------------------
+primary:
+  - title: "Inicio"
+    url: /es/
+  - title: "Acerca de"
+    url: /es/acerca-de/
+  - title: "Verdadero Papado"
+    url: /es/verdadero-papado/
+    children:
+      - title: "El Papado"
+        url: /es/verdadero-papado/#the-papacy
+      - title: "La Gran Apostasía"
+        url: /es/verdadero-papado/#the-great-apostasy
+      - title: "Hacia un verdadero Papa"
+        url: /es/verdadero-papado/#toward-a-true-pope
+  - title: "Vestimenta"
+    url: /es/codigo-de-vestimenta/
+    drawer_title: "Código de vestimenta"
+    children:
+      - title: "Código de vestimenta católico tradicional"
+        url: /es/codigo-de-vestimenta/
+      - title: "La modestia en el vestir (en inglés)"
+        url: https://www.salvemariaregina.info/Modesty.html
+      - title: "El recato en el modo de vestir, carta pastoral del Obispo Pivarunas"
+        url: https://www.cmri.org/indice-en-espanol/el-recato-en-el-modo-de-vestir/
+      - title: "El Padre Craig sobre la modestia (audio en inglés)"
+        url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/SERMONS%20TALKS%20CONFERENCES/Sermons/Modesty%202025%20-Fr.%20Craig.mp3
+      - title: "Decency and Modesty (mayo de 1956), del Arzobispo Albert G. Meyer de Milwaukee (en inglés)"
+        url: https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf
+  # "Horario" (schedule) alone in the row, so the Spanish row fits on one line at 1024px like
+  # the English one; the drawer says "Horario de la Santa Misa en latín".
+  - title: "Horario"
+    url: /es/#mass-schedule
+    drawer_title: "Horario de la Santa Misa en latín"
+  - title: "Noticias"
+    url: /es/#chapel-news
+    drawer_title: "Noticias de la Capilla"
+  - title: "Multimedia"
+    url: /es/multimedia/
+    children:
+      - title: "Santa Misa en latín y fragmentos"
+        url: /es/multimedia/#santa-misa-en-latin
+      - title: "Sermones en video"
+        url: /es/multimedia/#sermones-en-video
+      - title: "Sermones o conferencias selectos del Obispo Pivarunas"
+        url: /es/multimedia/#obispo-pivarunas
+      - title: "Sermones en la Capilla"
+        url: /es/multimedia/#sermones-en-la-capilla
+      - title: "Sermones de los Santos"
+        url: /es/multimedia/#sermones-de-los-santos
+  - title: "Recursos"
+    url: /es/recursos/
+    sections: resources
+  - title: "Contacto"
+    url: /es/contacto/
+  - title: "Donativos"
+    url: /es/donativos/
+
+footer:
+  - title: "Obispo Mark Anthony Pivarunas, CMRI"
+    url: https://cmri.org/indice-en-espanol/superior-general-obispo-mark-pivarunas-cmri/
+  - title: "Congregación María Reina Inmaculada – CMRI"
+    url: https://www.cmri.org/indice-en-espanol/
+  - title: "Verdadero Papado"
+    url: /es/verdadero-papado/
+  - title: "Código de vestimenta"
+    url: /es/codigo-de-vestimenta/

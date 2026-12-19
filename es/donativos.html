@@ -1,0 +1,21 @@
+---
+layout: "default"
+title: "Donativos"
+permalink: "/es/donativos/"
+en_url: "/donation/"
+description: "Ayude a Our Lady of the Most Holy Trinity Chapel."
+---
+{% comment %} The Spanish Donation page (since 2026-12-15): the same picture and the same PayPal button
+as donation.html, with the appeal in Spanish (_includes/paypal-donate.html). {% endcomment %}
+<section class="section">
+  <div class="container">
+    <div class="grid grid--6-6">
+      <img src="{{ '/assets/img/donation-thanks.jpg' | relative_url }}" alt="“Thank you for your charity! May Almighty God the Most Holy Trinity bless you...+” (¡Gracias por su caridad! Que Dios Todopoderoso, la Santísima Trinidad, lo bendiga...+)">
+      <div>
+        <h1 class="heading-logo">{{ site.chapel.legal_name }}</h1>
+        <h2 class="heading-middle heading-middle--display">Donativos</h2>
+        {% include paypal-donate.html %}
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,41 @@
+---
+layout: "default"
+title: "Acerca de"
+permalink: "/es/acerca-de/"
+en_url: "/about/"
+description: "Acerca de Our Lady of the Most Holy Trinity Chapel, una capilla católica romana tradicional constituida en Texas en 1993."
+---
+{%- comment -%}
+The Spanish About page (since 2026-12-15): the English About page (about.html) translated, with
+the same picture and the same summaries (_data/about.yml, shown with their Spanish twins
+label_es, title_es, text_es, image_alt_es and each link's title_es by summary-band.html).
+When the English story changes, change it here too.
+{%- endcomment -%}
+<section class="section">
+  <div class="container">
+    <h1 class="section-title about-title">Acerca de</h1>
+    <h2 class="heading-logo about-name">{{ site.title }}</h2>
+    <div class="grid grid--4-8 about-intro">
+      <img src="{{ '/assets/img/sacred-heart-roses.jpg' | relative_url }}" alt="La imagen del Sagrado Corazón de Jesús rodeada de rosas rojas y blancas ante el altar mayor de Our Lady of the Most Holy Trinity Chapel">
+      <div>
+        <div class="rich text text--md text--slate">
+<p><strong>Recibimos nuestra acta constitutiva como Iglesia Católica Romana Tradicional, con nuestro nombre legal de Our Lady of the Most Holy Trinity Church, en el estado de Texas el 13 de mayo de 1993; sin embargo, el 7 de julio de 2026 recibimos la aprobación del Secretario de Estado de Texas para usar nuestro nombre comercial, Our Lady of the Most Holy Trinity Chapel. No formamos parte de la Iglesia del Vaticano II. Damos gracias a la divina Providencia de Dios porque antes estuvimos bajo la autoridad del Obispo Martín Dávila Gándara, de la </strong><em><strong>Sociedad Sacerdotal Trento (SST)</strong></em><strong>, hasta el 20 de octubre de 2026, cuando él y el Padre Lamberto Melchor Moreno, SST, nos comunicaron que lamentaban profundamente no poder seguir ayudándonos, debido a problemas de salud de varios de sus sacerdotes. Estamos muy agradecidos por haber tenido el Ministerio Sacerdotal de la SST en nuestra Capilla de Corpus Christi, que comenzó con la primera visita del Padre Dámaso Ruiz Loya (q. e. p. d.) en junio de 2009, por unas dos o tres semanas cada visita, varias veces al año, hasta diciembre de 2013, antes de su muerte, el 21 de febrero de 2014, en México. Además, agradecemos haber tenido desde entonces la ayuda de otros sacerdotes de la SST, y la del sacerdote jubilado Padre John Akito Nariai (q. e. p. d.), quien murió en Tokio en enero de 2020. Los tendremos a todos presentes en nuestras oraciones.</strong></p>
+<p><br></p>
+<p><strong>Por eso, después de orar y de buscar a otros clérigos católicos que nos atendieran, nuestros rosarios diarios y nuestras oraciones fueron escuchados el 22 de octubre de 2026, cuando Su Excelencia el Obispo Mark Anthony Pivarunas, CMRI, aceptó amablemente ayudarnos con sacerdotes católicos a partir de la gran fiesta de Cristo Rey, el 25 de octubre, ¡y le estamos muy agradecidos! Deo gratias...+</strong></p>
+<p><br></p>
+<p><strong>Profesamos todos los dogmas y doctrinas de la Iglesia Católica, tal como los enseñaron los verdaderos Papas hasta la muerte del Papa Pío XII en 1958, antes de que se estableciera la Nueva Iglesia o Iglesia del Vaticano II. Rezamos por que pronto haya un verdadero y santo Papa, y rezamos y animamos a los demás a rezar el rosario diario y a llevar el escapulario café: una vestidura de gracia para la salvación de las almas en la Iglesia Católica de Nuestro Señor Jesucristo, que reina por medio de la verdadera devoción al Inmaculado Corazón de María y a San José...+</strong></p>
+<p><br></p>
+{% comment %} Ephesians 4:5 in Felipe Scío de San Miguel's translation of the Vulgate (El Nuevo Testamento, Nueva York, 1823, archive.org elnuevotestament00scio: "Un Señor, una fé, un bautismo."), with today's spelling. {% endcomment %}
+<p><strong>“Un Señor, una fe, un bautismo” [Efesios 4, 5]</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% for item in site.data.about.summaries %}
+{%- assign odd = forloop.index0 | modulo: 2 %}
+{% if odd == 0 %}{% include summary-band.html item=item panel=true %}{% else %}{% include summary-band.html item=item reverse=true %}{% endif %}
+{% endfor %}
+
+{% include donate-band.html %}

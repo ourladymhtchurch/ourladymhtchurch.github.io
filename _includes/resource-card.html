@@ -37,6 +37,10 @@ any other card.
 {%- else -%}
   {%- assign c_kind = it.kind | default: "Website" -%}
 {%- endif -%}
+{%- comment %} A card whose url_es / url_vi goes to another kind of page names it with kind_es / kind_vi
+   (since 2026-12-19: the pastoral letter on modesty is a PDF in English, a page in Spanish). {% endcomment -%}
+{%- assign k_kind = "kind" | append: sfx -%}
+{%- if it[k_kind] %}{% assign c_kind = it[k_kind] %}{% endif -%}
 {%- if external -%}
   {%- assign url_parts = c_url | split: "/" -%}
   {%- assign c_source = it.source | default: url_parts[2] | remove_first: "www." -%}

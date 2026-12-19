@@ -1,0 +1,249 @@
+---
+layout: "default"
+title: "Inicio"
+permalink: "/es/"
+en_url: "/"
+description: "Our Lady of the Most Holy Trinity Chapel es una capilla católica romana tradicional en Corpus Christi, Texas, que ofrece la Santa Misa tradicional en latín."
+---
+{% comment %}
+The Spanish home page (since 2026-12-15, the user's request for "a Spanish version of the
+website on as many places as possible"). The same sections, in the same order, as the English
+home page (index.html), from the same data files, so the daily and weekly updates are made once:
+  hero (Próxima Santa Misa en latín) · Sermón más reciente · El Año Litúrgico ·
+  Horario de la Santa Misa tradicional en latín · ¿Es nuevo en la Capilla? ·
+  Noticias de la Capilla · Contenido destacado · Intenciones de oración · Devociones ·
+  El Papado y la unidad católica · Donativos
+The words of buttons and labels are in _data/i18n.yml (es:); an entry in _data/ shows its
+Spanish twin (title_es, text_es, feast_es, updated_es ...) when it has one, else the English.
+The text written here (¿Es nuevo en la Capilla?, Noticias de la Capilla, El Papado) is the
+English page's, translated: when the English changes, change it here too.
+The sections keep the English page's ids (#mass-schedule, #chapel-news ...), so links work the
+same way in both languages.
+{% endcomment %}
+{% include hero.html %}
+
+{% if site.data.sermons.videos.size > 0 %}
+<section class="section section--panel" id="latest-sermon">
+  <div class="container">
+    {%- assign updated = site.data.notices.updated_es | default: site.data.notices.updated %}
+    {% if updated %}<p class="news-updated news-updated--top">{{ updated }}</p>{% endif %}
+    {% if site.data.notices.updated_videos.size > 0 %}<div class="tiles tiles--two news-top-videos">
+      {% for item in site.data.notices.updated_videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>{% endif %}
+    {%- assign article = site.data.notices.article %}
+    {%- assign a_url = article.url_es | default: article.url %}{% assign a_by = article.by_es | default: article.by %}
+    {% if a_url %}<p class="news-article rich">{% if a_url contains '://' %}<a href="{{ a_url }}" target="_blank" rel="noopener">{% else %}<a href="{{ a_url | relative_url }}">{% endif %}{{ article.title_es | default: article.title }}</a>{% if a_by %}, de {{ a_by }}{% endif %}{% if article.note %}, {{ article.note_es | default: article.note }}{% endif %}
+      {%- for l in article.links %}<span class="news-article__button">{% if l.url contains '://' %}<a class="btn" href="{{ l.url }}" target="_blank" rel="noopener">{% else %}<a class="btn" href="{{ l.url | relative_url }}">{% endif %}{{ l.title_es | default: l.title }}{% assign l_sub = l.subtitle_es | default: l.subtitle %}{% if l_sub %}<br>{{ l_sub }}{% endif %}</a></span>{% endfor %}</p>{% endif %}
+    <h2 class="section-title">Sermón más reciente</h2>
+    <div class="tiles tiles--two">
+      {% include sermon-video-tile.html item=site.data.sermons.videos.first wide=true more=true %}
+      {% for item in site.data.sermons.home_videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{%- assign ly = site.data.liturgical_year -%}
+{% if ly.youtube %}
+{%- assign ly_title = ly.title_es | default: ly.title %}{% assign ly_by = ly.by_es | default: ly.by %}{% assign ly_text = ly.text_es | default: ly.text %}
+<section class="section section--panel" id="liturgical-year">
+  <div class="container">
+    <h2 class="section-title">El Año Litúrgico</h2>
+    <div class="tiles tiles--two">
+      <article class="tile tile--wide">
+        {% include youtube-facade.html id=ly.youtube start=ly.start title=ly_title %}
+        <div class="tile__body">
+          <h3 class="tile__title">{{ ly_title }}</h3>
+          {% if ly_by %}<p class="tile__by">{{ ly_by }}</p>{% endif %}
+          {% if ly_text %}<p class="tile__text">{{ ly_text }}</p>{% endif %}
+        </div>
+      </article>
+      {% for item in ly.videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% for group in ly.groups %}{% if group.videos.size > 0 %}
+    <h3 class="content-heading liturgical-year__group">{{ group.title_es | default: group.title }}</h3>
+    <div class="tiles tiles--two">
+      {% for item in group.videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% endif %}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% include schedule.html %}
+
+<section class="section section--panel" id="new-here">
+  <div class="container">
+    <h2 class="section-title">¿Es nuevo en la Capilla?</h2>
+    <div class="narrow">
+      <div class="new-here rich text--slate">
+        <p class="new-here__welcome">¡Con gusto damos la bienvenida a los visitantes y a quienes vienen por primera vez!</p>
+        <p>Al mismo tiempo, les recordamos respetuosamente que, para recibir a Nuestro Señor en la Sagrada Comunión, es necesario:</p>
+        <ul class="new-here__list">
+          <li>Ser católico bautizado, en estado de gracia, libre de pecado mortal.</li>
+          <li>Vestir con modestia, según las normas católicas tradicionales.</li>
+          <li>Guardar ayuno de 3 horas de todo alimento y de toda bebida alcohólica.</li>
+          <li>Y de 1 hora de cualquier otra bebida, excepto el agua.</li>
+          <li>Asistir exclusivamente a un centro de la Santa Misa tradicional en latín (es decir, sedevacantista).</li>
+          <li>Quien comulga NO dice “Amén”.</li>
+        </ul>
+        <hr class="new-here__rule">
+        <h3 class="new-here__question">¿Por qué creemos que la Cátedra de San Pedro está actualmente vacante (sedevacante)?</h3>
+        <p>Porque las enseñanzas, los ritos litúrgicos y las disciplinas del Vaticano II contienen herejías contrarias a lo que la Iglesia Católica ha enseñado siempre durante 2,000 años, llegamos a la única conclusión lógica: los siguientes hombres son usurpadores ilegítimos del oficio papal, y no tuvieron, no tienen ni pueden tener autoridad papal, ni ser guiados por el Espíritu Santo en materia de fe y de moral:</p>
+        <p class="new-here__names">Juan XXIII, Pablo VI, Juan Pablo I, Juan Pablo II, Benedicto XVI, Francisco I y León XIV</p>
+        <p>Por favor, vea…</p>
+        <ul class="new-here__list new-here__links">
+          <li><a href="https://www.cmri.org/about-cmri/theological-position-sede-vacante-span/" target="_blank" rel="noopener">La posición teológica de la CMRI</a></li>
+          <li><a href="https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view" target="_blank" rel="noopener">Folleto sobre el falso ecumenismo, del Obispo Pivarunas (en inglés)</a></li>
+        </ul>
+        <p>…para comprender la crisis actual en la Iglesia, y cómo nos esforzamos por conservar la verdadera Fe católica en estos tiempos difíciles.</p>
+      </div>
+      <p class="button-row">
+        <a class="btn" href="{{ '/es/codigo-de-vestimenta/' | relative_url }}">Código de vestimenta</a>
+        <a class="btn btn--outline" href="https://www.salvemariaregina.info/Modesty.html" target="_blank" rel="noopener">La modestia en el vestir (en inglés)</a>
+        <a class="btn btn--outline" href="https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/SERMONS%20TALKS%20CONFERENCES/Sermons/Modesty%202025%20-Fr.%20Craig.mp3" target="_blank" rel="noopener">El Padre Craig sobre la modestia (audio en inglés)</a>
+        <a class="btn btn--outline" href="https://www.cmri.org/indice-en-espanol/el-recato-en-el-modo-de-vestir/" target="_blank" rel="noopener">El recato en el modo de vestir, del Obispo Pivarunas</a>
+        <a class="btn btn--outline" href="{{ '/documents/profession-of-faith/' | relative_url }}">Profesión de fe (en inglés)</a>
+        {% comment %} The Spanish catechism of the site (not on the English page's row), before the Baltimore Catechism. {% endcomment %}
+        <a class="btn btn--outline" href="{{ '/documents/catecismo-mons-carmona/' | relative_url }}">Catecismo de Mons. Carmona</a>
+        <a class="btn btn--outline" href="https://www.cmri.org/baltimore-catechism-no-2/" target="_blank" rel="noopener">Catecismo de Baltimore (en inglés)</a>
+        <a class="btn btn--outline" href="{{ '/es/registro-parroquial/' | relative_url }}">Registro parroquial</a>
+        <a class="btn btn--outline" href="{{ site.chapel.phone_link }}">Llamar al {{ site.chapel.phone }}</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="chapel-news">
+  <div class="container">
+    <h2 class="section-title">Noticias de la Capilla</h2>
+    {% if site.data.notices.videos.size > 0 %}
+    <div class="tiles tiles--two news-videos">
+      {% for item in site.data.notices.videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% endif %}
+    <div class="news-text">
+      <div class="rich text text--slate">
+{% comment %} The English Chapel News (index.html), translated. Keep the two in step. {% endcomment %}
+<p><strong>Registro parroquial</strong></p>
+<p><strong>Si ha estado asistiendo a Our Lady of the Most Holy Trinity Chapel y desea hacerse feligrés, por favor llene un </strong><a href="https://drive.google.com/file/d/12IwiS2egteNQNzO6RWHsdvJL3TLHemqC/view" target="_blank" rel="noopener"><strong>Formulario de información del feligrés</strong></a><strong> (en inglés).</strong></p>
+<p><br></p>
+<p><strong>Los formularios están disponibles en el mostrador de los boletines, en el vestíbulo.</strong></p>
+<p><br></p>
+<p><strong>Esta información es confidencial, y el párroco la usa para asegurarse de que usted y sus hijos estén atendidos en cuanto a los Sacramentos, sobre todo si se presenta una emergencia.</strong></p>
+<p><br></p>
+<p><strong>Deo gratias...+ Gloria in Excelsis Deo...+ Todo agradecimiento, alabanza y gloria a Nuestro Divino Señor y Salvador Jesucristo, Rey de reyes, y a Su Sacratísimo Corazón, que reina por medio del Inmaculado Corazón de María, Nuestra Reina y Madre, y del Sagrado Corazón de San José, y del rosario diario... ¡Muchas gracias por su rosario diario y por sus oraciones!...+</strong></p>
+<p><br></p>
+<p><strong>Estamos muy agradecidos con Su Excelencia el Obispo Mark Anthony Pivarunas, CMRI (Congregación María Reina Inmaculada), quien amablemente aceptó ayudarnos con sacerdotes católicos, y nos envió primero al Reverendo Padre Brendan Hughes, CMRI, en la gran fiesta de Cristo Rey, el domingo 25 de octubre de 2026. El sermón del Padre Brendan sobre la realeza de Cristo (en inglés) puede escucharse en el siguiente video o en nuestro </strong><a href="#featured"><strong>Contenido destacado</strong></a><strong>:</strong></p>
+<p class="rich__button"><a class="btn" href="https://www.youtube.com/watch?v=6-WruuWnCNw" target="_blank" rel="noopener">Ver el sermón en YouTube</a></p>
+<p><br></p>
+<p><strong>Lo siguiente es un fragmento de esta primera Santa Misa en latín de la CMRI, con el canto de los Sacred Heart Singers, en Our Lady of the Most Holy Trinity Chapel:</strong></p>
+<p class="rich__button"><a class="btn" href="https://www.youtube.com/watch?v=T1iqo-P0lz8&amp;t=1s" target="_blank" rel="noopener">Ver en YouTube</a></p>
+<p><br></p>
+<p><strong>Por favor, haga clic en el enlace de abajo para escuchar al Obispo Pivarunas explicar cómo los católicos, los fieles cristianos, deben responder a la gran apostasía del “Vaticano II” (en inglés):</strong></p>
+<p><br></p>
+<p><a href="https://www.youtube.com/watch?v=v6ElD6rhY74" target="_blank" rel="noopener"><strong>9 de octubre de 2026, Su Excelencia el Obispo Mark Pivarunas: <span lang="en">“Strike the Shepherd and the Sheep Shall Be Scattered”</span> (Zac. 13, 7), 7.ª conferencia, Conferencia de Fátima 2026</strong></a><strong>.</strong></p>
+<p class="rich__button"><a class="btn" href="https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view" target="_blank" rel="noopener">Folleto sobre el falso ecumenismo, del Obispo Pivarunas (en inglés)</a></p>
+<p class="rich__button"><a class="btn" href="{{ '/es/multimedia/#obispo-pivarunas' | relative_url }}">Más sermones y conferencias del Obispo Pivarunas</a></p>
+<p class="rich__button"><a class="btn" href="https://cmri.org/about-cmri/fatima-apostolate/annual-fatima-conference/2026-fatima-conference-lectures-and-pontifical-high-mass/" target="_blank" rel="noopener">Todas las conferencias de Fátima 2026 (en inglés)</a></p>
+<p><br></p>
+<p class="rich__button"><a class="btn" href="https://www.stmichaels.org/media/retreat-talks/" target="_blank" rel="noopener">Retiro de hombres 2026, por el Padre Carlos Zepeda, CMRI (en inglés)</a></p>
+{% comment %} The Vocations Weekend in the Spanish bulletin's words (bulletin-es.html, "Retiro Vocacional"). {% endcomment %}
+<p class="rich__button"><a class="btn" href="https://cmri.org/vocations-weekend/" target="_blank" rel="noopener"><span>Fin de Semana Vocacional 2027, 5–7&nbsp;de&nbsp;marzo<br><span lang="en">St. Michael’s Convent</span><br>Jóvenes solteras: desde el tercer año de preparatoria (<span lang="en">junior</span>) hasta los 35&nbsp;años</span></a></p>
+<p class="rich__button"><a class="btn" href="https://www.miqcenter.com/" target="_blank" rel="noopener">Mary Immaculate Queen&nbsp;Center<br>Libros católicos tradicionales, artículos religiosos y&nbsp;música (en&nbsp;inglés)</a></p>
+      </div>
+    </div>
+    {% if site.data.notices.items.size > 0 %}
+    {% capture hrefbase %}href="{{ site.baseurl }}/{% endcapture %}
+    <ul class="news-list">
+      {% for item in site.data.notices.items %}<li class="rich">{{ item.text_es | default: item.text | markdownify | replace: 'href="/', hrefbase }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</section>
+
+{%- assign featured_large = site.data.featured.items | where_exp: "item", "item.type != 'audio'" -%}
+{%- assign featured_audio = site.data.featured.items | where: "type", "audio" %}
+<section class="section section--panel" id="featured">
+  <div class="container">
+    <h2 class="section-title">Contenido destacado</h2>
+    {% if featured_large.size > 0 %}
+    <div class="tiles tiles--two">
+      {% for item in featured_large %}
+      {% if item.type == "sermon" %}{% if site.data.sermons.videos.size > 0 %}{% include sermon-video-tile.html item=site.data.sermons.videos.first label=item.label label_es=item.label_es wide=item.wide more=true %}{% endif %}
+      {% else %}{% include featured-tile.html item=item %}
+      {% endif %}
+      {% endfor %}
+    </div>
+    {% endif %}
+    {% if featured_audio.size > 0 %}
+    <div class="tiles tiles--three">
+      {% for item in featured_audio %}{% include sermon-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section" id="prayer">
+  <div class="container">
+    <h2 class="section-title">Intenciones de oración</h2>
+    <div class="prayer">
+      {%- assign intentions = site.data.prayer.intentions_es | default: site.data.prayer.intentions %}
+      {% if intentions %}
+      <ul class="intentions">
+        {% for item in intentions %}{% assign n = forloop.index %}<li>{{ item }}
+          {%- for b in site.data.prayer.buttons %}{% if b.after == n %}<span class="intentions__button"><a class="btn" href="{% if b.url contains '://' %}{{ b.url }}" target="_blank" rel="noopener{% else %}{{ b.url | relative_url }}{% endif %}">{{ b.title_es | default: b.title }}</a></span>{% endif %}{% endfor -%}
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      {% for quote in site.data.prayer.quotes %}
+      <p class="quote">{{ quote.text_es | default: quote.text }} <span class="quote__attribution">{{ quote.attribution_es | default: quote.attribution }}</span></p>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--panel" id="devotions">
+  <div class="container">
+    <h2 class="section-title">Devociones</h2>
+    {% assign intro = site.data.devotions.intro %}
+    {% if intro %}<p class="devotions-intro">{{ intro.text_es | default: intro.text }} <span class="quote__attribution">{{ intro.attribution_es | default: intro.attribution }}</span></p>{% endif %}
+    <div class="tiles tiles--three">
+      {% for item in site.data.devotions.items %}
+      {%- assign d_title = item.title_es | default: item.title %}{% assign d_group = item.group_es | default: item.group %}{% assign d_text = item.text_es | default: item.text %}
+      <article class="tile{% if item.wide %} tile--wide{% endif %}"{% if item.id %} id="{{ item.id }}"{% endif %}>
+        {% if item.youtube %}{% include youtube-facade.html id=item.youtube start=item.start title=d_title %}
+        {% elsif item.image %}<div class="tile__media"><img src="{{ item.image | relative_url }}" alt="{{ item.image_alt_es | default: item.image_alt | escape }}" loading="lazy"></div>{% endif %}
+        <div class="tile__body">
+          {% if d_group %}<p class="tile__label">{{ d_group }}</p>{% endif %}
+          <h3 class="tile__title">{{ d_title }}</h3>
+          {% if d_text %}<div class="tile__text rich">{{ d_text | markdownify }}</div>{% endif %}
+          {% if item.buttons %}<p class="tile__actions tile__actions--row">
+            {%- for b in item.buttons %}{% if b.url contains '://' %}<a class="btn btn--outline" href="{{ b.url }}" target="_blank" rel="noopener">{% else %}<a class="btn btn--outline" href="{{ b.url | relative_url }}">{% endif %}{{ b.title_es | default: b.title }}{% assign b_sub = b.subtitle_es | default: b.subtitle %}{% if b_sub %}<br>{{ b_sub }}{% endif %}</a>{% endfor -%}
+          </p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="papacy">
+  <div class="container">
+    <h2 class="section-title">El Papado y la unidad católica</h2>
+    <div class="narrow">
+      <p class="text text--slate text--center">Por un verdadero Papa y por la unidad católica, por favor lea la siguiente “Carta abierta de los laicos a sus Obispos y a su Clero” (en inglés).</p>
+      <p class="button-row"><a class="btn btn--outline" href="https://www.unamsanctam.org/open-letter" target="_blank" rel="noopener">Leer la carta abierta (en inglés)</a> <a class="btn btn--outline" href="{{ '/es/verdadero-papado/' | relative_url }}">Verdadero Papado</a></p>
+    </div>
+  </div>
+</section>
+
+{% include donate-band.html %}

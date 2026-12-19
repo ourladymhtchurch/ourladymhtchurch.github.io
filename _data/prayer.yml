@@ -17,6 +17,10 @@ intentions:
   - "Please pray, especially the Holy Rosary daily for: an increase in the members and families of Our Lady of the Most Holy Trinity Chapel and that we all grow in grace and virtue, and eventually have a Catholic school soon. In addition, please pray for all the graces that we and our families need to become the saints that we are called to be, that we may have the grace of final perseverance, and for the conversion and sanctification of sinners, including the poor, the homeless, and the imprisoned, and the health of soul and body of the ill and dying, and the relief of the poor souls in Purgatory, especially the soul of + Rosa Esparza Macias, TOSF [09-04-1933 + 10-08-2026], and the relief of all our faithful departed relatives and friends."
   - "Please pray, especially the Holy Rosary daily for: true devotion to the Immaculate Heart of Mary for the reign of Our Lord Jesus Christ the King over our God-given bodies and souls, families, communities, cities, states, nation, and all nations, peoples, and leaders...+"
 
+intentions_es:
+  - "Por favor, recen: por un verdadero Papa, por el Obispo Pivarunas y la CMRI, por todos los Religiosos y el Clero católico, incluidos el Obispo Dávila y la SST, y por favor recen por más Clero santo y más vocaciones religiosas, por los miembros de la Tercera Orden, y por santos matrimonios y familias católicas."
+  - "Por favor, recen, especialmente el Santo Rosario diario, por: el aumento de los miembros y de las familias de Our Lady of the Most Holy Trinity Chapel, que todos crezcamos en gracia y virtud, y que pronto tengamos una escuela católica. Además, por favor recen por todas las gracias que nosotros y nuestras familias necesitamos para llegar a ser los santos que estamos llamados a ser, para que tengamos la gracia de la perseverancia final, por la conversión y santificación de los pecadores, incluidos los pobres, los que no tienen hogar y los encarcelados, por la salud del alma y del cuerpo de los enfermos y moribundos, y por el alivio de las almas del Purgatorio, especialmente el alma de + Rosa Esparza Macias, TOSF [4 de septiembre de 1933 + 8 de octubre de 2026], y el alivio de todos nuestros fieles difuntos, familiares y amigos."
+  - "Por favor, recen, especialmente el Santo Rosario diario, por: la verdadera devoción al Inmaculado Corazón de María, por el reinado de Nuestro Señor Jesucristo Rey sobre nuestros cuerpos y almas, que Dios nos ha dado, sobre nuestras familias, comunidades, ciudades, estados y nación, y sobre todas las naciones, pueblos y gobernantes...+"
 intentions_vi:
   - "Xin hãy cầu nguyện: cho một vị Giáo Hoàng chân chính, cho Đức Cha Pivarunas và CMRI, cho tất cả các tu sĩ và hàng giáo sĩ Công giáo, kể cả Đức Cha Davila và SST, và xin cầu nguyện cho có thêm nhiều giáo sĩ thánh thiện và ơn gọi tu trì, cho các thành viên Dòng Ba, và cho các cuộc hôn nhân và gia đình Công giáo thánh thiện."
   - "Xin hãy cầu nguyện, nhất là lần hạt Mân Côi mỗi ngày, cho: số thành viên và gia đình của Our Lady of the Most Holy Trinity Chapel được gia tăng, cho tất cả chúng ta được lớn lên trong ân sủng và nhân đức, và chẳng bao lâu nữa có được một trường học Công giáo. Ngoài ra, xin cầu nguyện cho mọi ơn mà chúng ta và gia đình chúng ta cần để trở nên những vị thánh mà chúng ta được mời gọi trở nên, để chúng ta được ơn bền đỗ đến cùng, cho sự hoán cải và thánh hóa các tội nhân, kể cả những người nghèo, những người không nhà và những người bị tù đày, cho sức khỏe hồn xác của những người đau yếu và hấp hối, và cho các linh hồn nơi Luyện Ngục được giải thoát, nhất là linh hồn + Rosa Esparza Macias, TOSF [ngày 4 tháng 9 năm 1933 + ngày 8 tháng 10 năm 2026], và cho tất cả các thân nhân và bạn hữu đã qua đời trong đức tin của chúng ta được giải thoát."
@@ -25,11 +29,15 @@ intentions_vi:
 quotes:
   - text: "\"One day through the Rosary and Scapular, I will save the world.\" +"
     attribution: "Blessed Virgin Mary to Saint Dominic"
+    text_es: "\"Un día, por medio del Rosario y del Escapulario, salvaré al mundo.\" +"
     text_vi: "\"Một ngày kia, nhờ Kinh Mân Côi và Áo Đức Bà, Ta sẽ cứu thế gian.\" +"
+    attribution_es: "La Santísima Virgen María a Santo Domingo"
     attribution_vi: "Đức Trinh Nữ Maria nói với Thánh Đaminh"
   - text: "\"Pray the Rosary daily... God wishes to establish in the world devotion to my Immaculate Heart. If people do what I tell you, many souls will be saved and there will be peace.\""
     attribution: "Our Lady of the Rosary to the three shepherd children (Lucia, Jacinta, and Francisco) during the apparitions in Fatima, Portugal in 1917"
+    text_es: "\"Recen el Rosario todos los días... Dios quiere establecer en el mundo la devoción a mi Inmaculado Corazón. Si hacen lo que yo les digo, se salvarán muchas almas y tendrán paz.\""
     text_vi: "\"Hãy lần hạt Mân Côi mỗi ngày... Thiên Chúa muốn thiết lập trên thế gian lòng sùng kính Trái Tim Vô Nhiễm của Mẹ. Nếu người ta làm điều Mẹ nói với các con, nhiều linh hồn sẽ được cứu rỗi và sẽ có hòa bình.\""
+    attribution_es: "Nuestra Señora del Rosario a los tres pastorcitos (Lucía, Jacinta y Francisco) durante las apariciones de Fátima, Portugal, en 1917"
     attribution_vi: "Đức Mẹ Mân Côi nói với ba trẻ chăn chiên (Lucia, Giaxinta và Phanxicô) trong các lần hiện ra tại Fatima, Bồ Đào Nha, năm 1917"
 
 # A PDF on the website of Immaculate Conception Catholic Church, Sartell, MN; at the top of
@@ -38,5 +46,6 @@ quotes:
 buttons:
   - after: 2
     title: "Indulgences Granted for the Faithful Departed"
+    title_es: "Indulgencias concedidas en favor de los fieles difuntos (en inglés)"
     title_vi: "Các ân xá ban cho các tín hữu đã qua đời (tiếng Anh)"
     url: "https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/CALENDAR/Yearly%20Devotionals/Indulgences%20for%20the%20Faithful%20Departed.pdf"

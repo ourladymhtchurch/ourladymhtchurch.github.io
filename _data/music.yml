@@ -31,7 +31,9 @@ occasion: "Holy Latin Mass for the Feast of the Immaculate Conception, December&
 # with the two lines above.
 # Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
 # place of _es (title_vi, text_vi …); keep them in step with the English too.
+credit_es: "Música de los Sacred Heart Singers"
 credit_vi: "Âm nhạc do ca đoàn Sacred Heart Singers"
+occasion_es: "Santa Misa en latín de la fiesta de la Inmaculada Concepción, 8&nbsp;de&nbsp;diciembre&nbsp;de&nbsp;2026"
 occasion_vi: "Thánh Lễ Latinh mừng Lễ Đức Mẹ Vô Nhiễm Nguyên Tội, ngày&nbsp;8&nbsp;tháng&nbsp;12&nbsp;năm&nbsp;2026"
 file: /assets/music/mass-2026-12-08-netzel-excerpt.mp3
 drive_id: 1gDU4xelD2GKiUn9f92tSvq0SclcAlwUp

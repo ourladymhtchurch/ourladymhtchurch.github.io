@@ -1,25 +1,32 @@
 # ---------------------------------------------------------------------------
-# The words of the site's buttons, labels and headings, in English (en) and Vietnamese (vi).
-# The Vietnamese pages (since 2026-12-15; on the live site since 2026-12-19) live under /vi/
-# (vi/ folder; _config.yml gives every file there lang: vi). The shared parts of the site
-# (header, menu, footer, the Next Holy Latin Mass card, the schedule, the cards, the Donate
-# band) take their words from here: en: for the English pages, vi: for the Vietnamese ones.
-# Change a word in every language. The English words must stay exactly as they were, so the
-# English pages don't change.
+# The words of the site's buttons, labels and headings, in English (en), Spanish (es) and
+# Vietnamese (vi).
+# The Spanish pages (made from 2026-12-15, the user's request, "a Spanish version of the
+# website on as many places as possible"; on the live site since 2026-12-19) live under /es/,
+# the Vietnamese ones under /vi/ (_config.yml gives every file there lang: es or vi). The shared parts of the site (header, menu, footer, the Next Holy
+# Latin Mass card, the schedule, the cards, the Donate band) take their words from here:
+# en: for the English pages, es: for the Spanish ones, vi: for the Vietnamese ones. Change a
+# word in every language. The English words must stay exactly as they were, so the English
+# pages don't change.
 #
 # A language is another block here with the same keys, plus its menus
 # (_data/navigation_<lang>.yml), its pages (a folder, <lang>/, given lang: <lang> in
 # _config.yml's defaults, each page naming its English twin with en_url:) and twins with
 # _<lang> at the end in the data files. Its language links (the header switch, the drawer, the
 # footer, hreflang, the home page button) appear only once its home_url page is built, so a
-# language whose pages say published: false stays off the live site.
+# language whose pages say published: false stays off the live site (the Spanish and
+# Vietnamese pages were held until 2026-12-19, when the user had them published).
 #
-# Text in the other data files (feasts, titles, ...) is English; an entry can have a twin with
-# _vi at the end of its name (feast_vi:, title_vi:, text_vi: ...), which the Vietnamese pages
-# show in its place. Without a twin, the Vietnamese pages show the English.
+# Text in the other data files (feasts, titles, ...) is English; an entry can have a Spanish
+# twin with _es at the end of its name (feast_es:, title_es:, text_es: ...) and a Vietnamese
+# one with _vi, which those pages show in its place. Without a twin, they show the English
+# (so the date line and the Liturgical Year title, which change every night, have none).
 #
-# Wording: in Vietnamese "Holy Latin Mass" is "Thánh Lễ Latinh" and "Holy Day of Obligation"
-# "Lễ buộc", as in the reviewed Vietnamese bulletins.
+# Wording: "Holy Latin Mass" is "Santa Misa en latín" (plural "Santas Misas en latín"),
+# "Holy Day of Obligation" is "Día de precepto", as in the Spanish bulletins (checked against
+# cmri.org's Spanish pages on 2026-12-19: "Rvdo. P." for Rev. Father, "Congregación María Reina
+# Inmaculada"); in Vietnamese "Thánh Lễ Latinh" and "Lễ buộc", as in the reviewed Vietnamese
+# bulletins.
 # ---------------------------------------------------------------------------
 
 en:
@@ -82,6 +89,84 @@ en:
   paypal_image: "https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif"
   paypal_title: "PayPal - The safer, easier way to pay online!"
   paypal_alt: "Donate with PayPal button"
+
+es:
+  lang_name: "Español"
+  home_url: /es/
+  open_menu: "Abrir el menú"
+  close_menu: "Cerrar el menú"
+  main_nav: "Principal"
+  site_menu: "Menú del sitio"
+  language: "Idioma"
+  rights: "Todos los derechos reservados."
+  # The words of the Spanish dates (_includes/fecha.html): "Viernes 18 de diciembre de 2026"
+  days: ["Domingo", "Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"]
+  months: ["", "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+  # Short words of schedule.yml shown in Spanish without a twin (highlight:)
+  terms:
+    "Holy Day of Obligation": "Día de precepto"
+    "UPDATE:": "ACTUALIZACIÓN:"
+  tagline: "Capilla Católica Romana Tradicional"
+  phone: "teléfono:"
+  email: "correo electrónico:"
+  calendar: "Calendario de la Iglesia"
+  calendar_url: /es/calendario/
+  play_youtube: "Reproducir en YouTube"
+  play_mp3: "Reproducir MP3"
+  pause_mp3: "Pausar MP3"
+  next_mass: "Próxima Santa Misa en latín"
+  being_updated: "Se están actualizando los horarios de la Santa Misa en latín de esta semana."
+  please_call: "Por favor, llame al"
+  for_schedule: "para conocer el horario."
+  directions: "Cómo llegar"
+  call: "Llamar"
+  full_schedule: "Horario completo"
+  confessions_rosary: "Confesiones y rosario"
+  confessions: "Confesiones"
+  rosary: "Rosario"
+  schedule_title: "Horario de la Santa Misa tradicional en latín"
+  at: "a las"
+  contact_email: "Correo electrónico"
+  cell_phone: "Celular:"
+  sermon: "Sermón"
+  listen_mp3: "Escuchar (MP3)"
+  bulletins: "Boletines"
+  hymns: "Himnos"
+  more_sermons: "Más sermones"
+  more_sermons_url: /es/multimedia/#sermones-en-video
+  download_video: "Descargar el video"
+  play_video: "Reproducir el video:"
+  open: "Abrir"
+  in_english: "en inglés"
+  donate: "Donativos"
+  paypal_image: "https://www.paypalobjects.com/es_XC/i/btn/btn_donateCC_LG.gif"
+  paypal_title: "PayPal, la forma más segura y fácil de pagar en línea"
+  paypal_alt: "Botón para donar con PayPal"
+  # (since 2026-12-15, when the includes were made to work for any language; the Spanish words
+  # that were written into them moved here)
+  date_long: "[dow] [d] de [month] de [y]"
+  date_short: "[dow] [d] de [month]"
+  at_one: "a la"
+  titles:
+    - { from: "Rev. Father", to: "Rvdo. P." }
+    - { from: "Rev. Fr. ", to: "Rvdo. P. " }
+    - { from: "Father", to: "Padre" }
+  resources_url: /es/recursos/
+  # la página de Recursos y sus tarjetas (desde 2026-12-17)
+  show_links_under: "Mostrar los enlaces de"
+  resources_sections: "Secciones"
+  resources_sections_label: "Secciones de la página de Recursos"
+  item_one: "elemento"
+  item_many: "elementos"
+  back_to_sections: "Volver a la lista de secciones"
+  on_this_site: "En este sitio"
+  new_tab_note: "(se abre en una pestaña nueva)"
+  kinds: { Website: "Sitio web", PDF: "PDF", Book: "Libro", Article: "Artículo", Video: "Video", Audio: "Audio", Page: "Página", Store: "Tienda", Document: "Documento", "Document and PDF": "Documento y PDF" }
+  in_language: { English: "En inglés", Japanese: "En japonés", Vietnamese: "En vietnamita" }
+  home_button: "Página en español"
+  flag: es
+  hero_alt: "El Padre Thomas Netzel, con ornamentos morados, en el altar mayor el Segundo Domingo de Adviento, elevando la Sagrada Hostia mientras un acólito arrodillado le levanta la casulla, bajo el mural de Nuestra Señora coronada por la Santísima Trinidad, con las imágenes de San Miguel y de Nuestra Señora a la izquierda"
+  donate_appeal: "Para el mayor amor y gloria de Dios Todopoderoso, la Santísima Trinidad, por medio de la verdadera devoción al Inmaculado Corazón de María, Nuestra Reina y Madre, por el reinado de Nuestro Divino Señor y Salvador Jesucristo Rey y la salvación de las almas, ¿nos ayudaría usted, por favor, en Our Lady of the Most Holy Trinity Church, también conocida como Our Lady of the Most Holy Trinity Chapel, en Corpus Christi, con sus oraciones y con el donativo que desee hacer para esta santa misión? Haga usted un donativo o no, tenga la seguridad de nuestras oraciones por usted y por sus intenciones. Que Dios Todopoderoso lo bendiga aún más abundantemente, ahora y siempre... +"
 
 # Vietnamese (since 2026-12-15, the user's request "create a Vietnamese version"): the pages in
 # vi/ (on the live site since 2026-12-19, the user's request). Wording from the reviewed

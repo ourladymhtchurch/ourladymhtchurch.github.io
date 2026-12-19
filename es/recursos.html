@@ -1,0 +1,51 @@
+---
+layout: page
+title: Recursos
+permalink: /es/recursos/
+en_url: /resources/
+description: Credos, catecismos, la Sagrada Escritura, misales, oraciones, documentos papales, el mensaje de Fátima, lectura espiritual y otros recursos que recomienda Our Lady of the Most Holy Trinity Chapel.
+redirect_from:
+  - /es/documentos/
+---
+{%- comment -%}
+The Spanish Resources page (since 2026-12-15; since 2026-12-17 the Spanish Documents page,
+/es/documentos/, now a redirect here, and the Spanish Resources page in one, like the English
+page, resources.html): the sections of _data/resources.yml with their Spanish twins
+(title_es, description_es) and their cards (_includes/resource-card.html shows each card's
+title_es, summary_es, cover_es, url_es, and "En inglés" in the kind line of a card in
+English). In each section the cards in Spanish come first (the Spanish catechisms, the Spanish
+Secret of the Rosary), then the rest in the English page's order.
+{%- endcomment -%}
+{%- include lang.html -%}
+<p class="narrow text text--md text--center page-intro">La biblioteca de la Capilla: credos, catecismos, la Sagrada Escritura, misales, oraciones, documentos papales y lectura espiritual. Elija una sección y luego haga clic en una tarjeta para abrirla: los documentos se abren en este sitio, y los enlaces a otros sitios, en una pestaña nueva. La mayoría están en inglés y se señalan así.</p>
+<div class="resource-layout">
+  <nav class="resource-nav" id="sections" aria-label="{{ t.resources_sections_label }}">
+    <p class="resource-nav__title">{{ t.resources_sections }}</p>
+    <ul class="resource-nav__list">
+      {%- for sec in site.data.resources %}
+      <li><a href="#{{ sec.id }}"><span class="resource-nav__name">{{ sec.title_es | default: sec.title }}</span><span class="resource-nav__count" aria-label="{{ sec.items.size }} {% if sec.items.size == 1 %}{{ t.item_one }}{% else %}{{ t.item_many }}{% endif %}">{{ sec.items.size }}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </nav>
+  <div class="resource-sections">
+    {%- for sec in site.data.resources %}
+    {%- assign items_es = sec.items | where: "language", "Spanish" -%}
+    {%- assign items_rest = sec.items | where_exp: "i", "i.language != 'Spanish'" -%}
+    {%- assign items = items_es | concat: items_rest %}
+    <section class="resource-section" id="{{ sec.id }}" aria-labelledby="{{ sec.id }}-title">
+      {%- for old in sec.old_ids %}<span class="resource-section__anchor" id="{{ old }}"></span>{% endfor %}
+      <h2 class="doc-category__title resource-section__title" id="{{ sec.id }}-title">{{ sec.title_es | default: sec.title }}</h2>
+      {%- assign desc = sec.description_es | default: sec.description %}
+      {%- if desc %}
+      <p class="doc-category__desc resource-section__desc">{{ desc | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+      {%- endif %}
+      <div class="resource-grid">
+        {%- for item in items %}
+        {% include resource-card.html item=item %}
+        {%- endfor %}
+      </div>
+      <p class="resource-section__back"><a href="#sections">{{ t.back_to_sections }}</a></p>
+    </section>
+    {%- endfor %}
+  </div>
+</div>
