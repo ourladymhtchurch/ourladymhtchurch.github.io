@@ -20,11 +20,11 @@ feast_es, label_es, highlight_es, devotion title_es / url_es; "Father" becomes "
   {%- assign starts = mass.date | append: " " | append: mass.time | date: "%Y-%m-%dT%H:%M:%S%:z" %}
   {%- assign m_label = mass.label %}{% assign m_highlight = mass.highlight %}{% assign m_feast = mass.feast %}{% assign m_devotion = mass.devotion.title %}{% assign m_devotion_url = mass.devotion.url %}
   {%- assign celebrant = mass.celebrant | default: site.data.schedule.celebrant %}
-  {%- assign m_rosary_line = site.data.schedule.confessions_rosary %}
+  {%- assign m_rosary_line = mass.confessions_rosary | default: site.data.schedule.confessions_rosary %}
   {%- if lang != "en" %}
   {%- assign m_label = mass[k_label] | default: t.terms[mass.label] | default: mass.label %}{% assign m_highlight = mass[k_highlight] | default: t.terms[mass.highlight] | default: mass.highlight %}{% assign m_feast = mass[k_feast] | default: mass.feast %}{% assign m_devotion = mass.devotion[k_title] | default: m_devotion %}{% assign m_devotion_url = mass.devotion[k_url] | default: m_devotion_url %}
   {%- for r in t.titles %}{% assign celebrant = celebrant | replace: r.from, r.to %}{% endfor %}
-  {%- assign m_rosary_line = site.data.schedule[k_confessions_rosary] | default: m_rosary_line %}
+  {%- assign m_rosary_line = mass[k_confessions_rosary] | default: mass.confessions_rosary | default: site.data.schedule[k_confessions_rosary] | default: site.data.schedule.confessions_rosary %}
   {%- endif %}
   <div class="next-mass__item" data-start="{{ starts }}"{% unless forloop.first %} hidden{% endunless %}>
     <p class="next-mass__eyebrow">{% if m_label %}<span class="next-mass__label">{{ m_label }}</span> {% endif %}{{ t.next_mass }}</p>
