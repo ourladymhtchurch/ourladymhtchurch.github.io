@@ -147,14 +147,6 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
-  - date: "Saturday, December 19, 2026"
-    time: "6:00 PM"
-    label: "UPDATE:"
-    feast: "Ember Saturday of Advent (St. Urban V, PC)"
-    feast_es: "Sábado de Témporas de Adviento (San Urbano V, Papa y Confesor)"
-    feast_vi: "Thứ Bảy Bốn Mùa trong Mùa Vọng (Thánh Urbanô V, Giáo hoàng, Hiển tu)"
-    feast_ja: "待降節四季の斎日の土曜日（教皇証聖者聖ウルバノ五世）"
-    celebrant: "Rev. Father Martin Marie Sentman, CMRI"
   - date: "Sunday, December 20, 2026"
     time: "8:00 AM"
     feast: "Fourth Sunday of Advent (St. Dominic of Silos, Ab)"
