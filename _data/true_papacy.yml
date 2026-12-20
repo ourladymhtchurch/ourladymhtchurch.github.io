@@ -39,13 +39,16 @@ parts:
   - id: the-papacy
     eyebrow_es: "Parte I"
     eyebrow_vi: "Phần I"
+    eyebrow_ja: "第一部"
     title_es: "El Papado"
     title_vi: "Ngôi Giáo Hoàng"
+    title_ja: "教皇職"
     intro_es: >-
       Lo que la Iglesia enseña sobre el Romano Pontífice, y por qué un hereje público no puede
       ocupar la Cátedra de San Pedro.
     intro_vi: >-
       Điều Giáo Hội dạy về Đức Giáo Hoàng Rôma, và tại sao một người lạc giáo công khai không thể giữ Ngai Tòa Thánh Phêrô.
+    intro_ja: "教会がローマ教皇について教えること、そして公然たる異端者がなぜ聖ペトロの座を占めることができないのか。"
     eyebrow: "Part I"
     title: "The Papacy"
     intro: >-
@@ -55,10 +58,13 @@ parts:
       - id: bad-pope-or-no-pope
         label_es: "Artículo en inglés · The Reign of Mary"
         label_vi: "Bài viết tiếng Anh · The Reign of Mary"
+        label_ja: "記事・The Reign of Mary"
         title_es: "¿Tenemos un mal Papa o ningún Papa?"
         title_vi: "Chúng ta có một Giáo Hoàng xấu hay không có Giáo Hoàng?"
+        title_ja: "悪い教皇がいるのか、それとも教皇がいないのか？"
         image_alt_es: "El escudo de la Congregación María Reina Inmaculada: un escudo coronado, blanco y azul, con estrellas y el monograma de María bajo una cruz"
         image_alt_vi: "Huy hiệu của Hội Dòng Đức Maria Vô Nhiễm Nữ Vương: một tấm khiên trắng và xanh có vương miện, với các ngôi sao và chữ lồng tên Đức Maria dưới thánh giá"
+        image_alt_ja: "無原罪の女王マリア修道会の紋章：冠をいただいた白と青の盾に、星と、十字架の下のマリアの組み文字"
         text_es: >-
           Conferencia de Mario Derksen en la Conferencia de Fátima de la CMRI de octubre de 2016,
           publicada en la revista de la CMRI, *The Reign of Mary*. A partir de la enseñanza del Papa
@@ -70,6 +76,7 @@ parts:
           dispersadas, y la resurrección cierta que la sigue.
         text_vi: >-
           Bài thuyết trình của Mario Derksen tại Hội nghị Fatima của CMRI tháng 10 năm 2016, được in trong tạp chí của CMRI, *The Reign of Mary*. Dựa trên giáo huấn của Đức Giáo Hoàng Piô IX, Đức Giáo Hoàng Lêô XIII, Công đồng Vaticanô và sắc chỉ *Unam Sanctam* của Đức Giáo Hoàng Bônifaciô VIII, ông cho thấy Ngôi Giáo Hoàng là sự bảo đảm của chính Chúa Kitô cho Đức Tin chân thật, đến nỗi một người lạc giáo công khai không thể là Giáo Hoàng thật: “nơi nào không có Giáo Hội, nơi đó cũng không có Phêrô.” Sau đó, ông trình bày cuộc Khổ Nạn Nhiệm Mầu của Giáo Hội đã được Thánh Kinh và Đức Hồng Y Manning tiên báo, khi người mục tử bị đánh và đoàn chiên bị tan tác, và cuộc phục sinh chắc chắn sẽ theo sau.
+        text_ja: "2016年10月のCMRIファチマ会議でのマリオ・デルクセンの講演で、CMRIの機関誌 *The Reign of Mary* に掲載されたもの。教皇ピオ九世、教皇レオ十三世、バチカン公会議、教皇ボニファチオ八世の *Unam Sanctam* の教えから、教皇職は真の信仰についてのキリスト御自身の保証であり、それゆえ公然たる異端者は真の教皇であり得ないことを示します。「教会のないところには、ペトロもまたいない。」続いて、聖書とマニング枢機卿が予告した教会の神秘的受難、すなわち牧者が打たれて羊が散らされる時と、その後に必ず来る復活とをたどります。"
         label: "Article · The Reign of Mary"
         title: "Do We Have a Bad Pope or No Pope?"
         image: /assets/img/cmri-emblem.jpg
@@ -89,12 +96,14 @@ parts:
             url: https://thecatholicwire.org/the-crisis-in-the-catholic-church/do-we-have-a-bad-pope-or-no-pope-understanding-the-papacy-and-the-passion-of-the-church/
             title_es: "Leer el artículo (en inglés)"
             title_vi: "Đọc bài viết (tiếng Anh)"
+            title_ja: "記事を読む（英語）"
 
       - id: satan-will-deceive
         # The title stays in English on the Spanish page: it is the video's own, and echoes
         # St. Matthew 24:24, which in Spanish would have to be Scío's words.
         label_es: "Conferencia en inglés · Obispo Pivarunas · 42 minutos"
         label_vi: "Bài thuyết trình tiếng Anh · Đức Cha Pivarunas · 42 phút"
+        label_ja: "講演・ピヴァルーナス司教・42分"
         text_es: >-
           En la tercera parte de su conferencia en la Conferencia de Fátima de 2013, Su Excelencia el
           Obispo Mark A. Pivarunas, CMRI, explica la infalibilidad papal tal como la definió el
@@ -106,6 +115,7 @@ parts:
           Manning y del P. E. Sylvester Berry sobre los últimos tiempos.
         text_vi: >-
           Trong phần thứ ba của bài thuyết trình tại Hội nghị Fatima năm 2013, Đức Cha Mark A. Pivarunas, CMRI, giải thích ơn bất khả ngộ của Đức Giáo Hoàng như Công đồng Vaticanô đã định tín năm 1870, tại sao trường hợp của Đức Giáo Hoàng Hônôriô và Đức Giáo Hoàng Libêriô không mâu thuẫn với tín điều ấy, và ơn bất khả ngộ của Giáo Hội bao gồm cả các luật phổ quát và phụng vụ của Giáo Hội như thế nào. Ngài nói những người cho rằng Ngai Tòa Phêrô đang trống không phải là chối bỏ Ngôi Giáo Hoàng: chính vì họ tin vào Ngôi Giáo Hoàng như Chúa Kitô đã thiết lập, nên họ không thể chấp nhận những người tự xưng là giáo hoàng từ Công đồng Vaticanô II. Ngài kết thúc với những lời tiên báo của Đức Hồng Y Manning và Cha E. Sylvester Berry về thời sau hết.
+        text_ja: "2013年のファチマ会議での講演の第三部で、マーク・A・ピヴァルーナス司教閣下（CMRI）は、1870年にバチカン公会議が定義した教皇の不可謬性を説明し、教皇ホノリオと教皇リベリオの事例がそれに矛盾しない理由、そして教会の不可謬性がその普遍的な法と典礼にまで及ぶことを説明します。司教によれば、ペトロの座が空位であると考える者は教皇職を否定しているのではありません。キリストが定められたとおりの教皇職を信じているからこそ、第二バチカン公会議の教皇を名乗る者たちを受け入れることができないのです。最後に、終わりの時についてのマニング枢機卿とE・シルベスター・ベリー神父の預言で締めくくります。"
         label: "Lecture · Bishop Pivarunas · 42 minutes"
         title: "Satan Will Deceive, If Possible, Even the Elect"
         youtube: 7RrUmvqc31g
@@ -126,8 +136,10 @@ parts:
       - id: cum-ex-apostolatus-officio
         label_es: "Bula papal · Papa Pablo IV · 1559"
         label_vi: "Sắc chỉ Giáo Hoàng · Đức Giáo Hoàng Phaolô IV · 1559"
+        label_ja: "大勅書・教皇パウロ四世・1559年"
         image_alt_es: "Primera página de la bula Cum ex Apostolatus Officio del Papa Pablo IV"
         image_alt_vi: "Trang đầu của sắc chỉ Cum ex Apostolatus Officio của Đức Giáo Hoàng Phaolô IV"
+        image_alt_ja: "教皇パウロ四世の大勅書 Cum ex Apostolatus Officio の最初のページ"
         text_es: >-
           En esta bula del 15 de febrero de 1559, el Papa Pablo IV, como pastor vigilante, renueva
           todas las penas que la Iglesia había decretado contra los herejes y los cismáticos, y
@@ -140,6 +152,7 @@ parts:
           hacerla legítima, y los fieles pueden apartarse de su obediencia.
         text_vi: >-
           Trong sắc chỉ ngày 15 tháng 2 năm 1559 này, Đức Giáo Hoàng Phaolô IV, “theo cách của một mục tử tỉnh thức”, lặp lại mọi hình phạt Giáo Hội đã ra đối với những người lạc giáo và ly giáo, và tuyên bố rằng các giám mục, hồng y và vua chúa sa vào lạc giáo thì tự động mất chức vụ của mình. Ngài nói thêm rằng nếu một giám mục, một hồng y hay ngay cả một Giáo Hoàng Rôma được thấy là đã đi lệch khỏi Đức Tin Công Giáo trước khi được bầu, thì cuộc bầu cử ấy là “vô hiệu, bất thành và vô giá trị” (*nulla, irrita et inanis*), dù đã được tất cả các hồng y đồng thanh chấp thuận: cả việc tấn phong, cả việc nhận chức, cả sự vâng phục mà mọi người dành cho người ấy, dù lâu đến đâu, cũng không thể làm cho cuộc bầu cử ấy hợp pháp, và các tín hữu có thể rút lui khỏi sự vâng phục người ấy.
+        text_ja: "1559年2月15日のこの大勅書において、教皇パウロ四世は「目覚めている牧者のように」、教会が異端者と離教者に対して定めたすべての罰を新たにし、異端に陥った司教、枢機卿、君主はその事実そのものによって職を失うと宣言します。さらに、司教、枢機卿、あるいはローマ教皇でさえ、選出の前にカトリックの信仰から逸脱していたことが判明した場合には、たとえすべての枢機卿の全会一致の同意によるものであっても、その選出は「無効、空虚、無価値」であり、その聖別も、職の占有も、すべての人がどれほど長く彼に従ったとしても、それを合法とすることはできず、信者はその服従から離れることができる、と付け加えています。"
         label: "Papal Bull · Pope Paul IV · 1559"
         title: "Cum ex Apostolatus Officio"
         image: /assets/img/pdf-cum-ex-apostolatus-officio.png
@@ -161,17 +174,21 @@ parts:
             url: /documents/cum-ex-apostolatus/
             title_es: "Leer la bula (en inglés)"
             title_vi: "Đọc sắc chỉ (tiếng Anh)"
+            title_ja: "大勅書を読む（英語）"
 
   - id: the-great-apostasy
     eyebrow_es: "Parte II"
     eyebrow_vi: "Phần II"
+    eyebrow_ja: "第二部"
     title_es: "La Gran Apostasía"
     title_vi: "Cuộc Đại Bội Giáo"
+    title_ja: "大背教"
     intro_es: >-
       El abandono de la Fe anunciado por la Escritura, por Nuestra Señora y por los santos, y el
       falso ecumenismo por el cual se ha extendido.
     intro_vi: >-
       Sự sa ngã khỏi Đức Tin đã được Thánh Kinh, Đức Mẹ và các thánh tiên báo, và thuyết đại kết sai lạc đã làm cho nó lan rộng.
+    intro_ja: "聖書と聖母と聖人たちが予告した信仰からの離反と、それを広めた偽りのエキュメニズム。"
     eyebrow: "Part II"
     title: "The Great Apostasy"
     intro: >-
@@ -181,10 +198,13 @@ parts:
       - id: false-ecumenism
         label_es: "Folleto en inglés · Obispo Pivarunas"
         label_vi: "Tập sách tiếng Anh · Đức Cha Pivarunas"
+        label_ja: "小冊子・ピヴァルーナス司教"
         title_es: "El falso ecumenismo"
         title_vi: "Thuyết đại kết sai lạc"
+        title_ja: "偽りのエキュメニズム"
         image_alt_es: "Portada del folleto False Ecumenism (Abandoning the religion revealed by God), de Su Excelencia el Obispo Mark A. Pivarunas, CMRI"
         image_alt_vi: "Bìa tập sách False Ecumenism (Abandoning the religion revealed by God), của Đức Cha Mark A. Pivarunas, CMRI"
+        image_alt_ja: "マーク・A・ピヴァルーナス司教閣下（CMRI）の小冊子 False Ecumenism (Abandoning the religion revealed by God) の表紙"
         text_es: >-
           En su folleto *False Ecumenism (Abandoning the religion revealed by God)* (El falso
           ecumenismo: el abandono de la religión revelada por Dios), el Obispo Pivarunas pone las
@@ -194,6 +214,7 @@ parts:
           interreligioso que le ha seguido.
         text_vi: >-
           Trong tập sách *False Ecumenism (Abandoning the religion revealed by God)* (Thuyết đại kết sai lạc: từ bỏ tôn giáo do Thiên Chúa mạc khải), Đức Cha Pivarunas đặt những lời kết án của Giáo Hội đối với chủ nghĩa dửng dưng tôn giáo và thuyết đại kết sai lạc, của Đức Giáo Hoàng Piô IX trong *Bản Liệt Kê Các Sai Lầm* (Syllabus), của Đức Giáo Hoàng Piô XI trong *Mortalium Animos* và của Bộ Giáo Luật năm 1917, bên cạnh giáo huấn của Công đồng Vaticanô II, cùng với những hình ảnh về việc thờ phượng liên tôn đã theo sau.
+        text_ja: "小冊子 *False Ecumenism (Abandoning the religion revealed by God)*（偽りのエキュメニズム：天主によって啓示された宗教の放棄）において、ピヴァルーナス司教は、教皇ピオ九世の *誤謬表*、教皇ピオ十一世の *Mortalium Animos*、そして1917年の教会法典による、宗教的無差別主義と偽りのエキュメニズムへの教会の断罪を、第二バチカン公会議の教えと並べ、その後に続いた諸宗教合同の礼拝の写真を示しています。"
         label: "Booklet · Bishop Pivarunas"
         title: "False Ecumenism"
         image: /assets/img/pdf-false-ecumenism-booklet-pivarunas.png
@@ -210,6 +231,7 @@ parts:
             url: https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view
             title_es: "Leer el folleto (PDF en inglés)"
             title_vi: "Đọc tập sách (PDF tiếng Anh)"
+            title_ja: "小冊子を読む（PDF、英語）"
 
       # The lecture in which Bishop Pivarunas goes through the booklet above, page by page
       # (copies were handed out in the hall); added beside it on 2026-11-30 at the user's
@@ -219,6 +241,7 @@ parts:
         # The title stays in English on the Spanish page (the lecture's own, from Zacharias 13:7).
         label_es: "Conferencia en inglés · Obispo Pivarunas · 77 minutos"
         label_vi: "Bài thuyết trình tiếng Anh · Đức Cha Pivarunas · 77 phút"
+        label_ja: "講演・ピヴァルーナス司教・77分"
         text_es: >-
           En la 7.ª conferencia de la Conferencia de Fátima 2026, el 9 de octubre de 2026, el Obispo
           Pivarunas recorre con sus oyentes el folleto *False Ecumenism*, página por página.
@@ -235,6 +258,7 @@ parts:
           palabras.
         text_vi: >-
           Trong bài thuyết trình thứ 7 của Hội nghị Fatima 2026, ngày 9 tháng 10 năm 2026, Đức Cha Pivarunas dẫn người nghe đi qua tập sách *False Ecumenism*, từng trang một. Ngài bắt đầu với lời của tiên tri Dacaria, mà Chúa chúng ta đã áp dụng cho cuộc Khổ Nạn của Người và Đức Giáo Hoàng Lêô XIII đã áp dụng cho kinh Thánh Micae của ngài, và với lời cảnh báo của Thánh Phaolô rằng cuộc bội giáo phải đến trước. Ngài đặt những lời kết án của Đức Giáo Hoàng Piô IX và Đức Giáo Hoàng Piô XI bên cạnh việc thờ phượng liên tôn của những người tự xưng là giáo hoàng từ Công đồng Vaticanô II, cho đến việc kỷ niệm *Nostra Aetate* vào tháng 10 năm 2025, và lần theo Hy Tế Thánh từ những lời tiên tri của Malakhi và chức tư tế của Menkixêđê cho đến nghi thức mới để tấn phong giám mục năm 1968 và Novus Ordo năm 1969. Vậy ngày nay Giáo Hội Công Giáo ở đâu? Ngài trả lời: vì lời Chúa Kitô hứa rằng cửa hỏa ngục sẽ không thắng được không thể sai, nên tôn giáo mới này không thể là Giáo Hội của Người; và ngài cho thấy tại sao không thể coi những người tự xưng ấy là những giáo hoàng “chất thể” (material). Cuối cùng, Đức Cha Espina nói thêm vài lời.
+        text_ja: "2026年10月9日、2026年ファチマ会議の第7講演で、ピヴァルーナス司教は小冊子『偽りのエキュメニズム』を一ページずつ聴衆とともにたどります。まず、我主が御受難に、教皇レオ十三世が聖ミカエルへの祈りに当てはめた預言者ザカリアの言葉と、まず背教が来なければならないという聖パウロの警告から始めます。教皇ピオ九世と教皇ピオ十一世の断罪を、2025年10月の *Nostra Aetate* 記念に至るまでの、第二バチカン公会議の教皇を名乗る者たちの諸宗教合同の礼拝と並べ、聖なる犠牲を、マラキアの預言とメルキセデクの祭司職から、1968年の新しい司教聖別式と1969年のノヴス・オルドまでたどります。それでは、今日カトリック教会はどこにあるのでしょうか。地獄の門はこれに勝たないというキリストの約束は決して破られないので、この新しい宗教はキリストの教会ではあり得ない、と司教は答え、教皇を名乗る者たちを「質料的」教皇と見なすことができない理由を示します。最後にエスピナ司教が少し言葉を添えます。"
         label: "Lecture · Bishop Pivarunas · 77 minutes"
         title: "“Strike the Shepherd and the Sheep Shall Be Scattered” (Zach. 13:7)"
         youtube: v6ElD6rhY74
@@ -257,18 +281,23 @@ parts:
             url: https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view
             title_es: "Leer el folleto (PDF en inglés)"
             title_vi: "Đọc tập sách (PDF tiếng Anh)"
+            title_ja: "小冊子を読む（PDF、英語）"
           - title: "More from Bishop Pivarunas"
             url: /sermons/#selected-sermons-or-lectures-of-bishop-pivarunas
             title_es: "Más del Obispo Pivarunas"
             title_vi: "Thêm về Đức Cha Pivarunas"
+            title_ja: "ピヴァルーナス司教のその他の講話"
             url_es: /es/multimedia/#obispo-pivarunas
             url_vi: /vi/da-phuong-tien/#duc-cha-pivarunas
+            url_ja: "/ja/sermons/#selected-sermons-or-lectures-of-bishop-pivarunas"
 
   - id: toward-a-true-pope
     eyebrow_es: "Parte III"
     eyebrow_vi: "Phần III"
+    eyebrow_ja: "第三部"
     title_es: "Hacia un verdadero Papa"
     title_vi: "Hướng tới một vị Giáo Hoàng chân chính"
+    title_ja: "真の教皇に向けて"
     intro_es: >-
       ¿Cómo puede la Iglesia volver a tener un verdadero Papa? Algunos obispos y sacerdotes piden
       hoy un Concilio General Imperfecto: una reunión, sin Papa, del clero que ha conservado la Fe,
@@ -279,6 +308,7 @@ parts:
       pláticas son en inglés.
     intro_vi: >-
       Làm thế nào Giáo Hội có thể lại có một vị Giáo Hoàng chân chính? Ngày nay, một số giám mục và linh mục kêu gọi một Công Đồng Chung Bất Toàn: một cuộc họp, không có Giáo Hoàng, của hàng giáo sĩ đã giữ vững Đức Tin, để xem xét tình trạng trống ngôi của Tòa Thánh và, nếu cần, lo liệu việc bầu một vị Giáo Hoàng chân chính, như Công đồng Constance đã chấm dứt Cuộc Đại Ly Giáo Tây Phương. Câu trả lời của Đức Giám mục chúng tôi được đặt trước tiên; các bài nói chuyện khác trình bày quan điểm riêng của mỗi diễn giả. Cùng với Đức Giám mục chúng tôi, chúng tôi cầu nguyện cho sớm có một vị Giáo Hoàng chân chính và thánh thiện. Các bài nói chuyện bằng tiếng Anh.
+    intro_ja: "教会はどのようにして再び真の教皇を持つことができるのでしょうか。今、一部の司教と司祭は、不完全な公会議を呼びかけています。それは、信仰を守ってきた聖職者が教皇なしに集まり、聖座の空位を検討し、必要であれば真の教皇の選出に備えるもので、コンスタンツ公会議が西方教会大分裂を終わらせたのと同じです。私たちの司教の答えを最初に置き、ほかの講話はそれぞれの話し手自身の見解を述べています。私たちの司教とともに、まもなく真の聖なる教皇が与えられるよう祈ります。"
     eyebrow: "Part III"
     title: "Toward a True Pope"
     intro: >-
@@ -292,8 +322,10 @@ parts:
       - id: bishop-pivarunas-on-unity
         label_es: "Nuestro obispo · 3 minutos · en inglés"
         label_vi: "Đức Giám mục chúng tôi · 3 phút · tiếng Anh"
+        label_ja: "私たちの司教・3分"
         title_es: "Un Concilio General Imperfecto es la respuesta, pero primero necesitamos unidad"
         title_vi: "Một Công Đồng Chung Bất Toàn là câu trả lời, nhưng trước hết chúng ta cần có sự hiệp nhất"
+        title_ja: "不完全な公会議は答えであるが、まず一致が必要である"
         text_es: >-
           Preguntado en el Catholic Family Podcast cómo puede la Iglesia tener un nuevo Papa, el
           Obispo Pivarunas responde con respeto al Obispo Roy: en teoría, sí. Con el Concilio de
@@ -304,6 +336,7 @@ parts:
           sería en sí misma una señal de Dios.
         text_vi: >-
           Khi được hỏi trên Catholic Family Podcast làm thế nào Giáo Hội có thể có một vị Giáo Hoàng mới, Đức Cha Pivarunas trả lời Đức Cha Roy cách tôn trọng: về lý thuyết, thì có thể. Cùng với Công đồng Constance, đã chấm dứt Cuộc Đại Ly Giáo Tây Phương bằng việc bầu Đức Giáo Hoàng Máctinô V, và các nhà thần học như Cajetan, ngài nhìn nhận rằng khi không có các hồng y hoặc các vị ấy bị nghi ngờ, Giáo Hội có thể tự lo liệu cho mình một vị đứng đầu. Nhưng ngài nói một công đồng như thế hiện nay không thể có được, trừ khi có sự hiệp nhất giữa tất cả hàng giáo sĩ truyền thống, và chính sự hiệp nhất ấy, trên khắp thế giới, sẽ là một dấu chỉ của Thiên Chúa.
+        text_ja: "Catholic Family Podcast で、教会はどのようにして新しい教皇を得ることができるのかと問われ、ピヴァルーナス司教はロイ司教に敬意をもって答えます。理論的には、そのとおりです。教皇マルチノ五世の選出によって西方教会大分裂を終わらせたコンスタンツ公会議や、カエタヌスのような神学者を挙げて、枢機卿がいないか疑わしい場合には、教会は自ら頭を備えることができると認めます。しかし、今日そのような公会議は、すべての伝統的な聖職者の間に一致がなければ不可能であり、世界的なその一致そのものが天主からのしるしとなるだろう、と司教は言います。"
         label: "Our Bishop · 3 minutes"
         title: "An Imperfect General Council Is the Answer, But We Need to Have Unity First"
         youtube: VijomUKdPpw
@@ -320,14 +353,18 @@ parts:
             url: /sermons/#selected-sermons-or-lectures-of-bishop-pivarunas
             title_es: "Más del Obispo Pivarunas"
             title_vi: "Thêm về Đức Cha Pivarunas"
+            title_ja: "ピヴァルーナス司教のその他の講話"
             url_es: /es/multimedia/#obispo-pivarunas
             url_vi: /vi/da-phuong-tien/#duc-cha-pivarunas
+            url_ja: "/ja/sermons/#selected-sermons-or-lectures-of-bishop-pivarunas"
 
       - id: where-peter-is
         label_es: "Sermón en inglés · Obispo Roy · 39 minutos"
         label_vi: "Bài giảng tiếng Anh · Đức Cha Roy · 39 phút"
+        label_ja: "説教・ロイ司教・39分"
         title_es: "Donde está Pedro, allí está la Iglesia"
         title_vi: "Nơi nào có Phêrô, nơi đó có Giáo Hội"
+        title_ja: "ペトロのいるところに教会がある"
         text_es: >-
           Predicando en la fiesta de la Circuncisión, el 1 de enero de 2026, Su Excelencia el Obispo
           Pierre Roy, de Our Lady of Joy Mission, en Nuevo Brunswick, Canadá, pregunta cuánto tiempo
@@ -339,6 +376,7 @@ parts:
           encadenado, para que Pedro sea devuelto a la Iglesia.
         text_vi: >-
           Giảng trong Lễ Chúa Chịu Cắt Bì, ngày 1 tháng 1 năm 2026, Đức Cha Pierre Roy của Our Lady of Joy Mission ở New Brunswick, Canada, đặt câu hỏi các tín hữu phải sống không có Giáo Hoàng bao lâu nữa. Ngài nói Giáo Hội chưa bao giờ chỉ ngồi chờ Thiên Chúa can thiệp, hay chờ những người duy tân hoán cải: trong Cuộc Đại Ly Giáo Tây Phương, một Công Đồng Chung Bất Toàn đã tái lập sự hiệp nhất của Giáo Hội. Ngài cho rằng hàng giáo sĩ không cần phải đồng ý về mọi điều trước, mà chỉ cần đồng ý rằng Ngai Tòa Phêrô đang trống và cần phải làm một điều gì đó. Ngài xin các tín hữu cầu nguyện, như Giáo Hội đã cầu nguyện cho Thánh Phêrô khi bị xiềng xích, để Phêrô được trả lại cho Giáo Hội.
+        text_ja: "2026年1月1日、主の御割礼の祝日に説教したカナダ・ニューブランズウィック州の喜びの聖母伝道所（Our Lady of Joy Mission）のピエール・ロイ司教閣下は、信者はいつまで教皇なしに生きなければならないのかと問います。司教によれば、教会は決して、ただ天主の介入を待つことも、近代主義者の回心を待つこともしませんでした。西方教会大分裂の時には、不完全な公会議がその一致を回復しました。聖職者は、まずすべてにおいて一致する必要はなく、ペトロの座が空位であることと、何かがなされねばならないことにさえ一致すればよい、と司教は考えます。そして、鎖につながれた聖ペトロのために教会が祈ったように、ペトロが教会に返されるよう祈ることを信者に求めます。"
         label: "Sermon · Bishop Roy · 39 minutes"
         title: "Where Peter Is, There Is the Church"
         youtube: -zAWIAvlB7k
@@ -355,8 +393,10 @@ parts:
       - id: council-to-elect-a-pope
         label_es: "Entrevista en inglés · Obispo Roy · 87 minutos"
         label_vi: "Phỏng vấn tiếng Anh · Đức Cha Roy · 87 phút"
+        label_ja: "インタビュー・ロイ司教・87分"
         title_es: "¿Deben los católicos tradicionales celebrar un concilio para elegir un Papa?"
         title_vi: "Người Công giáo truyền thống có nên họp công đồng để bầu một vị Giáo Hoàng không?"
+        title_ja: "伝統的カトリック信者は教皇を選ぶために公会議を開くべきか"
         text_es: >-
           El Obispo Roy, sacerdote de la Fraternidad Sacerdotal San Pío X hasta 2016, explica su
           llamado a Stephen Kokx, de *Integrity Magazine*: los obstáculos prácticos, políticos y
@@ -366,6 +406,7 @@ parts:
           con él.
         text_vi: >-
           Đức Cha Roy, linh mục của Huynh Đoàn Linh Mục Thánh Piô X cho đến năm 2016, giải thích lời kêu gọi của ngài với Stephen Kokx của *Integrity Magazine*: những trở ngại thực tế, chính trị và thần học đối với một Công Đồng Chung Bất Toàn, vấn đề quyền tài phán, và tại sao một công đồng như thế sẽ không phải là “chủ nghĩa mật nghị” (conclavism) của một số ít người đã tự bầu “giáo hoàng” cho mình. Ngài nói về Đức Cha Pivarunas với lòng quý mến, và nhìn nhận rằng các giám mục khác không đồng ý với ngài.
+        text_ja: "2016年まで聖ピオ十世会の司祭であったロイ司教は、*Integrity Magazine* のスティーブン・コックスに、自身の呼びかけについて説明します。不完全な公会議に対する実際的、政治的、神学的な障害、裁治権の問題、そして、そのような公会議が、自分たちだけで「教皇」を選んだ少数の人々の「コンクラーヴェ主義」とはならない理由を語ります。ピヴァルーナス司教について温かく語り、ほかの司教たちが自分と意見を異にしていることも認めています。"
         label: "Interview · Bishop Roy · 87 minutes"
         title: "Should Traditional Catholics Hold a Council to Elect a Pope?"
         youtube: f5qSqQ93VFM
@@ -380,8 +421,10 @@ parts:
       - id: transalpine-redemptorists
         label_es: "Entrevista en inglés · Redentoristas Transalpinos · 43 minutos"
         label_vi: "Phỏng vấn tiếng Anh · Dòng Chúa Cứu Thế Transalpine · 43 phút"
+        label_ja: "インタビュー・トランスアルパイン・レデンプトール会・43分"
         title_es: "Los Redentoristas Transalpinos piden un Concilio Imperfecto"
         title_vi: "Dòng Chúa Cứu Thế Transalpine kêu gọi một Công Đồng Bất Toàn"
+        title_ja: "トランスアルパイン・レデンプトール会、不完全な公会議を呼びかける"
         text_es: >-
           El P. Martin Mary y el Hermano Dismas Maria, de los Hijos del Santísimo Redentor, los
           Redentoristas Transalpinos, explican a Stephen Kokx por qué su comunidad ha llegado a
@@ -390,6 +433,7 @@ parts:
           Iglesia, sociedad perfecta, tiene siempre en Sí misma los medios para darse una cabeza.
         text_vi: >-
           Cha Martin Mary và Thầy Dismas Maria thuộc dòng Các Con của Đấng Cứu Thế Chí Thánh, tức Dòng Chúa Cứu Thế Transalpine, nói với Stephen Kokx tại sao cộng đoàn của họ đã đi đến chỗ ủng hộ Công Đồng Chung Bất Toàn do Unam Sanctam đề nghị, như được trình bày trong bản tuyên bố “The Dogma to Steer By” của tổ chức này. Họ xem đó là giải pháp thực tế duy nhất, vì Giáo Hội, một xã hội hoàn hảo, luôn có trong chính mình những phương tiện để tự lo liệu cho mình một vị đứng đầu.
+        text_ja: "至聖なる贖い主の子ら（トランスアルパイン・レデンプトール会）のマーティン・メアリー神父とディスマス・マリア修道士が、スティーブン・コックスに、自分たちの共同体が、声明「The Dogma to Steer By」に示された Unam Sanctam の提案する不完全な公会議を支持するに至った理由を語ります。完全な社会である教会は、自らに頭を備える手段を常に自分のうちに持っているので、それが唯一の現実的な解決策であると彼らは考えます。"
         label: "Interview · Transalpine Redemptorists · 43 minutes"
         title: "Transalpine Redemptorists Call for an Imperfect Council"
         youtube: Q9ZLs-kl7eQ
@@ -404,8 +448,10 @@ parts:
       - id: father-zepeda-on-the-imperfect-council
         label_es: "Entrevista en inglés · Padre Zepeda · 56 minutos"
         label_vi: "Phỏng vấn tiếng Anh · Cha Zepeda · 56 phút"
+        label_ja: "インタビュー・セペダ神父・56分"
         title_es: "Mis reflexiones y sugerencias sobre el Concilio Imperfecto"
         title_vi: "Những suy nghĩ và đề nghị của tôi về Công Đồng Bất Toàn"
+        title_ja: "不完全な公会議についての私の考えと提案"
         text_es: >-
           El Padre Carlos Zepeda, CMRI, de The Catholic Wire, hablando por sí mismo y no por la
           CMRI, que deja a sus sacerdotes libres para discutir las cuestiones que la Iglesia no ha
@@ -418,6 +464,7 @@ parts:
           penitencia y los deberes de su estado.
         text_vi: >-
           Cha Carlos Zepeda, CMRI, của The Catholic Wire, nói với tư cách cá nhân chứ không thay mặt CMRI, vốn để các linh mục của mình tự do thảo luận những vấn đề Giáo Hội chưa giải quyết, nói với Kevin Davis của Catholic Family Podcast rằng không ai đề nghị bầu một vị Giáo Hoàng ngay bây giờ, nhưng vấn đề này phải được nghiên cứu và thảo luận. Cha đề nghị một cuộc họp có trật tự của hàng giáo sĩ truyền thống, với những bài thuyết trình hơn là những cuộc tranh luận, và bốn nguyên tắc mà cuộc họp ấy phải giữ vững: Đức Tin, với việc kết án Công đồng Vaticanô II và thuyết đại kết sai lạc; các Điều Răn; các Bí tích theo hình thức truyền thống; và phụng vụ như trước Công đồng Vaticanô II. Trong khi chờ đợi, cha nói, mọi người phải kiên trì cầu nguyện, đền tội và chu toàn bổn phận của bậc sống mình.
+        text_ja: "The Catholic Wire のカルロス・セペダ神父（CMRI）は、CMRIを代表してではなく個人として（CMRIは、教会が決定していない問題について司祭が自由に論じることを認めています）、Catholic Family Podcast のケビン・デイビスに、今すぐ教皇を選ぼうと提案する者はいないが、この問題は研究され、論じられなければならないと語ります。神父は、討論ではなく講演の形で伝統的な聖職者が秩序ある集まりを持つことを提案し、その集まりが守るべき四つの原則を挙げます。第二バチカン公会議と偽りのエキュメニズムを断罪した信仰、十戒、伝統的な形での秘跡、そして第二バチカン公会議以前の典礼です。その間、すべての人は祈りと償いと身分上の務めを守らなければならない、と神父は言います。"
         label: "Interview · Father Zepeda · 56 minutes"
         title: "My Thoughts and Suggestions Regarding the Imperfect Council"
         youtube: fV814uE2cKw
@@ -436,6 +483,7 @@ parts:
       - id: open-letter
         title_es: "Carta abierta de los laicos a sus Obispos y a su Clero"
         title_vi: "Thư ngỏ của giáo dân gửi các Giám mục và hàng Giáo sĩ của họ"
+        title_ja: "信徒から司教と聖職者への公開書簡"
         text_es: >-
           Unam Sanctam, una asociación de clérigos y laicos, trabaja por la convocación de un
           Concilio General Imperfecto. Su Carta abierta, firmada por católicos de todo el mundo,
@@ -445,6 +493,7 @@ parts:
           Carta abierta (en inglés).
         text_vi: >-
           Unam Sanctam, một hiệp hội gồm giáo sĩ và giáo dân, hoạt động cho việc triệu tập một Công Đồng Chung Bất Toàn. Lá Thư Ngỏ của hiệp hội, được người Công giáo khắp thế giới ký tên, xin hàng giáo sĩ trung thành gác lại những bất đồng, họp lại trong một công đồng như thế, cho các tín hữu biết vị Giáo Hoàng chân chính ở đâu và, nếu cần, chữa lại việc chiếm đoạt Ngai Tòa Phêrô. Vì một vị Giáo Hoàng chân chính và vì sự hiệp nhất Công giáo, xin vui lòng đọc Thư Ngỏ (tiếng Anh).
+        text_ja: "Unam Sanctam は、不完全な公会議の招集のために働く聖職者と信徒の団体です。世界中のカトリック信者が署名したその公開書簡は、忠実な聖職者に、相違を脇に置いてそのような公会議に集まり、真の教皇がどこにいるのかを信者に告げ、必要であればペトロの座の簒奪を正すよう求めています。真の教皇とカトリックの一致のために、どうか公開書簡をお読みください。"
         label: "Unam Sanctam"
         title: "Open Letter from the Laity to Their Bishops and Clergy"
         text: >-
@@ -459,11 +508,14 @@ parts:
             url: https://www.unamsanctam.org/open-letter
             title_es: "Leer la carta abierta (en inglés)"
             title_vi: "Đọc thư ngỏ (tiếng Anh)"
+            title_ja: "公開書簡を読む（英語）"
           - title: "For a True Pope: unamsanctam.org"
             url: https://www.unamsanctam.org/
             title_es: "Por un verdadero Papa: unamsanctam.org (en inglés)"
             title_vi: "Vì một vị Giáo Hoàng chân chính: unamsanctam.org (tiếng Anh)"
+            title_ja: "真の教皇のために：unamsanctam.org（英語）"
           - title: "The Bull Unam Sanctam (1302)"
             url: /documents/unam-sanctam/
             title_es: "La bula Unam Sanctam, 1302 (en inglés)"
             title_vi: "Sắc chỉ Unam Sanctam, 1302 (tiếng Anh)"
+            title_ja: "大勅書 Unam Sanctam（1302年）"

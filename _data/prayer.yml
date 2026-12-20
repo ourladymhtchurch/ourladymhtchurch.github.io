@@ -25,20 +25,28 @@ intentions_vi:
   - "Xin hãy cầu nguyện: cho một vị Giáo Hoàng chân chính, cho Đức Cha Pivarunas và CMRI, cho tất cả các tu sĩ và hàng giáo sĩ Công giáo, kể cả Đức Cha Davila và SST, và xin cầu nguyện cho có thêm nhiều giáo sĩ thánh thiện và ơn gọi tu trì, cho các thành viên Dòng Ba, và cho các cuộc hôn nhân và gia đình Công giáo thánh thiện."
   - "Xin hãy cầu nguyện, nhất là lần hạt Mân Côi mỗi ngày, cho: số thành viên và gia đình của Our Lady of the Most Holy Trinity Chapel được gia tăng, cho tất cả chúng ta được lớn lên trong ân sủng và nhân đức, và chẳng bao lâu nữa có được một trường học Công giáo. Ngoài ra, xin cầu nguyện cho mọi ơn mà chúng ta và gia đình chúng ta cần để trở nên những vị thánh mà chúng ta được mời gọi trở nên, để chúng ta được ơn bền đỗ đến cùng, cho sự hoán cải và thánh hóa các tội nhân, kể cả những người nghèo, những người không nhà và những người bị tù đày, cho sức khỏe hồn xác của những người đau yếu và hấp hối, và cho các linh hồn nơi Luyện Ngục được giải thoát, nhất là linh hồn + Rosa Esparza Macias, TOSF [ngày 4 tháng 9 năm 1933 + ngày 8 tháng 10 năm 2026], và cho tất cả các thân nhân và bạn hữu đã qua đời trong đức tin của chúng ta được giải thoát."
   - "Xin hãy cầu nguyện, nhất là lần hạt Mân Côi mỗi ngày, cho: lòng sùng kính chân thật Trái Tim Vô Nhiễm Đức Mẹ Maria, để Chúa Giêsu Kitô Vua hiển trị trên thân xác và linh hồn mà Thiên Chúa đã ban cho chúng ta, trên các gia đình, cộng đoàn, thành phố, tiểu bang, quốc gia của chúng ta, và trên mọi quốc gia, mọi dân tộc và mọi nhà lãnh đạo...+"
+intentions_ja:
+  - "お祈りください：真の教皇のために、ピヴァルーナス司教とCMRIのために、ダビラ司教とSSTを含むすべての修道者とカトリックの聖職者のために。また、聖なる聖職者と修道者の召命、第三会員、聖なるカトリックの結婚と家庭が増えるよう、お祈りください。"
+  - "お祈りください、特に毎日のロザリオによって：Our Lady of the Most Holy Trinity Chapel の会員と家族が増え、私たち皆が聖寵と徳において成長し、やがて近いうちにカトリックの学校を持つことができるように。さらに、私たちと私たちの家族が、召されているとおりの聖人となるために必要なすべての恵みと、最後まで堅忍する恵みをいただけるように。貧しい人、家のない人、囚われている人を含む罪人の回心と聖化のために、病人と死に臨んでいる人の霊魂と身体の健康のために、煉獄の霊魂、特に + Rosa Esparza Macias, TOSF［1933年9月4日 + 2026年10月8日］の霊魂の安らぎのために、そして亡くなったすべての信者である親族と友人の安らぎのために、お祈りください。"
+  - "お祈りください、特に毎日のロザリオによって：聖母の汚れなき御心への真の信心のために。天主から与えられた私たちの身体と霊魂、家庭、地域社会、町、州、国、そしてすべての国々、民族、指導者の上に、王なる我主イエズス・キリストの御支配が実現するように…+"
 
 quotes:
   - text: "\"One day through the Rosary and Scapular, I will save the world.\" +"
     attribution: "Blessed Virgin Mary to Saint Dominic"
     text_es: "\"Un día, por medio del Rosario y del Escapulario, salvaré al mundo.\" +"
     text_vi: "\"Một ngày kia, nhờ Kinh Mân Côi và Áo Đức Bà, Ta sẽ cứu thế gian.\" +"
+    text_ja: "「いつの日か、ロザリオとスカプラリオによって、私は世界を救うでしょう。」 +"
     attribution_es: "La Santísima Virgen María a Santo Domingo"
     attribution_vi: "Đức Trinh Nữ Maria nói với Thánh Đaminh"
+    attribution_ja: "聖母マリアより聖ドミニコへ"
   - text: "\"Pray the Rosary daily... God wishes to establish in the world devotion to my Immaculate Heart. If people do what I tell you, many souls will be saved and there will be peace.\""
     attribution: "Our Lady of the Rosary to the three shepherd children (Lucia, Jacinta, and Francisco) during the apparitions in Fatima, Portugal in 1917"
     text_es: "\"Recen el Rosario todos los días... Dios quiere establecer en el mundo la devoción a mi Inmaculado Corazón. Si hacen lo que yo les digo, se salvarán muchas almas y tendrán paz.\""
     text_vi: "\"Hãy lần hạt Mân Côi mỗi ngày... Thiên Chúa muốn thiết lập trên thế gian lòng sùng kính Trái Tim Vô Nhiễm của Mẹ. Nếu người ta làm điều Mẹ nói với các con, nhiều linh hồn sẽ được cứu rỗi và sẽ có hòa bình.\""
+    text_ja: "「毎日ロザリオを祈りなさい……天主は、世界に私の汚れなき御心への信心を打ち立てることを望んでおられます。私の言うことを人々が行うなら、多くの霊魂が救われ、平和が訪れるでしょう。」"
     attribution_es: "Nuestra Señora del Rosario a los tres pastorcitos (Lucía, Jacinta y Francisco) durante las apariciones de Fátima, Portugal, en 1917"
     attribution_vi: "Đức Mẹ Mân Côi nói với ba trẻ chăn chiên (Lucia, Giaxinta và Phanxicô) trong các lần hiện ra tại Fatima, Bồ Đào Nha, năm 1917"
+    attribution_ja: "1917年、ポルトガルのファチマでの御出現の際に、ロザリオの聖母から三人の牧童（ルシア、ジャシンタ、フランシスコ）へ"
 
 # A PDF on the website of Immaculate Conception Catholic Church, Sartell, MN; at the top of
 # the home page from 2026-11-21 until 2026-12-01, when the user asked to put it after the
@@ -48,4 +56,5 @@ buttons:
     title: "Indulgences Granted for the Faithful Departed"
     title_es: "Indulgencias concedidas en favor de los fieles difuntos (en inglés)"
     title_vi: "Các ân xá ban cho các tín hữu đã qua đời (tiếng Anh)"
+    title_ja: "亡くなった信者のために与えられる免償"
     url: "https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/CALENDAR/Yearly%20Devotionals/Indulgences%20for%20the%20Faithful%20Departed.pdf"

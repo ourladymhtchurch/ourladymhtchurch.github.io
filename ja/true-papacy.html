@@ -1,0 +1,54 @@
+---
+layout: "default"
+title: "真の教皇職"
+permalink: "/ja/true-papacy/"
+en_url: "/true-papacy/"
+description: "Our Lady of the Most Holy Trinity Chapel が聖ペトロの座を空位と考える理由と、教皇職、大背教、真の教皇を求める呼びかけについての講話と著作。"
+---
+{%- comment -%}
+The Japanese True Papacy page (since 2026-12-19; on the live site since 2026-12-19, before a Japanese speaker's review, at the user's request): the English page (true-papacy.html) in Japanese, like the Spanish and Vietnamese
+ones, with the same picture and the same parts and items from _data/true_papacy.yml, shown with
+their Japanese twins (eyebrow_ja, title_ja, intro_ja; label_ja, title_ja, text_ja ...). The parts
+keep their English ids (#the-papacy ...). The intro below is the English page's, translated: when
+it changes there, change it here. Unam Sanctam is given in its own words, with the Latin; Luke
+22:32 is only cited.
+{%- endcomment -%}
+{%- assign parts = site.data.true_papacy.parts -%}
+<section class="section">
+  <div class="container">
+    <h1 class="section-title">真の教皇職</h1>
+    <div class="grid grid--4-8 about-intro">
+      <img src="{{ '/assets/img/boniface-viii.jpg' | relative_url }}" alt="教皇冠をかぶった教皇ボニファチオ八世">
+      <div>
+        <h2 class="content-heading content-heading--lg">ペトロのいるところに教会がある</h2>
+        <p class="about-summary__label">Ubi Petrus, ibi Ecclesia・聖アンブロジオ</p>
+        <div class="rich text text--md text--slate papacy-intro">
+<p>私たちはローマ・カトリック信者であり、我主イエズス・キリストが定められたとおりの教皇職を信じています。ローマ教皇は聖ペトロの後継者、キリストの代理者、教会の目に見える頭であり、教会がその上に建てられた岩です。我主は、彼の信仰が失われないように祈られました（ルカ22・32）。ここに描かれている教皇ボニファチオ八世は、大勅書 <a href="{{ '/documents/unam-sanctam/' | relative_url }}"><em>Unam Sanctam</em></a>（1302年。本文は英語）において、ローマ教皇に服従することは、すべての人間にとって救いのために絶対に必要である（<em>omnino esse de necessitate salutis</em>）と定義しました。</p>
+<p>このことを信じているからこそ、私たちは、1958年の教皇ピオ十二世の死去以来、教皇職を主張してきた人々を教皇として受け入れることができません。第二バチカン公会議の教え、典礼、規律には、カトリック教会が2000年にわたって常に教えてきたことに反する異端が含まれているので、私たちは唯一の論理的な結論に至ります。すなわち、ヨハネ二十三世、パウロ六世、ヨハネ・パウロ一世、ヨハネ・パウロ二世、ベネディクト十六世、フランシスコ一世、レオ十四世は教皇職の不法な簒奪者であって、教皇の権威を持たなかったし、持っていないし、持つこともできません。聖ペトロの座は空位（<em>sede vacante</em>）です。</p>
+<p>私たちの礼拝堂は、マーク・A・ピヴァルーナス司教閣下（CMRI）によって遣わされた無原罪の女王マリア修道会（CMRI）の司祭たちによって奉仕されており、CMRIの神学的立場は、教会の現在の危機を説明しています。私たちは、まもなく真の聖なる教皇が与えられるよう祈ります。</p>
+<p>以下に、教皇職について、終わりの時に予告された大背教について、そして教会が再び真の教皇を持つことができる方法について、私たちがおすすめする講話と著作を三部に分けて掲げます。いずれも英語ですが、ここではそれぞれを日本語で要約しています。</p>
+        </div>
+        <p class="about-summary__actions">
+          <a class="btn" href="https://cmri.org/about-cmri/theological-position-sede-vacante-2/" target="_blank" rel="noopener">CMRIの神学的立場（英語）</a>
+          {%- for part in parts %}
+          <a class="btn btn--outline" href="#{{ part.id }}">{{ part.eyebrow_ja | default: part.eyebrow }}: {{ part.title_ja | default: part.title }}</a>
+          {%- endfor %}
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{% for part in parts %}
+<section class="section section--brown papacy-part" id="{{ part.id }}">
+  <div class="container">
+    <p class="eyebrow">{{ part.eyebrow_ja | default: part.eyebrow }}</p>
+    <h2 class="section-title">{{ part.title_ja | default: part.title }}</h2>
+    <div class="rich text text--md papacy-part__intro">{{ part.intro_ja | default: part.intro | markdownify }}</div>
+  </div>
+</section>
+{% for item in part.items %}
+{%- assign odd = forloop.index0 | modulo: 2 %}
+{% if odd == 0 %}{% include summary-band.html item=item panel=true heading="h3" %}{% else %}{% include summary-band.html item=item reverse=true heading="h3" %}{% endif %}
+{% endfor %}
+{% endfor %}
+{% include donate-band.html %}

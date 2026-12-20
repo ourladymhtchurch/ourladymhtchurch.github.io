@@ -29,8 +29,8 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | `_data/about.yml` | The summaries below the chapel's story on the About page (Bishop Thuc, Bishop Carmona, Bishop Pivarunas, the CMRI, Submission to the Magisterium, Our Lady of Fatima) |
 | `_data/true_papacy.yml` | The three parts of the True Papacy page and the talks and writings summarized in each |
 | `_data/navigation.yml` | The menus: the main menu (the row of links, and the ☰ menu on phones) and the footer links |
-| `_data/navigation_es.yml`, `_data/navigation_vi.yml` | The same menus for the Spanish and Vietnamese pages (keep them in step) |
-| `_data/i18n.yml` | The small words of the layout (buttons, labels, "Next Holy Latin Mass" …) in English, Spanish and Vietnamese |
+| `_data/navigation_es.yml`, `_data/navigation_vi.yml`, `_data/navigation_ja.yml` | The same menus for the Spanish, Vietnamese and Japanese pages (keep them in step) |
+| `_data/i18n.yml` | The small words of the layout (buttons, labels, "Next Holy Latin Mass" …) in English, Spanish, Vietnamese and Japanese |
 | `_data/resources.yml` | **Resources page** (`/resources/`): its sections and their cards (documents of this site and links to other websites) |
 | `_documents/` | One file per document: creeds, catechisms, papal documents, Fatima, etc. (listed on the Resources page) |
 | `index.html` | Home page layout, the Chapel News text and the "New to the Chapel?" text |
@@ -38,6 +38,7 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | `resources.html`, `sermons.html`, `404.html` | The Resources page, Media page, not-found page |
 | `es/` | The Spanish pages (`/es/`): the home page and the Spanish twins of the pages above; see "The Spanish pages" |
 | `vi/` | The Vietnamese pages (`/vi/`): the home page and the Vietnamese twins of the pages above; see "The Vietnamese pages" |
+| `ja/` | The Japanese pages (`/ja/`): the home page and the Japanese twins of the pages above; see "The Japanese pages" |
 | `_layouts/`, `_includes/`, `_sass/` | The theme: page skeletons, reusable pieces, styles |
 | `assets/img`, `assets/fonts`, `assets/js` | Images, web fonts, menu script (the PDFs and MP3s are on Google Drive, see "MP3s and PDFs on Google Drive") |
 | `.github/workflows/jekyll.yml` | Builds and publishes the site on GitHub Pages |
@@ -434,6 +435,22 @@ change the Vietnamese one too. Each English page names its twin in a comment at 
 `_data/navigation_vi.yml` (keep it in step with `navigation.yml`). The documents themselves
 (papal documents, Bishop Thuc's declaration …) are not translated; the Vietnamese Resources page
 lists them with Vietnamese titles, marked "Tiếng Anh".
+
+## The Japanese pages
+
+The same ten pages in Japanese are in `ja/` (addresses `/ja/`, `/ja/about/`, `/ja/true-papacy/`,
+`/ja/dress-code/`, `/ja/sermons/`, `/ja/resources/`, `/ja/contact-us/`, `/ja/donation/`,
+`/ja/parish-registration/`, `/ja/calendar/`: the English addresses under `/ja/`), with their
+menus in `_data/navigation_ja.yml` and twins named with `_ja` (`feast_ja`, `title_ja` …) beside
+the `_vi` ones, kept up the same way. A new priest's name needs a line in the `titles` of the
+`ja:` block of `_data/i18n.yml`, where each name is written as in the Japanese bulletin
+("マーティン・マリー・セントマン神父（CMRI）").
+
+They have been **on the website since December 19, 2026**, published before a Japanese speaker
+could review them (the review sheet, from `_branding/site-review.py ja`, waits for a reviewer;
+make the corrections here when it comes back). Every page has the **日本語** link in the
+language switch, the ☰ menu and the footer, and the English home page has a **日本語のページ**
+button.
 
 ## Publishing on GitHub Pages (free hosting)
 

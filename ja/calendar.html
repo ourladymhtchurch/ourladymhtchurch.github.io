@@ -1,0 +1,30 @@
+---
+layout: page
+title: "教会暦"
+permalink: /ja/calendar/
+en_url: /calendar/
+description: "幼きイエズスの月である2026年12月と、イエズスの聖名の月である2027年1月の教会暦、暦の手引きのページ、そして大斎と小斎についての教会の掟。"
+---
+{% comment %}
+The Japanese Church Calendar page (since 2026-12-19; on the live site since 2026-12-19, before a Japanese speaker's review, at the user's request): the same pictures as the English one (calendar.html), which are in English, with
+Japanese words around them. When a month changes there, change it here too (and in Spanish and
+Vietnamese).
+{% endcomment %}
+{%- assign cal_base = "https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/CALENDAR/" -%}
+<p class="narrow text text--md text--center page-intro">幼きイエズスの月である2026年12月、イエズスの聖名の月である2027年1月、そして暦の手引きのページ（略語の一覧、大斎と小斎についての教会の掟、聖体拝領前の断食の掟、守るべき祝日）です。暦のページは英語です。ページをタップまたはクリックすると、原寸で開きます。</p>
+<div class="calendar-pages">
+  <figure class="calendar-page" id="december-2026">
+    <a href="{{ '/assets/img/calendar-2026-12.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/calendar-2026-12.jpg' | relative_url }}" width="3300" height="2518" loading="lazy" alt="2026年12月、幼きイエズスの月の教会暦。毎日の祝日を記したもの"></a>
+    <figcaption>2026年12月　幼きイエズスの月</figcaption>
+  </figure>
+  <figure class="calendar-page" id="january-2027">
+    <a href="{{ '/assets/img/calendar-2027-01.jpg' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/calendar-2027-01.jpg' | relative_url }}" width="1953" height="1506" loading="lazy" alt="2027年1月、イエズスの聖名の月の教会暦。毎日の祝日を記したもの"></a>
+    <figcaption>2027年1月　イエズスの聖名の月</figcaption>
+  </figure>
+  <figure class="calendar-page" id="calendar-guide">
+    <a href="{{ cal_base }}Fast%20Laws.png" target="_blank" rel="noopener"><img src="{{ cal_base }}Fast%20Laws.png" width="3300" height="2550" loading="lazy" alt="暦の手引きのページ：大斎と小斎についての教会の掟、略語と記号の一覧、教皇ピオ十二世による聖体拝領前の断食の掟、米国の守るべき祝日"></a>
+    <figcaption>暦の手引き、大斎と小斎についての教会の掟、聖体拝領前の断食の掟、守るべき祝日</figcaption>
+  </figure>
+</div>
+<p class="rich text text--md text--center calendar-source">暦の手引きのページは、ミネソタ州サーテルの <a href="https://immaculateconceptioncmri.org" target="_blank" rel="noopener">Immaculate Conception Catholic Church</a> のウェブサイトから引用しています。</p>
+<p class="button-row"><a class="btn btn--outline" href="{{ '/ja/' | relative_url }}">ホームに戻る</a></p>

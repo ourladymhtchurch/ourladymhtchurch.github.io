@@ -33,3 +33,10 @@
   --font-body:    Georgia, 'Noto Serif', serif;
   --font-display: Baskerville, Georgia, 'Noto Serif', serif;
 }
+/* The Japanese pages (/ja/, since 2026-12-19): the site's own fonts first, for the Latin letters
+   and numbers, then a Mincho (serif) Japanese font, like the Japanese bulletin: Hiragino Mincho on
+   Apple devices, Yu Mincho on Windows, else Noto Serif JP. */
+:root:lang(ja) {
+  --font-body:    'PT Serif', 'Hiragino Mincho ProN', 'Yu Mincho', YuMincho, 'Noto Serif JP', serif;
+  --font-display: Baskerville, 'Libre Baskerville', 'Hiragino Mincho ProN', 'Yu Mincho', YuMincho, 'Noto Serif JP', serif;
+}

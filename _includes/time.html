@@ -1,10 +1,18 @@
 {%- comment -%}
 A time from _data/schedule.yml ("8:00 AM") in the page's language (since 2026-12-15): as written
 in English and Spanish; with the words am / pm / evening of _data/i18n.yml when the language has
-them (Vietnamese, as in its bulletin: "8:00 sáng", "4:00 chiều", from 6 PM "6:30 tối").
+them (Vietnamese, as in its bulletin: "8:00 sáng", "4:00 chiều", from 6 PM "6:30 tối"); and, for a
+language with time_h / time_hm (Japanese, as in its bulletin, since 2026-12-19), am / pm before
+the hour and minutes in words: "午前8時", "午前7時30分", "午後4時" ("12:30 PM" is "午後0時30分").
 Usage: {% include time.html time=mass.time %}
 {%- endcomment -%}
 {%- assign tm = include.time | strip -%}
-{%- if t.am and tm contains "AM" -%}{{ tm | remove: "AM" | strip }} {{ t.am }}
+{%- if t.time_h and tm contains ":" -%}
+  {%- assign tm_parts = tm | remove: "AM" | remove: "PM" | strip | split: ":" -%}
+  {%- assign tm_hh = tm_parts[0] -%}{%- assign tm_mm = tm_parts[1] -%}
+  {%- if tm contains "PM" and tm_hh == "12" %}{% assign tm_hh = "0" %}{% endif -%}
+  {%- if tm_mm == "00" %}{% assign tm_txt = t.time_h | replace: "[h]", tm_hh %}{% else %}{% assign tm_txt = t.time_hm | replace: "[h]", tm_hh | replace: "[m]", tm_mm %}{% endif -%}
+  {%- if tm contains "AM" %}{{ t.am }}{{ tm_txt }}{% elsif tm contains "PM" %}{{ t.pm }}{{ tm_txt }}{% else %}{{ tm_txt }}{% endif -%}
+{%- elsif t.am and tm contains "AM" -%}{{ tm | remove: "AM" | strip }} {{ t.am }}
 {%- elsif t.pm and tm contains "PM" -%}{%- assign tm_h = tm | split: ":" | first | plus: 0 -%}{{ tm | remove: "PM" | strip }} {% if t.evening and tm_h >= 6 and tm_h < 12 %}{{ t.evening }}{% else %}{{ t.pm }}{% endif %}
 {%- else -%}{{ tm }}{%- endif -%}

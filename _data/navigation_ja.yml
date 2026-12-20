@@ -1,0 +1,78 @@
+# ---------------------------------------------------------------------------
+# The Japanese menus (since 2026-12-19, the user's request "Build the Japanese version of the
+# website for review"), for the pages under /ja/ (on the live site since that night, before a
+# Japanese speaker's review): the same menus as
+# _data/navigation.yml (primary, footer) and the same rules, in the English menus' order. Keep
+# them in step with the English menus: when a link is added or removed there, do the same here
+# (and in navigation_es.yml and navigation_vi.yml). The ☰ menu (phones only) shows the primary
+# items too, with drawer_title in place of a title shortened for the row of links, and the
+# Resources item lists the sections of _data/resources.yml (their title_ja). The Japanese
+# addresses are the English ones under /ja/ (/ja/about/ …). Words in English are marked （英語）.
+# ---------------------------------------------------------------------------
+primary:
+  - title: "ホーム"
+    url: /ja/
+  - title: "紹介"
+    url: /ja/about/
+    drawer_title: "礼拝堂の紹介"
+  - title: "教皇職"
+    url: /ja/true-papacy/
+    drawer_title: "真の教皇職"
+    children:
+      - title: "教皇職"
+        url: /ja/true-papacy/#the-papacy
+      - title: "大背教"
+        url: /ja/true-papacy/#the-great-apostasy
+      - title: "真の教皇に向けて"
+        url: /ja/true-papacy/#toward-a-true-pope
+  - title: "服装"
+    url: /ja/dress-code/
+    drawer_title: "服装の規定"
+    children:
+      - title: "伝統的カトリックの服装の規定"
+        url: /ja/dress-code/
+      - title: "服装の慎み（英語）"
+        url: https://www.salvemariaregina.info/Modesty.html
+      - title: "ピヴァルーナス司教の、慎みについての司牧書簡（英語）"
+        url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/DIGITAL%20LIBRARY/Pastoral%20Letter%20on%20Modesty.pdf
+      - title: "慎みについてのクレイグ神父の説教（音声、英語）"
+        url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/SERMONS%20TALKS%20CONFERENCES/Sermons/Modesty%202025%20-Fr.%20Craig.mp3
+      - title: "ミルウォーキーのアルバート・G・マイヤー大司教『品位と慎み』（1956年5月、英語）"
+        url: https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf
+  - title: "ミサの予定"
+    url: /ja/#mass-schedule
+    drawer_title: "ラテン語聖ミサの予定"
+  - title: "お知らせ"
+    url: /ja/#chapel-news
+    drawer_title: "礼拝堂のお知らせ"
+  - title: "メディア"
+    url: /ja/sermons/
+    children:
+      - title: "ラテン語聖ミサとその抜粋"
+        url: /ja/sermons/#holy-latin-mass-and-excerpts
+      - title: "動画の説教"
+        url: /ja/sermons/#video-sermons
+      - title: "ピヴァルーナス司教の説教・講演選"
+        url: /ja/sermons/#selected-sermons-or-lectures-of-bishop-pivarunas
+      - title: "礼拝堂での説教"
+        url: /ja/sermons/#sermons-at-the-chapel
+      - title: "聖人たちの説教"
+        url: /ja/sermons/#sermons-of-the-saints
+  - title: "資料"
+    url: /ja/resources/
+    drawer_title: "資料"
+    sections: resources
+  - title: "連絡先"
+    url: /ja/contact-us/
+  - title: "献金"
+    url: /ja/donation/
+
+footer:
+  - title: "マーク・アンソニー・ピヴァルーナス司教（CMRI）（英語）"
+    url: https://cmri.org/priests-religious/superior-general-bishop-mark-a-pivarunas-cmri/
+  - title: "無原罪の女王マリア修道会 – CMRI（英語）"
+    url: https://cmri.org
+  - title: "真の教皇職"
+    url: /ja/true-papacy/
+  - title: "服装の規定"
+    url: /ja/dress-code/

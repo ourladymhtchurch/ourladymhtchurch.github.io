@@ -15,7 +15,8 @@
 # _<lang> at the end in the data files. Its language links (the header switch, the drawer, the
 # footer, hreflang, the home page button) appear only once its home_url page is built, so a
 # language whose pages say published: false stays off the live site (the Spanish and
-# Vietnamese pages were held until 2026-12-19, when the user had them published).
+# Vietnamese pages were held until 2026-12-19, when the user had them published; the Japanese
+# pages, ja:, begun that day, were published that night, before their review).
 #
 # Text in the other data files (feasts, titles, ...) is English; an entry can have a Spanish
 # twin with _es at the end of its name (feast_es:, title_es:, text_es: ...) and a Vietnamese
@@ -251,3 +252,102 @@ vi:
   flag: vi
   hero_alt: "Cha Thomas Netzel, mặc áo lễ màu tím, tại bàn thờ chính vào Chúa Nhật thứ Hai Mùa Vọng, đang nâng Mình Thánh Chúa lên trong khi một em giúp lễ quỳ nâng áo lễ của Cha, bên dưới bức tranh tường Đức Mẹ được Thiên Chúa Ba Ngôi Chí Thánh đội triều thiên, với tượng Thánh Micae và tượng Đức Mẹ ở bên trái"
   donate_appeal: "Vì lòng yêu mến và vinh quang lớn hơn của Thiên Chúa Toàn Năng, Ba Ngôi Chí Thánh, nhờ lòng sùng kính chân thật Trái Tim Vô Nhiễm Đức Mẹ Maria, Mẹ và Nữ Vương chúng ta, cho triều đại của Chúa Giêsu Kitô Vua, Chúa và Đấng Cứu Chuộc Chí Thánh của chúng ta, và cho phần rỗi các linh hồn, xin quý vị vui lòng giúp đỡ chúng tôi tại Our Lady of the Most Holy Trinity Church, cũng gọi là Our Lady of the Most Holy Trinity Chapel, ở Corpus Christi, bằng lời cầu nguyện và bất cứ sự đóng góp nào quý vị muốn dâng cho sứ mạng thánh này. Dù quý vị có đóng góp hay không, xin hãy tin chắc rằng chúng tôi luôn cầu nguyện cho quý vị và các ý chỉ của quý vị. Nguyện xin Thiên Chúa Toàn Năng chúc lành cho quý vị cách dồi dào hơn nữa, bây giờ và mãi mãi... +"
+
+# Japanese (since 2026-12-19, the user's request "Build the Japanese version of the website for
+# review"): the pages in ja/, on the live site since that night, before a Japanese speaker's
+# review (the user's request; the review sheet is _branding/site-review.py ja). Wording from the
+# Japanese bulletin
+# (_branding/bulletin-ja.html): "ラテン語聖ミサ", "告解とロザリオ", "守るべき祝日", "伝統的ローマ・
+# カトリック礼拝堂"; a priest as in the bulletin, "マーティン・マリー・セントマン神父（CMRI）": titles
+# gives each name in full (a name not listed stays in English, so add a line for a new priest).
+# Dates "2026年12月20日（日）"; times "午前8時", "午前7時30分", "午後4時" (time_h, time_hm in
+# _includes/time.html); at_tight: no spaces around "：" in "告解とロザリオ：午前7時30分". The
+# PayPal button is PayPal's English picture, as for Vietnamese.
+ja:
+  lang_name: "日本語"
+  home_url: /ja/
+  open_menu: "メニューを開く"
+  close_menu: "メニューを閉じる"
+  main_nav: "メインメニュー"
+  site_menu: "サイトのメニュー"
+  language: "言語"
+  rights: "無断転載を禁じます。"
+  date_long: "[y]年[m]月[d]日（[dow]）"
+  date_short: "[m]月[d]日（[dow]）"
+  days: ["日", "月", "火", "水", "木", "金", "土"]
+  am: "午前"
+  pm: "午後"
+  time_h: "[h]時"
+  time_hm: "[h]時[m]分"
+  titles:
+    - { from: "His Excellency Bishop Mark A. Pivarunas, CMRI", to: "マーク・A・ピヴァルーナス司教閣下（CMRI）" }
+    - { from: "His Excellency Bishop Mark Pivarunas, CMRI", to: "マーク・ピヴァルーナス司教閣下（CMRI）" }
+    - { from: "Rev. Father Martin Marie Sentman, CMRI", to: "マーティン・マリー・セントマン神父（CMRI）" }
+    - { from: "Rev. Father Brendan Hughes, CMRI", to: "ブレンダン・ヒューズ神父（CMRI）" }
+    - { from: "Rev. Father Benedict Hughes, CMRI", to: "ベネディクト・ヒューズ神父（CMRI）" }
+    - { from: "Rev. Father Adam Joseph Craig, CMRI", to: "アダム・ジョセフ・クレイグ神父（CMRI）" }
+    - { from: "Rev. Father Thomas Netzel, CMRI", to: "トーマス・ネッツェル神父（CMRI）" }
+    - { from: "Rev. Fr. Dominic Radecki, CMRI", to: "ドミニク・ラデッキ神父（CMRI）" }
+    - { from: "Father Martin Sentman, CMRI", to: "マーティン・セントマン神父（CMRI）" }
+    - { from: "Father Brendan Hughes, CMRI", to: "ブレンダン・ヒューズ神父（CMRI）" }
+    - { from: "Father Benedict Hughes, CMRI", to: "ベネディクト・ヒューズ神父（CMRI）" }
+    - { from: "Father Adam Craig, CMRI", to: "アダム・クレイグ神父（CMRI）" }
+    - { from: "Father Thomas Netzel, CMRI", to: "トーマス・ネッツェル神父（CMRI）" }
+    - { from: "Fr. Martin von Cochem", to: "マルティン・フォン・コッヘム神父" }
+  terms:
+    "Holy Day of Obligation": "守るべき祝日"
+    "UPDATE:": "変更："
+  tagline: "伝統的ローマ・カトリック礼拝堂"
+  phone: "電話："
+  email: "メール："
+  calendar: "教会暦"
+  calendar_url: /ja/calendar/
+  play_youtube: "YouTubeで再生"
+  play_mp3: "MP3を再生"
+  pause_mp3: "MP3を一時停止"
+  next_mass: "次のラテン語聖ミサ"
+  being_updated: "今週のラテン語聖ミサの時刻を更新しています。"
+  please_call: "日程については"
+  for_schedule: "までお電話ください。"
+  directions: "道順"
+  call: "電話する"
+  full_schedule: "予定をすべて見る"
+  confessions_rosary: "告解とロザリオ"
+  confessions: "告解"
+  rosary: "ロザリオ"
+  schedule_title: "伝統的ラテン語聖ミサの予定"
+  at: "："
+  at_tight: true
+  contact_email: "メール"
+  cell_phone: "携帯電話："
+  sermon: "説教"
+  listen_mp3: "聴く（MP3）"
+  bulletins: "週報"
+  hymns: "聖歌"
+  more_sermons: "その他の説教"
+  more_sermons_url: /ja/sermons/#video-sermons
+  download_video: "動画をダウンロード"
+  play_video: "動画を再生："
+  open: "開く"
+  in_english: "英語"
+  in_spanish: "スペイン語"
+  donate: "献金"
+  paypal_image: "https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif"
+  paypal_title: "PayPal：オンラインで、より安全かつ簡単にお支払いいただけます"
+  paypal_alt: "PayPalで献金するボタン"
+  resources_url: /ja/resources/
+  # 資料のページとそのカード（2026-12-19から）
+  show_links_under: "リンクを表示："
+  resources_sections: "項目"
+  resources_sections_label: "資料のページの項目"
+  item_one: "件"
+  item_many: "件"
+  back_to_sections: "項目の一覧に戻る"
+  on_this_site: "このサイト内"
+  new_tab_note: "（新しいタブで開きます）"
+  kinds: { Website: "ウェブサイト", PDF: "PDF", Book: "書籍", Article: "記事", Video: "動画", Audio: "音声", Page: "ページ", Store: "店", Document: "文書", "Document and PDF": "文書とPDF" }
+  in_language: { English: "英語", Spanish: "スペイン語", Vietnamese: "ベトナム語" }
+  home_button: "日本語のページ"
+  flag: ja
+  hero_alt: "待降節第二主日、主祭壇で紫の祭服をまとい聖体を奉挙するトーマス・ネッツェル神父。ひざまずいた侍者が上祭服の裾を持ち上げている。上には至聖三位一体によって冠を授けられる聖母の壁画、左には聖ミカエルと聖母の像。"
+  donate_appeal: "全能の天主、至聖三位一体のより大いなる愛と栄光のために、私たちの元后であり御母である聖母マリアの汚れなき御心へのまことの信心を通して、王なる我らの天主なる主、救い主イエズス・キリストの御支配と霊魂の救いのために、コーパスクリスティの Our Lady of the Most Holy Trinity Church（Our Lady of the Most Holy Trinity Chapel）を、お祈りと、この聖なる使命のためにお望みの献金とによって、どうかお助けいただけないでしょうか。献金をなさるかどうかにかかわらず、私たちは皆様と皆様の御意向のためにお祈りいたします。全能の天主が、今も、いつも、皆様をますます豊かに祝福してくださいますように…+"

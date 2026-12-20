@@ -50,9 +50,13 @@ updated_videos:
     by: "Fr. Martin von Cochem"
     text: "Video by the InPrincipio Podcast."
     label_vi: "Sách nói, chương 6"
+    label_ja: "オーディオブック、第6章"
     title_vi: "Chúa Kitô Tái Hiện Cuộc Đời Người trong Thánh Lễ"
+    title_ja: "キリストはミサにおいて御生涯を新たにされる"
     by_vi: "Cha Martin von Cochem"
+    by_ja: "マルティン・フォン・コッヘム神父"
     text_vi: "Video của InPrincipio Podcast, tiếng Anh."
+    text_ja: "InPrincipio Podcastによる動画（英語）。"
     youtube: Ipf8ZsnSEc0
 
 article:
@@ -63,10 +67,13 @@ article:
   # url_es (the Spanish page's own card, /es/#…), and a link's title_es / subtitle_es.
   title_es: "Novena de Navidad de San Andrés"
   title_vi: "Tuần Cửu Nhật Giáng Sinh kính Thánh Anrê"
+  title_ja: "聖アンデレの降誕祭ノベナ"
   note_es: "del 30 de noviembre hasta la Navidad"
   note_vi: "từ ngày 30 tháng 11 đến Lễ Giáng Sinh"
+  note_ja: "11月30日から降誕祭まで"
   url_es: "/es/#st-andrew-christmas-novena"
   url_vi: /vi/#st-andrew-christmas-novena
+  url_ja: "/ja/#st-andrew-christmas-novena"
   # A video to go with it, as a button under it (added 2026-12-01 at the user's
   # request, a link at first, then a button): the Catholic Family Podcast's
   # "St Andrew and the Christmas Novena" (11 minutes 40 seconds, posted
@@ -78,8 +85,10 @@ article:
       url: "https://www.youtube.com/watch?v=K-m813WPz0U"
       title_es: "San Andrés y la Novena de&nbsp;Navidad"
       title_vi: "Thánh Anrê và Tuần Cửu Nhật Giáng&nbsp;Sinh"
+      title_ja: "聖アンデレと降誕祭のノベナ"
       subtitle_es: "Video del Catholic Family&nbsp;Podcast, en&nbsp;inglés"
       subtitle_vi: "Video của Catholic Family&nbsp;Podcast, tiếng&nbsp;Anh"
+      subtitle_ja: "Catholic Family Podcastによる動画（英語）"
 
 # Father Netzel's sermon at his First Solemn High Mass (qKzSS7ftpis) and that
 # whole Holy Latin Mass (fhwGqZNHDI8), from Mater Dei Seminary's channel, were

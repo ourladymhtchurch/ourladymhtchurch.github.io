@@ -131,4 +131,5 @@
 .flag--es { background: linear-gradient(#aa151b 0 25%, #f1bf00 25% 75%, #aa151b 75%); }
 /* Vietnamese: the yellow heritage flag with three red stripes across its middle third (each
    stripe and gap a fifth of it), the user's choice on 2026-12-16. */
+.flag--ja { background: radial-gradient(circle closest-side, #bc002d 0 60%, #fff calc(60% + .5px)); }   /* Japan: the red disc, 3/5 of the height */
 .flag--vi { background: linear-gradient(#ffd100 0 33.33%, #da251d 33.33% 40%, #ffd100 40% 46.67%, #da251d 46.67% 53.33%, #ffd100 53.33% 60%, #da251d 60% 66.67%, #ffd100 66.67%); }

@@ -58,6 +58,12 @@ defaults:
   # default here doesn't hide a page); the Vietnamese pages had it until 2026-12-19.
   - scope: { path: "vi" }
     values: { lang: vi }
+  # The Japanese pages (since 2026-12-19, the user's request "Build the Japanese version of the
+  # website for review"; on the live site since that night, before a Japanese speaker's review, at
+  # the user's request): every page in the ja/ folder is in Japanese and names its English twin
+  # with en_url:.
+  - scope: { path: "ja" }
+    values: { lang: ja }
 
 plugins:
   - jekyll-seo-tag

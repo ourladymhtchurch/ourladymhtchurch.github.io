@@ -1,0 +1,41 @@
+---
+layout: "default"
+title: "連絡先"
+permalink: "/ja/contact-us/"
+en_url: "/contact-us/"
+description: "テキサス州コーパスクリスティの Our Lady of the Most Holy Trinity Chapel への連絡先。"
+---
+{% comment %} The Japanese Contact Us page (since 2026-12-19; on the live site since 2026-12-19, before a Japanese speaker's review, at the user's request), the English one (contact-us.html) translated. The form works the same way
+(assets/js/main.js): Send opens the visitor's email app with a message to site.chapel.email;
+data-subject and data-visitor give the subject line in Japanese. {% endcomment %}
+<section class="section">
+  <div class="container">
+    <h1 class="section-title section-title--plain">連絡先</h1>
+    <div class="grid grid--6-6">
+      <div>
+        <form id="contact-form" class="contact-form" data-mailto="{{ site.chapel.email }}" data-subject="お問い合わせ：" data-visitor="訪問者" novalidate>
+          <h2 class="heading-minor form-label">メッセージ：</h2>
+          <div class="field"><label class="visually-hidden" for="contact-name">お名前</label><input id="contact-name" name="name" type="text" placeholder="お名前*" required autocomplete="name"></div>
+          <div class="field"><label class="visually-hidden" for="contact-email">メールアドレス</label><input id="contact-email" name="email" type="email" placeholder="メールアドレス*" required autocomplete="email"></div>
+          <div class="field"><label class="visually-hidden" for="contact-message">メッセージ</label><textarea id="contact-message" name="message" rows="4" placeholder="メッセージ"></textarea></div>
+          <button class="button button--block" type="submit">送信</button>
+          <p class="form-note">「送信」を押すと、お使いのメールアプリが開き、<a href="mailto:{{ site.chapel.email }}">{{ site.chapel.email }}</a> あてのメッセージが作られます。</p>
+          <p class="form-success" hidden>ありがとうございます。メールアプリで送信を押して、礼拝堂にメッセージをお送りください。メールアプリが開かなかった場合は、<a href="mailto:{{ site.chapel.email }}">{{ site.chapel.email }}</a> までメールをお送りいただくか、<a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }} までお電話ください。</p>
+        </form>
+      </div>
+      <div>
+        <h2 class="heading-logo">{{ site.title }}</h2>
+        <div class="rich text text--lg">
+<p>{{ site.chapel.address }}</p>
+<p><br></p>
+<p>電話：<a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }}</p>
+<p>メール：<a href="mailto:{{ site.chapel.email }}">{{ site.chapel.email }}</a></p>
+<p><br></p>
+<p>私たちは、使徒信経、トリエント信経、ニケア信経、アタナシオ信経にあるとおりの、救いに必要なカトリックの信仰を宣言します。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include donate-band.html %}

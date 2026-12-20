@@ -1,0 +1,246 @@
+---
+layout: "default"
+title: "ホーム"
+permalink: "/ja/"
+en_url: "/"
+description: "Our Lady of the Most Holy Trinity Chapel は、テキサス州コーパスクリスティにある伝統的ローマ・カトリック礼拝堂で、伝統的なラテン語聖ミサが捧げられています。"
+---
+{% comment %}
+The Japanese home page (since 2026-12-19, the user's request "Build the Japanese version of the
+website for review"; on the live site since 2026-12-19, before a Japanese speaker's review, at the user's request). Built like the Spanish and Vietnamese home pages: the same sections, in the same
+order, as the English home page (index.html), from the same data files, so the daily and weekly
+updates are made once:
+  hero (次のラテン語聖ミサ) · 最新の説教 · 典礼の年 · 伝統的ラテン語聖ミサの予定 ·
+  初めて礼拝堂に来られる方へ · 礼拝堂のお知らせ · おすすめのコンテンツ · 祈りの意向 · 信心 ·
+  教皇職とカトリックの一致 · 献金
+The words of buttons and labels are in _data/i18n.yml (ja:); an entry in _data/ shows its
+Japanese twin (title_ja, text_ja, feast_ja ...) when it has one, else the English. The text
+written here is the English page's, translated: when the English changes, change it here too
+(and in es/index.html and vi/index.html). Wording from the Japanese bulletin
+(_branding/bulletin-ja.html) where it fits. The sections keep the English page's ids.
+{% endcomment %}
+{% include hero.html %}
+
+{% if site.data.sermons.videos.size > 0 %}
+<section class="section section--panel" id="latest-sermon">
+  <div class="container">
+    {%- assign updated = site.data.notices.updated_ja | default: site.data.notices.updated %}
+    {% if updated %}<p class="news-updated news-updated--top">{{ updated }}</p>{% endif %}
+    {% if site.data.notices.updated_videos.size > 0 %}<div class="tiles tiles--two news-top-videos">
+      {% for item in site.data.notices.updated_videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>{% endif %}
+    {%- assign article = site.data.notices.article %}
+    {%- assign a_url = article.url_ja | default: article.url %}{% assign a_by = article.by_ja | default: article.by %}
+    {% if a_url %}<p class="news-article rich">{% if a_url contains '://' %}<a href="{{ a_url }}" target="_blank" rel="noopener">{% else %}<a href="{{ a_url | relative_url }}">{% endif %}{{ article.title_ja | default: article.title }}</a>{% if a_by %}（{{ a_by }}）{% endif %}{% if article.note %}, {{ article.note_ja | default: article.note }}{% endif %}
+      {%- for l in article.links %}<span class="news-article__button">{% if l.url contains '://' %}<a class="btn" href="{{ l.url }}" target="_blank" rel="noopener">{% else %}<a class="btn" href="{{ l.url | relative_url }}">{% endif %}{{ l.title_ja | default: l.title }}{% assign l_sub = l.subtitle_ja | default: l.subtitle %}{% if l_sub %}<br>{{ l_sub }}{% endif %}</a></span>{% endfor %}</p>{% endif %}
+    <h2 class="section-title">最新の説教</h2>
+    <div class="tiles tiles--two">
+      {% include sermon-video-tile.html item=site.data.sermons.videos.first wide=true more=true %}
+      {% for item in site.data.sermons.home_videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{%- assign ly = site.data.liturgical_year -%}
+{% if ly.youtube %}
+{%- assign ly_title = ly.title_ja | default: ly.title %}{% assign ly_by = ly.by_ja | default: ly.by %}{% assign ly_text = ly.text_ja | default: ly.text %}
+<section class="section section--panel" id="liturgical-year">
+  <div class="container">
+    <h2 class="section-title">典礼の年</h2>
+    <div class="tiles tiles--two">
+      <article class="tile tile--wide">
+        {% include youtube-facade.html id=ly.youtube start=ly.start title=ly_title %}
+        <div class="tile__body">
+          <h3 class="tile__title">{{ ly_title }}</h3>
+          {% if ly_by %}<p class="tile__by">{{ ly_by }}</p>{% endif %}
+          {% if ly_text %}<p class="tile__text">{{ ly_text }}</p>{% endif %}
+        </div>
+      </article>
+      {% for item in ly.videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% for group in ly.groups %}{% if group.videos.size > 0 %}
+    <h3 class="content-heading liturgical-year__group">{{ group.title_ja | default: group.title }}</h3>
+    <div class="tiles tiles--two">
+      {% for item in group.videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% endif %}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% include schedule.html %}
+
+<section class="section section--panel" id="new-here">
+  <div class="container">
+    <h2 class="section-title">初めて礼拝堂に来られる方へ</h2>
+    <div class="narrow">
+      <div class="new-here rich text--slate">
+        <p class="new-here__welcome">初めての方、訪問者の皆様を心から歓迎いたします！</p>
+        <p>同時に、聖体拝領のためには次のことが必要であることを、謹んでお知らせいたします。</p>
+        <ul class="new-here__list">
+          <li>洗礼を受けたカトリック信者で、大罪がなく、聖寵の状態にあること。</li>
+          <li>伝統的カトリックの基準に従った慎み深い服装をしていること。</li>
+          <li>3時間前から、あらゆる食べ物とアルコール飲料を断っていること。</li>
+          <li>そして1時間前から、水以外のあらゆる飲み物を断っていること。</li>
+          <li>伝統的なラテン語聖ミサの場所（すなわちセデヴァカンティスト）だけに通っていること。</li>
+          <li>聖体拝領の際、拝領者は「アーメン」と言いません。</li>
+        </ul>
+        <hr class="new-here__rule">
+        <h3 class="new-here__question">なぜ私たちは、聖ペトロの座が現在空位（sedevacante）であると信じるのでしょうか。</h3>
+        <p>第二バチカン公会議の教え、典礼、規律には、カトリック教会が2000年にわたって常に教えてきたことに反する異端が含まれているので、私たちは唯一の論理的な結論に至ります。すなわち、次の人々は教皇職の不法な簒奪者であって、教皇の権威を持たなかったし、持っていないし、持つこともできず、信仰と道徳の事柄において聖霊に導かれてもいません。</p>
+        <p class="new-here__names">ヨハネ二十三世、パウロ六世、ヨハネ・パウロ一世、ヨハネ・パウロ二世、ベネディクト十六世、フランシスコ一世、レオ十四世</p>
+        <p>どうか次をご覧ください…</p>
+        <ul class="new-here__list new-here__links">
+          <li><a href="https://cmri.org/about-cmri/theological-position-sede-vacante-2/" target="_blank" rel="noopener">CMRIの神学的立場（英語）</a></li>
+          <li><a href="https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view" target="_blank" rel="noopener">ピヴァルーナス司教の、偽りのエキュメニズムについての小冊子（英語）</a></li>
+        </ul>
+        <p>…教会の現在の危機と、この困難な時代に私たちがどのようにまことのカトリックの信仰を守ろうと努めているかを理解するために。</p>
+      </div>
+      <p class="button-row">
+        <a class="btn" href="{{ '/ja/dress-code/' | relative_url }}">服装の規定</a>
+        <a class="btn btn--outline" href="https://www.salvemariaregina.info/Modesty.html" target="_blank" rel="noopener">服装の慎み（英語）</a>
+        <a class="btn btn--outline" href="https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/SERMONS%20TALKS%20CONFERENCES/Sermons/Modesty%202025%20-Fr.%20Craig.mp3" target="_blank" rel="noopener">慎みについてのクレイグ神父の説教（音声、英語）</a>
+        <a class="btn btn--outline" href="https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/DIGITAL%20LIBRARY/Pastoral%20Letter%20on%20Modesty.pdf" target="_blank" rel="noopener">ピヴァルーナス司教の、慎みについての司牧書簡（英語）</a>
+        <a class="btn btn--outline" href="{{ '/documents/profession-of-faith/' | relative_url }}">信仰宣言（英語）</a>
+        <a class="btn btn--outline" href="https://www.cmri.org/baltimore-catechism-no-2/" target="_blank" rel="noopener">ボルチモア公教要理（英語）</a>
+        <a class="btn btn--outline" href="{{ '/ja/parish-registration/' | relative_url }}">教会への登録</a>
+        <a class="btn btn--outline" href="{{ site.chapel.phone_link }}">電話 {{ site.chapel.phone }}</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="chapel-news">
+  <div class="container">
+    <h2 class="section-title">礼拝堂のお知らせ</h2>
+    {% if site.data.notices.videos.size > 0 %}
+    <div class="tiles tiles--two news-videos">
+      {% for item in site.data.notices.videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% endif %}
+    <div class="news-text">
+      <div class="rich text text--slate">
+{% comment %} The English Chapel News (index.html), translated. Keep the two in step. {% endcomment %}
+<p><strong>教会への登録</strong></p>
+<p><strong>Our Lady of the Most Holy Trinity Chapel に通っておられ、教会員になることをお望みの方は、</strong><a href="https://drive.google.com/file/d/12IwiS2egteNQNzO6RWHsdvJL3TLHemqC/view" target="_blank" rel="noopener"><strong>教会員情報用紙</strong></a><strong>（英語）にご記入ください。</strong></p>
+<p><br></p>
+<p><strong>用紙は、玄関の週報の置き台にあります。</strong></p>
+<p><br></p>
+<p><strong>この情報は秘密として守られ、主任司祭が、特に緊急の際に、皆様とお子様方が秘跡について必要な世話を受けられるようにするために用います。</strong></p>
+<p><br></p>
+<p><strong>Deo gratias...+ Gloria in Excelsis Deo...+ 王の王なる我らの天主なる主、救い主イエズス・キリストと、私たちの元后であり御母である聖母マリアの汚れなき御心と聖ヨゼフの聖心とを通して治められるその至聖なる聖心に、そして毎日のロザリオを通して、すべての感謝と賛美と栄光がありますように…皆様の毎日のロザリオとお祈りに、心から感謝いたします…+</strong></p>
+<p><br></p>
+<p><strong>カトリックの司祭をもって私たちを助けることを快く引き受け、まず2026年10月25日（日）、王たるキリストの大祝日に、ブレンダン・ヒューズ神父（CMRI）を遣わしてくださったマーク・アンソニー・ピヴァルーナス司教閣下（CMRI：無原罪の女王マリア修道会）に、心から感謝いたします！キリストの王権についてのブレンダン神父の説教（英語）は、次の動画、または</strong><a href="#featured"><strong>おすすめのコンテンツ</strong></a><strong>でお聴きいただけます。</strong></p>
+<p class="rich__button"><a class="btn" href="https://www.youtube.com/watch?v=6-WruuWnCNw" target="_blank" rel="noopener">YouTubeで説教を見る</a></p>
+<p><br></p>
+<p><strong>次は、Our Lady of the Most Holy Trinity Chapel における、CMRIによるこの最初のラテン語聖ミサの抜粋です。聖歌は Sacred Heart Singers です。</strong></p>
+<p class="rich__button"><a class="btn" href="https://www.youtube.com/watch?v=T1iqo-P0lz8&amp;t=1s" target="_blank" rel="noopener">YouTubeで見る</a></p>
+<p><br></p>
+<p><strong>カトリック信者、すなわち忠実なキリスト信者が「第二バチカン公会議」の大背教にどのように応えるべきかを、ピヴァルーナス司教が説明する講演（英語）は、下のリンクからお聴きいただけます。</strong></p>
+<p><br></p>
+<p><a href="https://www.youtube.com/watch?v=v6ElD6rhY74" target="_blank" rel="noopener"><strong>2026年10月9日、マーク・ピヴァルーナス司教閣下：<span lang="en">“Strike the Shepherd and the Sheep Shall Be Scattered”</span>（牧者を撃て、さらば羊は散らされん。ザカリア書13・7）、2026年ファチマ会議の第7講演</strong></a><strong>.</strong></p>
+<p class="rich__button"><a class="btn" href="https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view" target="_blank" rel="noopener">ピヴァルーナス司教の、偽りのエキュメニズムについての小冊子（英語）</a></p>
+<p class="rich__button"><a class="btn" href="{{ '/ja/sermons/#selected-sermons-or-lectures-of-bishop-pivarunas' | relative_url }}">ピヴァルーナス司教のその他の説教と講演</a></p>
+<p class="rich__button"><a class="btn" href="https://cmri.org/about-cmri/fatima-apostolate/annual-fatima-conference/2026-fatima-conference-lectures-and-pontifical-high-mass/" target="_blank" rel="noopener">2026年ファチマ会議のすべての講演（英語）</a></p>
+<p><br></p>
+<p class="rich__button"><a class="btn" href="https://www.stmichaels.org/media/retreat-talks/" target="_blank" rel="noopener">カルロス・セペダ神父（CMRI）による2026年男性の黙想会（英語）</a></p>
+{% comment %} The Vocations Weekend in the Japanese bulletin's words (bulletin-ja.html, "召命の黙想会", "2027年 召命の週末"). {% endcomment %}
+<p class="rich__button"><a class="btn" href="https://cmri.org/vocations-weekend/" target="_blank" rel="noopener"><span>2027年 召命の週末、3月5日〜7日<br><span lang="en">St. Michael’s Convent</span><br>独身の若い女性（高校2年生から35歳まで）</span></a></p>
+<p class="rich__button"><a class="btn" href="https://www.miqcenter.com/" target="_blank" rel="noopener">Mary Immaculate Queen&nbsp;Center<br>伝統的カトリックの書籍、信心用品、音楽（英語）</a></p>
+      </div>
+    </div>
+    {% if site.data.notices.items.size > 0 %}
+    {% capture hrefbase %}href="{{ site.baseurl }}/{% endcapture %}
+    <ul class="news-list">
+      {% for item in site.data.notices.items %}<li class="rich">{{ item.text_ja | default: item.text | markdownify | replace: 'href="/', hrefbase }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</section>
+
+{%- assign featured_large = site.data.featured.items | where_exp: "item", "item.type != 'audio'" -%}
+{%- assign featured_audio = site.data.featured.items | where: "type", "audio" %}
+<section class="section section--panel" id="featured">
+  <div class="container">
+    <h2 class="section-title">おすすめのコンテンツ</h2>
+    {% if featured_large.size > 0 %}
+    <div class="tiles tiles--two">
+      {% for item in featured_large %}
+      {% if item.type == "sermon" %}{% if site.data.sermons.videos.size > 0 %}{% include sermon-video-tile.html item=site.data.sermons.videos.first label=item.label label_ja=item.label_ja wide=item.wide more=true %}{% endif %}
+      {% else %}{% include featured-tile.html item=item %}
+      {% endif %}
+      {% endfor %}
+    </div>
+    {% endif %}
+    {% if featured_audio.size > 0 %}
+    <div class="tiles tiles--three">
+      {% for item in featured_audio %}{% include sermon-tile.html item=item %}
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section" id="prayer">
+  <div class="container">
+    <h2 class="section-title">祈りの意向</h2>
+    <div class="prayer">
+      {%- assign intentions = site.data.prayer.intentions_ja | default: site.data.prayer.intentions %}
+      {% if intentions %}
+      <ul class="intentions">
+        {% for item in intentions %}{% assign n = forloop.index %}<li>{{ item }}
+          {%- for b in site.data.prayer.buttons %}{% if b.after == n %}<span class="intentions__button"><a class="btn" href="{% if b.url contains '://' %}{{ b.url }}" target="_blank" rel="noopener{% else %}{{ b.url | relative_url }}{% endif %}">{{ b.title_ja | default: b.title }}</a></span>{% endif %}{% endfor -%}
+        </li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+      {% for quote in site.data.prayer.quotes %}
+      <p class="quote">{{ quote.text_ja | default: quote.text }} <span class="quote__attribution">{{ quote.attribution_ja | default: quote.attribution }}</span></p>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--panel" id="devotions">
+  <div class="container">
+    <h2 class="section-title">信心</h2>
+    {% assign intro = site.data.devotions.intro %}
+    {% if intro %}<p class="devotions-intro">{{ intro.text_ja | default: intro.text }} <span class="quote__attribution">{{ intro.attribution_ja | default: intro.attribution }}</span></p>{% endif %}
+    <div class="tiles tiles--three">
+      {% for item in site.data.devotions.items %}
+      {%- assign d_title = item.title_ja | default: item.title %}{% assign d_group = item.group_ja | default: item.group %}{% assign d_text = item.text_ja | default: item.text %}
+      <article class="tile{% if item.wide %} tile--wide{% endif %}"{% if item.id %} id="{{ item.id }}"{% endif %}>
+        {% if item.youtube %}{% include youtube-facade.html id=item.youtube start=item.start title=d_title %}
+        {% elsif item.image %}<div class="tile__media"><img src="{{ item.image | relative_url }}" alt="{{ item.image_alt_ja | default: item.image_alt | escape }}" loading="lazy"></div>{% endif %}
+        <div class="tile__body">
+          {% if d_group %}<p class="tile__label">{{ d_group }}</p>{% endif %}
+          <h3 class="tile__title">{{ d_title }}</h3>
+          {% if d_text %}<div class="tile__text rich">{{ d_text | markdownify }}</div>{% endif %}
+          {% if item.buttons %}<p class="tile__actions tile__actions--row">
+            {%- for b in item.buttons %}{% if b.url contains '://' %}<a class="btn btn--outline" href="{{ b.url }}" target="_blank" rel="noopener">{% else %}<a class="btn btn--outline" href="{{ b.url | relative_url }}">{% endif %}{{ b.title_ja | default: b.title }}{% assign b_sub = b.subtitle_ja | default: b.subtitle %}{% if b_sub %}<br>{{ b_sub }}{% endif %}</a>{% endfor -%}
+          </p>{% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="papacy">
+  <div class="container">
+    <h2 class="section-title">教皇職とカトリックの一致</h2>
+    <div class="narrow">
+      <p class="text text--slate text--center">真の教皇とカトリックの一致のために、次の「信徒から司教と聖職者への公開書簡」（英語）をどうかお読みください。</p>
+      <p class="button-row"><a class="btn btn--outline" href="https://www.unamsanctam.org/open-letter" target="_blank" rel="noopener">公開書簡を読む（英語）</a> <a class="btn btn--outline" href="{{ '/ja/true-papacy/' | relative_url }}">真の教皇職</a></p>
+    </div>
+  </div>
+</section>
+
+{% include donate-band.html %}

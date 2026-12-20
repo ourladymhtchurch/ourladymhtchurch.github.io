@@ -1,0 +1,22 @@
+---
+layout: "default"
+title: "献金"
+permalink: "/ja/donation/"
+en_url: "/donation/"
+description: "Our Lady of the Most Holy Trinity Chapel へのご支援のお願い。"
+---
+{% comment %} The Japanese Donation page (since 2026-12-19; on the live site since 2026-12-19, before a Japanese speaker's review, at the user's request): the same picture and the same PayPal button as donation.html, with the appeal in
+Japanese (_includes/paypal-donate.html, donate_appeal in _data/i18n.yml). PayPal's English button
+picture is used, as on the Vietnamese page. {% endcomment %}
+<section class="section">
+  <div class="container">
+    <div class="grid grid--6-6">
+      <img src="{{ '/assets/img/donation-thanks.jpg' | relative_url }}" alt="“Thank you for your charity! May Almighty God the Most Holy Trinity bless you...+”（皆様の愛徳に感謝いたします。全能の天主、至聖三位一体が皆様を祝福してくださいますように…+）">
+      <div>
+        <h1 class="heading-logo">{{ site.chapel.legal_name }}</h1>
+        <h2 class="heading-middle heading-middle--display">献金</h2>
+        {% include paypal-donate.html %}
+      </div>
+    </div>
+  </div>
+</section>

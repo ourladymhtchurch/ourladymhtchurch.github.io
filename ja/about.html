@@ -1,0 +1,43 @@
+---
+layout: "default"
+title: "紹介"
+permalink: "/ja/about/"
+en_url: "/about/"
+description: "1993年にテキサス州で設立された伝統的ローマ・カトリック礼拝堂、Our Lady of the Most Holy Trinity Chapel の紹介。"
+---
+{%- comment -%}
+The Japanese About page (since 2026-12-19; on the live site since 2026-12-19, before a Japanese speaker's review, at the user's request):
+the English About page (about.html) translated, with the same picture and the same summaries
+(_data/about.yml, shown with their Japanese twins label_ja, title_ja, text_ja, image_alt_ja and
+each link's title_ja by summary-band.html). When the English story changes, change it here too
+(and in es/acerca-de.html and vi/gioi-thieu.html). Ephesians 4:5 translated here from the
+Vulgate ("Unus Dominus, una fides, unum baptisma"), as the Japanese bulletin's verses are; the
+book's name as in Raguet's New Testament (エフェゾ書).
+{%- endcomment -%}
+<section class="section">
+  <div class="container">
+    <h1 class="section-title about-title">紹介</h1>
+    <h2 class="heading-logo about-name">{{ site.title }}</h2>
+    <div class="grid grid--4-8 about-intro">
+      <img src="{{ '/assets/img/sacred-heart-roses.jpg' | relative_url }}" alt="Our Lady of the Most Holy Trinity Chapel の主祭壇の前、赤と白のバラに囲まれたイエズスの聖心の像">
+      <div>
+        <div class="rich text text--md text--slate">
+<p><strong>私たちは、1993年5月13日、テキサス州において、Our Lady of the Most Holy Trinity Church という正式名称のもと、伝統的ローマ・カトリック教会としての設立認可を受けました。また、2026年7月7日には、Our Lady of the Most Holy Trinity Chapel という通称を用いることについて、テキサス州務長官の承認を受けました。私たちは第二バチカン公会議の教会には属していません。私たちは、以前、</strong><em><strong>Sociedad Sacerdotal Trento（SST）</strong></em><strong>のマルティン・ダビラ・ガンダラ司教の権威のもとにあったことを、天主の御摂理に感謝しています。2026年10月20日、司教とランベルト・メルチョル・モレノ神父（SST）は、数名の司祭の健康上の理由により、これ以上私たちを援助できないことを深く遺憾に思う、と私たちに伝えてこられました。コーパスクリスティの私たちの礼拝堂でSSTの司祭職の奉仕を受けられたことに、私たちは深く感謝しています。それは2009年6月、故ダマソ・ルイス・ロヤ神父の最初の訪問に始まり、2013年12月まで、年に数回、一回につき二、三週間ほど続きました。神父は2014年2月21日、メキシコで亡くなりました。さらに、その後もほかのSSTの司祭方の助けを受け、また、2020年1月に東京で亡くなった引退司祭、故ジョン・アキト・ナリアイ神父の助けも受けたことに感謝しています。私たちは、これらの方々をいつも祈りのうちに覚えています。</strong></p>
+<p><br></p>
+<p><strong>そこで、私たちのために奉仕してくださるほかのカトリックの聖職者を祈り求め、探していたところ、2026年10月22日、私たちの毎日のロザリオと祈りは聞き入れられました。マーク・アンソニー・ピヴァルーナス司教閣下（CMRI）が、10月25日の王たるキリストの大祝日から、カトリックの司祭をもって私たちを助けることを快く引き受けてくださったのです。司教に心から感謝いたします。Deo gratias...+</strong></p>
+<p><br></p>
+<p><strong>私たちは、1958年に教皇ピオ十二世が亡くなり、新しい教会、すなわち第二バチカン公会議の教会が設立されるまで、真の教皇たちが教えてきたとおりの、カトリック教会のすべての教義と教えを宣言します。私たちは、まもなく真の聖なる教皇が与えられるよう祈ります。また、毎日ロザリオを祈り、茶色のスカプラリオを身に着けるよう、自ら祈り、ほかの人々にも勧めています。スカプラリオは、聖母マリアの汚れなき御心と聖ヨゼフへのまことの信心を通して治められる、我主イエズス・キリストのカトリック教会において、霊魂の救いのための恵みの衣です…+</strong></p>
+<p><br></p>
+<p><strong>「主は一つ、信仰は一つ、洗礼は一つなり」〔エフェゾ書4・5〕</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% for item in site.data.about.summaries %}
+{%- assign odd = forloop.index0 | modulo: 2 %}
+{% if odd == 0 %}{% include summary-band.html item=item panel=true %}{% else %}{% include summary-band.html item=item reverse=true %}{% endif %}
+{% endfor %}
+
+{% include donate-band.html %}

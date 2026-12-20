@@ -27,8 +27,10 @@ intro:
   attribution: "Treatise on True Devotion to the Blessed Virgin, De Montfort, 1863, p. 38"
   text_es: "\"No se nos ha dado bajo el cielo otro nombre, sino el nombre de Jesús, por el cual podamos ser salvos. Dios no ha puesto otro fundamento de nuestra salvación, de nuestra perfección y de nuestra gloria, sino a Jesucristo. [...] Si, pues, establecemos la sólida devoción a la Santísima Virgen, es solo para establecer más perfectamente la devoción a Jesucristo, y para proponer un medio fácil y seguro de hallar a Jesucristo\""
   text_vi: "\"Dưới gầm trời này, không có danh nào khác được ban cho để chúng ta phải nhờ vào danh đó mà được cứu độ, ngoài danh Chúa Giêsu. Thiên Chúa đã không đặt nền móng nào khác cho ơn cứu độ, cho sự trọn lành và cho vinh quang của chúng ta, ngoài Chúa Giêsu Kitô. [...] Vậy, nếu chúng ta thiết lập lòng sùng kính vững chắc đối với Đức Mẹ, thì chỉ là để thiết lập cách hoàn hảo hơn lòng sùng kính đối với Chúa Giêsu Kitô, và để đưa ra một phương thế dễ dàng và chắc chắn để gặp được Chúa Giêsu Kitô\""
+  text_ja: "「天の下に、イエズスの御名のほかに、私たちが救われるべき名は与えられていない。天主は、私たちの救い、完徳、栄光の土台として、イエズス・キリストのほかに何も置かれなかった。[…] それゆえ、私たちが聖母への堅固な信心を確立するのは、ただイエズス・キリストへの信心をより完全に確立し、イエズス・キリストを見いだすための容易で確実な手段を示すためにほかならない。」"
   attribution_es: "Tratado de la verdadera devoción a la Santísima Virgen, San Luis María de Montfort (traducción inglesa de 1863, p. 38; traducido del inglés)"
   attribution_vi: "Khảo luận về Lòng Sùng Kính Chân Thật Đối Với Đức Trinh Nữ Maria, Thánh Louis Marie de Montfort (bản dịch tiếng Anh năm 1863, tr. 38; dịch từ tiếng Anh)"
+  attribution_ja: "モンフォール『聖母への真の信心』（英訳、1863年）38頁より訳出"
 
 items:
   - group: "Advent"
@@ -37,8 +39,10 @@ items:
     wide: true
     group_es: "Adviento"
     group_vi: "Mùa Vọng"
+    group_ja: "待降節"
     title_es: "Novena de Navidad de San Andrés"
     title_vi: "Tuần Cửu Nhật Giáng Sinh kính Thánh Anrê"
+    title_ja: "聖アンデレの降誕祭ノベナ"
     text_es: |
       **Aspiración**
 
@@ -63,6 +67,18 @@ items:
       New York, [ngày 6 tháng 2 năm 1897](https://archive.org/details/ourfavoritenoven0000revd/page/n7/mode/1up)
 
       Nguồn: Lings, A. A. (Comp.). (1897). *Our favorite novenas*. Benziger Brothers. [https://archive.org/details/ourfavoritenoven0000revd](https://archive.org/details/ourfavoritenoven0000revd). Lời nguyện và lời chú thích được dịch từ tiếng Anh.
+    text_ja: |
+      **射祷**
+
+      天主の御子が、ベツレヘムにおいて、身を刺すような寒さの中、真夜中に、いと清き童貞マリアからお生まれになったその時、その瞬間は、祝せられ、讃えられますように。わが天主よ、その時にあたって、我らの救い主イエズス・キリストとその祝せられた御母の功徳によって、私の祈りを聞き入れ、私の願いをかなえてくださいますように。アーメン。
+
+      *上の祈りを、聖アンデレの祝日（11月30日）から降誕祭まで一日に十五回唱える人は、願うものを得ると敬虔に信じられています。*（Lings, 1897, [29頁](https://archive.org/details/ourfavoritenoven0000revd/page/29/mode/1up)。英語より訳出）
+
+      **Nihil Obstat:** Thomas L. Kinkead, *Censor Librorum*<br>
+      **Imprimatur:** +Michael Augustine, *ニューヨーク大司教*<br>
+      ニューヨーク、[1897年2月6日](https://archive.org/details/ourfavoritenoven0000revd/page/n7/mode/1up)
+
+      出典：Lings, A. A.（編）(1897). *Our favorite novenas*. Benziger Brothers. [https://archive.org/details/ourfavoritenoven0000revd](https://archive.org/details/ourfavoritenoven0000revd)
     text: |
       **Aspiration**
 
@@ -82,16 +98,20 @@ items:
         url: "https://www.youtube.com/watch?v=K-m813WPz0U"
         title_es: "San Andrés y la Novena de&nbsp;Navidad"
         title_vi: "Thánh Anrê và Tuần Cửu Nhật Giáng&nbsp;Sinh"
+        title_ja: "聖アンデレと降誕祭のノベナ"
         subtitle_es: "Video del Catholic Family&nbsp;Podcast, en&nbsp;inglés"
         subtitle_vi: "Video của Catholic Family&nbsp;Podcast, tiếng&nbsp;Anh"
+        subtitle_ja: "Catholic Family Podcastによる動画（英語）"
 
   - group: "The Holy Rosary"
     title: "The Importance of the Daily Rosary for Our Times"
     youtube: eWWGWhkJ8BQ
     group_es: "El santo rosario"
     group_vi: "Kinh Mân Côi"
+    group_ja: "ロザリオ"
     title_es: "La importancia del rosario diario para nuestros tiempos"
     title_vi: "Tầm quan trọng của việc lần hạt Mân Côi mỗi ngày trong thời đại chúng ta"
+    title_ja: "現代における毎日のロザリオの大切さ"
     text_es: |
       **Por qué la Batalla de Lepanto es importante para nuestros tiempos: Nuestra Señora de las Victorias y la Batalla de Lepanto**
 
@@ -104,6 +124,10 @@ items:
       Ngày 7 tháng 10, lễ Đức Mẹ Mân Côi Rất Thánh, Đức Nữ Đồng Trinh Maria diễm phúc (Đức Mẹ Chiến Thắng tại Lepanto, 1571)
 
       *Video tiếng Anh.*
+    text_ja: |
+      **レパントの海戦が現代にとって大切な理由：勝利の聖母とレパントの海戦**
+
+      10月7日、終生童貞なる聖母マリアの至聖なるロザリオの祝日（レパントにおける勝利の聖母、1571年）
     text: |
       **Why the Battle of Lepanto is important for our times: Our Lady of Victory and the Battle of Lepanto**
 
@@ -115,20 +139,26 @@ items:
     text: "By St. Louis Marie de Montfort"
     group_es: "El santo rosario"
     group_vi: "Kinh Mân Côi"
+    group_ja: "ロザリオ"
     title_es: "El Secreto del Rosario (audiolibro completo, en inglés)"
     title_vi: "Bí Mật Kinh Mân Côi (trọn bộ sách nói, tiếng Anh)"
+    title_ja: "ロザリオの秘密（オーディオブック全編、英語）"
     text_es: "Por San Luis María Grignion de Montfort. En español: [El Secreto Admirable del Santísimo Rosario](http://dulcecorazondemaria.com/libros/El%20Secreto%20Admirable%20del%20Santo%20Rosario.pdf)."
     text_vi: "Của Thánh Louis Marie Grignion de Montfort. *Sách nói tiếng Anh.*"
+    text_ja: "聖ルイ・マリー・ド・モンフォール著"
 
   - group: "Our Lady"
     title: "Prophecy and Message from Our Lady of La Salette"
     youtube: 9iIuaEVrnZQ
     group_es: "Nuestra Señora"
     group_vi: "Đức Mẹ"
+    group_ja: "聖母"
     title_es: "Profecía y mensaje de Nuestra Señora de La Salette"
     title_vi: "Lời tiên báo và sứ điệp của Đức Mẹ La Salette"
+    title_ja: "ラ・サレットの聖母の預言とメッセージ"
     text_es: "*Video en inglés.*"
     text_vi: "*Video tiếng Anh.*"
+    text_ja: "*英語の動画です。*"
 
   - group: "Our Lady"
     title: "True Devotion to Mary"
@@ -136,18 +166,23 @@ items:
     text: "By St. Louis Marie de Montfort"
     group_es: "Nuestra Señora"
     group_vi: "Đức Mẹ"
+    group_ja: "聖母"
     title_es: "La verdadera devoción a María"
     title_vi: "Lòng Sùng Kính Chân Thật Đối Với Đức Mẹ"
+    title_ja: "聖母マリアへのまことの信心"
     text_es: "Por San Luis María Grignion de Montfort. *Video en inglés.*"
     text_vi: "Của Thánh Louis Marie Grignion de Montfort. *Video tiếng Anh.*"
+    text_ja: "聖ルイ・マリー・ド・モンフォール著"
 
   - group: "Our Lady"
     title: "History of the Brown Scapular of Our Lady of Mount Carmel"
     youtube: cqBwFHaZV0w
     group_es: "Nuestra Señora"
     group_vi: "Đức Mẹ"
+    group_ja: "聖母"
     title_es: "Historia del escapulario café de Nuestra Señora del Carmen"
     title_vi: "Lịch sử Áo Đức Bà Núi Cát Minh (áo nâu)"
+    title_ja: "カルメル山の聖母の茶色のスカプラリオの歴史"
     text_es: |
       **“¡Quien muera con este escapulario no padecerá el fuego eterno!”** *(Nuestra Señora a San Simón Stock)*
 
@@ -160,6 +195,10 @@ items:
       “Hãy mang áo này cách sốt sắng và bền đỗ: đó là y phục của Mẹ. Được mặc áo này có nghĩa là con luôn nghĩ đến Mẹ, và về phần Mẹ, Mẹ cũng luôn nghĩ đến con và giúp con bảo đảm ơn cứu rỗi đời đời.”
 
       *Dịch từ tiếng Anh. Video tiếng Anh.*
+    text_ja: |
+      **「このスカプラリオを身に着けて死ぬ者は、永遠の火に苦しむことはない！」** *（聖母より聖シモン・ストックへ）*
+
+      「これを敬虔に、たゆまず身に着けなさい。これは私の衣です。これをまとうことは、あなたがいつも私のことを思っているということであり、私もまた、いつもあなたのことを思い、あなたが永遠の救いを得られるよう助けています。」（英語より訳出）
     text: |
       **"Those who die wearing this scapular shall not suffer eternal fire!"** *(Our Lady to St. Simon Stock)*
 
@@ -170,8 +209,10 @@ items:
     youtube: NpObk_ItTkA
     group_es: "La Santa Faz"
     group_vi: "Thánh Nhan"
+    group_ja: "聖顔"
     title_es: "Las 8 promesas de Jesús a los devotos de Su Santísima Faz"
     title_vi: "8 lời hứa của Chúa Giêsu cho những ai sùng kính Thánh Nhan Cực Thánh của Người"
+    title_ja: "至聖なる御顔の信心者へのイエズスの八つの約束"
     text_es: |
       **Aspiración al Padre Eterno, para rezarse con frecuencia durante el día**
 
@@ -184,6 +225,12 @@ items:
       Lạy Chúa Cha Hằng Hữu, chúng con dâng lên Cha Thánh Nhan Chúa Giêsu, đầy máu, mồ hôi, bụi đất và nước bọt, để đền tạ những tội ác của những người cộng sản, của những kẻ phạm thượng, và của những kẻ xúc phạm Thánh Danh và Ngày của Chúa. Amen.
 
       Nguồn: Scanlan, (2012). *The Golden Arrow*. TAN Books. Dịch từ tiếng Anh. *Video tiếng Anh.*
+    text_ja: |
+      **一日のうちにたびたび唱えるべき、永遠の御父への射祷**
+
+      永遠の御父よ、共産主義者と冒涜者の罪、また聖なる御名と聖なる日を汚す者たちの罪の償いとして、血と汗と塵とつばきに覆われたイエズスの聖顔を、御身に捧げます。アーメン。
+
+      出典：Scanlan (2012). *The Golden Arrow*. TAN Books.（英語より訳出）
     text: |
       **An Aspiration to the Eternal Father to be Frequently Recited during the Day**
 
@@ -202,10 +249,13 @@ items:
     image_alt: "Statue of Santa Maria Bambina, the infant Mary, resting among white flowers before the altar"
     group_es: "Modestia y pureza"
     group_vi: "Nết na và trong sạch"
+    group_ja: "慎みと純潔"
     title_es: "Proteger la pureza con la modestia: el Compromiso de Modestia"
     title_vi: "Bảo vệ đức trong sạch bằng sự nết na: Lời Hứa Nết Na"
+    title_ja: "慎みによって純潔を守る：慎みの誓い"
     image_alt_es: "La imagen de Santa María Bambina, la Virgen María niña, recostada entre flores blancas ante el altar"
     image_alt_vi: "Tượng Santa Maria Bambina, Đức Trinh Nữ Maria lúc còn thơ ấu, nằm giữa những bông hoa trắng trước bàn thờ"
+    image_alt_ja: "祭壇の前、白い花の間に安置された幼子マリア（サンタ・マリア・バンビーナ）の像"
     text_es: |
       **Nuestra Bendita siempre Virgen Reina y Madre, la INMACULADA CONCEPCIÓN, Santa María Bambina, ruega por nosotros...**
 
@@ -222,6 +272,14 @@ items:
       Amen +
 
       Nguồn: Meyer, A. G. (1956, ngày 1 tháng 5). *Decency and modesty* [Thư mục vụ]. Archdiocese of Milwaukee. [https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
+    text_ja: |-
+      **終生童貞なる私たちの元后、御母、無原罪の御宿り、サンタ・マリア・バンビーナ、私たちのために祈りたまえ…**
+
+      「私は、純潔の守り手としての慎みの徳を信じます。私は、純潔の徳の理想と慎みの遵守のために生き、戦うことを誓います。特に、印刷された言葉と話される言葉がより品位あるものとなるよう、また服装と行いにおいてマリアにならう慎みのために生き、戦うことを誓います。また、私の家族と仲間の模範となり、これらの事柄について私の立場を人々に知らせ、彼らをより清らかな生活へと導くことを望みます。私は、イエズスの聖心と聖母の汚れなき御心への強い個人的な信心を育むことによって、これらの理想を守りたいと望みます。」（Meyer, 1956, 42頁。英語より訳出）
+
+      アーメン +
+
+      出典：Meyer, A. G. (1956, May 1). *Decency and modesty* [Pastoral letter]. Archdiocese of Milwaukee. [https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
     text: |
       **Our Blessed Ever-Virgin Queen Mother, The IMMACULATE CONCEPTION, Santa Maria Bambina, pray for us...**
 

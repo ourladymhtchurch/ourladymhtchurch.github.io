@@ -1,0 +1,43 @@
+---
+layout: page
+title: 資料
+permalink: /ja/resources/
+en_url: /resources/
+description: Our Lady of the Most Holy Trinity Chapel がおすすめする信経、公教要理、聖書、ミサ典書、祈り、教皇文書、ファチマのメッセージ、霊的読書などの資料。
+---
+{%- comment -%}
+The Japanese Resources page (since 2026-12-19; on the live site since 2026-12-19, before a Japanese speaker's review, at the user's request), like the English page, resources.html: the sections of _data/resources.yml in the
+English page's order, with their Japanese twins (title_ja, description_ja) and their cards
+(_includes/resource-card.html shows each card's title_ja, summary_ja, cover_ja, url_ja, and
+"英語" or "スペイン語" in the kind line of a card in another language).
+{%- endcomment -%}
+{%- include lang.html -%}
+<p class="narrow text text--md text--center page-intro">礼拝堂の資料室：信経、公教要理、聖書、ミサ典書、祈り、教皇文書、霊的読書。項目を選び、見たい資料をクリックしてください。このサイト内の文書はここで開き、ほかのウェブサイトへのリンクは新しいタブで開きます。ほとんどは英語で、そのように記してあります。</p>
+<div class="resource-layout">
+  <nav class="resource-nav" id="sections" aria-label="{{ t.resources_sections_label }}">
+    <p class="resource-nav__title">{{ t.resources_sections }}</p>
+    <ul class="resource-nav__list">
+      {%- for sec in site.data.resources %}
+      <li><a href="#{{ sec.id }}"><span class="resource-nav__name">{{ sec.title_ja | default: sec.title }}</span><span class="resource-nav__count" aria-label="{{ sec.items.size }} {% if sec.items.size == 1 %}{{ t.item_one }}{% else %}{{ t.item_many }}{% endif %}">{{ sec.items.size }}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </nav>
+  <div class="resource-sections">
+    {%- for sec in site.data.resources %}
+    <section class="resource-section" id="{{ sec.id }}" aria-labelledby="{{ sec.id }}-title">
+      {%- for old in sec.old_ids %}<span class="resource-section__anchor" id="{{ old }}"></span>{% endfor %}
+      <h2 class="doc-category__title resource-section__title" id="{{ sec.id }}-title">{{ sec.title_ja | default: sec.title }}</h2>
+      {%- assign desc = sec.description_ja | default: sec.description %}
+      {%- if desc %}
+      <p class="doc-category__desc resource-section__desc">{{ desc | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+      {%- endif %}
+      <div class="resource-grid">
+        {%- for item in sec.items %}
+        {% include resource-card.html item=item %}
+        {%- endfor %}
+      </div>
+      <p class="resource-section__back"><a href="#sections">{{ t.back_to_sections }}</a></p>
+    </section>
+    {%- endfor %}
+  </div>
+</div>
