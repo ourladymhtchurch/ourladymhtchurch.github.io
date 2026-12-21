@@ -42,21 +42,7 @@ videos: []
 # 2026-12-13, the user's request: the Our Lady of Guadalupe video "under a title:
 # Catholic Family Podcast"). Each: title (the heading) and videos (the same fields
 # as videos: above). Empty list ([]) for none.
-groups:
-  - title: "Catholic Family Podcast"
-    videos:
-      - type: video
-        wide: true
-        title: "Our Lady of Guadalupe"
-        by: "Video by the Catholic Family Podcast"
-        text: "For the Feast of Our Lady of Guadalupe, December 12."
-        title_es: "Nuestra Señora de Guadalupe"
-        title_vi: "Đức Mẹ Guadalupe"
-        title_ja: "グアダルーペの聖母"
-        by_es: "Video del Catholic Family Podcast, en inglés"
-        by_vi: "Video của Catholic Family Podcast, tiếng Anh"
-        by_ja: "Catholic Family Podcastによる動画（英語）"
-        text_es: "Para la fiesta de Nuestra Señora de Guadalupe, 12 de diciembre."
-        text_vi: "Mừng Lễ Đức Mẹ Guadalupe, ngày 12 tháng 12."
-        text_ja: "12月12日、グアダルーペの聖母の祝日のために。"
-        youtube: d8O5zd3Ry3Q
+# On 2026-12-21 the user had the "Catholic Family Podcast" group removed, heading and
+# video (its Feast of Our Lady of Guadalupe, December 12, had passed): the Catholic Family
+# Podcast's "Our Lady of Guadalupe", YouTube d8O5zd3Ry3Q, 37 minutes, posted 2025-12-12.
+groups: []
