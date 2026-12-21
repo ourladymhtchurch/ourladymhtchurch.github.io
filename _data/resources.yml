@@ -562,23 +562,33 @@
     # spiritual-combat-scupoli-1817.pdf, spiritual-exercises-st-ignatius-1914.pdf, and
     # uniformity-with-gods-will-liguori-1926.pdf, made from the 1926 volume's title page,
     # approbation and pp. 353-390 (40 pages). The other four were over the Drive connector's
-    # limit of about 7 MB, so they still link the Archive. Trustful Surrender (a 1959
+    # limit of about 7 MB. Later that day (the user's request, "Put True Devotion on the Drive
+    # too if possible") True Devotion went on the Drive as another edition: the 1904 Burns &
+    # Oates scan (treatiseontruede00grig, 12.1 MB, 7.6 MB of it page images already compressed
+    # with JBIG2) was too large, so the card links a copy of the Archive's PDF of Faber's second
+    # edition (London: Burns and Lambert, 1863; Google Books' scan of the copy in the Jesuits'
+    # library at Chantilly, with "Digitized by Google" at the foot of each page; archive.org
+    # TreatiseTrueDevotionBlessedVirgin, 238 pages, 6.0 MB, SHA-1 checked; the Archive's other
+    # 1863 copy, ATreatiseOnTheTrueDevotion, has no text layer and opens with Google's notice):
+    # true-devotion-to-the-blessed-virgin-montfort-1863.pdf. Story of a Soul, The Sinner's Guide
+    # and The Prodigal Son (17, 33 and 38 MB) still link the Archive. Trustful Surrender (a 1959
     # translation) and The Secret of the Rosary (likely the 1954 one) were not copied: not
     # clearly in the public domain.
     - title: "True Devotion to the Blessed Virgin"
-      url: "https://archive.org/download/treatiseontruede00grig/treatiseontruede00grig.pdf"
+      url: "https://drive.google.com/file/d/1vb9NXzreUGw1ISp4pUIa8yaJ9bp8Heov/view"
       kind: PDF
+      source: Google Drive
       cover: "True Devotion"
-      summary: "St. Louis Marie de Montfort on total consecration to Jesus through Mary, in Fr. Frederick Faber’s translation (1904 printing)."
+      summary: "St. Louis Marie de Montfort on total consecration to Jesus through Mary, in Fr. Frederick Faber’s translation (second edition, 1863)."
       title_es: "Tratado de la verdadera devoción a la Santísima Virgen"
       title_vi: "Khảo luận về Lòng Sùng Kính Chân Thật Đối Với Đức Trinh Nữ Maria"
       title_ja: "聖母マリアへのまことの信心"
       cover_es: "Verdadera Devoción"
       cover_vi: "Lòng Sùng Kính Chân Thật"
       cover_ja: "まことの信心"
-      summary_es: "San Luis María Grignion de Montfort sobre la consagración total a Jesús por medio de María, en la traducción inglesa del P. Faber (edición de 1904)."
-      summary_vi: "Thánh Louis Marie de Montfort viết về việc tận hiến trọn vẹn cho Chúa Giêsu nhờ Đức Maria, bản dịch tiếng Anh của Cha Faber (bản in năm 1904)."
-      summary_ja: "マリアを通してイエズスに自らを全く奉献することについての、聖ルイ・マリー・ド・モンフォールの論文。フェイバー神父の英訳（1904年刊）。"
+      summary_es: "San Luis María Grignion de Montfort sobre la consagración total a Jesús por medio de María, en la traducción inglesa del P. Faber (segunda edición, 1863)."
+      summary_vi: "Thánh Louis Marie de Montfort viết về việc tận hiến trọn vẹn cho Chúa Giêsu nhờ Đức Maria, bản dịch tiếng Anh của Cha Faber (ấn bản thứ hai, năm 1863)."
+      summary_ja: "マリアを通してイエズスに自らを全く奉献することについての、聖ルイ・マリー・ド・モンフォールの論文。フェイバー神父の英訳（第2版、1863年刊）。"
     - title: "The Soul of the Apostolate (The True Apostolate)"
       url: "https://drive.google.com/file/d/1_MZhHuf6X-caLocnKOabsZXttomdK5dU/view"
       kind: PDF
