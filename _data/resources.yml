@@ -510,6 +510,39 @@
       summary_es: "El libro del Padre F. J. Boudreaux (1871) sobre los gozos de los bienaventurados en el Cielo."
       summary_vi: "Cuốn sách của Cha F. J. Boudreaux (1871) về niềm vui của các thánh trên Thiên Đàng."
       summary_ja: "天国における至福者の喜びについての、F・J・ブードロー神父の書（1871年）。"
+    # The next two since 2026-12-20 (the user's request), in this order. Trustful Surrender:
+    # the whole book (Fr. Saint-Jure's treatise and St. Claude de la Colombière's part), a
+    # 60-page copy on archive.org marked public domain by its uploader (2014); TAN Books'
+    # 1983 edition there, trustfulsurrende00sain, can only be borrowed. The Secret of the
+    # Rosary: the same PDF as its card in the St. Louis de Montfort section.
+    - title: "Trustful Surrender to Divine Providence: The Secret of Peace and Happiness"
+      url: https://archive.org/details/TrustfulSurrenderToDivineProvidence
+      kind: Book
+      cover: "Trustful Surrender"
+      summary: "Fr. Jean-Baptiste Saint-Jure, S.J., and St. Claude de la Colombière on finding peace by surrendering to God's will in all things."
+      title_es: "Abandono confiado a la Divina Providencia: el secreto de la paz y de la felicidad"
+      title_vi: "Phó Thác Trọn Vẹn cho Chúa Quan Phòng: Bí Quyết của Bình An và Hạnh Phúc"
+      title_ja: "天主の御摂理への信頼に満ちた委託：平和と幸福の秘訣"
+      cover_es: "Abandono Confiado"
+      cover_vi: "Phó Thác"
+      cover_ja: "御摂理への委託"
+      summary_es: "El P. Juan Bautista Saint-Jure, S.J., y San Claudio de la Colombière sobre cómo hallar la paz abandonándose a la voluntad de Dios en todas las cosas."
+      summary_vi: "Cha Jean-Baptiste Saint-Jure, S.J., và Thánh Claude de la Colombière viết về việc tìm được bình an nhờ phó thác cho thánh ý Thiên Chúa trong mọi sự."
+      summary_ja: "すべてにおいて天主の御旨に身を委ねることで平和を見いだすことについての、サン＝ジュール神父（イエズス会）と聖クロード・ド・ラ・コロンビエールの書。"
+    - title: "The Secret of the Rosary"
+      url: http://www.saintsbooks.net/books/St.%20Louis%20Marie%20de%20Montfort%20-%20The%20Secret%20of%20the%20Rosary.pdf
+      kind: PDF
+      cover: "Secret of the Rosary"
+      summary: "St. Louis de Montfort on the power of the Holy Rosary and how to pray it well."
+      title_es: "El secreto admirable del Santísimo Rosario"
+      title_vi: "Bí Mật Kinh Mân Côi"
+      title_ja: "ロザリオの秘密"
+      cover_es: "Secreto del Rosario"
+      cover_vi: "Bí Mật Kinh Mân Côi"
+      cover_ja: "ロザリオの秘密"
+      summary_es: "San Luis María de Montfort sobre el poder del santo rosario y cómo rezarlo bien."
+      summary_vi: "Thánh Louis de Montfort viết về sức mạnh của Kinh Mân Côi và cách lần hạt cho sốt sắng."
+      summary_ja: "ロザリオの力と、それをよく祈る方法についての、聖ルイ・マリー・ド・モンフォールの著作。"
     # Gone from YouTube on 2026-12-17 ("A Soul in Hell - Annette (video)"):
     # - title: "A Soul in Hell - Annette (video)"
     #   url: https://www.youtube.com/watch?v=jwBhoJSqdHI
