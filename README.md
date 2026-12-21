@@ -285,7 +285,8 @@ resources exactly as written.
   list of links under it: in the row of links the list drops down when the mouse is over it,
   and in the ☰ menu the item is a link with a small arrow beside it that opens the list.
   True Papacy drops down the page's three parts, Media the Media page's sections, and Dress
-  Code the five links of the Resources page's Modesty section (keep them the same). Resources
+  Code the links of the Resources page's Modesty section (seven since December 20, 2026; keep
+  them the same, in all four languages' menus). Resources
   has `sections: resources` instead of `children:`: its list is the Resources page's sections,
   read from `_data/resources.yml`, so it never needs changing here. A link to one section of a
   page is the page's address, `#` and the section's id, such as `/sermons/#video-sermons`.

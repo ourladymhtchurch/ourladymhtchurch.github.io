@@ -44,7 +44,7 @@ en:
   on_this_site: "On this site"
   new_tab_note: "(opens in a new tab)"
   kinds: { Website: "Website", PDF: "PDF", Book: "Book", Article: "Article", Video: "Video", Audio: "Audio", Page: "Page", Store: "Store", Document: "Document", "Document and PDF": "Document and PDF" }
-  in_language: { Spanish: "In Spanish", Japanese: "In Japanese", Vietnamese: "In Vietnamese" }
+  in_language: { Spanish: "In Spanish", Japanese: "In Japanese", Vietnamese: "In Vietnamese", Polish: "In Polish" }
   open_menu: "Open menu"
   close_menu: "Close menu"
   main_nav: "Main"
@@ -165,7 +165,7 @@ es:
   on_this_site: "En este sitio"
   new_tab_note: "(se abre en una pestaña nueva)"
   kinds: { Website: "Sitio web", PDF: "PDF", Book: "Libro", Article: "Artículo", Video: "Video", Audio: "Audio", Page: "Página", Store: "Tienda", Document: "Documento", "Document and PDF": "Documento y PDF" }
-  in_language: { English: "En inglés", Japanese: "En japonés", Vietnamese: "En vietnamita" }
+  in_language: { English: "En inglés", Japanese: "En japonés", Vietnamese: "En vietnamita", Polish: "En polaco" }
   home_button: "Página en español"
   flag: es
   hero_alt: "El Padre Thomas Netzel, con ornamentos morados, en el altar mayor el Segundo Domingo de Adviento, elevando la Sagrada Hostia mientras un acólito arrodillado le levanta la casulla, bajo el mural de Nuestra Señora coronada por la Santísima Trinidad, con las imágenes de San Miguel y de Nuestra Señora a la izquierda"
@@ -248,7 +248,7 @@ vi:
   on_this_site: "Trên trang này"
   new_tab_note: "(mở trong thẻ mới)"
   kinds: { Website: "Trang web", PDF: "PDF", Book: "Sách", Article: "Bài viết", Video: "Video", Audio: "Âm thanh", Page: "Trang", Store: "Cửa hàng", Document: "Tài liệu", "Document and PDF": "Tài liệu và PDF" }
-  in_language: { English: "Tiếng Anh", Spanish: "Tiếng Tây Ban Nha", Japanese: "Tiếng Nhật" }
+  in_language: { English: "Tiếng Anh", Spanish: "Tiếng Tây Ban Nha", Japanese: "Tiếng Nhật", Polish: "Tiếng Ba Lan" }
   home_button: "Trang tiếng Việt"
   # The heritage flag (yellow, three red stripes), the user's choice on 2026-12-16: many
   # Vietnamese Catholics in the United States use it, not the red flag with the yellow star.
@@ -350,7 +350,7 @@ ja:
   on_this_site: "このサイト内"
   new_tab_note: "（新しいタブで開きます）"
   kinds: { Website: "ウェブサイト", PDF: "PDF", Book: "書籍", Article: "記事", Video: "動画", Audio: "音声", Page: "ページ", Store: "店", Document: "文書", "Document and PDF": "文書とPDF" }
-  in_language: { English: "英語", Spanish: "スペイン語", Vietnamese: "ベトナム語" }
+  in_language: { English: "英語", Spanish: "スペイン語", Vietnamese: "ベトナム語", Polish: "ポーランド語" }
   home_button: "日本語のページ"
   flag: ja
   hero_alt: "待降節第二主日、主祭壇で紫の祭服をまとい聖体を奉挙するトーマス・ネッツェル神父。ひざまずいた侍者が上祭服の裾を持ち上げている。上には至聖三位一体によって冠を授けられる聖母の壁画、左には聖ミカエルと聖母の像。"

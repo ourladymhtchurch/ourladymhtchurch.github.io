@@ -543,6 +543,131 @@
       summary_es: "San Luis María de Montfort sobre el poder del santo rosario y cómo rezarlo bien."
       summary_vi: "Thánh Louis de Montfort viết về sức mạnh của Kinh Mân Côi và cách lần hạt cho sốt sắng."
       summary_ja: "ロザリオの力と、それをよく祈る方法についての、聖ルイ・マリー・ド・モンフォールの著作。"
+    # The next eight since 2026-12-20 (the user's request, in the user's order; the last two
+    # asked for later the same day). Public-domain editions (published 1930 or earlier) on the
+    # Internet Archive, linked to the Archive's own PDFs (the user did not choose copies on the
+    # chapel's Drive). Chautard: "The Soul of the Apostolate" in its first English translation,
+    # Girardey's "The True Apostolate" (Herder, 1918; the 1946 Gethsemani translation may still
+    # be under copyright). Story of a Soul: Taylor's 1912 translation (Kenedy, Westminster
+    # imprimatur 1912; the Archive's "1930" revised one has a 1936 imprimatur, so not that).
+    # Spiritual Combat: the Catholic edition printed for Bernard Dornin, Philadelphia, 1817 (the
+    # London editions of 1846-1909 are Anglican adaptations; another scan of it,
+    # spiritualcombat01scupgoog, has cropped pages). Uniformity with God's Will: no public-domain
+    # copy under that title (Tobin's translation is later), so the Grimm translation in The Way
+    # of Salvation and of Perfection (1926), opened at p. 353. "A Sinner's Return to God":
+    # Fr. Michael Müller's The Prodigal Son; or, The Sinner's Return to God (Benziger, 1875).
+    - title: "True Devotion to the Blessed Virgin"
+      url: "https://archive.org/download/treatiseontruede00grig/treatiseontruede00grig.pdf"
+      kind: PDF
+      cover: "True Devotion"
+      summary: "St. Louis Marie de Montfort on total consecration to Jesus through Mary, in Fr. Frederick Faber’s translation (1904 printing)."
+      title_es: "Tratado de la verdadera devoción a la Santísima Virgen"
+      title_vi: "Khảo luận về Lòng Sùng Kính Chân Thật Đối Với Đức Trinh Nữ Maria"
+      title_ja: "聖母マリアへのまことの信心"
+      cover_es: "Verdadera Devoción"
+      cover_vi: "Lòng Sùng Kính Chân Thật"
+      cover_ja: "まことの信心"
+      summary_es: "San Luis María Grignion de Montfort sobre la consagración total a Jesús por medio de María, en la traducción inglesa del P. Faber (edición de 1904)."
+      summary_vi: "Thánh Louis Marie de Montfort viết về việc tận hiến trọn vẹn cho Chúa Giêsu nhờ Đức Maria, bản dịch tiếng Anh của Cha Faber (bản in năm 1904)."
+      summary_ja: "マリアを通してイエズスに自らを全く奉献することについての、聖ルイ・マリー・ド・モンフォールの論文。フェイバー神父の英訳（1904年刊）。"
+    - title: "The Soul of the Apostolate (The True Apostolate)"
+      url: "https://archive.org/download/bwb_S0-CDW-403/bwb_S0-CDW-403.pdf"
+      kind: PDF
+      cover: "Soul of the Apostolate"
+      summary: "Dom Jean-Baptiste Chautard, O.C.S.O., on the interior life as the soul of all apostolic work, in its first English translation (1918)."
+      title_es: "El alma de todo apostolado (The True Apostolate)"
+      title_vi: "Linh hồn của mọi việc tông đồ (The True Apostolate)"
+      title_ja: "使徒職の魂（The True Apostolate）"
+      cover_es: "Alma del Apostolado"
+      cover_vi: "Linh Hồn Việc Tông Đồ"
+      cover_ja: "使徒職の魂"
+      summary_es: "Dom Jean-Baptiste Chautard, O.C.S.O., sobre la vida interior como alma de todo apostolado, en su primera traducción inglesa (1918)."
+      summary_vi: "Dom Jean-Baptiste Chautard, O.C.S.O., viết về đời sống nội tâm là linh hồn của mọi việc tông đồ, bản dịch tiếng Anh đầu tiên (1918)."
+      summary_ja: "あらゆる使徒的活動の魂としての内的生活についての、ドン・ジャン＝バティスト・ショタール（トラピスト会）の書。最初の英訳（1918年）。"
+    - title: "Story of a Soul"
+      url: "https://archive.org/download/soeurthereseofli0000ther/soeurthereseofli0000ther.pdf"
+      kind: PDF
+      cover: "Story of a Soul"
+      summary: "The autobiography of St. Thérèse of Lisieux, the Little Flower, in Fr. Thomas N. Taylor’s translation (1912)."
+      title_es: "Historia de un alma"
+      title_vi: "Truyện Một Tâm Hồn"
+      title_ja: "ある霊魂の物語"
+      cover_es: "Historia de un Alma"
+      cover_vi: "Truyện Một Tâm Hồn"
+      cover_ja: "ある霊魂の物語"
+      summary_es: "La autobiografía de Santa Teresita del Niño Jesús, la Florecita, en la traducción inglesa del P. Thomas N. Taylor (1912)."
+      summary_vi: "Tự truyện của Thánh Têrêsa Hài Đồng Giêsu, Bông Hoa Nhỏ, bản dịch tiếng Anh của Cha Thomas N. Taylor (1912)."
+      summary_ja: "「小さき花」リジューの聖テレーズの自叙伝。トマス・N・テイラー神父の英訳（1912年）。"
+    - title: "The Spiritual Combat"
+      url: "https://archive.org/download/the_spiritual_combat_1817/the_spiritual_combat_1817.pdf"
+      kind: PDF
+      cover: "Spiritual Combat"
+      summary: "Dom Lorenzo Scupoli’s classic on the battle against self, with The Peace of the Soul (Philadelphia, 1817)."
+      title_es: "El combate espiritual"
+      title_vi: "Cuộc Chiến Đấu Thiêng Liêng"
+      title_ja: "霊的闘い"
+      cover_es: "Combate Espiritual"
+      cover_vi: "Chiến Đấu Thiêng Liêng"
+      cover_ja: "霊的闘い"
+      summary_es: "El clásico de Dom Lorenzo Scupoli sobre la lucha contra uno mismo, con La paz del alma (Filadelfia, 1817)."
+      summary_vi: "Tác phẩm kinh điển của Dom Lorenzo Scupoli về cuộc chiến đấu với chính mình, kèm theo Sự bình an của linh hồn (Philadelphia, 1817)."
+      summary_ja: "自己との闘いについての、ドン・ロレンツォ・スクポリの古典。『霊魂の平和』を併載（フィラデルフィア、1817年）。"
+    - title: "The Sinner’s Guide"
+      url: "https://archive.org/download/sinnersguide00luis/sinnersguide00luis.pdf"
+      kind: PDF
+      cover: "Sinner’s Guide"
+      summary: "Ven. Louis of Granada, O.P., on leaving sin for the love and service of God (Boston, 1886)."
+      title_es: "Guía de pecadores"
+      title_vi: "Kim Chỉ Nam cho Người Tội Lỗi"
+      title_ja: "罪人の導き"
+      cover_es: "Guía de Pecadores"
+      cover_vi: "Kim Chỉ Nam Người Tội Lỗi"
+      cover_ja: "罪人の導き"
+      summary_es: "El Ven. Fray Luis de Granada, O.P., sobre dejar el pecado por el amor y el servicio de Dios (Boston, 1886)."
+      summary_vi: "Đấng Đáng Kính Louis de Granada, O.P., viết về việc từ bỏ tội lỗi để yêu mến và phụng sự Thiên Chúa (Boston, 1886)."
+      summary_ja: "罪を捨てて天主を愛し仕えることについての、尊者ルイス・デ・グラナダ（ドミニコ会）の書（ボストン、1886年）。"
+    - title: "The Spiritual Exercises of St. Ignatius"
+      url: "https://archive.org/download/spiritualexercis00ignauoft/spiritualexercis00ignauoft.pdf"
+      kind: PDF
+      cover: "Spiritual Exercises"
+      summary: "St. Ignatius of Loyola’s Spiritual Exercises, in Fr. Elder Mullan, S.J.’s literal translation (1914)."
+      title_es: "Ejercicios espirituales de San Ignacio"
+      title_vi: "Linh Thao của Thánh Inhaxiô"
+      title_ja: "聖イグナチオの霊操"
+      cover_es: "Ejercicios Espirituales"
+      cover_vi: "Linh Thao"
+      cover_ja: "霊操"
+      summary_es: "Los Ejercicios espirituales de San Ignacio de Loyola, en la traducción inglesa literal del P. Elder Mullan, S.J. (1914)."
+      summary_vi: "Sách Linh Thao của Thánh Inhaxiô Loyola, bản dịch sát nghĩa sang tiếng Anh của Cha Elder Mullan, S.J. (1914)."
+      summary_ja: "ロヨラの聖イグナチオの『霊操』。エルダー・マラン神父（イエズス会）による逐語的な英訳（1914年）。"
+    - title: "Uniformity with God’s Will"
+      url: "https://archive.org/details/wayofsalvationof0000unse/page/353/mode/1up"
+      kind: Book
+      cover: "Uniformity with God’s Will"
+      summary: "St. Alphonsus Liguori’s treatise, here called “Conformity to the Will of God”: pp. 353–389 of The Way of Salvation and of Perfection (1926), opened at its first page."
+      title_es: "Uniformidad con la voluntad de Dios"
+      title_vi: "Hợp Nhất với Thánh Ý Thiên Chúa"
+      title_ja: "天主の御旨との一致"
+      cover_es: "Uniformidad con la Voluntad de Dios"
+      cover_vi: "Hợp Nhất với Thánh Ý Chúa"
+      cover_ja: "御旨との一致"
+      summary_es: "El tratado de San Alfonso María de Ligorio, aquí titulado “Conformity to the Will of God”: págs. 353–389 de The Way of Salvation and of Perfection (1926), abierto en su primera página."
+      summary_vi: "Khảo luận của Thánh Anphongsô Liguori, ở đây mang tựa “Conformity to the Will of God”: trang 353–389 của cuốn The Way of Salvation and of Perfection (1926), mở ngay trang đầu."
+      summary_ja: "聖アルフォンソ・デ・リグオリの論文（ここでは「Conformity to the Will of God」の題）。『The Way of Salvation and of Perfection』（1926年）の353〜389ページで、その最初のページが開きます。"
+    - title: "The Prodigal Son; or, The Sinner’s Return to God"
+      url: "https://archive.org/download/theprodigalsonor00mulluoft/theprodigalsonor00mulluoft.pdf"
+      kind: PDF
+      cover: "Sinner’s Return to God"
+      summary: "Fr. Michael Müller, C.SS.R., on the sinner’s way back to God, after the parable of the Prodigal Son (New York, 1875)."
+      title_es: "El hijo pródigo, o el retorno del pecador a Dios"
+      title_vi: "Người Con Hoang Đàng, hay Người Tội Lỗi Trở Về với Thiên Chúa"
+      title_ja: "放蕩息子、すなわち罪人の天主への立ち帰り"
+      cover_es: "Retorno del Pecador a Dios"
+      cover_vi: "Người Tội Lỗi Trở Về"
+      cover_ja: "罪人の立ち帰り"
+      summary_es: "El P. Michael Müller, C.SS.R., sobre el camino del pecador de vuelta a Dios, según la parábola del hijo pródigo (Nueva York, 1875)."
+      summary_vi: "Cha Michael Müller, C.SS.R., viết về con đường người tội lỗi trở về với Thiên Chúa, theo dụ ngôn người con hoang đàng (New York, 1875)."
+      summary_ja: "放蕩息子のたとえにならって、罪人が天主のもとに立ち帰る道についての、ミヒャエル・ミュラー神父（レデンプトール会）の書（ニューヨーク、1875年）。"
     # Gone from YouTube on 2026-12-17 ("A Soul in Hell - Annette (video)"):
     # - title: "A Soul in Hell - Annette (video)"
     #   url: https://www.youtube.com/watch?v=jwBhoJSqdHI
@@ -803,6 +928,33 @@
       summary_es: "Su carta pastoral del 1 de mayo de 1956, copia archivada del PDF de la arquidiócesis."
       summary_vi: "Thư mục vụ của ngài ngày 1 tháng 5 năm 1956, bản lưu trữ của tập tin PDF của tổng giáo phận."
       summary_ja: "1956年5月1日付の司牧書簡。大司教区のPDFの保存された写し。"
+    # The next two since 2026-12-20 (the user's request: "these two videos concerning modesty"),
+    # both by Fr. Carlos Zepeda, CMRI; also at the end of the Dress Code menus. The first is the
+    # CMRI's Polish channel's (its sound and transcript are Polish; YouTube dubs it, and the
+    # user's link carried vl=en-US); the second is his podcast, The Catholic Wire.
+    - title: "The Most Shocking Sermon on Modesty? (video)"
+      url: "https://www.youtube.com/watch?v=D1pvhW9ai_k&vl=en-US"
+      kind: Video
+      language: Polish
+      youtube: D1pvhW9ai_k
+      summary: "Father Carlos Zepeda, CMRI, in 2025, on the CMRI’s Polish channel: in Polish, with YouTube’s automatic English dubbing."
+      title_es: "¿El sermón más impactante sobre la modestia? (video)"
+      title_vi: "Bài giảng gây chấn động nhất về sự nết na? (video)"
+      title_ja: "慎みについての最も衝撃的な説教？（動画）"
+      summary_es: "El Padre Carlos Zepeda, CMRI, en 2025, en el canal polaco de la CMRI: en polaco, con el doblaje automático de YouTube."
+      summary_vi: "Cha Carlos Zepeda, CMRI, năm 2025, trên kênh tiếng Ba Lan của CMRI: bằng tiếng Ba Lan, có lồng tiếng tự động của YouTube."
+      summary_ja: "カルロス・セペダ神父（CMRI）の2025年の説教。CMRIのポーランド語チャンネルより、ポーランド語で、YouTubeの自動吹き替え付き。"
+    - title: "Women Be Beautiful and Modest! (video)"
+      url: "https://www.youtube.com/watch?v=zEOdhLI7qTw"
+      kind: Video
+      youtube: zEOdhLI7qTw
+      summary: "Father Carlos Zepeda, CMRI, on The Catholic Wire (2024): what modesty is, why it matters, and practical rules for clothing, including pants."
+      title_es: "¡Mujeres, sean bellas y modestas! (video)"
+      title_vi: "Phụ nữ hãy xinh đẹp và nết na! (video)"
+      title_ja: "女性よ、美しく慎み深くあれ！（動画）"
+      summary_es: "El Padre Carlos Zepeda, CMRI, en The Catholic Wire (2024): qué es la modestia, por qué importa y reglas prácticas para vestir, también sobre los pantalones."
+      summary_vi: "Cha Carlos Zepeda, CMRI, trên The Catholic Wire (2024): nết na là gì, vì sao quan trọng, và những quy tắc thực tế về cách ăn mặc, kể cả việc mặc quần dài."
+      summary_ja: "カルロス・セペダ神父（CMRI）、The Catholic Wire（2024年）より。慎みとは何か、なぜ大切か、そしてズボンを含む服装の実際的な規則。"
 
 - id: chapel-statements
   title: Chapel Statements
