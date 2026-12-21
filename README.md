@@ -191,7 +191,10 @@ resources exactly as written.
   translated `title_es`/`_vi`/`_ja`); add, reorder or delete them there, or write
   `buttons: []` for none. On the Spanish, Vietnamese and Japanese home pages a button says
   "in English" under its title unless it has a link in that language (`url_es`, `url_vi`,
-  `url_ja`). Short
+  `url_ja`). Under them, `more_buttons:` in the same file is a second group with the same
+  fields: the Douay-Rheims Bible and Father Haydock's commentary, then the Tridentine Mass
+  missal, the 1937 Lasance missal and the CMRI's "How to Pray the Rosary". On a computer its
+  first two buttons share the first row and the next three the second row. Short
   extra notices go in the same file under `items:`, each as a
   `text:` block (links are written as `[words](https://address)`).
 - **Featured Content** (the CMRI article "The Miraculous Medal" by Rev. Fr. Dominic Radecki,

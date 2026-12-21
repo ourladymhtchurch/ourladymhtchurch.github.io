@@ -19,6 +19,10 @@
 #            same with _vi and _ja. On the Spanish, Vietnamese and Japanese home
 #            pages a button without its own url or subtitle says under its title
 #            that the link is in English. Write buttons: [] to show none.
+#   more_buttons: a second group of buttons under them (same fields), two in
+#            its first row and three in the next, so that the Holy Scripture
+#            pair sits above the missals and the Rosary. Write more_buttons: []
+#            to show none.
 #   videos:  large cards at the top of Chapel News, two to a row, above the main
 #            news text (since 2026-11-30). Same fields as a card in
 #            _data/featured.yml: type: video with youtube (the id after "v=")
@@ -104,8 +108,9 @@ article:
 # and the penny catechism and the penny catechism audio book and the secret of the rosary and
 # secret of the rosary audiobook on the homepage as buttons just below the updated dateline and
 # right above the latest sermon"), in the user's order, under the article line. The links are
-# the Resources page's (_data/resources.yml), except the Secret of the Rosary audiobook, which
-# the site didn't have: the user chose IAmWithYou's reading on YouTube (4 h 16 min). The
+# the Resources page's (_data/resources.yml), except the Secret of the Rosary audiobook: the
+# user chose IAmWithYou's reading on YouTube (4 h 16 min), the same video as the Devotions
+# card "The Secret of the Rosary (Full Audiobook)" (_data/devotions.yml, since 2026-11-06). The
 # Spanish page's Secret of the Rosary is the Spanish edition (as on the Resources page), and the
 # Vietnamese and Japanese pages' Penny Catechism is the site's own translation.
 buttons:
@@ -142,6 +147,47 @@ buttons:
     title_es: "El secreto admirable del Santísimo Rosario (audiolibro)"
     title_vi: "Bí Mật Kinh Mân Côi (sách nói)"
     title_ja: "ロザリオの秘密（オーディオブック）"
+
+# Since 2026-12-20, later that night (the user's request: "under the buttons just posted, post
+# the two buttons under resources under Holy Scripture and the two buttons under Holy Latin
+# Mass"): the Resources page's two Holy Scripture links and its two missals, with its titles,
+# then cmri.org's instructions for the Rosary beside the second missal (two buttons in the first
+# row, three in the second: .news-buttons--more in _sass/olmht/_home.scss).
+# "The Tridentine Mass (Missal)" keeps that site's own title (see the wording rule's exceptions).
+# &#8209; is a hyphen that does not break the line, so "Douay-Rheims" stays whole on the button.
+# traditionalcatholic.net sets a cookie on the first visit and redirects (curl without a cookie
+# jar loops; browsers are fine); the Wayback Machine may answer curl with 429.
+more_buttons:
+  - title: "Holy Bible – Douay&#8209;Rheims"
+    url: "https://drbo.org"
+    title_es: "Santa Biblia, versión Douay&#8209;Rheims"
+    title_vi: "Thánh Kinh, bản Douay&#8209;Rheims"
+    title_ja: "聖書（ドゥエ・リームズ訳）"
+  - title: "Haydock Bible Commentary"
+    url: "https://web.archive.org/web/20160405100303/http://haydock1859.tripod.com/id94.html"
+    title_es: "Comentario bíblico de Haydock"
+    title_vi: "Chú giải Thánh Kinh của Haydock"
+    title_ja: "ヘイドック聖書注解"
+  - title: "The Tridentine Mass (Missal)"
+    url: "http://traditionalcatholic.net/Tradition/Mass/Missal/index.html"
+    title_es: "Misal tridentino"
+    title_vi: "Sách lễ Triđentinô"
+    title_ja: "トリエント・ミサ（ミサ典書）"
+  - title: "1937 Latin-English Missal (Fr. Lasance)"
+    url: "https://www.ccwatershed.org/pdfs/km0_misc-tome_1937_fr_lasance_missal/download/"
+    title_es: "Misal latín-inglés de 1937 (P. Lasance)"
+    title_vi: "Sách lễ Latinh-Anh năm 1937 (Cha Lasance)"
+    title_ja: "1937年のラテン語・英語ミサ典書（ラサンス神父）"
+  # The user's request the same night: "next to the fourth, add a fifth button to a link on the
+  # CMRI.ORG website that indicates or gives instructions on how to pray the most Holy Rosary":
+  # cmri.org's "How to Pray the Rosary" (its Fatima Apostolate pages: the prayers, a diagram of
+  # the beads, the intention, the decades). cmri.org's Spanish "El santo rosario" is another
+  # text (Fr. Radecki's article on the Rosary, no instructions), so every page links this one.
+  - title: "How to Pray the Most Holy Rosary"
+    url: "https://cmri.org/about-cmri/fatima-apostolate/how-to-pray-the-rosary/"
+    title_es: "Cómo rezar el Santísimo Rosario"
+    title_vi: "Cách lần hạt Mân Côi Rất Thánh"
+    title_ja: "至聖なるロザリオの祈り方"
 
 # Father Netzel's sermon at his First Solemn High Mass (qKzSS7ftpis) and that
 # whole Holy Latin Mass (fhwGqZNHDI8), from Mater Dei Seminary's channel, were
