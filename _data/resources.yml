@@ -554,8 +554,17 @@
     # London editions of 1846-1909 are Anglican adaptations; another scan of it,
     # spiritualcombat01scupgoog, has cropped pages). Uniformity with God's Will: no public-domain
     # copy under that title (Tobin's translation is later), so the Grimm translation in The Way
-    # of Salvation and of Perfection (1926), opened at p. 353. "A Sinner's Return to God":
+    # of Salvation and of Perfection (1926), pp. 353-390. "A Sinner's Return to God":
     # Fr. Michael Müller's The Prodigal Son; or, The Sinner's Return to God (Benziger, 1875).
+    # Since 2026-12-20 (the user's request, "Put copies of the book PDFs on the chapel's Drive, if
+    # possible, and all in the public domain") four link copies in public/pdf on the chapel's
+    # Drive, the same files as the Archive's (SHA-1 checked): the-true-apostolate-chautard-1918.pdf,
+    # spiritual-combat-scupoli-1817.pdf, spiritual-exercises-st-ignatius-1914.pdf, and
+    # uniformity-with-gods-will-liguori-1926.pdf, made from the 1926 volume's title page,
+    # approbation and pp. 353-390 (40 pages). The other four were over the Drive connector's
+    # limit of about 7 MB, so they still link the Archive. Trustful Surrender (a 1959
+    # translation) and The Secret of the Rosary (likely the 1954 one) were not copied: not
+    # clearly in the public domain.
     - title: "True Devotion to the Blessed Virgin"
       url: "https://archive.org/download/treatiseontruede00grig/treatiseontruede00grig.pdf"
       kind: PDF
@@ -571,8 +580,9 @@
       summary_vi: "Thánh Louis Marie de Montfort viết về việc tận hiến trọn vẹn cho Chúa Giêsu nhờ Đức Maria, bản dịch tiếng Anh của Cha Faber (bản in năm 1904)."
       summary_ja: "マリアを通してイエズスに自らを全く奉献することについての、聖ルイ・マリー・ド・モンフォールの論文。フェイバー神父の英訳（1904年刊）。"
     - title: "The Soul of the Apostolate (The True Apostolate)"
-      url: "https://archive.org/download/bwb_S0-CDW-403/bwb_S0-CDW-403.pdf"
+      url: "https://drive.google.com/file/d/1_MZhHuf6X-caLocnKOabsZXttomdK5dU/view"
       kind: PDF
+      source: Google Drive
       cover: "Soul of the Apostolate"
       summary: "Dom Jean-Baptiste Chautard, O.C.S.O., on the interior life as the soul of all apostolic work, in its first English translation (1918)."
       title_es: "El alma de todo apostolado (The True Apostolate)"
@@ -599,8 +609,9 @@
       summary_vi: "Tự truyện của Thánh Têrêsa Hài Đồng Giêsu, Bông Hoa Nhỏ, bản dịch tiếng Anh của Cha Thomas N. Taylor (1912)."
       summary_ja: "「小さき花」リジューの聖テレーズの自叙伝。トマス・N・テイラー神父の英訳（1912年）。"
     - title: "The Spiritual Combat"
-      url: "https://archive.org/download/the_spiritual_combat_1817/the_spiritual_combat_1817.pdf"
+      url: "https://drive.google.com/file/d/1x1BYkZK2z9dxkLj6kWH0yZVdXaHllkOk/view"
       kind: PDF
+      source: Google Drive
       cover: "Spiritual Combat"
       summary: "Dom Lorenzo Scupoli’s classic on the battle against self, with The Peace of the Soul (Philadelphia, 1817)."
       title_es: "El combate espiritual"
@@ -627,8 +638,9 @@
       summary_vi: "Đấng Đáng Kính Louis de Granada, O.P., viết về việc từ bỏ tội lỗi để yêu mến và phụng sự Thiên Chúa (Boston, 1886)."
       summary_ja: "罪を捨てて天主を愛し仕えることについての、尊者ルイス・デ・グラナダ（ドミニコ会）の書（ボストン、1886年）。"
     - title: "The Spiritual Exercises of St. Ignatius"
-      url: "https://archive.org/download/spiritualexercis00ignauoft/spiritualexercis00ignauoft.pdf"
+      url: "https://drive.google.com/file/d/1_d4QTI6ED235uQqhDm713Xfu2M1aKK0r/view"
       kind: PDF
+      source: Google Drive
       cover: "Spiritual Exercises"
       summary: "St. Ignatius of Loyola’s Spiritual Exercises, in Fr. Elder Mullan, S.J.’s literal translation (1914)."
       title_es: "Ejercicios espirituales de San Ignacio"
@@ -641,19 +653,20 @@
       summary_vi: "Sách Linh Thao của Thánh Inhaxiô Loyola, bản dịch sát nghĩa sang tiếng Anh của Cha Elder Mullan, S.J. (1914)."
       summary_ja: "ロヨラの聖イグナチオの『霊操』。エルダー・マラン神父（イエズス会）による逐語的な英訳（1914年）。"
     - title: "Uniformity with God’s Will"
-      url: "https://archive.org/details/wayofsalvationof0000unse/page/353/mode/1up"
-      kind: Book
+      url: "https://drive.google.com/file/d/148Yt22wpCk_OlX51AwCfyEmau_KSTu76/view"
+      kind: PDF
+      source: Google Drive
       cover: "Uniformity with God’s Will"
-      summary: "St. Alphonsus Liguori’s treatise, here called “Conformity to the Will of God”: pp. 353–389 of The Way of Salvation and of Perfection (1926), opened at its first page."
+      summary: "St. Alphonsus Liguori’s treatise, here called “Conformity to the Will of God”: pp. 353–390 of The Way of Salvation and of Perfection (1926), with its title page and imprimatur."
       title_es: "Uniformidad con la voluntad de Dios"
       title_vi: "Hợp Nhất với Thánh Ý Thiên Chúa"
       title_ja: "天主の御旨との一致"
       cover_es: "Uniformidad con la Voluntad de Dios"
       cover_vi: "Hợp Nhất với Thánh Ý Chúa"
       cover_ja: "御旨との一致"
-      summary_es: "El tratado de San Alfonso María de Ligorio, aquí titulado “Conformity to the Will of God”: págs. 353–389 de The Way of Salvation and of Perfection (1926), abierto en su primera página."
-      summary_vi: "Khảo luận của Thánh Anphongsô Liguori, ở đây mang tựa “Conformity to the Will of God”: trang 353–389 của cuốn The Way of Salvation and of Perfection (1926), mở ngay trang đầu."
-      summary_ja: "聖アルフォンソ・デ・リグオリの論文（ここでは「Conformity to the Will of God」の題）。『The Way of Salvation and of Perfection』（1926年）の353〜389ページで、その最初のページが開きます。"
+      summary_es: "El tratado de San Alfonso María de Ligorio, aquí titulado “Conformity to the Will of God”: págs. 353–390 de The Way of Salvation and of Perfection (1926), con su portada y su imprimátur."
+      summary_vi: "Khảo luận của Thánh Anphongsô Liguori, ở đây mang tựa “Conformity to the Will of God”: trang 353–390 của cuốn The Way of Salvation and of Perfection (1926), kèm trang bìa và phép in (imprimatur)."
+      summary_ja: "聖アルフォンソ・デ・リグオリの論文（ここでは「Conformity to the Will of God」の題）。『The Way of Salvation and of Perfection』（1926年）の353〜390ページに、その扉と出版許可（インプリマトゥル）を添えたもの。"
     - title: "The Prodigal Son; or, The Sinner’s Return to God"
       url: "https://archive.org/download/theprodigalsonor00mulluoft/theprodigalsonor00mulluoft.pdf"
       kind: PDF
