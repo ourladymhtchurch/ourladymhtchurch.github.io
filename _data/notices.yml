@@ -11,6 +11,14 @@
 #            in the same tab. Leave it out, or empty, to show nothing there.
 #            Its optional links: (since 2026-12-01) add buttons under it: title
 #            (the button's words), subtitle (optional, a second line) and url.
+#   buttons: a row of buttons under the article line, right above the "Latest
+#            Sermon" heading (since 2026-12-20), drawn by
+#            _includes/home-buttons.html: title (the button's words), url, and an
+#            optional subtitle (a second line). Twins: title_es, subtitle_es and
+#            url_es (a page in that language, when the site has one), and the
+#            same with _vi and _ja. On the Spanish, Vietnamese and Japanese home
+#            pages a button without its own url or subtitle says under its title
+#            that the link is in English. Write buttons: [] to show none.
 #   videos:  large cards at the top of Chapel News, two to a row, above the main
 #            news text (since 2026-11-30). Same fields as a card in
 #            _data/featured.yml: type: video with youtube (the id after "v=")
@@ -91,6 +99,49 @@ article:
       subtitle_es: "Video del Catholic Family&nbsp;Podcast, en&nbsp;inglés"
       subtitle_vi: "Video của Catholic Family&nbsp;Podcast, tiếng&nbsp;Anh"
       subtitle_ja: "Catholic Family Podcastによる動画（英語）"
+
+# Since 2026-12-20 (the user's request: "the Baltimore catechism number two and number three
+# and the penny catechism and the penny catechism audio book and the secret of the rosary and
+# secret of the rosary audiobook on the homepage as buttons just below the updated dateline and
+# right above the latest sermon"), in the user's order, under the article line. The links are
+# the Resources page's (_data/resources.yml), except the Secret of the Rosary audiobook, which
+# the site didn't have: the user chose IAmWithYou's reading on YouTube (4 h 16 min). The
+# Spanish page's Secret of the Rosary is the Spanish edition (as on the Resources page), and the
+# Vietnamese and Japanese pages' Penny Catechism is the site's own translation.
+buttons:
+  - title: "Baltimore Catechism No. 2"
+    url: "https://www.cmri.org/baltimore-catechism-no-2/"
+    title_es: "Catecismo de Baltimore n.º 2"
+    title_vi: "Sách Giáo Lý Baltimore số 2"
+    title_ja: "ボルチモア公教要理 第2号"
+  - title: "Baltimore Catechism No. 3"
+    url: "https://archive.org/download/BALTIMORECATECHISM/BALTIMORE_CATECHISM.pdf"
+    title_es: "Catecismo de Baltimore n.º 3"
+    title_vi: "Sách Giáo Lý Baltimore số 3"
+    title_ja: "ボルチモア公教要理 第3号"
+  - title: "The Penny Catechism"
+    url: "/documents/penny-catechism-pdf/"
+    title_es: "The Penny Catechism"
+    title_vi: "Sách Giáo Lý Đạo Kitô («Penny Catechism»)"
+    title_ja: "公教要理（ペニー・カテキズム）"
+    url_vi: "/documents/penny-catechism-vietnamese/"
+    url_ja: "/documents/penny-catechism-japanese/"
+  - title: "The Penny Catechism Audiobook"
+    url: "https://www.youtube.com/watch?v=HOzDn_oauKo"
+    title_es: "Penny Catechism (audiolibro)"
+    title_vi: "Penny Catechism (sách nói)"
+    title_ja: "ペニー・カテキズム（オーディオブック）"
+  - title: "The Secret of the Rosary"
+    url: "http://www.saintsbooks.net/books/St.%20Louis%20Marie%20de%20Montfort%20-%20The%20Secret%20of%20the%20Rosary.pdf"
+    title_es: "El secreto admirable del Santísimo Rosario"
+    title_vi: "Bí Mật Kinh Mân Côi"
+    title_ja: "ロザリオの秘密"
+    url_es: "http://dulcecorazondemaria.com/libros/El%20Secreto%20Admirable%20del%20Santo%20Rosario.pdf"
+  - title: "The Secret of the Rosary Audiobook"
+    url: "https://www.youtube.com/watch?v=Gv3wN35c1qc"
+    title_es: "El secreto admirable del Santísimo Rosario (audiolibro)"
+    title_vi: "Bí Mật Kinh Mân Côi (sách nói)"
+    title_ja: "ロザリオの秘密（オーディオブック）"
 
 # Father Netzel's sermon at his First Solemn High Mass (qKzSS7ftpis) and that
 # whole Holy Latin Mass (fhwGqZNHDI8), from Mater Dei Seminary's channel, were

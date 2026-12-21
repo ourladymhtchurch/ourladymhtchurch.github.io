@@ -1,0 +1,25 @@
+{%- comment -%}
+The row of buttons under the article line of the home pages, right above the Latest Sermon
+heading (since 2026-12-20, the user's request): buttons: in _data/notices.yml, whose header
+explains the fields. Each button shows its title in the page's language (title_es, title_vi,
+title_ja; else the English) and goes to the page's own-language url (url_es …) when it has one,
+else to its url. On a Spanish, Vietnamese or Japanese page a button with neither its own url
+nor a subtitle says under its title that the link is in English (in_english in i18n.yml).
+A url with "://" opens in a new tab. Included by the four home pages (index.html, es/, vi/, ja/).
+{%- endcomment -%}
+{%- include lang.html -%}
+{%- assign buttons = site.data.notices.buttons -%}
+{%- if buttons and buttons.size > 0 %}
+<div class="news-buttons">
+  {%- for b in buttons %}
+  {%- assign b_url = b[k_url] | default: b.url %}
+  {%- assign b_sub = b[k_subtitle] | default: b.subtitle %}
+  {%- if lang != "en" and b[k_url] == nil and b_sub == nil %}{% assign b_sub = t.in_english %}{% endif %}
+  {%- if b_url contains '://' %}
+  <a class="btn" href="{{ b_url }}" target="_blank" rel="noopener">
+  {%- else %}
+  <a class="btn" href="{{ b_url | relative_url }}">
+  {%- endif %}<span>{{ b[k_title] | default: b.title }}{% if b_sub %}<small>{{ b_sub }}</small>{% endif %}</span></a>
+  {%- endfor %}
+</div>
+{%- endif %}

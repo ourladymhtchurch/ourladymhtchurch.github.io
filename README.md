@@ -184,7 +184,14 @@ resources exactly as written.
   `/#st-andrew-christmas-novena`, a Devotions card) in the same tab. Under it, `links:`
   adds buttons (`title`, an optional second line `subtitle`, `url`); since December 1, 2026
   it holds a button to the Catholic Family Podcast's video "St Andrew and the Christmas
-  Novena". Delete those lines to remove it. Short
+  Novena". Delete those lines to remove it. Since December 20, 2026, a row of six buttons
+  follows, right above the Latest Sermon heading: Baltimore Catechism No. 2 and No. 3, the
+  Penny Catechism and its audiobook, The Secret of the Rosary and its audiobook. They are
+  `buttons:` in the same file (`title`, `url`, an optional second line `subtitle`, and the
+  translated `title_es`/`_vi`/`_ja`); add, reorder or delete them there, or write
+  `buttons: []` for none. On the Spanish, Vietnamese and Japanese home pages a button says
+  "in English" under its title unless it has a link in that language (`url_es`, `url_vi`,
+  `url_ja`). Short
   extra notices go in the same file under `items:`, each as a
   `text:` block (links are written as `[words](https://address)`).
 - **Featured Content** (the CMRI article "The Miraculous Medal" by Rev. Fr. Dominic Radecki,
