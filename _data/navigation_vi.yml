@@ -54,10 +54,10 @@ primary:
   - title: "Đa phương tiện"
     url: /vi/da-phuong-tien/
     children:
-      - title: "Thánh Lễ Latinh và các đoạn trích"
-        url: /vi/da-phuong-tien/#thanh-le-latinh
       - title: "Bài giảng video"
         url: /vi/da-phuong-tien/#bai-giang-video
+      - title: "Thánh Lễ Latinh và các đoạn trích"
+        url: /vi/da-phuong-tien/#thanh-le-latinh
       - title: "Các bài giảng hoặc bài thuyết trình chọn lọc của Đức Cha Pivarunas"
         url: /vi/da-phuong-tien/#duc-cha-pivarunas
       - title: "Các bài giảng tại Nhà Nguyện"

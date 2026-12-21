@@ -48,10 +48,10 @@ primary:
   - title: "メディア"
     url: /ja/sermons/
     children:
-      - title: "ラテン語聖ミサとその抜粋"
-        url: /ja/sermons/#holy-latin-mass-and-excerpts
       - title: "動画の説教"
         url: /ja/sermons/#video-sermons
+      - title: "ラテン語聖ミサとその抜粋"
+        url: /ja/sermons/#holy-latin-mass-and-excerpts
       - title: "ピヴァルーナス司教の説教・講演選"
         url: /ja/sermons/#selected-sermons-or-lectures-of-bishop-pivarunas
       - title: "礼拝堂での説教"

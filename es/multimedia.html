@@ -14,7 +14,6 @@ The section ids are Spanish (id_es); the Multimedia menus in _data/navigation_es
 {% endcomment %}
 {%- assign videos = site.data.sermons.videos -%}
 <p class="narrow text text--md text--center page-intro rich">Grabaciones de la Santa Misa en latín, sermones y conferencias para ver o escuchar en línea, de las más recientes a las más antiguas. Los sermones y las conferencias son en inglés. Las grabaciones MP3 se abren en una pestaña nueva.</p>
-{% if site.data.sermons.mass_videos.videos.size > 0 %}{% include video-group.html group=site.data.sermons.mass_videos %}{% endif %}
 {% if videos.size > 0 %}
 <div class="doc-category" id="sermones-en-video">
   <h2 class="doc-category__title">Sermones en video</h2>
@@ -31,6 +30,7 @@ The section ids are Spanish (id_es); the Multimedia menus in _data/navigation_es
   {% endif %}
 </div>
 {% endif %}
+{% if site.data.sermons.mass_videos.videos.size > 0 %}{% include video-group.html group=site.data.sermons.mass_videos %}{% endif %}
 {% for group in site.data.sermons.video_groups %}{% include video-group.html group=group %}
 {% endfor %}
 {% for group in site.data.sermons.groups %}

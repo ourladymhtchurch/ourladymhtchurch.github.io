@@ -16,7 +16,6 @@ link to them.
 {% endcomment %}
 {%- assign videos = site.data.sermons.videos -%}
 <p class="narrow text text--md text--center page-intro rich">Các bản ghi hình Thánh Lễ Latinh, các bài giảng và bài thuyết trình để xem hoặc nghe trực tuyến, từ mới nhất đến cũ nhất. Các bài giảng và bài thuyết trình bằng tiếng Anh. Các bản ghi âm MP3 mở trong một thẻ mới.</p>
-{% if site.data.sermons.mass_videos.videos.size > 0 %}{% include video-group.html group=site.data.sermons.mass_videos %}{% endif %}
 {% if videos.size > 0 %}
 <div class="doc-category" id="bai-giang-video">
   <h2 class="doc-category__title">Bài giảng video</h2>
@@ -33,6 +32,7 @@ link to them.
   {% endif %}
 </div>
 {% endif %}
+{% if site.data.sermons.mass_videos.videos.size > 0 %}{% include video-group.html group=site.data.sermons.mass_videos %}{% endif %}
 {% for group in site.data.sermons.video_groups %}{% include video-group.html group=group %}
 {% endfor %}
 {% for group in site.data.sermons.groups %}

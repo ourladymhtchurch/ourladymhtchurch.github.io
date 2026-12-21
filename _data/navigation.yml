@@ -68,10 +68,10 @@ primary:
   - title: "Media"
     url: /sermons/
     children:
-      - title: "Holy Latin Mass and Excerpts"
-        url: /sermons/#holy-latin-mass-and-excerpts
       - title: "Video Sermons"
         url: /sermons/#video-sermons
+      - title: "Holy Latin Mass and Excerpts"
+        url: /sermons/#holy-latin-mass-and-excerpts
       - title: "Selected Sermons or Lectures of Bishop Pivarunas"
         url: /sermons/#selected-sermons-or-lectures-of-bishop-pivarunas
       - title: "Sermons at the Chapel"

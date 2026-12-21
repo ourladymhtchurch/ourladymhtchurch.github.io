@@ -14,7 +14,6 @@ The section ids are the English page's (id_ja); the menus in _data/navigation_ja
 {% endcomment %}
 {%- assign videos = site.data.sermons.videos -%}
 <p class="narrow text text--md text--center page-intro rich">ラテン語聖ミサの録画と、オンラインで見たり聴いたりできる説教・講演を、新しいものから順に掲載しています。説教と講演は英語です。MP3の録音は新しいタブで開きます。</p>
-{% if site.data.sermons.mass_videos.videos.size > 0 %}{% include video-group.html group=site.data.sermons.mass_videos %}{% endif %}
 {% if videos.size > 0 %}
 <div class="doc-category" id="video-sermons">
   <h2 class="doc-category__title">動画の説教</h2>
@@ -31,6 +30,7 @@ The section ids are the English page's (id_ja); the menus in _data/navigation_ja
   {% endif %}
 </div>
 {% endif %}
+{% if site.data.sermons.mass_videos.videos.size > 0 %}{% include video-group.html group=site.data.sermons.mass_videos %}{% endif %}
 {% for group in site.data.sermons.video_groups %}{% include video-group.html group=group %}
 {% endfor %}
 {% for group in site.data.sermons.groups %}

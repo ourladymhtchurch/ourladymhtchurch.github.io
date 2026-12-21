@@ -1,10 +1,13 @@
 # ---------------------------------------------------------------------------
 # The Media page (/sermons/), "Media" in the ☰ menu and in the row of links at
-# the top of every page. Its sections, in order: mass_videos, videos,
-# video_groups, groups (below). The Media menus in _data/navigation.yml link to
-# each section; update them when a section is added or renamed.
+# the top of every page. Its sections, in order: videos, mass_videos,
+# video_groups, groups (below; since 2026-12-20, at the user's request,
+# mass_videos comes after videos: it was the first section until then). The
+# Media menus in _data/navigation.yml (and its _es, _vi and _ja twins) link to
+# each section, in the same order; update them when a section is added,
+# renamed or moved.
 #
-# mass_videos: the first section, "Holy Latin Mass and Excerpts": recordings of
+# mass_videos: "Holy Latin Mass and Excerpts", after Video Sermons: recordings of
 # the Holy Latin Mass at the chapel, whole or in part, newest first, two to a
 # row. Its title, description and videos are written like a video_groups entry
 # (below). Add wide: true to a video to make it fill the row, and portrait: true

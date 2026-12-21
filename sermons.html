@@ -8,8 +8,9 @@ description: Recordings of the Holy Latin Mass and sermons from Our Lady of the 
 {%- comment %}
 The Media page (called "Sermons" until November 17, 2026; its address stays
 /sermons/ so that links keep working). Everything on it is in _data/sermons.yml,
-shown in this order: the Holy Latin Mass recordings (mass_videos:), the chapel's
-sermon videos (videos:), the other video sections (video_groups:, such as Bishop
+shown in this order: the chapel's sermon videos (videos:), the Holy Latin Mass
+recordings (mass_videos:; at the top until 2026-12-20, when the user had them
+moved after the sermon videos), the other video sections (video_groups:, such as Bishop
 Pivarunas' sermons and lectures) and the MP3 sermon groups (groups:). The first
 chapel sermon video is shown large as the latest sermon (and in Featured Content
 on the home page); the rest form the archive under it. On this page the video
@@ -19,7 +20,6 @@ links in both menus (_data/navigation.yml) list these sections.
 {% endcomment %}
 {%- assign videos = site.data.sermons.videos -%}
 <p class="narrow text text--md text--center page-intro rich">Recordings of the Holy Latin Mass, sermons and lectures to watch or listen to online, newest first. The MP3 recordings open in a new tab.</p>
-{% if site.data.sermons.mass_videos.videos.size > 0 %}{% include video-group.html group=site.data.sermons.mass_videos %}{% endif %}
 {% if videos.size > 0 %}
 <div class="doc-category" id="video-sermons">
   <h2 class="doc-category__title">Video Sermons</h2>
@@ -36,6 +36,7 @@ links in both menus (_data/navigation.yml) list these sections.
   {% endif %}
 </div>
 {% endif %}
+{% if site.data.sermons.mass_videos.videos.size > 0 %}{% include video-group.html group=site.data.sermons.mass_videos %}{% endif %}
 {% for group in site.data.sermons.video_groups %}{% include video-group.html group=group %}
 {% endfor %}
 {% for group in site.data.sermons.groups %}

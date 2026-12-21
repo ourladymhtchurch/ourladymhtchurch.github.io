@@ -197,14 +197,11 @@ resources exactly as written.
   (`wide: true` makes one fill a row, picture or video on the left).
 - **Media page** (`/sermons/`, "Media" in both menus; it was called the Sermons page until
   November 17, 2026, and keeps its address so old links work): edit `_data/sermons.yml`.
-  The Media menu lists the page's sections; when you add or rename a section, update the
-  Media lists in `_data/navigation.yml` too (see Menus below).
-  - **Holy Latin Mass and Excerpts** (the top of the page): `mass_videos:`, recordings of the
-    Holy Latin Mass, whole or in part, newest first. It has a `title`, a `description` and
-    its `videos`, written like the chapel videos below, with a `label` (such as Excerpt).
-    A video filmed with the phone held upright gets `portrait: true` (a tall frame instead
-    of a wide one), and `wide: true` lets a card fill the row with the text beside it.
-  - **Video Sermons**: the `videos:` list, newest first. The first
+  The Media menu lists the page's sections in the page's order; when you add, rename or
+  move a section, update the Media lists in `_data/navigation.yml` and its Spanish,
+  Vietnamese and Japanese twins (`navigation_es.yml`, `navigation_vi.yml`,
+  `navigation_ja.yml`) too (see Menus below).
+  - **Video Sermons** (the top of the page): the `videos:` list, newest first. The first
     video is shown large as the Latest Sermon, and also in the Latest Sermon section of the home page;
     the others form the Video Sermon Archive under it. Each has `title`, `by`, `text`, either
     `file:` + `poster:` (an `.mp4` in `assets/video/` and a picture in `assets/img/`) or
@@ -214,6 +211,12 @@ resources exactly as written.
     For a new sermon video, add it at the top of `videos:` and leave the older ones in
     place: they move into the archive by themselves, and the home page updates too. Each
     video file stays on the site, so keep an eye on the 1 GB limit (see Featured Content).
+  - **Holy Latin Mass and Excerpts** (after Video Sermons since December 20, 2026; it was
+    the top of the page until then): `mass_videos:`, recordings of the
+    Holy Latin Mass, whole or in part, newest first. It has a `title`, a `description` and
+    its `videos`, written like the chapel videos above, with a `label` (such as Excerpt).
+    A video filmed with the phone held upright gets `portrait: true` (a tall frame instead
+    of a wide one), and `wide: true` lets a card fill the row with the text beside it.
   - **Other video sections** (`video_groups:`), after the chapel's videos: "Selected Sermons
     or Lectures of Bishop Pivarunas". Each section has a `title`, an optional `description`
     and its `videos`, newest first, written like the chapel videos, plus an optional `label`

@@ -52,10 +52,10 @@ primary:
   - title: "Multimedia"
     url: /es/multimedia/
     children:
-      - title: "Santa Misa en latín y fragmentos"
-        url: /es/multimedia/#santa-misa-en-latin
       - title: "Sermones en video"
         url: /es/multimedia/#sermones-en-video
+      - title: "Santa Misa en latín y fragmentos"
+        url: /es/multimedia/#santa-misa-en-latin
       - title: "Sermones o conferencias selectos del Obispo Pivarunas"
         url: /es/multimedia/#obispo-pivarunas
       - title: "Sermones en la Capilla"
