@@ -96,6 +96,20 @@ mass_videos:
 home_videos: []
 
 videos:
+  - title: "Sermon for the Fourth Sunday of Advent"
+    by: "Rev. Father Martin Marie Sentman, CMRI"
+    text: "Sunday, December 20, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    title_es: "Sermón del Cuarto Domingo de Adviento"
+    title_vi: "Bài giảng Chúa Nhật thứ Tư Mùa Vọng"
+    title_ja: "待降節第四主日の説教"
+    text_es: "Domingo 20 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
+    text_vi: "Chúa Nhật, ngày 20 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
+    text_ja: "2026年12月20日（日）、Our Lady of the Most Holy Trinity Chapel にて。"
+    # On the chapel's YouTube channel since 2026-12-20 ("Where Is the Child?"); the
+    # video opens with Father reading the Epistle and Gospel.
+    youtube: jGZEUIzQ2Cw
+    audio: https://drive.google.com/file/d/169a3F2DU8UaU2PdB_7KXD69kCY9xj6JU/view
+
   - title: "Sermon for the Third Sunday of Advent"
     by: "Rev. Father Benedict Hughes, CMRI"
     text: "Sunday, December 13, 2026, at Our Lady of the Most Holy Trinity Chapel."
@@ -344,6 +358,17 @@ groups:
     description_vi: "Bản ghi âm các bài giảng tại Our Lady of the Most Holy Trinity Chapel, bằng tiếng Anh, từ mới nhất đến cũ nhất. Các bài giảng có ghi hình nằm trong mục Bài Giảng Video."
     description_ja: "Our Lady of the Most Holy Trinity Chapel で行われた説教の録音。新しいものから順に並んでいます。動画にも撮られた説教は「動画の説教」にあります。"
     sermons:
+      - title: "Fourth Sunday of Advent"
+        by: "Father Martin Marie Sentman, CMRI"
+        text: "Sunday, December 20, 2026."
+        title_es: "Cuarto Domingo de Adviento"
+        title_vi: "Chúa Nhật thứ Tư Mùa Vọng"
+        title_ja: "待降節第四主日"
+        text_es: "Domingo 20 de diciembre de 2026."
+        text_vi: "Chúa Nhật, ngày 20 tháng 12 năm 2026."
+        text_ja: "2026年12月20日（日）。"
+        url: https://drive.google.com/file/d/169a3F2DU8UaU2PdB_7KXD69kCY9xj6JU/view
+
       - title: "Third Sunday of Advent"
         by: "Father Benedict Hughes, CMRI"
         text: "Sunday, December 13, 2026."
