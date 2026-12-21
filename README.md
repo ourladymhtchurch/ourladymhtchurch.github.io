@@ -184,17 +184,16 @@ resources exactly as written.
   `/#st-andrew-christmas-novena`, a Devotions card) in the same tab. Under it, `links:`
   adds buttons (`title`, an optional second line `subtitle`, `url`); since December 1, 2026
   it holds a button to the Catholic Family Podcast's video "St Andrew and the Christmas
-  Novena". Delete those lines to remove it. Since December 20, 2026, a row of six buttons
-  follows, right above the Latest Sermon heading: Baltimore Catechism No. 2 and No. 3, the
-  Penny Catechism and its audiobook, The Secret of the Rosary and its audiobook. They are
-  `buttons:` in the same file (`title`, `url`, an optional second line `subtitle`, and the
-  translated `title_es`/`_vi`/`_ja`); add, reorder or delete them there, or write
-  `buttons: []` for none. On the Spanish, Vietnamese and Japanese home pages a button says
-  "in English" under its title unless it has a link in that language (`url_es`, `url_vi`,
-  `url_ja`). Under them, `more_buttons:` in the same file is a second group with the same
-  fields: the Douay-Rheims Bible and Father Haydock's commentary, then the Tridentine Mass
-  missal, the 1937 Lasance missal and the CMRI's "How to Pray the Rosary". On a computer its
-  first two buttons share the first row and the next three the second row. Short
+  Novena". Delete those lines to remove it. Since December 20, 2026, buttons follow, right
+  above the Latest Sermon heading; since December 21 there are eight: Baltimore Catechism No. 2
+  and its audiobook, the Douay-Rheims Bible, the Tridentine Mass missal, the 1937 Lasance
+  missal, The Secret of the Rosary and its audiobook, and the CMRI's "How to Pray the Rosary".
+  They are `buttons:` in the same file (`title`, `url`, an optional second line `subtitle`,
+  and the translated `title_es`/`_vi`/`_ja`); add, reorder or delete them there, or write
+  `buttons: []` for none. On a computer the first two share the first row and the rest go
+  three to a row; on a tablet or a phone they are one under another. On the Spanish,
+  Vietnamese and Japanese home pages a button says "in English" under its title unless it has
+  a link in that language (`url_es`, `url_vi`, `url_ja`). Short
   extra notices go in the same file under `items:`, each as a
   `text:` block (links are written as `[words](https://address)`).
 - **Featured Content** (the CMRI article "The Miraculous Medal" by Rev. Fr. Dominic Radecki,

@@ -1,20 +1,18 @@
 {%- comment -%}
-The row of buttons under the article line of the home pages, right above the Latest Sermon
-heading (since 2026-12-20, the user's request): buttons: in _data/notices.yml, whose header
-explains the fields, then a second group under them, more_buttons: (two buttons in its first
-row, three in the next: .news-buttons--more). Each button shows its title in the page's
-language (title_es, title_vi, title_ja; else the English) and goes to the page's own-language
-url (url_es …) when it has one,
-else to its url. On a Spanish, Vietnamese or Japanese page a button with neither its own url
-nor a subtitle says under its title that the link is in English (in_english in i18n.yml).
-A url with "://" opens in a new tab. Included by the four home pages (index.html, es/, vi/, ja/).
+The buttons under the article line of the home pages, right above the Latest Sermon heading
+(since 2026-12-20, the user's request): buttons: in _data/notices.yml, whose header explains the
+fields. On a computer the first two share the first row and the rest go three to a row
+(.news-buttons in _sass/olmht/_home.scss); on a tablet or a phone they are one under another.
+Each button shows its title in the page's language (title_es, title_vi, title_ja; else the
+English) and goes to the page's own-language url (url_es …) when it has one, else to its url.
+On a Spanish, Vietnamese or Japanese page a button with neither its own url nor a subtitle says
+under its title that the link is in English (in_english in i18n.yml). A url with "://" opens in
+a new tab. Included by the four home pages (index.html, es/, vi/, ja/).
 {%- endcomment -%}
 {%- include lang.html -%}
-{%- assign groups = "buttons,more_buttons" | split: "," -%}
-{%- for g in groups %}
-{%- assign buttons = site.data.notices[g] -%}
+{%- assign buttons = site.data.notices.buttons -%}
 {%- if buttons and buttons.size > 0 %}
-<div class="news-buttons{% if g == 'more_buttons' %} news-buttons--more{% endif %}">
+<div class="news-buttons">
   {%- for b in buttons %}
   {%- assign b_url = b[k_url] | default: b.url %}
   {%- assign b_sub = b[k_subtitle] | default: b.subtitle %}
@@ -27,4 +25,3 @@ A url with "://" opens in a new tab. Included by the four home pages (index.html
   {%- endfor %}
 </div>
 {%- endif %}
-{%- endfor %}

@@ -7,23 +7,18 @@
 .news-article { text-align: center; font-size: 17px; font-weight: 700; color: var(--brown); margin: -16px 0 24px; }
 .news-article__button { display: block; margin-top: 12px; }   /* links: under the article, since 2026-12-01 */
 /* buttons: under the article line, right above the Latest Sermon heading (since 2026-12-20,
-   _includes/home-buttons.html): three to a row on a wide screen, two on a tablet, one on a phone */
-.news-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; max-width: 840px; margin: 0 auto 36px; }
-.news-buttons .btn { flex: 0 1 260px; }
+   _includes/home-buttons.html). From 852px (room for three 260px buttons and two gaps in the
+   24px-padded container) a six-column grid 804px wide: the first two buttons share the first
+   row and the rest go three to a row (since 2026-12-21: the Baltimore Catechism, text and
+   audio; the Bible and the two missals; the Rosary). Narrower, one under another, at most
+   420px wide. */
+.news-buttons { display: flex; flex-direction: column; gap: 12px; max-width: 420px; margin: 0 auto 36px; }
 .news-buttons small { display: block; margin-top: 3px; font-size: 11px; letter-spacing: .06em; opacity: .85; }
-@media (max-width: 559px) { .news-buttons .btn { flex-basis: 100%; } }
-/* more_buttons: where the six above show three to a row (from 852px: three 260px buttons and
-   two gaps in the 24px-padded container), a grid of six columns as wide as they are, so its
-   first two buttons share the first row (the Holy Scripture pair) and the next three the
-   second (the missals and the Rosary); narrower, it wraps like the six (two to a row, one on
-   a phone) */
-.news-buttons--more { max-width: 804px; }
 @media (min-width: 852px) {
-  .news-buttons--more { display: grid; grid-template-columns: repeat(6, 1fr); }
-  .news-buttons--more .btn { grid-column: span 2; }
-  .news-buttons--more .btn:nth-child(-n+2) { grid-column: span 3; }
+  .news-buttons { display: grid; grid-template-columns: repeat(6, 1fr); max-width: 804px; }
+  .news-buttons .btn { grid-column: span 2; }
+  .news-buttons .btn:nth-child(-n+2) { grid-column: span 3; }
 }
-.news-buttons + .news-buttons { margin-top: -18px; }
 /* Chapel News since 2026-11-30: video cards (videos: in _data/notices.yml) above the text,
    which sits in a centered 760px column now that the side-altar picture beside it is gone */
 .news-text { max-width: 760px; margin: 0 auto; }
