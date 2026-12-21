@@ -26,10 +26,6 @@ written here is the English page's, translated: when the English changes, change
   <div class="container">
     {%- assign updated = site.data.notices.updated_ja | default: site.data.notices.updated %}
     {% if updated %}<p class="news-updated news-updated--top">{{ updated }}</p>{% endif %}
-    {% if site.data.notices.updated_videos.size > 0 %}<div class="tiles tiles--two news-top-videos">
-      {% for item in site.data.notices.updated_videos %}{% include featured-tile.html item=item %}
-      {% endfor %}
-    </div>{% endif %}
     {%- assign article = site.data.notices.article %}
     {%- assign a_url = article.url_ja | default: article.url %}{% assign a_by = article.by_ja | default: article.by %}
     {% if a_url %}<p class="news-article rich">{% if a_url contains '://' %}<a href="{{ a_url }}" target="_blank" rel="noopener">{% else %}<a href="{{ a_url | relative_url }}">{% endif %}{{ article.title_ja | default: article.title }}</a>{% if a_by %}（{{ a_by }}）{% endif %}{% if article.note %}, {{ article.note_ja | default: article.note }}{% endif %}
@@ -38,6 +34,8 @@ written here is the English page's, translated: when the English changes, change
     <div class="tiles tiles--two">
       {% include sermon-video-tile.html item=site.data.sermons.videos.first wide=true more=true %}
       {% for item in site.data.sermons.home_videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+      {% for item in site.data.notices.updated_videos %}{% include featured-tile.html item=item %}
       {% endfor %}
     </div>
   </div>

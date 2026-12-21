@@ -29,11 +29,6 @@ links: add buttons under it (title, optional subtitle as a second line, url), si
 <section class="section section--panel" id="latest-sermon">
   <div class="container">
     {% if site.data.notices.updated %}<p class="news-updated news-updated--top">{{ site.data.notices.updated }}</p>{% endif %}
-    {%- comment %} Videos under the date line (updated_videos: in _data/notices.yml, since 2026-12-12). {% endcomment %}
-    {% if site.data.notices.updated_videos.size > 0 %}<div class="tiles tiles--two news-top-videos">
-      {% for item in site.data.notices.updated_videos %}{% include featured-tile.html item=item %}
-      {% endfor %}
-    </div>{% endif %}
     {%- assign article = site.data.notices.article %}
     {% if article.url %}<p class="news-article rich">{% if article.url contains '://' %}<a href="{{ article.url }}" target="_blank" rel="noopener">{% else %}<a href="{{ article.url | relative_url }}">{% endif %}{{ article.title }}</a>{% if article.by %} by {{ article.by }}{% endif %}{% if article.note %}, {{ article.note }}{% endif %}
       {%- for l in article.links %}<span class="news-article__button">{% if l.url contains '://' %}<a class="btn" href="{{ l.url }}" target="_blank" rel="noopener">{% else %}<a class="btn" href="{{ l.url | relative_url }}">{% endif %}{{ l.title }}{% if l.subtitle %}<br>{{ l.subtitle }}{% endif %}</a></span>{% endfor %}</p>{% endif %}
@@ -42,6 +37,12 @@ links: add buttons under it (title, optional subtitle as a second line, url), si
       {% include sermon-video-tile.html item=site.data.sermons.videos.first wide=true more=true %}
       {% comment %} More videos under the latest sermon (home_videos: in _data/sermons.yml, since 2026-12-01). {% endcomment %}
       {% for item in site.data.sermons.home_videos %}{% include featured-tile.html item=item %}
+      {% endfor %}
+      {%- comment %} The videos of updated_videos: in _data/notices.yml, under the date line from 2026-12-12 until
+         2026-12-20, when the user had the St. Andrew Novena line and the Latest Sermon moved up under the date
+         line ("Move the St Andrew Christmas Novena. and the latest sermon under the dateline and above the
+         liturgical year"): since then they follow the latest sermon, in its grid. {% endcomment %}
+      {% for item in site.data.notices.updated_videos %}{% include featured-tile.html item=item %}
       {% endfor %}
     </div>
   </div>

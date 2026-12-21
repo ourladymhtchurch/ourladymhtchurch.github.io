@@ -33,8 +33,10 @@ updated: "Updated 12.20.26, Fourth Sunday of Advent, St. Dominic of Silos, Abbot
 # on the live site since 2026-12-19): elsewhere in this file the twins with _vi in place of _es
 # (title_vi, text_vi …) are kept in step with the English, like the Spanish ones.
 
-# Videos right under the date line, above the article (since 2026-12-12, the user's
-# request): wide cards drawn by featured-tile.html, with the same fields as
+# Videos in the Latest Sermon section (since 2026-12-12, the user's request): right under
+# the date line, above the article, until 2026-12-20, when the user had the article (the
+# St. Andrew Novena line) and the Latest Sermon moved up under the date line; since then
+# they come after the latest sermon, in its grid. Wide cards drawn by featured-tile.html, with the same fields as
 # _data/featured.yml. Empty list ([]) for none. The first: the Catholic Family
 # Podcast's "Our Lady of Guadalupe", for her feast day; on December 13 the user had it
 # moved under The Liturgical Year card (videos: in _data/liturgical_year.yml).
