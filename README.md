@@ -111,10 +111,13 @@ resources exactly as written.
   under `chapel:` in `_config.yml`. The button opens the Church Calendar page
   (`calendar.html`, `/calendar/`), which shows the calendar's pages: December 2026 and
   January 2027, then the page of explanations (the Calendar Guide, fast and abstinence).
+  Under it and the language buttons (since December 20, 2026), a **Latest Sermon** button
+  takes visitors down to the Latest Sermon on the same page, on every language's home page
+  (its words are `latest_sermon` in `_data/i18n.yml`).
 - **Background music** (since December 7, 2026): the home page plays the Sacred Heart
   Singers (since December 8, 2026, the Holy Latin Mass for the Feast of the Immaculate
-  Conception) on a loop, and under the Church Calendar
-  button a credit names them, with a **Play on YouTube** button and, to its right, a **Play MP3** /
+  Conception) on a loop, and under the Next Holy Latin Mass card (since December 20, 2026;
+  under the Church Calendar button before) a credit names them, with a **Play on YouTube** button and, to its right, a **Play MP3** /
   **Pause MP3** button. Edit `_data/music.yml`: `credit` and `occasion` (the two lines of the
   credit), `file` (the MP3 the page plays, in `assets/music/`), `drive_id` (the same MP3's
   Google Drive file ID, opened by the MP3 button when a browser runs no scripts), `youtube`

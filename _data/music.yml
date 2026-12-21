@@ -1,6 +1,7 @@
 # ---------------------------------------------------------------------------
 # Background music on the home page (since 2026-12-07, the user's request). The MP3 plays on
-# the home page, over and over, and under the Church Calendar button a credit names the singers,
+# the home page, over and over, and under the Next Holy Latin Mass card (since 2026-12-20, the
+# user's request; under the Church Calendar button before) a credit names the singers,
 # with a button that plays or pauses the MP3 and one that opens the recording on YouTube.
 #
 # Browsers don't let a page start sound by itself until the visitor has tapped, clicked or

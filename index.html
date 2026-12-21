@@ -37,7 +37,7 @@ links: add buttons under it (title, optional subtitle as a second line, url), si
     {%- assign article = site.data.notices.article %}
     {% if article.url %}<p class="news-article rich">{% if article.url contains '://' %}<a href="{{ article.url }}" target="_blank" rel="noopener">{% else %}<a href="{{ article.url | relative_url }}">{% endif %}{{ article.title }}</a>{% if article.by %} by {{ article.by }}{% endif %}{% if article.note %}, {{ article.note }}{% endif %}
       {%- for l in article.links %}<span class="news-article__button">{% if l.url contains '://' %}<a class="btn" href="{{ l.url }}" target="_blank" rel="noopener">{% else %}<a class="btn" href="{{ l.url | relative_url }}">{% endif %}{{ l.title }}{% if l.subtitle %}<br>{{ l.subtitle }}{% endif %}</a></span>{% endfor %}</p>{% endif %}
-    <h2 class="section-title">Latest Sermon</h2>
+    <h2 class="section-title" id="latest-sermon-title">Latest Sermon</h2>
     <div class="tiles tiles--two">
       {% include sermon-video-tile.html item=site.data.sermons.videos.first wide=true more=true %}
       {% comment %} More videos under the latest sermon (home_videos: in _data/sermons.yml, since 2026-12-01). {% endcomment %}
