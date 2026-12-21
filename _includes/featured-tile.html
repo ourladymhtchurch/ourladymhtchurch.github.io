@@ -9,9 +9,14 @@ _data/featured.yml.
 On the Spanish pages (since 2026-12-15) the buttons are in Spanish (_data/i18n.yml) and the card
 shows the entry's Spanish twins when it has them: label_es, title_es, by_es, text_es, button_es,
 url_es; "Father" becomes "Padre".
+Since 2026-12-21 (the user's request, for the Cochem audiobook chapter under the latest sermon)
+an optional book: (twins book_es, book_vi, book_ja) shows, in italics above the card's title,
+the title of the book a chapter comes from.
 {%- endcomment -%}
 {%- include lang.html -%}
 {%- assign featured_item = include.item -%}
+{%- assign k_book = "book" | append: sfx -%}
+{%- assign f_book = featured_item[k_book] | default: featured_item.book -%}
 {%- assign f_label = featured_item.label %}{% assign f_title = featured_item.title %}{% assign f_by = featured_item.by %}{% assign f_text = featured_item.text %}{% assign f_button = featured_item.button | default: t.open %}{% assign f_url = featured_item.url -%}
 {%- if lang != "en" -%}
 {%- assign f_label = featured_item[k_label] | default: f_label %}{% assign f_title = featured_item[k_title] | default: f_title %}{% assign f_text = featured_item[k_text] | default: f_text %}{% assign f_button = featured_item[k_button] | default: t.open %}{% assign f_url = featured_item[k_url] | default: f_url -%}
@@ -27,6 +32,7 @@ url_es; "Father" becomes "Padre".
         {% elsif featured_item.image %}<div class="tile__media"><img src="{{ featured_item.image | relative_url }}" alt="{{ featured_item.image_alt | escape }}" loading="lazy"></div>{% endif %}
         <div class="tile__body">
           {% if f_label %}<p class="tile__label">{{ f_label }}</p>{% endif %}
+          {% if f_book %}<p class="tile__book"><cite>{{ f_book }}</cite></p>{% endif %}
           <h3 class="tile__title">{{ f_title }}</h3>
           {% if f_by %}<p class="tile__by">{{ f_by }}</p>{% endif %}
           {% if f_text %}<p class="tile__text">{{ f_text }}</p>{% endif %}

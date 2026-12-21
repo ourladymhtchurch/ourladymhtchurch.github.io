@@ -59,6 +59,14 @@ updated_videos:
     wide: true
     label: "Audiobook, Ch. 6"
     title: "Christ Renews His Life in the Mass"
+    # The book it comes from, in italics above the chapter's title (2026-12-21, the user's
+    # request: "Please put the title of the book that this chapter comes from"): the
+    # InPrincipio Podcast's playlist is "Explanation of the Holy Sacrifice of the Mass by
+    # Fr. Martin von Cochem Audiobook Playlist", and the video's thumbnail gives the same title.
+    # The Vietnamese and Japanese titles were translated here (unreviewed).
+    book: "Explanation of the Holy Sacrifice of the Mass"
+    book_vi: "Giải Thích Hy Tế Thánh Lễ"
+    book_ja: "『ミサ聖祭の解説』"
     by: "Fr. Martin von Cochem"
     text: "Video by the InPrincipio Podcast."
     label_vi: "Sách nói, chương 6"
