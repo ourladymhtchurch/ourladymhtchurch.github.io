@@ -147,13 +147,6 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
-  - date: "Sunday, December 20, 2026"
-    time: "8:00 AM"
-    feast: "Fourth Sunday of Advent (St. Dominic of Silos, Ab)"
-    feast_es: "Cuarto Domingo de Adviento (Santo Domingo de Silos, Abad)"
-    feast_vi: "Chúa Nhật thứ Tư Mùa Vọng (Thánh Đaminh thành Silos, Viện phụ)"
-    feast_ja: "待降節第四主日（修道院長シロスの聖ドミニコ）"
-    celebrant: "Rev. Father Martin Marie Sentman, CMRI"
   - date: "Thursday, December 24, 2026"
     time: "4:00 PM"
     feast: "Vigil of the Nativity of Our Lord Jesus Christ"
