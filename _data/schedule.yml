@@ -73,22 +73,16 @@ confessions_rosary_vi: "Xưng tội và Kinh Mân Côi 30 phút trước Thánh 
 confessions_rosary_ja: "告解とロザリオは、ラテン語聖ミサの30分前です。"
 
 bulletins:
-  title: "Fourth Sunday of Advent, December 20, 2026"
-  title_es: "Cuarto Domingo de Adviento, 20 de diciembre de 2026"
-  title_vi: "Chúa Nhật thứ Tư Mùa Vọng, ngày 20 tháng 12 năm 2026"
-  title_ja: "待降節第四主日（2026年12月20日）"
-  files:
-    - title: "Bulletin in English"
-      url: https://drive.google.com/file/d/1cdoeHs2sfNhAPgJ4imJE62iVS7fqY04L/view
-    - title: "Boletín en español"
-      lang: es
-      url: https://drive.google.com/file/d/17r6p_tgGhwURWg_GmMWwzsNpzDNgsk1y/view
-    - title: "Bản tin tiếng Việt"
-      lang: vi
-      url: https://drive.google.com/file/d/1FkDW2qFdJGuqamEJRwiv028WMetZsUcO/view
-    - title: "日本語の週報"
-      lang: ja
-      url: https://drive.google.com/file/d/1HwEsNke6wadqRl6jacXNSKdCHjThhh69/view
+  # Empty since 2026-12-23: the user had the December 20 bulletins taken off, so the whole
+  # box, the hymn button included, is hidden until "files" has entries again. For the next
+  # ones, write the day in title (and title_es, title_vi, title_ja), put the buttons in place
+  # of the [] below, and change "hymns" further down to that day's. The buttons:
+  #     - title: "Bulletin in English"
+  #       url: https://drive.google.com/file/d/<file ID>/view
+  #     - title: "Boletín en español"      (lang: es)
+  #     - title: "Bản tin tiếng Việt"      (lang: vi)
+  #     - title: "日本語の週報"             (lang: ja)
+  files: []
     # lang: marks a button's language. Vietnamese and Japanese bulletins (made from
     # _branding/bulletin-vi.html and bulletin-ja.html, lang: vi and ja) were here for a few
     # hours on 2026-12-12; the user had them taken off until a native speaker reviews them.
