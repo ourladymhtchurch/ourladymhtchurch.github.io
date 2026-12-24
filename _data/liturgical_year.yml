@@ -15,10 +15,10 @@
 # Delete youtube (or leave it empty) to hide the whole section.
 # ---------------------------------------------------------------------------
 
-title: "First Vespers and Matins of the Nativity of Our Lord (December 24)"
+title: "The Vigil of the Nativity of Jesus Christ (December 24)"
 by: "From Dom Guéranger's The Liturgical Year"
 text: "Video by the InPrincipio Podcast."
-youtube: v9X-gMFYuKk
+youtube: OGNA-fbp3wQ
 # Spanish and Vietnamese twins (since 2026-12-15; on the live site since 2026-12-19): by_es / by_vi and text_es / text_vi stay. The title has no twin, so those home
 # pages show the English title, which the nightly update changes every day (it deletes a
 # title_es or title_vi left here, which would go stale).
