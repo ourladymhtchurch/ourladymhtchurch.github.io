@@ -174,7 +174,7 @@ resources exactly as written.
   opens, since 2026-11-22, with Parish Registration, the same three paragraphs as the Parish
   Registration page (spaced apart, with "Sacraments" capitalized), linking to the Parishioner
   Information Form; change both together.
-  To show a link there as a brown button (like "Watch on YouTube"), copy that line:
+  To show a link there as a brown button (like "All 2026 Fatima Conference Lectures"), copy that line:
   `<p class="rich__button"><a class="btn" href="…" target="_blank" rel="noopener">Button words</a></p>`.
   The "Updated …" date line is `updated:` in `_data/notices.yml`; change its date when you
   post news. Since November 24, 2026 it is shown above the Latest Sermon heading, not under
