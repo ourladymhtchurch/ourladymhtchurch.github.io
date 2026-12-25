@@ -54,11 +54,14 @@ updated_videos:
   # Added 2026-12-18 at the user's request ("Please put this under the dateline: Christ Renews
   # His Life in the Mass — Fr. Martin von Cochem (Audiobook, Ch. 6)"): the sixth video of the
   # InPrincipio Podcast's audiobook playlist of Fr. Cochem's book (list
-  # PLZKdyYnV_bkgm1BUAsp5JndFfo4WZABrF); "Mass" is the chapter's own title.
+  # PLZKdyYnV_bkgm1BUAsp5JndFfo4WZABrF); "Mass" is the chapter's own title. On 2026-12-24 the
+  # user had chapter 5, "Christ Renews His Nativity in the Mass" (34 minutes 31 seconds), put
+  # here in place of that chapter 6 (youtube: Ipf8ZsnSEc0). The list runs from the newest
+  # chapter to the oldest. To change the chapter: label, title (with _vi and _ja) and youtube.
   - type: video
     wide: true
-    label: "Audiobook, Ch. 6"
-    title: "Christ Renews His Life in the Mass"
+    label: "Audiobook, Ch. 5"
+    title: "Christ Renews His Nativity in the Mass"
     # The book it comes from, in italics above the chapter's title (2026-12-21, the user's
     # request: "Please put the title of the book that this chapter comes from"): the
     # InPrincipio Podcast's playlist is "Explanation of the Holy Sacrifice of the Mass by
@@ -69,15 +72,15 @@ updated_videos:
     book_ja: "『ミサ聖祭の解説』"
     by: "Fr. Martin von Cochem"
     text: "Video by the InPrincipio Podcast."
-    label_vi: "Sách nói, chương 6"
-    label_ja: "オーディオブック、第6章"
-    title_vi: "Chúa Kitô Tái Hiện Cuộc Đời Người trong Thánh Lễ"
-    title_ja: "キリストはミサにおいて御生涯を新たにされる"
+    label_vi: "Sách nói, chương 5"
+    label_ja: "オーディオブック、第5章"
+    title_vi: "Chúa Kitô Tái Hiện Cuộc Giáng Sinh của Người trong Thánh Lễ"
+    title_ja: "キリストはミサにおいて御降誕を新たにされる"
     by_vi: "Cha Martin von Cochem"
     by_ja: "マルティン・フォン・コッヘム神父"
     text_vi: "Video của InPrincipio Podcast, tiếng Anh."
     text_ja: "InPrincipio Podcastによる動画（英語）。"
-    youtube: Ipf8ZsnSEc0
+    youtube: EJj9V3p0VIw
 
 article:
   title: "Saint Andrew Christmas Novena"
