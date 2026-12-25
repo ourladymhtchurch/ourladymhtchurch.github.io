@@ -160,39 +160,6 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
-  # Christmas Day (the user's request of 2026-12-19: "6 AM Mass for Mass at Dawn with no
-  # Confessions and Rosary until 7:30 AM before 8 AM Mass. Then, in San Antonio, Father will
-  # offer a Mass at 1 PM."). Since the night of 2026-12-24, the user's correction ("the Christmas
-  # 1st Mass should be at 6 AM ... The Christmas 2nd Mass (at Dawn) should be at 8 AM, and the
-  # readings in the bulletin should correspond with this Mass time"): the First Mass at 6:00 AM,
-  # the Second, at Dawn, with St. Anastasia's commemoration, at 8:00 AM (before that, the Mass
-  # at Dawn was at 6:00 AM and the Mass during the Day at 8:00 AM).
-  - date: "Friday, December 25, 2026"
-    highlight: "Holy Day of Obligation"
-    time: "6:00 AM"
-    feast: "Nativity of Our Lord Jesus Christ: First Mass"
-    feast_es: "Natividad de Nuestro Señor Jesucristo: Primera Misa"
-    feast_vi: "Lễ Chúa Giêsu Kitô Giáng Sinh: Lễ Nhất"
-    feast_ja: "我主イエズス・キリストの御降誕：第一ミサ"
-    celebrant: "Rev. Father Brendan Hughes, CMRI"
-    confessions_rosary: "No Confessions or Rosary before this Holy Latin Mass"
-    confessions_rosary_es: "No hay confesiones ni rosario antes de esta Santa Misa en latín"
-    confessions_rosary_vi: "Không có Xưng tội và Kinh Mân Côi trước Thánh Lễ Latinh này"
-    confessions_rosary_ja: "このラテン語聖ミサの前には、告解とロザリオはありません。"
-  - date: "Friday, December 25, 2026"
-    highlight: "Holy Day of Obligation"
-    time: "8:00 AM"
-    feast: "Nativity of Our Lord Jesus Christ: Second Mass, at Dawn (St. Anastasia, M)"
-    feast_es: "Natividad de Nuestro Señor Jesucristo: Segunda Misa, de la Aurora (Santa Anastasia, Mártir)"
-    feast_vi: "Lễ Chúa Giêsu Kitô Giáng Sinh: Lễ Nhì, Lễ Rạng Đông (Thánh Anastasia, Tử đạo)"
-    feast_ja: "我主イエズス・キリストの御降誕：第二ミサ、暁のミサ（殉教者聖アナスタジア）"
-    celebrant: "Rev. Father Brendan Hughes, CMRI"
-    confessions: "7:30 AM"
-    rosary: "7:30 AM"
-    note: "Then Father will offer a Holy Latin Mass at 1:00 PM in San Antonio (Our Lady of Mount Carmel Chapel)."
-    note_es: "Después, el Padre ofrecerá una Santa Misa en latín a la 1:00 PM en San Antonio (Our Lady of Mount Carmel Chapel)."
-    note_vi: "Sau đó, Cha sẽ dâng một Thánh Lễ Latinh lúc 1:00 chiều tại San Antonio (Our Lady of Mount Carmel Chapel)."
-    note_ja: "その後、神父様はサンアントニオで午後1時にラテン語聖ミサを捧げます（Our Lady of Mount Carmel Chapel）。"
   # Moved from 8:00 AM to 4:00 PM on 2026-12-19 (the user's request: "please update Saturday,
   # December 26 Mass to 4 PM"); Confessions and Rosary 30 minutes before, as usual (3:30 PM).
   - date: "Saturday, December 26, 2026"
