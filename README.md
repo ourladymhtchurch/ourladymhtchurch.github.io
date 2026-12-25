@@ -65,8 +65,9 @@ resources exactly as written.
   with a "Listen (MP3)" button. When you delete that Mass's block, its sermons leave the
   page too, so move any you want to keep to `_data/sermons.yml` (the Media page).
   The **Next Holy Latin Mass** box at the top of the home page reads this list and shows the first
-  Mass that hasn't happened yet. Once every Mass listed is in the past, it says the times
-  are being updated and asks visitors to call. Write dates and times as the existing entries
+  Mass that hasn't happened yet, and under it any others later that same day (since December
+  24, 2026, for the two of Christmas Day). Once every Mass listed is in the past, it says the
+  times are being updated and asks visitors to call. Write dates and times as the existing entries
   do (`"Sunday, November 8, 2026"`, `"8:00 AM"`) so the box can tell which Mass is next.
   To flag a change, add `label: "UPDATE:"` to that Mass: the word appears in red in front of
   "Next Holy Latin Mass" in the box while that Mass is the next one.
