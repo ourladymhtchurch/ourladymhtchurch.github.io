@@ -51,10 +51,14 @@
 
   The Nativity of Our Lord Jesus Christ, December 25, 2026 (made 2026-12-21, in step
   with bulletin.html, whose header gives the plan; since 2026-12-23 for the 8:00 AM Holy Latin
-  Mass alone): the Epistle, Hebrews 1:1-12, from the 1823 New Testament, pp. 315-316 (leaves
-  n318-n319, read from the scans: "Tu trono Dios" has no commas there); the Gospel, John
-  1:1-14, pp. 132-133, "Principio del santo Evangelio". Today's spelling (quando > cuando, qual
-  > cual, dixo > dijo, reyno > reino, Magestad > Majestad, comprehendiéron > comprendieron).
+  Mass alone, and since the night of 2026-12-24 with the readings of the Second Mass, at
+  Dawn): the Epistle, Titus 3:4-7, from the 1823 New Testament, p. 313, with the Missal's
+  opening "Carísimo:" and "Apareció" for Scío's "Mas quando apareció" (the Missal begins
+  "Apparuit"), and the Missal's ending "in Christo Jesu Domino nostro" as "en Jesucristo
+  nuestro Señor"; the Gospel, Luke 2:15-20, pp. 35-36, from "Los pastores se decían", with "En
+  aquel tiempo:" (the Missal begins "Pastores loquebantur"; Scío's "Y aconteció, que luego que
+  los Ángeles se retiraron de ellos al Cielo," is left out). Today's spelling (quando > cuando,
+  Bethlehém > Belén, Josef > José, Jesu-Cristo > Jesucristo).
   Fr. Brendan Hughes; the schedule from December 24, with schedule.yml's Spanish (feast_es,
   confessions_rosary_es, note_es); and, as the Spanish website writes since 2026-12-19, "Santa
   Misa en latín" with a small l and "Rvdo. P." for Rev. Father throughout. The hymns are
@@ -303,7 +307,13 @@
   .contact { font-size: 8.4pt; line-height: 1.26; }
   .picture { width: 45mm; height: 45mm; }
   .picture img { object-position: 50% 22%; }  /* the user's Christmas picture is upright: from the top of the mural to the altar steps */
-  .readings.reading { font-size: 10.2pt; line-height: 1.38; }
+  /* the Second Mass's readings (at Dawn) are short: large type and headings, as on December 27 */
+  .readings h2.big { font-size: 27pt; }
+  .readings .head .flourish { margin: 2mm auto; }
+  .readings .head .lesson { font-size: 10pt; margin: 1mm 0 3.4mm; text-wrap: balance; }
+  .readings .source { text-wrap: balance; }
+  .readings.reading > p:not(.source) { text-wrap: pretty; }
+  .readings.reading { font-size: 13.6pt; line-height: 1.46; }
 </style>
 </head>
 <body>
@@ -405,8 +415,8 @@
     <p class="note">A las 8:00 AM, salvo que se indique otra hora.<br>Confesiones y rosario 30 minutos antes de la Santa&nbsp;Misa&nbsp;en&nbsp;latín.</p>
     <p class="priest">Rvdo. P. Brendan Hughes, CMRI</p>
     <p class="mass"><span class="when">Jueves 24 de diciembre, 4:00 PM</span><br><span class="feast">Vigilia de la Natividad de Nuestro Señor Jesucristo</span></p>
-    <p class="mass"><span class="when">Viernes 25 de diciembre, 6:00 AM</span><span class="holyday">Día de precepto</span><br><span class="feast">Natividad de Nuestro Señor Jesucristo: Misa de la Aurora (Santa Anastasia, Mártir)</span><br><span class="after">No hay confesiones ni rosario antes de esta Santa Misa en latín</span></p>
-    <p class="mass"><span class="when">Viernes 25 de diciembre, 8:00 AM</span><span class="holyday">Día de precepto</span><br><span class="feast">Natividad de Nuestro Señor Jesucristo: Misa del Día</span><br><span class="after">Confesiones y rosario 7:30 AM</span><br><span class="after">Después, el Padre ofrecerá una Santa Misa en latín a la 1:00 PM en San Antonio (Our Lady of Mount Carmel Chapel).</span></p>
+    <p class="mass"><span class="when">Viernes 25 de diciembre, 6:00 AM</span><span class="holyday">Día de precepto</span><br><span class="feast">Natividad de Nuestro Señor Jesucristo: Primera Misa</span><br><span class="after">No hay confesiones ni rosario antes de esta Santa Misa en latín</span></p>
+    <p class="mass"><span class="when">Viernes 25 de diciembre, 8:00 AM</span><span class="holyday">Día de precepto</span><br><span class="feast">Natividad de Nuestro Señor Jesucristo: Segunda Misa, de la Aurora (Santa Anastasia, Mártir)</span><br><span class="after">Confesiones y rosario 7:30 AM</span><br><span class="after">Después, el Padre ofrecerá una Santa Misa en latín a la 1:00 PM en San Antonio (Our Lady of Mount Carmel Chapel).</span></p>
     <p class="mass"><span class="when">Sábado 26 de diciembre, 4:00 PM</span><br><span class="feast">San Esteban, Protomártir</span><br><span class="after">Confesiones y rosario 3:30 PM</span></p>
     <p class="mass"><span class="when">Domingo 27 de diciembre</span><br><span class="feast">San Juan, Apóstol y Evangelista</span></p>
     <p class="priest">Rvdo. P. Adam Joseph Craig, CMRI</p>
@@ -421,17 +431,17 @@
     <div class="head">
       <h2 class="big">La Epístola</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">Hebreos 1, 1–12</p>
-      <p class="lesson">Lección de la Epístola del bienaventurado Pablo Apóstol a los Hebreos.</p>
+      <p class="ref">Tito 3, 4–7</p>
+      <p class="lesson">Lección de la Epístola del bienaventurado Pablo Apóstol a Tito.</p>
     </div>
-    <p>Habiendo hablado Dios muchas veces, y en muchas maneras a los padres en otro tiempo por los Profetas, últimamente en estos días nos ha hablado por el Hijo, al cual constituyó heredero de todo, por quien hizo también los siglos: el cual siendo el resplandor de la gloria, y la figura de su substancia, y sustentándolo todo con la palabra de su virtud, habiendo hecho la purificación de los pecados, está sentado a la diestra de la Majestad en las alturas: hecho tanto más excelente que los Ángeles, cuanto heredó más excelente nombre que ellos. ¿Porque a quién de los Ángeles dijo jamás: Tú eres mi Hijo, yo hoy te he engendrado? Y otra vez: ¿Yo le seré a él Padre, y él me será a mí Hijo? Y otra vez cuando introduce al Primogénito en la redondez de la tierra, dice: Y adórenle todos los Ángeles de Dios. Asimismo sobre los Ángeles dice: El que hace a sus Ángeles espíritus, y a sus Ministros llama de fuego. Mas al Hijo: Tu trono, Dios, en el siglo del siglo; vara de equidad, la vara de tu reino. Tú has amado la justicia, y has aborrecido la maldad; por eso te ungió Dios, el Dios tuyo, con óleo de alegría sobre tus compañeros. Y: Tú, Señor, en el principio fundaste la tierra; y obras de tus manos son los cielos: Ellos perecerán, mas tú permanecerás, y todos se envejecerán como vestidura: Y los mudarás como un manto, y serán mudados; mas tú el mismo eres, y tus años no menguarán.</p>
+    <p>Carísimo: Apareció la bondad del Salvador nuestro Dios, y su amor para con los hombres; no por obras de justicia que hubiésemos hecho nosotros, mas según su misericordia nos hizo salvos por el bautismo de regeneración, y renovación del Espíritu Santo, el cual difundió sobre nosotros abundantemente por Jesucristo nuestro Salvador: para que justificados por su gracia, seamos herederos según la esperanza de la vida eterna, en Jesucristo nuestro Señor.</p>
     <div class="head">
       <h2 class="big">El Evangelio</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">San Juan 1, 1–14</p>
-      <p class="lesson">✠ Principio del santo Evangelio según San Juan.</p>
+      <p class="ref">San Lucas 2, 15–20</p>
+      <p class="lesson">✠ Continuación del santo Evangelio según San Lucas.</p>
     </div>
-    <p>En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios. Este era en el principio con Dios. Todas las cosas fueron hechas por él; y nada de lo que fue hecho, se hizo sin él. En él estaba la vida, y la vida era la luz de los hombres: Y la luz en las tinieblas resplandece; mas las tinieblas no la comprendieron. Fue un hombre enviado de Dios, que tenía por nombre Juan. Este vino en testimonio, para dar testimonio de la luz, para que creyesen todos por él. No era él la luz, sino para que diese testimonio de la luz. Era la luz verdadera, que alumbra a todo hombre, que viene a este mundo. En el mundo estaba, y el mundo por él fue hecho, y no le conoció el mundo. A lo suyo vino, y los suyos no le recibieron. Mas a cuantos le recibieron, les dio poder de ser hechos hijos de Dios, a aquellos que creen en su nombre: Los cuales son nacidos no de sangres, ni de voluntad de carne, ni de voluntad de varón, mas de Dios. <i>Y el Verbo fue hecho carne,</i> y habitó entre nosotros; y vimos la gloria de él, gloria como de Unigénito del Padre, lleno de gracia y de verdad.</p>
+    <p>En aquel tiempo: Los pastores se decían los unos a los otros: Pasemos hasta Belén, y veamos esto, que ha acontecido, lo cual el Señor nos ha mostrado. Y fueron apresurados, y hallaron a María, y a José, y al Niño echado en el pesebre. Y cuando esto vieron, entendieron lo que se les había dicho acerca de aquel Niño. Y todos los que lo oyeron, se maravillaron; y también de lo que les habían referido los pastores. Mas María guardaba todas estas cosas, confiriéndolas en su corazón. Y se volvieron los pastores, glorificando y loando a Dios por todas las cosas que habían oído y visto, así como les había sido dicho.</p>
     <p class="source">La Epístola y el Evangelio: traducción de la Vulgata por Felipe Scío de San Miguel, con la ortografía actual.</p>
   </div>
 

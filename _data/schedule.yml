@@ -15,7 +15,7 @@
 # add "confessions" and/or "rosary" to that Mass (e.g. confessions: "7:00 AM"); its card then
 # shows those times in place of the line. A Mass can also have its own line,
 # "confessions_rosary" (since 2026-12-19, e.g. "No Confessions or Rosary before this Holy
-# Latin Mass" for the 6:00 AM Mass at Dawn on Christmas Day), with its _es/_vi/_ja twins.
+# Latin Mass" for the 6:00 AM Mass on Christmas Day), with its _es/_vi/_ja twins.
 #
 # "highlight" (since 2026-12-03) is a short line in a brown pill above the date, on the
 # Mass's card and in the Next Holy Latin Mass box, e.g. highlight: "Holy Day of Obligation".
@@ -82,10 +82,10 @@ bulletins:
   title_ja: "我主イエズス・キリストの御降誕（2026年12月25日）"
   files:
     - title: "Bulletin in English"
-      url: https://drive.google.com/file/d/1rJFbexLuPtP05TKtu-bj2YpwAezR5UTh/view
+      url: https://drive.google.com/file/d/1ONE1xC2pHp3lKMHZs2_vcGEKpqWcjokP/view
     - title: "Boletín en español"
       lang: es
-      url: https://drive.google.com/file/d/1wHABg3uumcus7g8ZpTuOj-TnzbF5s6dF/view
+      url: https://drive.google.com/file/d/1ArPwUTIavSyt5Kic-pZVgiwH9wXEIqLu/view
     # The other two, when they are posted:
     #   - title: "Bản tin tiếng Việt"      (lang: vi)
     #   - title: "日本語の週報"             (lang: ja)
@@ -150,15 +150,18 @@ masses:
     celebrant: "Rev. Father Brendan Hughes, CMRI"
   # Christmas Day (the user's request of 2026-12-19: "6 AM Mass for Mass at Dawn with no
   # Confessions and Rosary until 7:30 AM before 8 AM Mass. Then, in San Antonio, Father will
-  # offer a Mass at 1 PM."): the Mass at Dawn, with St. Anastasia's commemoration, at 6:00 AM,
-  # then the Mass during the Day at 8:00 AM.
+  # offer a Mass at 1 PM."). Since the night of 2026-12-24, the user's correction ("the Christmas
+  # 1st Mass should be at 6 AM ... The Christmas 2nd Mass (at Dawn) should be at 8 AM, and the
+  # readings in the bulletin should correspond with this Mass time"): the First Mass at 6:00 AM,
+  # the Second, at Dawn, with St. Anastasia's commemoration, at 8:00 AM (before that, the Mass
+  # at Dawn was at 6:00 AM and the Mass during the Day at 8:00 AM).
   - date: "Friday, December 25, 2026"
     highlight: "Holy Day of Obligation"
     time: "6:00 AM"
-    feast: "Nativity of Our Lord Jesus Christ: Mass at Dawn (St. Anastasia, M)"
-    feast_es: "Natividad de Nuestro Señor Jesucristo: Misa de la Aurora (Santa Anastasia, Mártir)"
-    feast_vi: "Lễ Chúa Giêsu Kitô Giáng Sinh: Lễ Rạng Đông (Thánh Anastasia, Tử đạo)"
-    feast_ja: "我主イエズス・キリストの御降誕：暁のミサ（殉教者聖アナスタジア）"
+    feast: "Nativity of Our Lord Jesus Christ: First Mass"
+    feast_es: "Natividad de Nuestro Señor Jesucristo: Primera Misa"
+    feast_vi: "Lễ Chúa Giêsu Kitô Giáng Sinh: Lễ Nhất"
+    feast_ja: "我主イエズス・キリストの御降誕：第一ミサ"
     celebrant: "Rev. Father Brendan Hughes, CMRI"
     confessions_rosary: "No Confessions or Rosary before this Holy Latin Mass"
     confessions_rosary_es: "No hay confesiones ni rosario antes de esta Santa Misa en latín"
@@ -167,10 +170,10 @@ masses:
   - date: "Friday, December 25, 2026"
     highlight: "Holy Day of Obligation"
     time: "8:00 AM"
-    feast: "Nativity of Our Lord Jesus Christ: Mass during the Day"
-    feast_es: "Natividad de Nuestro Señor Jesucristo: Misa del Día"
-    feast_vi: "Lễ Chúa Giêsu Kitô Giáng Sinh: Lễ Ban Ngày"
-    feast_ja: "我主イエズス・キリストの御降誕：日中のミサ"
+    feast: "Nativity of Our Lord Jesus Christ: Second Mass, at Dawn (St. Anastasia, M)"
+    feast_es: "Natividad de Nuestro Señor Jesucristo: Segunda Misa, de la Aurora (Santa Anastasia, Mártir)"
+    feast_vi: "Lễ Chúa Giêsu Kitô Giáng Sinh: Lễ Nhì, Lễ Rạng Đông (Thánh Anastasia, Tử đạo)"
+    feast_ja: "我主イエズス・キリストの御降誕：第二ミサ、暁のミサ（殉教者聖アナスタジア）"
     celebrant: "Rev. Father Brendan Hughes, CMRI"
     confessions: "7:30 AM"
     rosary: "7:30 AM"

@@ -62,14 +62,17 @@
   (made 2026-12-21 by the scheduled task the user set up on 2026-12-19, in all four
   languages; it had both of the day's Holy Latin Masses and their four readings until
   2026-12-23, when the user asked, "Update the latest bulletins to 8 AM, December 25"): the
-  8:00 AM Holy Latin Mass (the Mass during the Day) with Confessions and Rosary at 7:30 AM,
+  8:00 AM Holy Latin Mass with Confessions and Rosary at 7:30 AM,
   Fr. Brendan Hughes and his cell phone (priests: in _data/schedule.yml), and his 1:00 PM Holy
-  Latin Mass in San Antonio (schedule.yml's note); the Epistle, Hebrews 1:1-12, printed pp.
-  144-145 (PDF pages 145-146), and the Gospel, John 1:1-14, which the Missal sends to the Last
-  Gospel, printed pp. 794-795 (PDF 793-794: "The beginning of the holy Gospel according to St.
-  John", "And the Word was made flesh" in italics as printed), word for word from the Lasance
-  missal, each in its own panel. The schedule, from the December 24 Vigil, still lists the
-  6:00 AM Mass at Dawn, as the website does. The hymns are the
+  Latin Mass in San Antonio (schedule.yml's note). Since the night of 2026-12-24 (the user's
+  correction: "the Christmas 1st Mass should be at 6 AM ... The Christmas 2nd Mass (at Dawn)
+  should be at 8 AM, and the readings in the bulletin should correspond with this Mass time")
+  the 8:00 AM one is the Second Mass of Christmas ("The Second or Day-Break Mass" in the
+  Lasance missal, p. 140, with St. Anastasia's commemoration): the Epistle, Titus 3:4-7,
+  printed p. 141 (PDF page 142), and the Gospel, Luke 2:15-20, printed p. 142 (PDF 143), word
+  for word, each in its own panel, in large type. Before that it was the Mass during the Day
+  (Hebrews 1:1-12, John 1:1-14), posted that night for about half an hour. The schedule, from
+  the December 24 Vigil, has the First Mass at 6:00 AM, as the website does. The hymns are the
   same two as on the December 27 bulletins (the user, 2026-12-24: "Use the same two"): Opening
   Hymn, "O Come, All Ye Faithful", The St. Gregory Hymnal, No. 4 (archive.org
   stgregoryhymnalc00montuoft, leaves n22-n23), its "Traditional Text in Italics", three verses;
@@ -314,7 +317,13 @@
   .readings .head .lesson { margin-bottom: 1.8mm; }
   .picture { width: 43mm; height: 43mm; }
   .picture img { object-position: 50% 22%; }  /* the user's Christmas picture is upright: from the top of the mural to the altar steps */
-  .readings.reading { font-size: 10pt; line-height: 1.37; }
+  /* the Second Mass's readings (at Dawn) are short: large type and headings, as on December 27 */
+  .readings h2.big { font-size: 27pt; }
+  .readings .head .flourish { margin: 2mm auto; }
+  .readings .head .lesson { font-size: 10pt; margin: 1mm 0 3.4mm; text-wrap: balance; }
+  .readings .source { text-wrap: balance; }
+  .readings.reading > p:not(.source) { text-wrap: pretty; }
+  .readings.reading { font-size: 13.3pt; line-height: 1.46; }
 </style>
 </head>
 <body>
@@ -416,8 +425,8 @@
 
     <p class="priest">Rev. Father Brendan Hughes, CMRI</p>
     <p class="mass"><span class="when">Thursday, December 24, 4:00 PM</span><br><span class="feast">Vigil of the Nativity of Our Lord Jesus Christ</span></p>
-    <p class="mass"><span class="when">Friday, December 25, 6:00 AM</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Nativity of Our Lord Jesus Christ: Mass at Dawn (St. Anastasia, M)</span><br><span class="after">No Confessions or Rosary before this Holy Latin Mass</span></p>
-    <p class="mass"><span class="when">Friday, December 25, 8:00 AM</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Nativity of Our Lord Jesus Christ: Mass during the Day</span><br><span class="after">Confessions and Rosary 7:30 AM</span><br><span class="after">Then Father will offer a Holy Latin Mass at 1:00 PM in San Antonio (Our Lady of Mount Carmel Chapel).</span></p>
+    <p class="mass"><span class="when">Friday, December 25, 6:00 AM</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Nativity of Our Lord Jesus Christ: First Mass</span><br><span class="after">No Confessions or Rosary before this Holy Latin Mass</span></p>
+    <p class="mass"><span class="when">Friday, December 25, 8:00 AM</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Nativity of Our Lord Jesus Christ: Second Mass, at Dawn (St. Anastasia, M)</span><br><span class="after">Confessions and Rosary 7:30 AM</span><br><span class="after">Then Father will offer a Holy Latin Mass at 1:00 PM in San Antonio (Our Lady of Mount Carmel Chapel).</span></p>
     <p class="mass"><span class="when">Saturday, December 26, 4:00 PM</span><br><span class="feast">St. Stephen, Protomartyr</span><br><span class="after">Confessions and Rosary 3:30 PM</span></p>
     <p class="mass"><span class="when">Sunday, December 27</span><br><span class="feast">St. John, Apostle and Evangelist</span></p>
 
@@ -434,17 +443,17 @@
     <div class="head">
       <h2 class="big">The Epistle</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">Hebrews 1:1–12</p>
-      <p class="lesson">Lesson from the Epistle of blessed Paul the Apostle to the Hebrews.</p>
+      <p class="ref">Titus 3:4–7</p>
+      <p class="lesson">Lesson from the Epistle of blessed Paul the Apostle to Titus.</p>
     </div>
-    <p>God, Who diversely and many ways spoke in times past to the fathers by the prophets, last of all, in these days hath spoken to us, by His Son, Whom He hath appointed heir of all things, by Whom also He made the world. Who being the brightness of His glory, and the figure of His substance, and upholding all things by the word of His power, making purgation of sins, sitteth on the right hand of the majesty on high; being made so much better than the angels, as He hath inherited a more excellent name than they. For to which of the angels hath He said at any time: Thou art My Son, to-day have I begotten Thee? And again: I will be to Him a father, and He shall be to Me a son? And again, when He bringeth in the first-begotten into the world, He saith, And let all the angels of God adore Him. And to the angels indeed He saith, He that maketh His angels spirits, and His ministers a flame of fire. But to the Son: Thy throne, O God, is for ever and ever; a scepter of justice is the scepter of Thy kingdom. Thou hast loved justice, and hated iniquity; therefore God, Thy God, hath anointed Thee with the oil of gladness above Thy fellows. And: Thou in the beginning, O Lord, didst found the earth; and the works of Thy hands are the heavens. They shall perish, but Thou shalt continue: and they shall all grow old as a garment; and as a vesture shalt Thou change them, and they shall be changed; but Thou art the self-same, and Thy years shall not fail.</p>
+    <p>Dearly beloved, the goodness and kindness of God our Saviour hath appeared: not by the works of justice, which we have done, but according to His mercy He saved us by the laver of regeneration, and renovation of the Holy Ghost, Whom He hath poured forth upon us abundantly through Jesus Christ our Saviour: that, being justified by His grace, we may be heirs according to hope of life everlasting: in Christ Jesus our Lord.</p>
     <div class="head">
       <h2 class="big">The Gospel</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">John 1:1–14</p>
-      <p class="lesson">✠ The beginning of the holy Gospel according to St. John.</p>
+      <p class="ref">Luke 2:15–20</p>
+      <p class="lesson">✠ Continuation of the holy Gospel according to St. Luke.</p>
     </div>
-    <p>In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made by Him, and without Him was made nothing that was made. In Him was life, and the life was the light of men: and the light shineth in darkness, and the darkness did not comprehend it. There was a man sent from God, whose name was John. This man came for a witness to give testimony of the light, that all men might believe through him. He was not the light, but was to give testimony of the light. That was the true light which enlighteneth every man that cometh into this world. He was in the world, and the world was made by Him, and the world knew Him not. He came unto His own, and His own received Him not. But as many as received Him, to them He gave power to become the sons of God: to them that believe in His name: who are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God. <i>And the Word was made flesh,</i> and dwelt among us, and we saw His glory, the glory as of the only-begotten of the Father, full of grace and truth.</p>
+    <p>At that time, the shepherds said one to another, Let us go over to Bethlehem, and let us see this word that is come to pass, which the Lord hath showed to us. And they came with haste; and they found Mary and Joseph, and the infant lying in a manger. And seeing, they understood of the word that had been spoken to them concerning this child. And all that heard wondered: and at those things that were told them by the shepherds. But Mary kept all these words, pondering them in her heart. And the shepherds returned, glorifying and praising God, for all the things they had heard and seen, as it was told unto them.</p>
     <p class="source">The Epistle and Gospel: The New Roman Missal, Rev. F. X. Lasance (1937).</p>
   </div>
 
