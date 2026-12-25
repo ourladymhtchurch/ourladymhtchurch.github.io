@@ -59,10 +59,12 @@
   aquel tiempo:" (the Missal begins "Pastores loquebantur"; Scío's "Y aconteció, que luego que
   los Ángeles se retiraron de ellos al Cielo," is left out). Today's spelling (quando > cuando,
   Bethlehém > Belén, Josef > José, Jesu-Cristo > Jesucristo).
-  Fr. Brendan Hughes; the schedule from December 24, with schedule.yml's Spanish (feast_es,
+  Fr. Brendan Hughes; the schedule from December 25, with schedule.yml's Spanish (feast_es,
   confessions_rosary_es, note_es); and, as the Spanish website writes since 2026-12-19, "Santa
   Misa en latín" with a small l and "Rvdo. P." for Rev. Father throughout. The hymns are
   December 27's, in English as always (see bulletin.html), as is the picture.
+  The closing line of the front is the user's Christmas sentence, translated here since the
+  night of 2026-12-24 (see bulletin.html); like it, in italics, and under the schedule's heading too.
 -->
 <html lang="es">
 <head>
@@ -314,6 +316,13 @@
   .readings .source { text-wrap: balance; }
   .readings.reading > p:not(.source) { text-wrap: pretty; }
   .readings.reading { font-size: 13.6pt; line-height: 1.46; }
+  /* the user's Christmas line (2026-12-24), in italics: at the foot of the front and right under
+     the schedule's heading; its + signs are set as upright crosses */
+  .panel .motto { font-style: italic; text-wrap: balance; }
+  .motto .nb { display: inline; white-space: nowrap; }
+  .motto .t { font-family: "Zapf Dingbats", "Apple Symbols"; font-style: normal; }
+  .schedule .motto { margin-top: 1.4mm; text-align: center; font-size: 9.3pt; line-height: 1.32; color: #2a3f66; }
+  .schedule .motto + .flourish { margin-top: 1.8mm; }
 </style>
 </head>
 <body>
@@ -399,7 +408,7 @@
     <p class="vocations">Fin de Semana Vocacional 2027<br>5–7 de marzo de 2027<br><span lang="en">St. Michael’s Convent</span><br>Jóvenes solteras: desde el tercer año de preparatoria (<span lang="en">junior</span>) hasta los 35 años<br><span class="web">cmri.org/vocations-weekend</span></p>
     <div class="closing">
       <p class="resources">¡Dios los bendiga!</p>
-      <p class="resources">Por favor, consulte la página web para ver los avisos más recientes, o vea más recursos en:<br>https://olmhtchurch.org</p>
+      <p class="resources motto">La mejor manera de mantener a&nbsp;Cristo en la Navidad es asistir a&nbsp;la verdadera Misa de <span class="nb">Cristo...<span class="t">✝&#xFE0E;</span></span></p>
     </div>
   </div>
 
@@ -411,10 +420,10 @@
   <div class="panel schedule">
     <span class="crown"><svg><use href="#cross"/></svg></span>
     <h2>Horario de la Santa<br>Misa en latín</h2>
+    <p class="motto">La mejor manera de mantener a&nbsp;Cristo en la Navidad<br>es asistir a&nbsp;la verdadera Misa de <span class="nb">Cristo...<span class="t">✝&#xFE0E;</span></span></p>
     <svg class="flourish"><use href="#flourish"/></svg>
     <p class="note">A las 8:00 AM, salvo que se indique otra hora.<br>Confesiones y rosario 30 minutos antes de la Santa&nbsp;Misa&nbsp;en&nbsp;latín.</p>
     <p class="priest">Rvdo. P. Brendan Hughes, CMRI</p>
-    <p class="mass"><span class="when">Jueves 24 de diciembre, 4:00 PM</span><br><span class="feast">Vigilia de la Natividad de Nuestro Señor Jesucristo</span></p>
     <p class="mass"><span class="when">Viernes 25 de diciembre, 6:00 AM</span><span class="holyday">Día de precepto</span><br><span class="feast">Natividad de Nuestro Señor Jesucristo: Primera Misa</span><br><span class="after">No hay confesiones ni rosario antes de esta Santa Misa en latín</span></p>
     <p class="mass"><span class="when">Viernes 25 de diciembre, 8:00 AM</span><span class="holyday">Día de precepto</span><br><span class="feast">Natividad de Nuestro Señor Jesucristo: Segunda Misa, de la Aurora (Santa Anastasia, Mártir)</span><br><span class="after">Confesiones y rosario 7:30 AM</span><br><span class="after">Después, el Padre ofrecerá una Santa Misa en latín a la 1:00 PM en San Antonio (Our Lady of Mount Carmel Chapel).</span></p>
     <p class="mass"><span class="when">Sábado 26 de diciembre, 4:00 PM</span><br><span class="feast">San Esteban, Protomártir</span><br><span class="after">Confesiones y rosario 3:30 PM</span></p>

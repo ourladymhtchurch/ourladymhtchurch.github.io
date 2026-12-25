@@ -37,6 +37,12 @@
 # links as <https://address>, <name@address> or [words](https://address). Delete the
 # notice (or leave it empty) to hide the box.
 #
+# "motto" (since 2026-12-24) is the line in italics right under "Next Holy Latin Mass" in the box
+# at the top of the home page and right under the "Traditional Holy Latin Mass Schedule" heading.
+# A + in it is drawn as a small cross: in a word it stands for the letter t ("Chris+mas",
+# "+rue"). Each language has its own (motto_es, motto_vi, motto_ja): change them together, or
+# delete all four to hide the line. In motto_ja a space isn't shown: it marks where a line may break.
+#
 # "alert" is an urgent red box (for example, a cancellation). It is shown twice on the
 # home page: at the very top, above the Next Holy Latin Mass card, and right under the
 # "Traditional Holy Latin Mass Schedule" heading. Delete it (or leave it empty) to hide
@@ -59,7 +65,7 @@
 # translated by themselves. For the rest, a line can have a Spanish twin, the same name with
 # _es at the end, which the Spanish page shows in its place: feast_es, note_es, highlight_es,
 # label_es, date_es, devotion title_es / url_es, a sermon's title_es / text_es, and
-# confessions_rosary_es, notice_es, alert_es, bulletins title_es and hymns_title_es, a hymn's
+# confessions_rosary_es, motto_es, notice_es, alert_es, bulletins title_es and hymns_title_es, a hymn's
 # title_es / subtitle_es. When a line changes, change or delete its twin with it; without a
 # twin the Spanish page shows the English. The Spanish bulletin (_branding/bulletin-es.html)
 # has each week's feasts in Spanish.
@@ -72,6 +78,13 @@ confessions_rosary_es: "Confesiones y rosario 30 minutos antes de la Santa Misa 
 confessions_rosary_vi: "Xưng tội và Kinh Mân Côi 30 phút trước Thánh Lễ Latinh"
 confessions_rosary_ja: "告解とロザリオは、ラテン語聖ミサの30分前です。"
 
+# The user's line for Christmas (2026-12-24), as in the December 25 and 27 bulletins; the other three
+# languages are translated here. After Christmastide, ask the user what it should say.
+motto: "The best way to keep Christ in Chris+mas is to attend Christ’s +rue Mass...+"
+motto_es: "La mejor manera de mantener a Cristo en la Navidad es asistir a la verdadera Misa de Cristo...+"
+motto_vi: "Cách tốt nhất để giữ Chúa Kitô trong Lễ Giáng Sinh là tham dự Thánh Lễ chân thật của Chúa Kitô...+"
+motto_ja: "キリストを クリスマスの 中心とする 最もよい方法は、 キリストの まことの 聖ミサに あずかることです...+"
+
 bulletins:
   # With no entries in "files" (files: []) the whole box, the hymn button included, is hidden,
   # as on 2026-12-23 and 24. For the next bulletins, change the day in title (and title_es,
@@ -82,10 +95,10 @@ bulletins:
   title_ja: "我主イエズス・キリストの御降誕（2026年12月25日）"
   files:
     - title: "Bulletin in English"
-      url: https://drive.google.com/file/d/1ONE1xC2pHp3lKMHZs2_vcGEKpqWcjokP/view
+      url: https://drive.google.com/file/d/1nqLbE9XbQqpokdlpwi3wJat9O7jxM87Q/view
     - title: "Boletín en español"
       lang: es
-      url: https://drive.google.com/file/d/1ArPwUTIavSyt5Kic-pZVgiwH9wXEIqLu/view
+      url: https://drive.google.com/file/d/16hFj-t3OUwiwvFEKSGAWHrw0eczd9g5s/view
     # The other two, when they are posted:
     #   - title: "Bản tin tiếng Việt"      (lang: vi)
     #   - title: "日本語の週報"             (lang: ja)
@@ -141,13 +154,6 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
-  - date: "Thursday, December 24, 2026"
-    time: "4:00 PM"
-    feast: "Vigil of the Nativity of Our Lord Jesus Christ"
-    feast_es: "Vigilia de la Natividad de Nuestro Señor Jesucristo"
-    feast_vi: "Vọng Lễ Giáng Sinh của Chúa Giêsu Kitô"
-    feast_ja: "我主イエズス・キリスト御降誕の前日"
-    celebrant: "Rev. Father Brendan Hughes, CMRI"
   # Christmas Day (the user's request of 2026-12-19: "6 AM Mass for Mass at Dawn with no
   # Confessions and Rosary until 7:30 AM before 8 AM Mass. Then, in San Antonio, Father will
   # offer a Mass at 1 PM."). Since the night of 2026-12-24, the user's correction ("the Christmas

@@ -84,6 +84,10 @@ resources exactly as written.
   "MP3s and PDFs on Google Drive" below), then remove last week's from that folder.
   The box under the Mass cards (the San Antonio mission notice) is `notice:` at the top of
   the same file. Delete it, or leave it empty, to hide the box.
+  The line in italics under **Next Holy Latin Mass** and under the schedule heading is `motto:`
+  at the top of the same file (since December 24, 2026). Type a `+` for a small cross: in a
+  word it stands for the letter t (`Chris+mas`, `+rue`). Each language has its own (`motto_es`,
+  `motto_vi`, `motto_ja`): change them together, or delete all four to hide the line.
   For urgent news such as a cancellation, `alert:` (also at the top of the file) shows a red
   box in two places: at the very top of the home page, above the Next Holy Latin Mass card,
   and right under the schedule heading. Delete it, or leave it empty, once it no longer

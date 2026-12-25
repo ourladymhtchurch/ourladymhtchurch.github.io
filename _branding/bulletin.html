@@ -71,8 +71,9 @@
   Lasance missal, p. 140, with St. Anastasia's commemoration): the Epistle, Titus 3:4-7,
   printed p. 141 (PDF page 142), and the Gospel, Luke 2:15-20, printed p. 142 (PDF 143), word
   for word, each in its own panel, in large type. Before that it was the Mass during the Day
-  (Hebrews 1:1-12, John 1:1-14), posted that night for about half an hour. The schedule, from
-  the December 24 Vigil, has the First Mass at 6:00 AM, as the website does. The hymns are the
+  (Hebrews 1:1-12, John 1:1-14), posted that night for about half an hour. The schedule
+  starts with the First Mass, December 25 at 6:00 AM, as the website's does (the December 24
+  Vigil came off both that night, at the user's request). The hymns are the
   same two as on the December 27 bulletins (the user, 2026-12-24: "Use the same two"): Opening
   Hymn, "O Come, All Ye Faithful", The St. Gregory Hymnal, No. 4 (archive.org
   stgregoryhymnalc00montuoft, leaves n22-n23), its "Traditional Text in Italics", three verses;
@@ -84,6 +85,14 @@
   (1500 x 2000, also the website's hero since that night), in the square frame with
   object-position 50% 22%: the whole mural, the altar with the Infant Jesus at the foot of the
   crucifix, the statues and the poinsettias, down to the altar steps.
+  The closing line of the front is the user's, since the night of 2026-12-24: "The best way to
+  keep Christ in Chris+mas is to attend Christ's +rue Mass...+" (each + set as a cross, the
+  first two for the T; "Mass" kept as the user wrote it, for the play on "Christmas"). It
+  replaced "Please check the
+  website for the latest updates, or view more resources at: https://olmhtchurch.org", the
+  closing line of the earlier bulletins: after Christmastide, ask the user which it should be.
+  Later that night (the user's request) it went in italics, and right under the schedule's
+  heading on page 2 too, as on the home page (motto: in _data/schedule.yml).
 -->
 <html lang="en">
 <head>
@@ -324,6 +333,13 @@
   .readings .source { text-wrap: balance; }
   .readings.reading > p:not(.source) { text-wrap: pretty; }
   .readings.reading { font-size: 13.3pt; line-height: 1.46; }
+  /* the user's Christmas line (2026-12-24), in italics: at the foot of the front and right under
+     the schedule's heading; its + signs are set as upright crosses */
+  .panel .motto { font-style: italic; text-wrap: balance; }
+  .motto .nb { display: inline; white-space: nowrap; }
+  .motto .t { font-family: "Zapf Dingbats", "Apple Symbols"; font-style: normal; }
+  .schedule .motto { margin-top: 1.4mm; text-align: center; font-size: 10pt; line-height: 1.32; color: #2a3f66; }
+  .schedule .motto + .flourish { margin-top: 1.8mm; }
 </style>
 </head>
 <body>
@@ -408,7 +424,7 @@
     <h3 class="vocations-title">Vocations Retreat</h3>
     <p class="vocations">2027 Vocations Weekend<br>March 5–7, 2027<br>St. Michael’s Convent<br>Single young women:<br>juniors in high school to age 35<br><span class="web">cmri.org/vocations-weekend</span></p>
     <div class="closing">
-      <p class="resources">Please check the website for the latest updates, or view more resources at:<br>https://olmhtchurch.org</p>
+      <p class="resources motto">The best way to keep Christ in <span class="nb">Chris<span class="t">✝&#xFE0E;</span>mas</span><br>is to attend Christ’s <span class="nb"><span class="t">✝&#xFE0E;</span>rue</span> <span class="nb">Mass...<span class="t">✝&#xFE0E;</span></span></p>
     </div>
   </div>
 
@@ -420,11 +436,11 @@
   <div class="panel schedule">
     <span class="crown"><svg><use href="#cross"/></svg></span>
     <h2>Holy Latin Mass Schedule</h2>
+    <p class="motto">The best way to keep Christ in <span class="nb">Chris<span class="t">✝&#xFE0E;</span>mas</span><br>is to attend Christ’s <span class="nb"><span class="t">✝&#xFE0E;</span>rue</span> <span class="nb">Mass...<span class="t">✝&#xFE0E;</span></span></p>
     <svg class="flourish"><use href="#flourish"/></svg>
     <p class="note">At 8:00 AM, unless another time is given.<br>Confessions and Rosary 30 minutes before Holy&nbsp;Latin&nbsp;Mass.</p>
 
     <p class="priest">Rev. Father Brendan Hughes, CMRI</p>
-    <p class="mass"><span class="when">Thursday, December 24, 4:00 PM</span><br><span class="feast">Vigil of the Nativity of Our Lord Jesus Christ</span></p>
     <p class="mass"><span class="when">Friday, December 25, 6:00 AM</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Nativity of Our Lord Jesus Christ: First Mass</span><br><span class="after">No Confessions or Rosary before this Holy Latin Mass</span></p>
     <p class="mass"><span class="when">Friday, December 25, 8:00 AM</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Nativity of Our Lord Jesus Christ: Second Mass, at Dawn (St. Anastasia, M)</span><br><span class="after">Confessions and Rosary 7:30 AM</span><br><span class="after">Then Father will offer a Holy Latin Mass at 1:00 PM in San Antonio (Our Lady of Mount Carmel Chapel).</span></p>
     <p class="mass"><span class="when">Saturday, December 26, 4:00 PM</span><br><span class="feast">St. Stephen, Protomartyr</span><br><span class="after">Confessions and Rosary 3:30 PM</span></p>

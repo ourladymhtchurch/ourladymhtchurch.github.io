@@ -87,6 +87,7 @@
   font-size: 13px; letter-spacing: .12em; color: var(--brown); margin-bottom: 8px;
 }
 .next-mass__label { color: var(--alert); }   /* label: in schedule.yml, e.g. "UPDATE:" */
+.next-mass__motto { font-size: 16px; line-height: 1.45; color: var(--slate); margin-bottom: 10px; }   /* "motto" in schedule.yml; .motto in _home.scss */
 .next-mass__when { font-size: 19px; line-height: 1.35; color: var(--ink); }
 .next-mass__date { display: block; font-family: var(--font-display); font-weight: 600; font-size: 18px; }
 .next-mass__time { display: block; font-size: 30px; font-weight: 700; line-height: 1.2; color: var(--brown); margin-top: 2px; }

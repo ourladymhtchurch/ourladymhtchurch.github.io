@@ -68,6 +68,14 @@
 .alert svg { flex: none; width: 28px; height: 28px; margin-top: 1px; }
 .alert p + p { margin-top: 10px; }
 
+/* The line in italics under "Next Holy Latin Mass" and under the schedule's heading ("motto" in
+   _data/schedule.yml, since 2026-12-24); each + in it is drawn as a small upright cross */
+.motto { font-style: italic; text-wrap: balance; }
+:lang(ja) .motto { word-break: keep-all; }   /* a line breaks only where motto_ja has a space */
+.motto__word { white-space: nowrap; }
+.motto__cross { width: .5em; height: .8em; margin: 0 .06em; fill: currentColor; vertical-align: baseline; }
+.schedule-motto { max-width: 760px; margin: -16px auto 40px; text-align: center; font-size: 20px; line-height: 1.6; color: var(--slate); }
+
 .schedule-celebrant { font-size: 20px; font-weight: 700; color: var(--slate); margin-bottom: 16px; }
 .schedule { display: grid; gap: 24px; }
 @media (min-width: 768px) { .schedule { grid-template-columns: 1fr 1fr; } }

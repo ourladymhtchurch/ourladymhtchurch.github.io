@@ -14,6 +14,8 @@ feast_es, label_es, highlight_es, devotion title_es / url_es; "Father" becomes "
 {%- endcomment -%}
 {%- include lang.html -%}
 {%- assign masses = site.data.schedule.masses -%}
+{%- comment %} the line in italics under each "Next Holy Latin Mass" heading (since 2026-12-24) {% endcomment -%}
+{%- capture motto_line %}{% include motto.html class="next-mass__motto" %}{% endcapture -%}
 {%- capture maps_url %}https://www.google.com/maps/search/?api=1&query={{ site.chapel.address | url_encode }}{% endcapture -%}
 <aside class="next-mass" aria-label="{{ t.next_mass }}" data-next-mass>
   {%- for mass in masses %}
@@ -28,6 +30,7 @@ feast_es, label_es, highlight_es, devotion title_es / url_es; "Father" becomes "
   {%- endif %}
   <div class="next-mass__item" data-start="{{ starts }}"{% unless forloop.first %} hidden{% endunless %}>
     <p class="next-mass__eyebrow">{% if m_label %}<span class="next-mass__label">{{ m_label }}</span> {% endif %}{{ t.next_mass }}</p>
+    {{ motto_line }}
     {% if m_highlight %}<p class="next-mass__highlight">{{ m_highlight }}</p>{% endif %}
     <p class="next-mass__when"><span class="next-mass__date">{% if lang != "en" %}{% if mass[k_date] %}{{ mass[k_date] }}{% else %}{% include fecha.html date=mass.date %}{% endif %}{% else %}{{ mass.date }}{% endif %}</span> <span class="next-mass__time">{% include time.html time=mass.time %}</span></p>
     {% if m_feast %}<p class="next-mass__feast">{{ m_feast }}</p>{% endif %}
@@ -39,6 +42,7 @@ feast_es, label_es, highlight_es, devotion title_es / url_es; "Father" becomes "
   {%- endfor %}
   <div class="next-mass__item" data-next-mass-none{% if masses.size > 0 %} hidden{% endif %}>
     <p class="next-mass__eyebrow">{{ t.next_mass }}</p>
+    {{ motto_line }}
     <p class="next-mass__when">{{ t.being_updated }}</p>
     <p class="next-mass__meta">{{ t.please_call }} <a href="{{ site.chapel.phone_link }}">{{ site.chapel.phone }}</a> {{ site.chapel.phone_note }} {{ t.for_schedule }}</p>
   </div>

@@ -7,7 +7,8 @@ Mass's date_es), "Father" becomes "Padre", and a field's Spanish twin is shown w
 feast_es, highlight_es, note_es, devotion title_es / url_es, a sermon's title_es / text_es,
 confessions_rosary_es, notice_es, alert_es, and in bulletins: title_es, hymns_title_es and each
 hymn's title_es / subtitle_es. Without a twin the English shows. On the Spanish page the Spanish
-bulletin (lang: es) comes first (the user's choice, 2026-12-15). The same for any other language
+bulletin (lang: es) comes first (the user's choice, 2026-12-15). Under the heading, the line
+in italics is motto: in the same file (_includes/motto.html, since 2026-12-24). The same for any other language
 (lang.html): the Vietnamese page (vi/) reads the _vi twins, its words and date and time formats
 come from i18n.yml (vi:, with _includes/time.html), and the Vietnamese bulletin comes first.
 {%- endcomment -%}
@@ -16,6 +17,7 @@ come from i18n.yml (vi:, with _includes/time.html), and the Vietnamese bulletin 
 <section class="section" id="mass-schedule">
   <div class="container">
     <h2 class="section-title">{{ t.schedule_title }}</h2>
+    {% include motto.html class="schedule-motto" %}
     {% include alert.html %}
     {%- assign all_celebrant = site.data.schedule.celebrant %}{% for r in t.titles %}{% assign all_celebrant = all_celebrant | replace: r.from, r.to %}{% endfor %}
     {% if all_celebrant %}<p class="schedule-celebrant">{{ all_celebrant }}</p>{% endif %}
