@@ -99,20 +99,26 @@ bulletins:
     - title: "Boletín en español"
       lang: es
       url: https://drive.google.com/file/d/16hFj-t3OUwiwvFEKSGAWHrw0eczd9g5s/view
-    # The other two, when they are posted:
-    #   - title: "Bản tin tiếng Việt"      (lang: vi)
-    #   - title: "日本語の週報"             (lang: ja)
+    - title: "Bản tin tiếng Việt"
+      lang: vi
+      url: https://drive.google.com/file/d/1KtcbCoRNTdbVQqUBTSxG9TDPRX6QXApY/view
+    - title: "日本語の週報"
+      lang: ja
+      url: https://drive.google.com/file/d/1NoRmIG9nFWf1KpCyWlJ_ojKM0drPR93A/view
     # lang: marks a button's language. Vietnamese and Japanese bulletins (made from
     # _branding/bulletin-vi.html and bulletin-ja.html, lang: vi and ja) were here for a few
     # hours on 2026-12-12; the user had them taken off until a native speaker reviews them.
     # On 2026-12-14 the user said a Vietnamese speaker had reviewed and okayed the December 13
     # Vietnamese bulletin, and then the December 20 readings (from the one-page review sheet,
-    # _branding/bulletin-vi-review.html), so the December 20 Vietnamese bulletin is here.
-    # Add a week's Vietnamese bulletin only once its new text is reviewed. The Japanese
+    # _branding/bulletin-vi-review.html), so the December 20 Vietnamese bulletin was here.
+    # Add a week's Vietnamese bulletin only once its new text is reviewed, or when the user
+    # says to post it without one. The Japanese
     # bulletins are not reviewed yet, but on 2026-12-19 the user had the December 20 one added
     # ("You may add the Japanese December 20 bulletin to the bulletins box."), as the Japanese
     # pages were published that night before their review; a Japanese reviewer is being sought.
-    # The December 25 Vietnamese and Japanese ones have new readings that wait for a review.
+    # The December 25 Vietnamese and Japanese ones were added the night of 2026-12-24 at the
+    # user's request ("Commit and push the Vietnamese and Japanese bulletins to the website."),
+    # before a review of their new readings.
   # Recordings of the Sunday's two hymns, as buttons under the bulletins (since
   # 2026-12-12, the user's request): title, optional subtitle (a second line), url;
   # &nbsp; keeps word pairs together so the buttons wrap evenly on phones.
