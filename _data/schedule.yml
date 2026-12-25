@@ -73,16 +73,22 @@ confessions_rosary_vi: "Xưng tội và Kinh Mân Côi 30 phút trước Thánh 
 confessions_rosary_ja: "告解とロザリオは、ラテン語聖ミサの30分前です。"
 
 bulletins:
-  # Empty since 2026-12-23: the user had the December 20 bulletins taken off, so the whole
-  # box, the hymn button included, is hidden until "files" has entries again. For the next
-  # ones, write the day in title (and title_es, title_vi, title_ja), put the buttons in place
-  # of the [] below, and change "hymns" further down to that day's. The buttons:
-  #     - title: "Bulletin in English"
-  #       url: https://drive.google.com/file/d/<file ID>/view
-  #     - title: "Boletín en español"      (lang: es)
-  #     - title: "Bản tin tiếng Việt"      (lang: vi)
-  #     - title: "日本語の週報"             (lang: ja)
-  files: []
+  # With no entries in "files" (files: []) the whole box, the hymn button included, is hidden,
+  # as on 2026-12-23 and 24. For the next bulletins, change the day in title (and title_es,
+  # title_vi, title_ja) and the buttons' links, and "hymns" further down.
+  title: "The Nativity of Our Lord Jesus Christ, December 25, 2026"
+  title_es: "Natividad de Nuestro Señor Jesucristo, 25 de diciembre de 2026"
+  title_vi: "Lễ Chúa Giêsu Kitô Giáng Sinh, ngày 25 tháng 12 năm 2026"
+  title_ja: "我主イエズス・キリストの御降誕（2026年12月25日）"
+  files:
+    - title: "Bulletin in English"
+      url: https://drive.google.com/file/d/1rJFbexLuPtP05TKtu-bj2YpwAezR5UTh/view
+    - title: "Boletín en español"
+      lang: es
+      url: https://drive.google.com/file/d/1wHABg3uumcus7g8ZpTuOj-TnzbF5s6dF/view
+    # The other two, when they are posted:
+    #   - title: "Bản tin tiếng Việt"      (lang: vi)
+    #   - title: "日本語の週報"             (lang: ja)
     # lang: marks a button's language. Vietnamese and Japanese bulletins (made from
     # _branding/bulletin-vi.html and bulletin-ja.html, lang: vi and ja) were here for a few
     # hours on 2026-12-12; the user had them taken off until a native speaker reviews them.
@@ -93,6 +99,7 @@ bulletins:
     # bulletins are not reviewed yet, but on 2026-12-19 the user had the December 20 one added
     # ("You may add the Japanese December 20 bulletin to the bulletins box."), as the Japanese
     # pages were published that night before their review; a Japanese reviewer is being sought.
+    # The December 25 Vietnamese and Japanese ones have new readings that wait for a review.
   # Recordings of the Sunday's two hymns, as buttons under the bulletins (since
   # 2026-12-12, the user's request): title, optional subtitle (a second line), url;
   # &nbsp; keeps word pairs together so the buttons wrap evenly on phones.
@@ -104,16 +111,9 @@ bulletins:
   hymns_title_es: "Himno para este domingo"
   hymns_title_vi: "Thánh ca cho Chúa Nhật này"
   hymns_title_ja: "今主日の聖歌"
-  hymns:
-    - title: "Closing Hymn: Immaculate&nbsp;Mary"
-      subtitle: "The Sacred Heart Singers, December&nbsp;8,&nbsp;2026"
-      title_es: "Himno de Clausura: Immaculate&nbsp;Mary"
-      title_vi: "Ca Kết Lễ: Immaculate&nbsp;Mary"
-      title_ja: "閉祭の聖歌：Immaculate Mary"
-      subtitle_es: "Los Sacred Heart Singers, 8&nbsp;de&nbsp;diciembre&nbsp;de&nbsp;2026"
-      subtitle_vi: "Ca đoàn Sacred Heart Singers, ngày&nbsp;8 tháng&nbsp;12 năm&nbsp;2026"
-      subtitle_ja: "Sacred Heart Singers、2026年12月8日"
-      url: https://youtu.be/BOra_KwYt3Y?t=323
+  # None for December 25: "Immaculate Mary" (https://youtu.be/BOra_KwYt3Y?t=323, its words in all
+  # four languages in commit 68a180d) is not one of its hymns.
+  hymns: []
 
 notice: |
   On Sundays, after the Holy Latin Mass in Corpus Christi, Father travels to the new mission Our Lady of Mount Carmel Chapel (Nuestra Señora del Monte Carmelo Chapel) in San Antonio at the Candlewood Suites Airport to offer the Holy Latin Mass at 1 PM with Confessions at 12:30 PM. To confirm future dates and times, visit: [www.facebook.com/NSDMCC](https://www.facebook.com/NSDMCC) or email: <NSDMCC@proton.me>

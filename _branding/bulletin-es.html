@@ -48,11 +48,22 @@
   Tetrarcâ > Tetrarca, Judéa > Judea, Lysanias > Lisanias, Annás > Anás). Fr. Martin Marie
   Sentman and his cell phone; the schedule from December 20; the December 6 bulletin's picture, the sanctuary from behind the communion rail (see
   bulletin.html).
+
+  The Nativity of Our Lord Jesus Christ, December 25, 2026 (made 2026-12-21, in step
+  with bulletin.html, whose header gives the plan; since 2026-12-23 for the 8:00 AM Holy Latin
+  Mass alone): the Epistle, Hebrews 1:1-12, from the 1823 New Testament, pp. 315-316 (leaves
+  n318-n319, read from the scans: "Tu trono Dios" has no commas there); the Gospel, John
+  1:1-14, pp. 132-133, "Principio del santo Evangelio". Today's spelling (quando > cuando, qual
+  > cual, dixo > dijo, reyno > reino, Magestad > Majestad, comprehendiéron > comprendieron).
+  Fr. Brendan Hughes; the schedule from December 24, with schedule.yml's Spanish (feast_es,
+  confessions_rosary_es, note_es); and, as the Spanish website writes since 2026-12-19, "Santa
+  Misa en latín" with a small l and "Rvdo. P." for Rev. Father throughout. The hymns are
+  December 27's, in English as always (see bulletin.html), as is the picture.
 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Boletín, Cuarto Domingo de Adviento, 20 de diciembre de 2026</title>
+<title>Boletín, Natividad de Nuestro Señor Jesucristo, 25 de diciembre de 2026</title>
 <style>
   @page { size: 297mm 210mm; margin: 0; }
   :root {
@@ -260,6 +271,39 @@
   .schedule .priest { font-size: 11.2pt; margin: 3.6mm 0 1.2mm; padding-top: 3mm; }
   .schedule .mass { margin-bottom: 2mm; }
   .readings.reading { font-size: 13pt; line-height: 1.4; }
+  /* December 25, 2026, Christmas Day (made 2026-12-21; since 2026-12-23, the user's request, for
+     the 8:00 AM Holy Latin Mass alone): the San Antonio line under the Mass's times, the two
+     hymns of December 27, the Epistle in one column and the Gospel in the other */
+  .sheet { grid-template-rows: minmax(0, 1fr); }
+  .panel > * { flex-shrink: 0; }
+  .celebrant .sa { font-size: 8.6pt; font-weight: 400; margin-top: 0.8mm; line-height: 1.27; }
+  .celebrant .sa span { display: inline; font-size: inherit; margin: 0; color: inherit; }
+  .sunday { margin-top: 1.8mm; }
+  .sunday .holyday { margin-top: 1mm; }
+  .contact { margin-top: 1.6mm; font-size: 8.8pt; line-height: 1.28; }
+  .hymn { font-size: 9.2pt; line-height: 1.25; }  /* the two hymns with their refrains, as on December 27 */
+  .hymn h2 { font-size: 13.5pt; }
+  .hymn p { text-wrap: pretty; }
+  .hymn .hymn-source { text-wrap: balance; }
+  .closing { margin-top: auto; }
+  .hymn .vocations-title { margin-top: 0; }
+  .schedule .after { display: inline; }
+  .schedule, .schedule .note { font-size: 9.6pt; line-height: 1.27; }
+  .schedule .priest { margin: 2.6mm 0 1mm; padding-top: 2.2mm; }
+  .schedule .mass { margin-bottom: 1.8mm; }
+  .readings p + .head { break-before: column; margin-top: 0; }
+  .readings h2.big { font-size: 21pt; }
+  .readings .head .flourish { margin: 1mm auto 1.4mm; }
+  .readings .head .lesson { margin-bottom: 1.8mm; }
+  /* Spanish runs longer: smaller schedule and middle panel */
+  .schedule, .schedule .note { font-size: 9.1pt; line-height: 1.26; }
+  .schedule h2 { font-size: 15pt; }
+  .schedule .priest { font-size: 10.6pt; margin: 1.8mm 0 0.7mm; padding-top: 1.6mm; }
+  .celebrant .sa { font-size: 8.4pt; line-height: 1.26; }
+  .contact { font-size: 8.4pt; line-height: 1.26; }
+  .picture { width: 45mm; height: 45mm; }
+  .picture img { object-position: 50% 22%; }  /* the user's Christmas picture is upright: from the top of the mural to the altar steps */
+  .readings.reading { font-size: 10.2pt; line-height: 1.38; }
 </style>
 </head>
 <body>
@@ -314,10 +358,10 @@
     <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
     <p class="chapel-info">Capilla Católica Romana Tradicional<span class="lines"><br>4421 Carroll Lane, Corpus Christi, TX 78411, USA<br>teléfono: 361-857-6279 (MARY)<br>correo electrónico: info@olmhtchurch.org</span></p>
     <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
-    <div class="picture"><img src="../../Church%20Photos/high-altar-fr-netzel-elevation-2026-12-06.jpg" alt=""></div>
-    <p class="sunday">20 de diciembre:<br>Cuarto Domingo de Adviento</p>
-    <p class="celebrant">Rev. Padre Martin Marie Sentman, CMRI<span class="cell">Celular: (208) 661-3973</span><span>Santa Misa en Latín 8:00 AM<br>Confesiones y Rosario 7:30 AM</span></p>
-    <p class="contact">En cuanto al Catecismo o a recibir los Sacramentos, para usted o su familia, por favor comuníquese con el Padre. Además, a menos que haya estado asistiendo exclusivamente a la Santa Misa Tridentina en Latín, debe abstenerse de recibir la Sagrada Comunión hasta que haya tenido la oportunidad de reunirse con el Padre.</p>
+    <div class="picture"><img src="../../Church%20Photos/christmas-2026-12-24.jpg" alt=""></div>
+    <p class="sunday">Viernes 25 de diciembre:<br>Natividad de Nuestro Señor Jesucristo<span class="holyday">Día de precepto</span></p>
+    <p class="celebrant">Rvdo. P. Brendan Hughes, CMRI<span class="cell">Celular: (509) 714-8366</span><span>Santa Misa en latín 8:00 AM<br>Confesiones y rosario 7:30 AM</span><span class="sa">Después, el Padre ofrecerá una Santa Misa en latín a la 1:00 PM en San Antonio (Our Lady of Mount Carmel Chapel).</span></p>
+    <p class="contact">En cuanto al Catecismo o a recibir los Sacramentos, para usted o su familia, por favor comuníquese con el Padre. Además, a menos que haya estado asistiendo exclusivamente a la Santa Misa Tridentina en latín, debe abstenerse de recibir la Sagrada Comunión hasta que haya tenido la oportunidad de reunirse con el Padre.</p>
     <div class="devotion">
       <svg class="flourish"><use href="#flourish"/></svg>
       <p>La familia que reza unida el Rosario diario, permanece unida. Lleve siempre el Escapulario Café, que el Papa Pío&nbsp;XII (1950) llamó “señal y prenda de la protección de la Madre de&nbsp;Dios”&nbsp;<span class="cite">(p.&nbsp;390)</span>.</p>
@@ -327,18 +371,19 @@
 
   <div class="panel hymn">
     <span class="crown"><svg><use href="#cross"/></svg></span>
-    <h2>Himno de Apertura:<br><span lang="en">O Come, O Come, Emmanuel!</span></h2>
+    <h2>Himno de Apertura:<br><span lang="en">O Come, All Ye Faithful</span></h2>
     <svg class="flourish"><use href="#flourish"/></svg>
-    <p lang="en">O come, O come, Emmanuel! And ransom captive Israel, That mourns in lonely exile here, Until the Son of God appear.</p>
-    <p lang="en" class="chorus">Rejoice! Rejoice! O Israel! To thee shall come Emmanuel.</p>
-    <p lang="en">O come Thou Rod of Jesse, free Thine own from Satan’s tyranny; From depths of hell Thy people save, And give them vict’ry o’er the grave.</p>
-    <p lang="en">O come, Thou Day-Spring, come and cheer Our spirits by Thine Advent here, Disperse the gloomy clouds of night, And death’s dark shadows put to flight.</p>
-    <p lang="en">O come, O come, Thou Lord of Might, Who to Thy tribes on Sinai’s height, In ancient times didst give the law, In cloud, and majesty and awe.</p>
-    <p class="hymn-source"><span lang="en">The St. Gregory Hymnal</span> (1920), n.º 2, trad. J. M. Neale.</p>
-    <h2 class="gap">Himno de Clausura:<br>Immaculate Mary</h2>
+    <p lang="en">O&nbsp;come, all ye faithful, Joyful and triumphant, O&nbsp;come ye, O&nbsp;come ye to Bethlehem. Come and adore Him, Born the King of angels;</p>
+    <p lang="en" class="chorus">O&nbsp;come, let us adore Him, O&nbsp;come, let us adore Him, O&nbsp;come, let us adore Him, Christ the Lord.</p>
+    <p lang="en">God of God, Light of Light, Lo, He abhors not the Virgin’s womb. Very God, begotten, not created; <i>O&nbsp;come…</i></p>
+    <p lang="en">Sing, choirs of angels, Sing in exultation, Sing, all ye citizens of Heav’n above: Glory to God, in the highest; <i>O&nbsp;come…</i></p>
+    <p class="hymn-source"><span lang="en">The St. Gregory Hymnal</span> (1920), n.º&nbsp;4.</p>
+    <h2 class="gap">Himno de Clausura:<br><span lang="en">Angels We Have Heard on High</span></h2>
     <svg class="flourish"><use href="#flourish"/></svg>
-    <p lang="en">Immaculate Mary, your praises we sing. You reign now in Heaven with Jesus our King. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
-    <p lang="en">In Heaven the blessed your glory proclaim; On earth we your children invoke your sweet name. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
+    <p lang="en">Angels we have heard on high, Sweetly singing o’er our plains, And the mountains in reply Echoing their joyous strains.</p>
+    <p lang="en" class="chorus">Gloria in excelsis Deo! Gloria in excelsis Deo!</p>
+    <p lang="en">Come to Bethlehem, and see Him Whose birth the angels sing; Come, adore on bended knee Christ the Lord, the new-born King. <i>Gloria…</i></p>
+    <p class="hymn-source"><span lang="en">The St. Gregory Hymnal</span> (1920), n.º&nbsp;7; estribillo, <span lang="en">American Catholic Hymnal</span> (1913), n.º&nbsp;9.</p>
     <svg class="flourish"><use href="#flourish"/></svg>
     <h3 class="vocations-title">Retiro Vocacional</h3>
     <p class="vocations">Fin de Semana Vocacional 2027<br>5–7 de marzo de 2027<br><span lang="en">St. Michael’s Convent</span><br>Jóvenes solteras: desde el tercer año de preparatoria (<span lang="en">junior</span>) hasta los 35 años<br><span class="web">cmri.org/vocations-weekend</span></p>
@@ -355,25 +400,20 @@
 
   <div class="panel schedule">
     <span class="crown"><svg><use href="#cross"/></svg></span>
-    <h2>Horario de la Santa<br>Misa en Latín</h2>
+    <h2>Horario de la Santa<br>Misa en latín</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
-    <p class="note">A las 8:00 AM, excepto el <span class="nowrap">jueves 24 de diciembre, a las 4:00 PM.</span><br>Confesiones y Rosario 30 minutos antes de la Santa&nbsp;Misa&nbsp;en&nbsp;Latín.</p>
-
-    <p class="priest">Rev. Padre Martin Marie Sentman, CMRI</p>
-    <p class="mass"><span class="when">Domingo 20 de diciembre</span><br><span class="feast">Cuarto Domingo de Adviento (Santo Domingo de Silos, Abad)</span></p>
-
-    <p class="priest">Rev. Padre Brendan Hughes, CMRI</p>
+    <p class="note">A las 8:00 AM, salvo que se indique otra hora.<br>Confesiones y rosario 30 minutos antes de la Santa&nbsp;Misa&nbsp;en&nbsp;latín.</p>
+    <p class="priest">Rvdo. P. Brendan Hughes, CMRI</p>
     <p class="mass"><span class="when">Jueves 24 de diciembre, 4:00 PM</span><br><span class="feast">Vigilia de la Natividad de Nuestro Señor Jesucristo</span></p>
-    <p class="mass"><span class="when">Viernes 25 de diciembre</span><span class="holyday">Día de precepto</span><br><span class="feast">Natividad de Nuestro Señor Jesucristo (Santa Anastasia, Mártir)</span></p>
-    <p class="mass"><span class="when">Sábado 26 de diciembre</span><br><span class="feast">San Esteban, Protomártir</span></p>
+    <p class="mass"><span class="when">Viernes 25 de diciembre, 6:00 AM</span><span class="holyday">Día de precepto</span><br><span class="feast">Natividad de Nuestro Señor Jesucristo: Misa de la Aurora (Santa Anastasia, Mártir)</span><br><span class="after">No hay confesiones ni rosario antes de esta Santa Misa en latín</span></p>
+    <p class="mass"><span class="when">Viernes 25 de diciembre, 8:00 AM</span><span class="holyday">Día de precepto</span><br><span class="feast">Natividad de Nuestro Señor Jesucristo: Misa del Día</span><br><span class="after">Confesiones y rosario 7:30 AM</span><br><span class="after">Después, el Padre ofrecerá una Santa Misa en latín a la 1:00 PM en San Antonio (Our Lady of Mount Carmel Chapel).</span></p>
+    <p class="mass"><span class="when">Sábado 26 de diciembre, 4:00 PM</span><br><span class="feast">San Esteban, Protomártir</span><br><span class="after">Confesiones y rosario 3:30 PM</span></p>
     <p class="mass"><span class="when">Domingo 27 de diciembre</span><br><span class="feast">San Juan, Apóstol y Evangelista</span></p>
-
-    <p class="priest">Rev. Padre Adam Joseph Craig, CMRI</p>
-    <p class="mass"><span class="when">Viernes 1 de enero de 2027</span><span class="holyday">Día de precepto</span><br><span class="feast">Circuncisión de Nuestro Señor</span><br><span class="after">Después de la Santa Misa: Adoración y Bendición con el Santísimo Sacramento.</span></p>
-    <p class="mass"><span class="when">Sábado 2 de enero</span><br><span class="feast">Santísima Virgen María en sábado (San Gaspar del Búfalo, Confesor)</span><br><span class="devotion-line">Devoción de los Primeros Sábados al Inmaculado Corazón de María</span></p>
+    <p class="priest">Rvdo. P. Adam Joseph Craig, CMRI</p>
+    <p class="mass"><span class="when">Viernes 1 de enero de 2027</span><span class="holyday">Día de precepto</span><br><span class="feast">Circuncisión de Nuestro Señor</span><br><span class="after">Después de la Santa Misa en latín: Adoración y Bendición con el Santísimo Sacramento.</span></p>
+    <p class="mass"><span class="when">Sábado 2 de enero</span><br><span class="feast">Santísima Virgen María en sábado (San Gaspar del Búfalo, Confesor)</span><br><span class="devotion-line">Devoción de los primeros sábados al Inmaculado Corazón de María</span></p>
     <p class="mass"><span class="when">Domingo 3 de enero</span><br><span class="feast">Santísimo Nombre de Jesús (Santa Genoveva, Virgen)</span></p>
   </div>
-
   <div class="panel"><span class="crown"><svg><use href="#cross"/></svg></span></div>
   <div class="panel"><span class="crown"><svg><use href="#cross"/></svg></span></div>
 
@@ -381,17 +421,17 @@
     <div class="head">
       <h2 class="big">La Epístola</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">1 Corintios 4, 1–5</p>
-      <p class="lesson">Lección de la Epístola del bienaventurado Pablo Apóstol a los Corintios.</p>
+      <p class="ref">Hebreos 1, 1–12</p>
+      <p class="lesson">Lección de la Epístola del bienaventurado Pablo Apóstol a los Hebreos.</p>
     </div>
-    <p>Hermanos: Así nos tenga el hombre, como Ministros de Cristo, y dispensadores de los misterios de Dios. Ahora lo que se requiere en los dispensadores es, que cada cual sea hallado fiel. En cuanto a mí poco me importa ser juzgado de vosotros, o de humano día; pues ni aun yo me juzgo a mí mismo. Porque de nada me arguye la conciencia; mas no por eso soy justificado; pues el que me juzga, es el Señor. Por lo cual no juzguéis antes de tiempo, hasta que venga el Señor; el cual aclarará aun las cosas escondidas de las tinieblas, y manifestará los designios de los corazones; y entonces cada uno tendrá de Dios la alabanza.</p>
+    <p>Habiendo hablado Dios muchas veces, y en muchas maneras a los padres en otro tiempo por los Profetas, últimamente en estos días nos ha hablado por el Hijo, al cual constituyó heredero de todo, por quien hizo también los siglos: el cual siendo el resplandor de la gloria, y la figura de su substancia, y sustentándolo todo con la palabra de su virtud, habiendo hecho la purificación de los pecados, está sentado a la diestra de la Majestad en las alturas: hecho tanto más excelente que los Ángeles, cuanto heredó más excelente nombre que ellos. ¿Porque a quién de los Ángeles dijo jamás: Tú eres mi Hijo, yo hoy te he engendrado? Y otra vez: ¿Yo le seré a él Padre, y él me será a mí Hijo? Y otra vez cuando introduce al Primogénito en la redondez de la tierra, dice: Y adórenle todos los Ángeles de Dios. Asimismo sobre los Ángeles dice: El que hace a sus Ángeles espíritus, y a sus Ministros llama de fuego. Mas al Hijo: Tu trono, Dios, en el siglo del siglo; vara de equidad, la vara de tu reino. Tú has amado la justicia, y has aborrecido la maldad; por eso te ungió Dios, el Dios tuyo, con óleo de alegría sobre tus compañeros. Y: Tú, Señor, en el principio fundaste la tierra; y obras de tus manos son los cielos: Ellos perecerán, mas tú permanecerás, y todos se envejecerán como vestidura: Y los mudarás como un manto, y serán mudados; mas tú el mismo eres, y tus años no menguarán.</p>
     <div class="head">
       <h2 class="big">El Evangelio</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">San Lucas 3, 1–6</p>
-      <p class="lesson">✠ Continuación del santo Evangelio según San Lucas.</p>
+      <p class="ref">San Juan 1, 1–14</p>
+      <p class="lesson">✠ Principio del santo Evangelio según San Juan.</p>
     </div>
-    <p>En el año décimo quinto del imperio de Tiberio César, siendo Poncio Pilato Gobernador de la Judea, y Herodes Tetrarca de Galilea, y su hermano Felipe Tetrarca de Iturea, y de la provincia de Traconite, y Lisanias Tetrarca de Abilina, siendo Príncipes de los Sacerdotes Anás y Caifás, vino palabra del Señor sobre Juan, hijo de Zacarías, en el desierto. Y vino por toda la región del Jordán, predicando bautismo de penitencia para remisión de pecados, como está escrito en el libro de las palabras de Isaías Profeta: Voz del que clama en el desierto: Aparejad el camino del Señor; haced derechas sus sendas: Todo valle se henchirá; y todo monte y collado será abajado; y lo torcido será enderezado; y los caminos fragosos allanados: Y verá toda carne la salud de Dios.</p>
+    <p>En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios. Este era en el principio con Dios. Todas las cosas fueron hechas por él; y nada de lo que fue hecho, se hizo sin él. En él estaba la vida, y la vida era la luz de los hombres: Y la luz en las tinieblas resplandece; mas las tinieblas no la comprendieron. Fue un hombre enviado de Dios, que tenía por nombre Juan. Este vino en testimonio, para dar testimonio de la luz, para que creyesen todos por él. No era él la luz, sino para que diese testimonio de la luz. Era la luz verdadera, que alumbra a todo hombre, que viene a este mundo. En el mundo estaba, y el mundo por él fue hecho, y no le conoció el mundo. A lo suyo vino, y los suyos no le recibieron. Mas a cuantos le recibieron, les dio poder de ser hechos hijos de Dios, a aquellos que creen en su nombre: Los cuales son nacidos no de sangres, ni de voluntad de carne, ni de voluntad de varón, mas de Dios. <i>Y el Verbo fue hecho carne,</i> y habitó entre nosotros; y vimos la gloria de él, gloria como de Unigénito del Padre, lleno de gracia y de verdad.</p>
     <p class="source">La Epístola y el Evangelio: traducción de la Vulgata por Felipe Scío de San Miguel, con la ortografía actual.</p>
   </div>
 

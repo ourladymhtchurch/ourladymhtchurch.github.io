@@ -57,11 +57,35 @@
   Missal's "Anno quintodécimo"); Fr. Martin Marie Sentman and his cell phone (priests: in
   _data/schedule.yml); the schedule from December 20 through January 3, 2027 (three priests);
   the hymns as on December 13, and the December 6 bulletin's picture (above).
+
+  The Nativity of Our Lord Jesus Christ, Friday, December 25, 2026, a Holy Day of Obligation
+  (made 2026-12-21 by the scheduled task the user set up on 2026-12-19, in all four
+  languages; it had both of the day's Holy Latin Masses and their four readings until
+  2026-12-23, when the user asked, "Update the latest bulletins to 8 AM, December 25"): the
+  8:00 AM Holy Latin Mass (the Mass during the Day) with Confessions and Rosary at 7:30 AM,
+  Fr. Brendan Hughes and his cell phone (priests: in _data/schedule.yml), and his 1:00 PM Holy
+  Latin Mass in San Antonio (schedule.yml's note); the Epistle, Hebrews 1:1-12, printed pp.
+  144-145 (PDF pages 145-146), and the Gospel, John 1:1-14, which the Missal sends to the Last
+  Gospel, printed pp. 794-795 (PDF 793-794: "The beginning of the holy Gospel according to St.
+  John", "And the Word was made flesh" in italics as printed), word for word from the Lasance
+  missal, each in its own panel. The schedule, from the December 24 Vigil, still lists the
+  6:00 AM Mass at Dawn, as the website does. The hymns are the
+  same two as on the December 27 bulletins (the user, 2026-12-24: "Use the same two"): Opening
+  Hymn, "O Come, All Ye Faithful", The St. Gregory Hymnal, No. 4 (archive.org
+  stgregoryhymnalc00montuoft, leaves n22-n23), its "Traditional Text in Italics", three verses;
+  Closing Hymn, "Angels We Have Heard on High", No. 7 (leaf n27), verses 1 and 3 of its four,
+  with the refrain, "Gloria in excelsis Deo" twice, from the American Catholic Hymnal (1913),
+  No. 9, p. 47 (archive.org americancatholi00mari, leaf n50); all checked against pictures of
+  those pages. bulletin-2026-12-27.html says more. The picture is the user's, sent on
+  Christmas Eve: the sanctuary decorated for Christmas, ../../Church Photos/christmas-2026-12-24.jpg
+  (1500 x 2000, also the website's hero since that night), in the square frame with
+  object-position 50% 22%: the whole mural, the altar with the Infant Jesus at the foot of the
+  crucifix, the statues and the poinsettias, down to the altar steps.
 -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Bulletin, Fourth Sunday of Advent, December 20, 2026</title>
+<title>Bulletin, the Nativity of Our Lord Jesus Christ, December 25, 2026</title>
 <style>
   @page { size: 297mm 210mm; margin: 0; }
   :root {
@@ -264,6 +288,33 @@
   .schedule .priest { font-size: 11.6pt; margin: 3.6mm 0 1.2mm; padding-top: 3mm; }
   .schedule .mass { margin-bottom: 2.6mm; }
   .readings.reading { font-size: 12.6pt; line-height: 1.42; }
+  /* December 25, 2026, Christmas Day (made 2026-12-21; since 2026-12-23, the user's request, for
+     the 8:00 AM Holy Latin Mass alone): the San Antonio line under the Mass's times, the two
+     hymns of December 27, the Epistle in one column and the Gospel in the other */
+  .sheet { grid-template-rows: minmax(0, 1fr); }
+  .panel > * { flex-shrink: 0; }
+  .celebrant .sa { font-size: 8.6pt; font-weight: 400; margin-top: 0.8mm; line-height: 1.27; }
+  .celebrant .sa span { display: inline; font-size: inherit; margin: 0; color: inherit; }
+  .sunday { margin-top: 1.8mm; }
+  .sunday .holyday { margin-top: 1mm; }
+  .contact { margin-top: 1.6mm; font-size: 8.8pt; line-height: 1.28; }
+  .hymn { font-size: 9.6pt; line-height: 1.27; }  /* the two hymns with their refrains, as on December 27 */
+  .hymn h2 { font-size: 14pt; }
+  .hymn p { text-wrap: pretty; }
+  .hymn .hymn-source { text-wrap: balance; }
+  .closing { margin-top: auto; }
+  .hymn .vocations-title { margin-top: 0; }
+  .schedule .after { display: inline; }
+  .schedule, .schedule .note { font-size: 9.6pt; line-height: 1.27; }
+  .schedule .priest { margin: 2.6mm 0 1mm; padding-top: 2.2mm; }
+  .schedule .mass { margin-bottom: 1.8mm; }
+  .readings p + .head { break-before: column; margin-top: 0; }
+  .readings h2.big { font-size: 21pt; }
+  .readings .head .flourish { margin: 1mm auto 1.4mm; }
+  .readings .head .lesson { margin-bottom: 1.8mm; }
+  .picture { width: 43mm; height: 43mm; }
+  .picture img { object-position: 50% 22%; }  /* the user's Christmas picture is upright: from the top of the mural to the altar steps */
+  .readings.reading { font-size: 10pt; line-height: 1.37; }
 </style>
 </head>
 <body>
@@ -318,9 +369,9 @@
     <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
     <p class="chapel-info">A Traditional Roman Catholic Chapel<span class="lines"><br>4421 Carroll Lane, Corpus Christi, TX 78411, USA<br>phone: 361-857-6279 (MARY)<br>email: info@olmhtchurch.org</span></p>
     <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
-    <div class="picture"><img src="../../Church%20Photos/high-altar-fr-netzel-elevation-2026-12-06.jpg" alt=""></div>
-    <p class="sunday">December 20<sup>th</sup>:<br>The Fourth Sunday of Advent</p>
-    <p class="celebrant">Rev. Father Martin Marie Sentman, CMRI<span class="cell">Cell phone: (208) 661-3973</span><span>Holy Latin Mass 8:00 AM<br>Confessions and Rosary 7:30 AM</span></p>
+    <div class="picture"><img src="../../Church%20Photos/christmas-2026-12-24.jpg" alt=""></div>
+    <p class="sunday">Friday, December 25<sup>th</sup>:<br>The Nativity of Our Lord Jesus Christ<span class="holyday">Holy Day of Obligation</span></p>
+    <p class="celebrant">Rev. Father Brendan Hughes, CMRI<span class="cell">Cell phone: (509) 714-8366</span><span>Holy Latin Mass 8:00 AM<br>Confessions and Rosary 7:30 AM</span><span class="sa">Then Father will offer a Holy Latin Mass at 1:00 PM in San Antonio (Our Lady of Mount Carmel Chapel).</span></p>
     <p class="contact">Concerning Catechism or receiving the Sacraments for yourself or your family, please contact Father. Also, unless you have been attending the Tridentine Holy Latin Mass exclusively, you should refrain from receiving Holy Communion until you have had an opportunity to meet with Father.</p>
     <div class="devotion">
       <svg class="flourish"><use href="#flourish"/></svg>
@@ -331,18 +382,19 @@
 
   <div class="panel hymn">
     <span class="crown"><svg><use href="#cross"/></svg></span>
-    <h2>Opening Hymn:<br>O Come, O Come, Emmanuel!</h2>
+    <h2>Opening Hymn:<br>O Come, All Ye Faithful</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
-    <p>O come, O come, Emmanuel! And ransom captive Israel, That mourns in lonely exile here, Until the Son of God appear.</p>
-    <p class="chorus">Rejoice! Rejoice! O Israel! To thee shall come Emmanuel.</p>
-    <p>O come Thou Rod of Jesse, free Thine own from Satan’s tyranny; From depths of hell Thy people save, And give them vict’ry o’er the grave.</p>
-    <p>O come, Thou Day-Spring, come and cheer Our spirits by Thine Advent here, Disperse the gloomy clouds of night, And death’s dark shadows put to flight.</p>
-    <p>O come, O come, Thou Lord of Might, Who to Thy tribes on Sinai’s height, In ancient times didst give the law, In cloud, and majesty and awe.</p>
-    <p class="hymn-source">The St. Gregory Hymnal (1920), No. 2, tr. J. M. Neale.</p>
-    <h2 class="gap">Closing Hymn<br>Immaculate Mary</h2>
+    <p>O&nbsp;come, all ye faithful, Joyful and triumphant, O&nbsp;come ye, O&nbsp;come ye to Bethlehem. Come and adore Him, Born the King of angels;</p>
+    <p class="chorus">O&nbsp;come, let us adore Him, O&nbsp;come, let us adore Him, O&nbsp;come, let us adore Him, Christ the Lord.</p>
+    <p>God of God, Light of Light, Lo, He abhors not the Virgin’s womb. Very God, begotten, not created; <i>O&nbsp;come…</i></p>
+    <p>Sing, choirs of angels, Sing in exultation, Sing, all ye citizens of Heav’n above: Glory to God, in the highest; <i>O&nbsp;come…</i></p>
+    <p class="hymn-source">The St. Gregory Hymnal (1920), No.&nbsp;4.</p>
+    <h2 class="gap">Closing Hymn:<br>Angels We Have Heard on High</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
-    <p>Immaculate Mary, your praises we sing. You reign now in Heaven with Jesus our King. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
-    <p>In Heaven the blessed your glory proclaim; On earth we your children invoke your sweet name. Ave, Ave, Ave, Maria! Ave, Ave, Ave, Maria!</p>
+    <p>Angels we have heard on high, Sweetly singing o’er our plains, And the mountains in reply Echoing their joyous strains.</p>
+    <p class="chorus">Gloria in excelsis Deo! Gloria in excelsis Deo!</p>
+    <p>Come to Bethlehem, and see Him Whose birth the angels sing; Come, adore on bended knee Christ the Lord, the new-born King. <i>Gloria…</i></p>
+    <p class="hymn-source">The St. Gregory Hymnal (1920), No.&nbsp;7; refrain, American Catholic Hymnal (1913), No.&nbsp;9.</p>
     <svg class="flourish"><use href="#flourish"/></svg>
     <h3 class="vocations-title">Vocations Retreat</h3>
     <p class="vocations">2027 Vocations Weekend<br>March 5–7, 2027<br>St. Michael’s Convent<br>Single young women:<br>juniors in high school to age 35<br><span class="web">cmri.org/vocations-weekend</span></p>
@@ -360,15 +412,13 @@
     <span class="crown"><svg><use href="#cross"/></svg></span>
     <h2>Holy Latin Mass Schedule</h2>
     <svg class="flourish"><use href="#flourish"/></svg>
-    <p class="note">At 8:00 AM, except <span class="nowrap">Thursday, December 24, at 4:00 PM.</span><br>Confessions and Rosary 30 minutes before Holy&nbsp;Latin&nbsp;Mass.</p>
-
-    <p class="priest">Rev. Father Martin Marie Sentman, CMRI</p>
-    <p class="mass"><span class="when">Sunday, December 20</span><br><span class="feast">Fourth Sunday of Advent (St. Dominic of Silos, Ab)</span></p>
+    <p class="note">At 8:00 AM, unless another time is given.<br>Confessions and Rosary 30 minutes before Holy&nbsp;Latin&nbsp;Mass.</p>
 
     <p class="priest">Rev. Father Brendan Hughes, CMRI</p>
     <p class="mass"><span class="when">Thursday, December 24, 4:00 PM</span><br><span class="feast">Vigil of the Nativity of Our Lord Jesus Christ</span></p>
-    <p class="mass"><span class="when">Friday, December 25</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Nativity of Our Lord Jesus Christ (St. Anastasia, M)</span></p>
-    <p class="mass"><span class="when">Saturday, December 26</span><br><span class="feast">St. Stephen, Protomartyr</span></p>
+    <p class="mass"><span class="when">Friday, December 25, 6:00 AM</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Nativity of Our Lord Jesus Christ: Mass at Dawn (St. Anastasia, M)</span><br><span class="after">No Confessions or Rosary before this Holy Latin Mass</span></p>
+    <p class="mass"><span class="when">Friday, December 25, 8:00 AM</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Nativity of Our Lord Jesus Christ: Mass during the Day</span><br><span class="after">Confessions and Rosary 7:30 AM</span><br><span class="after">Then Father will offer a Holy Latin Mass at 1:00 PM in San Antonio (Our Lady of Mount Carmel Chapel).</span></p>
+    <p class="mass"><span class="when">Saturday, December 26, 4:00 PM</span><br><span class="feast">St. Stephen, Protomartyr</span><br><span class="after">Confessions and Rosary 3:30 PM</span></p>
     <p class="mass"><span class="when">Sunday, December 27</span><br><span class="feast">St. John, Apostle and Evangelist</span></p>
 
     <p class="priest">Rev. Father Adam Joseph Craig, CMRI</p>
@@ -384,17 +434,17 @@
     <div class="head">
       <h2 class="big">The Epistle</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">1 Corinthians 4:1–5</p>
-      <p class="lesson">Lesson from the Epistle of blessed Paul the Apostle to the Corinthians.</p>
+      <p class="ref">Hebrews 1:1–12</p>
+      <p class="lesson">Lesson from the Epistle of blessed Paul the Apostle to the Hebrews.</p>
     </div>
-    <p>Brethren, let a man so account of us as of the ministers of Christ, and the dispensers of the mysteries of God. Here now it is required among the dispensers, that a man be found faithful. But to me it is a very small thing to be judged by you, or by man’s day: but neither do I judge my own self. For I am not conscious to myself of any thing, yet am I not hereby justified: but He that judgeth me is the Lord. Therefore judge not before the time, until the Lord come; Who both will bring to light the hidden things of darkness, and will make manifest the counsels of the hearts: and then shall every man have praise from God.</p>
+    <p>God, Who diversely and many ways spoke in times past to the fathers by the prophets, last of all, in these days hath spoken to us, by His Son, Whom He hath appointed heir of all things, by Whom also He made the world. Who being the brightness of His glory, and the figure of His substance, and upholding all things by the word of His power, making purgation of sins, sitteth on the right hand of the majesty on high; being made so much better than the angels, as He hath inherited a more excellent name than they. For to which of the angels hath He said at any time: Thou art My Son, to-day have I begotten Thee? And again: I will be to Him a father, and He shall be to Me a son? And again, when He bringeth in the first-begotten into the world, He saith, And let all the angels of God adore Him. And to the angels indeed He saith, He that maketh His angels spirits, and His ministers a flame of fire. But to the Son: Thy throne, O God, is for ever and ever; a scepter of justice is the scepter of Thy kingdom. Thou hast loved justice, and hated iniquity; therefore God, Thy God, hath anointed Thee with the oil of gladness above Thy fellows. And: Thou in the beginning, O Lord, didst found the earth; and the works of Thy hands are the heavens. They shall perish, but Thou shalt continue: and they shall all grow old as a garment; and as a vesture shalt Thou change them, and they shall be changed; but Thou art the self-same, and Thy years shall not fail.</p>
     <div class="head">
       <h2 class="big">The Gospel</h2>
       <svg class="flourish"><use href="#flourish"/></svg>
-      <p class="ref">Luke 3:1–6</p>
-      <p class="lesson">✠ Continuation of the holy Gospel according to St. Luke.</p>
+      <p class="ref">John 1:1–14</p>
+      <p class="lesson">✠ The beginning of the holy Gospel according to St. John.</p>
     </div>
-    <p>In the fifteenth year of the reign of Tiberius Cæsar, Pontius Pilate being governor of Judea, and Herod being tetrarch of Galilee, and Philip his brother tetrarch of Iturea and the country of Trachonitis, and Lysanias tetrarch of Abilina, under the high priests Annas and Caiphas; the word of the Lord came to John the son of Zachary, in the desert. And he came into all the country about the Jordan, preaching the baptism of penance for the remission of sins; as it is written in the book of the sayings of Isaias the prophet: A voice of one crying in the wilderness: Prepare ye the way of the Lord, make straight His paths. Every valley shall be filled; and every mountain and hill shall be brought low: the crooked shall be made straight, and the rough ways plain: and all flesh shall see the salvation of God.</p>
+    <p>In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made by Him, and without Him was made nothing that was made. In Him was life, and the life was the light of men: and the light shineth in darkness, and the darkness did not comprehend it. There was a man sent from God, whose name was John. This man came for a witness to give testimony of the light, that all men might believe through him. He was not the light, but was to give testimony of the light. That was the true light which enlighteneth every man that cometh into this world. He was in the world, and the world was made by Him, and the world knew Him not. He came unto His own, and His own received Him not. But as many as received Him, to them He gave power to become the sons of God: to them that believe in His name: who are born, not of blood, nor of the will of the flesh, nor of the will of man, but of God. <i>And the Word was made flesh,</i> and dwelt among us, and we saw His glory, the glory as of the only-begotten of the Father, full of grace and truth.</p>
     <p class="source">The Epistle and Gospel: The New Roman Missal, Rev. F. X. Lasance (1937).</p>
   </div>
 
