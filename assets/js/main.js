@@ -199,7 +199,8 @@
      pause lasts for that visit only (sessionStorage, since 2026-12-11, the user's request that
      it play whenever someone enters the page; until then it was kept for later visits too, in
      localStorage, which is cleared here). It pauses when a video starts, and picks up where it
-     was when the visitor comes back to the home page. */
+     was when the visitor comes back to the home page, with the Back button too (since
+     2026-12-25: a browser may show the page again just as it was left, its music stopped). */
   var musicToggle = document.querySelector('[data-music-toggle]');
   if (musicToggle) {
     var PAUSED_KEY = 'olmht-music-paused', TIME_KEY = 'olmht-music-time';
@@ -272,9 +273,12 @@
       store('sessionStorage', TIME_KEY, music.currentTime > 0 ? music.currentTime + ' ' + music.src : null);
     });
 
-    if (read('sessionStorage', PAUSED_KEY) !== '1') {
+    var begin = function () {
+      if (read('sessionStorage', PAUSED_KEY) === '1') return;
       gestures.forEach(function (type) { document.addEventListener(type, onFirstGesture, true); });
       start().then(stopWaiting, function () {});
-    }
+    };
+    begin();
+    window.addEventListener('pageshow', function (e) { if (e.persisted && music.paused) begin(); });
   }
 })();

@@ -21,13 +21,17 @@
 # music and the credit off.
 # ---------------------------------------------------------------------------
 
-# Since 2026-12-08 (the user's request): the Sacred Heart Singers at the Holy Latin Mass for the
-# Feast of the Immaculate Conception (YouTube BOra_KwYt3Y). From 2026-12-07 until then: their
+# Since 2026-12-25 (the user's request): the Sacred Heart Singers at the second Holy Latin Mass
+# of Christmas Day (YouTube 6BkcPklUx1w). The page's copy leaves out the recording's first 4.5
+# quiet seconds, before the organ begins, so visitors hear it at once; Drive's has them.
+# From 2026-12-08 until then: their singing at the Holy
+# Latin Mass for the Feast of the Immaculate Conception (YouTube BOra_KwYt3Y, Drive
+# 1gDU4xelD2GKiUn9f92tSvq0SclcAlwUp), and from 2026-12-07 until December 8: their
 # singing at the Holy Latin Mass for the Second Sunday of Advent (YouTube ghBkkhXShpo, Drive
 # 1NMpXk7k18VHxA4Z9NtdWQcz1_X8DHECO).
 
 credit: "Music by the Sacred Heart Singers"
-occasion: "Holy Latin Mass for the Feast of the Immaculate Conception, December&nbsp;8,&nbsp;2026"
+occasion: "Holy Latin Mass on Christmas Day, December&nbsp;25,&nbsp;2026"
 # The credit and occasion in Spanish, for the Spanish home page (since 2026-12-15); change them
 # with the two lines above.
 # Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
@@ -35,10 +39,10 @@ occasion: "Holy Latin Mass for the Feast of the Immaculate Conception, December&
 credit_es: "Música de los Sacred Heart Singers"
 credit_vi: "Âm nhạc do ca đoàn Sacred Heart Singers"
 credit_ja: "音楽：Sacred Heart Singers"
-occasion_es: "Santa Misa en latín de la fiesta de la Inmaculada Concepción, 8&nbsp;de&nbsp;diciembre&nbsp;de&nbsp;2026"
-occasion_vi: "Thánh Lễ Latinh mừng Lễ Đức Mẹ Vô Nhiễm Nguyên Tội, ngày&nbsp;8&nbsp;tháng&nbsp;12&nbsp;năm&nbsp;2026"
-occasion_ja: "無原罪の御宿りの祝日のラテン語聖ミサ（2026年12月8日）"
-file: /assets/music/mass-2026-12-08-netzel-excerpt.mp3
-drive_id: 1gDU4xelD2GKiUn9f92tSvq0SclcAlwUp
-youtube: BOra_KwYt3Y
+occasion_es: "Santa Misa en latín del Día de Navidad, 25&nbsp;de&nbsp;diciembre&nbsp;de&nbsp;2026"
+occasion_vi: "Thánh Lễ Latinh mừng Lễ Giáng Sinh, ngày&nbsp;25&nbsp;tháng&nbsp;12&nbsp;năm&nbsp;2026"
+occasion_ja: "主の御降誕（クリスマス）のラテン語聖ミサ（2026年12月25日）"
+file: /assets/music/mass-2026-12-25-hughes-excerpt.mp3
+drive_id: 1MX_cyJd5Vn_ZCwxnQI6hNzEAIAfzJDrm
+youtube: 6BkcPklUx1w
 volume: 0.6
