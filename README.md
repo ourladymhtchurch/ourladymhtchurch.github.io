@@ -66,7 +66,9 @@ resources exactly as written.
   page too, so move any you want to keep to `_data/sermons.yml` (the Media page).
   The **Next Holy Latin Mass** box at the top of the home page reads this list and shows the first
   Mass that hasn't happened yet, and under it any others later that same day (since December
-  24, 2026, for the two of Christmas Day). Once every Mass listed is in the past, it says the
+  24, 2026, for the two of Christmas Day). To show a Mass of another day there too, under the
+  next one, add `also_next: true` to it (since December 25, 2026, for that Sunday under
+  Saturday's); its date is shown with it. Once every Mass listed is in the past, the box says the
   times are being updated and asks visitors to call. Write dates and times as the existing entries
   do (`"Sunday, November 8, 2026"`, `"8:00 AM"`) so the box can tell which Mass is next.
   To flag a change, add `label: "UPDATE:"` to that Mass: the word appears in red in front of
@@ -83,12 +85,16 @@ resources exactly as written.
   each week's PDFs to the chapel's Google Drive, folder `public` → `pdf` (named like
   `bulletin-2026-11-29-english.pdf`), share them and paste their links as the `url`s (see
   "MP3s and PDFs on Google Drive" below), then remove last week's from that folder.
+  Under them, `hymns:` makes a button for each recording of that Sunday's hymns: a `title`, an
+  optional `subtitle` and a `url` (for a YouTube video, `?t=500` at the end starts it 500 seconds
+  in, at the hymn). Their heading is `hymns_title`. Write `hymns: []` for none.
   The box under the Mass cards (the San Antonio mission notice) is `notice:` at the top of
   the same file. Delete it, or leave it empty, to hide the box.
-  The line in italics under **Next Holy Latin Mass** and under the schedule heading is `motto:`
-  at the top of the same file (since December 24, 2026). Type a `+` for a small cross: in a
-  word it stands for the letter t (`Chris+mas`, `+rue`). Each language has its own (`motto_es`,
-  `motto_vi`, `motto_ja`): change them together, or delete all four to hide the line.
+  The line in italics under **Next Holy Latin Mass**, under the schedule heading and at the end
+  of the Christmas text in Chapel News is `motto:` at the top of the same file (since December
+  24, 2026). Type a `+` for a small cross: in a word it stands for the letter t (`Chris+mas`,
+  `+rue`). Each language has its own (`motto_es`, `motto_vi`, `motto_ja`): change them together,
+  or delete all four to hide the line.
   For urgent news such as a cancellation, `alert:` (also at the top of the file) shows a red
   box in two places: at the very top of the home page, above the Next Holy Latin Mass card,
   and right under the schedule heading. Delete it, or leave it empty, once it no longer

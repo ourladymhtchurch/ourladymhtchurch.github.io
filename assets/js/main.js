@@ -143,8 +143,9 @@
 
   /* Next Mass card (home page): show the first Mass in _data/schedule.yml that has not
      ended yet (counted as one hour after it starts) and, under it, the later ones of the
-     same day (since 2026-12-24). If every listed Mass is past, show the "being updated"
-     message instead. A Mass whose date could not be read is shown. */
+     same day (since 2026-12-24) and those with also_next: true (since 2026-12-25). If every
+     listed Mass is past, show the "being updated" message instead. A Mass whose date could
+     not be read is shown. */
   var nextMass = document.querySelector('[data-next-mass]');
   if (nextMass) {
     var items = nextMass.querySelectorAll('[data-start]');
@@ -157,10 +158,12 @@
     var day = function (el) { return isNaN(Date.parse(el.getAttribute('data-start'))) ? null : el.getAttribute('data-start').slice(0, 10); };
     var after = false;
     Array.prototype.forEach.call(items, function (el) {
-      var also = after && day(el) !== null && day(el) === day(shown);
+      var sameDay = after && day(el) !== null && day(el) === day(shown);
+      var also = sameDay || (after && el.hasAttribute('data-also-next'));
       if (el === shown) after = true;
       el.hidden = el !== shown && !also;
       el.classList.toggle('next-mass__item--also', also);
+      el.classList.toggle('next-mass__item--same-day', sameDay);
     });
     var none = nextMass.querySelector('[data-next-mass-none]');
     if (none) none.hidden = !!shown;

@@ -5,7 +5,9 @@ before the page script runs. assets/js/main.js then shows the first Mass that ha
 ended yet, or a "being updated" message when every listed Mass is in the past.
 Since 2026-12-24 (the user's request, for the two of Christmas Day) the other Masses of that
 same day follow under it (next-mass__item--also): time, feast, priest and Confessions, without
-repeating the heading, the line in italics, the highlight and the date.
+repeating the heading and the line in italics, nor (next-mass__item--same-day) the highlight
+and the date. Since 2026-12-25 (the user's request, for December 27) a later day's Mass with
+also_next: true in schedule.yml follows under it too, with its highlight and date.
 Each Mass has its own "Next Holy Latin Mass" heading, so a Mass with label: in
 schedule.yml (e.g. "UPDATE:", since 2026-11-27) shows that word in front of it, in red,
 only while it is the next Mass.
@@ -32,7 +34,9 @@ feast_es, label_es, highlight_es, devotion title_es / url_es; "Father" becomes "
   {%- for r in t.titles %}{% assign celebrant = celebrant | replace: r.from, r.to %}{% endfor %}
   {%- assign m_rosary_line = mass[k_confessions_rosary] | default: mass.confessions_rosary | default: site.data.schedule[k_confessions_rosary] | default: site.data.schedule.confessions_rosary %}
   {%- endif %}
-  <div class="next-mass__item{% if mass.date == first_day %}{% unless forloop.first %} next-mass__item--also{% endunless %}{% endif %}" data-start="{{ starts }}"{% unless mass.date == first_day %} hidden{% endunless %}>
+  {%- assign m_extra = "" %}{% assign m_shown = false %}
+  {%- if forloop.first %}{% assign m_shown = true %}{% elsif mass.date == first_day %}{% assign m_shown = true %}{% assign m_extra = " next-mass__item--also next-mass__item--same-day" %}{% elsif mass.also_next %}{% assign m_shown = true %}{% assign m_extra = " next-mass__item--also" %}{% endif %}
+  <div class="next-mass__item{{ m_extra }}" data-start="{{ starts }}"{% if mass.also_next %} data-also-next{% endif %}{% unless m_shown %} hidden{% endunless %}>
     <p class="next-mass__eyebrow">{% if m_label %}<span class="next-mass__label">{{ m_label }}</span> {% endif %}{{ t.next_mass }}</p>
     {{ motto_line }}
     {% if m_highlight %}<p class="next-mass__highlight">{{ m_highlight }}</p>{% endif %}

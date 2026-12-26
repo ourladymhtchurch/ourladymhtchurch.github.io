@@ -74,6 +74,7 @@
 :lang(ja) .motto { word-break: keep-all; }   /* a line breaks only where motto_ja has a space */
 .motto__word { white-space: nowrap; }
 .motto__cross { width: .5em; height: .8em; margin: 0 .06em; fill: currentColor; vertical-align: baseline; }
+.news-motto { font-weight: 700; }   /* the same line at the end of the Christmas text in Chapel News (2026-12-26), bold like the text around it */
 .schedule-motto { max-width: 760px; margin: -16px auto 40px; text-align: center; font-size: 20px; line-height: 1.6; color: var(--slate); }
 
 .schedule-celebrant { font-size: 20px; font-weight: 700; color: var(--slate); margin-bottom: 16px; }
@@ -112,6 +113,8 @@
 .schedule-bulletins__for { font-size: 18px; color: var(--slate); }
 .schedule-bulletins .button-row { margin-top: 16px; }
 .schedule-bulletins__hymns { margin-top: 28px; }   /* hymns: under the bulletins, since 2026-12-12 */
+.schedule-bulletins__hymns + .button-row .btn { display: block; }
+.schedule-bulletins__hymns + .button-row .btn span { display: inline-block; text-wrap: balance; }   /* a name or a date in <span> wraps as a whole */
 /* Notice under the Mass cards ("notice" in _data/schedule.yml) */
 .schedule-notice {
   margin-top: 40px; padding: 20px 24px; background: #fff;

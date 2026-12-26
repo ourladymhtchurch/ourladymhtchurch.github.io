@@ -6,6 +6,10 @@
 # the home page while that Mass is the next one, e.g. label: "UPDATE:" after a change of
 # time. Delete it to show the heading alone.
 #
+# "also_next: true" (since 2026-12-25) shows that Mass in the same box, with its date, under
+# the next one, even when it is on another day (a later Mass of the same day is there by
+# itself). Delete it to show the Mass only when it is the next one.
+#
 # Each Mass can name its own priest with "celebrant". Write dates and times as
 # below ("Sunday, November 8, 2026", "8:00 AM") so the Next Holy Latin Mass box at the top
 # of the home page can tell which Mass is next.
@@ -79,7 +83,8 @@ confessions_rosary_vi: "Xưng tội và Kinh Mân Côi 30 phút trước Thánh 
 confessions_rosary_ja: "告解とロザリオは、ラテン語聖ミサの30分前です。"
 
 # The user's line for Christmas (2026-12-24), as in the December 25 and 27 bulletins; the other three
-# languages are translated here. After Christmastide, ask the user what it should say.
+# languages are translated here. It also closes the Christmas text in Chapel News (index.html and its
+# twins, since 2026-12-26). After Christmastide, ask the user what it should say.
 motto: "The best way to keep Christ in Chris+mas is to attend Christ’s +rue Mass...+"
 motto_es: "La mejor manera de mantener a Cristo en la Navidad es asistir a la verdadera Misa de Cristo...+"
 motto_vi: "Cách tốt nhất để giữ Chúa Kitô trong Lễ Giáng Sinh là tham dự Thánh Lễ chân thật của Chúa Kitô...+"
@@ -122,18 +127,39 @@ bulletins:
     # Spanish, the evening of 2026-12-25 ("Publish everything").
   # Recordings of the Sunday's two hymns, as buttons under the bulletins (since
   # 2026-12-12, the user's request): title, optional subtitle (a second line), url;
-  # &nbsp; keeps word pairs together so the buttons wrap evenly on phones.
+  # <span>…</span> keeps a hymn's name or a date together, so on phones it goes whole to a
+  # line of its own (lang='en' marks an English name for the other languages' screen readers).
   # Empty list ([]) for none. December 13 and 20: "Immaculate Mary" by the Sacred Heart Singers
   # at the end of the December 8 Holy Latin Mass (the chapel's own video, from 5:23,
-  # where the organ begins it). A LibriVox recording of "O Come, O Come, Emmanuel"
-  # was there too for a few hours; the user had it removed the same day.
-  hymns_title: "Hymn for This Sunday"
-  hymns_title_es: "Himno para este domingo"
+  # where the organ begins it; its words in all four languages are in commit 68a180d). A
+  # LibriVox recording of "O Come, O Come, Emmanuel" was there too for a few hours; the user
+  # had it removed the same day. December 25: none. December 27 (the user's "Add the hymns",
+  # 2026-12-25): the two printed in its bulletins, by the Singers at the Christmas Day Holy
+  # Latin Mass (the chapel's own video, from 0:09 and 8:20, where the organ begins each).
+  # With one hymn, write "Hymn for This Sunday" / "Himno para este domingo".
+  hymns_title: "Hymns for This Sunday"
+  hymns_title_es: "Himnos para este domingo"
   hymns_title_vi: "Thánh ca cho Chúa Nhật này"
   hymns_title_ja: "今主日の聖歌"
-  # None for December 25 and 27: "Immaculate Mary" (https://youtu.be/BOra_KwYt3Y?t=323, its words in
-  # all four languages in commit 68a180d) is not one of their hymns.
-  hymns: []
+  hymns:
+    - title: "Opening Hymn: <span>O Come, All Ye Faithful</span>"
+      subtitle: "The Sacred Heart Singers, <span>December 25, 2026</span>"
+      title_es: "Himno de Apertura: <span lang='en'>O Come, All Ye Faithful</span>"
+      title_vi: "Ca Nhập Lễ: <span lang='en'>O Come, All Ye Faithful</span>"
+      title_ja: "入祭の聖歌：<span lang='en'>O Come, All Ye Faithful</span>"
+      subtitle_es: "Los Sacred Heart Singers, <span>25 de diciembre de 2026</span>"
+      subtitle_vi: "Ca đoàn Sacred Heart Singers, <span>ngày 25 tháng 12 năm 2026</span>"
+      subtitle_ja: "Sacred Heart Singers、<span>2026年12月25日</span>"
+      url: https://youtu.be/6BkcPklUx1w?t=9
+    - title: "Closing Hymn: <span>Angels We Have Heard on High</span>"
+      subtitle: "The Sacred Heart Singers, <span>December 25, 2026</span>"
+      title_es: "Himno de Clausura: <span lang='en'>Angels We Have Heard on High</span>"
+      title_vi: "Ca Kết Lễ: <span lang='en'>Angels We Have Heard on High</span>"
+      title_ja: "閉祭の聖歌：<span lang='en'>Angels We Have Heard on High</span>"
+      subtitle_es: "Los Sacred Heart Singers, <span>25 de diciembre de 2026</span>"
+      subtitle_vi: "Ca đoàn Sacred Heart Singers, <span>ngày 25 tháng 12 năm 2026</span>"
+      subtitle_ja: "Sacred Heart Singers、<span>2026年12月25日</span>"
+      url: https://youtu.be/6BkcPklUx1w?t=500
 
 notice: |
   On Sundays, after the Holy Latin Mass in Corpus Christi, Father travels to the new mission Our Lady of Mount Carmel Chapel (Nuestra Señora del Monte Carmelo Chapel) in San Antonio at the Candlewood Suites Airport to offer the Holy Latin Mass at 1 PM with Confessions at 12:30 PM. To confirm future dates and times, visit: [www.facebook.com/NSDMCC](https://www.facebook.com/NSDMCC) or email: <NSDMCC@proton.me>
@@ -173,6 +199,7 @@ masses:
     celebrant: "Rev. Father Brendan Hughes, CMRI"
   - date: "Sunday, December 27, 2026"
     time: "8:00 AM"
+    also_next: true   # under December 26's in the box at the top (the user's request, 2026-12-25)
     feast: "St. John, Apostle and Evangelist"
     feast_es: "San Juan, Apóstol y Evangelista"
     feast_vi: "Thánh Gioan, Tông đồ và Thánh sử"

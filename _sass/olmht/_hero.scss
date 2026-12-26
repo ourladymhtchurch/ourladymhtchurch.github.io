@@ -96,10 +96,11 @@
 .next-mass__celebrant { font-size: 15px; font-weight: 700; color: var(--slate); margin-top: 6px; }
 .next-mass__meta { font-size: 15px; color: var(--gray); margin-top: 6px; }
 .next-mass__meta a { color: var(--brown); }
-/* Another Holy Latin Mass the same day, under the next one (since 2026-12-24) */
+/* Another Holy Latin Mass under the next one: the same day's (since 2026-12-24), or a later
+   day's with also_next: true in schedule.yml (since 2026-12-25), which keeps its date */
 .next-mass__item--also { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--rule); }
 .next-mass__item--also .next-mass__eyebrow, .next-mass__item--also .next-mass__motto,
-.next-mass__item--also .next-mass__highlight, .next-mass__item--also .next-mass__date { display: none; }
+.next-mass__item--same-day .next-mass__highlight, .next-mass__item--same-day .next-mass__date { display: none; }
 .next-mass__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin-top: 16px; }
 .next-mass__button {
   display: inline-flex; align-items: center; justify-content: center;
