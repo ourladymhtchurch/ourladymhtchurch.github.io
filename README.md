@@ -182,9 +182,10 @@ resources exactly as written.
   `_data/featured.yml`); there are none since December 6, 2026 (`videos: []`). Under them
   comes the main text, near the top of `index.html`, in a
   centered column (the side-altar photo beside it was removed that day). The text
-  opens, since 2026-11-22, with Parish Registration, the same three paragraphs as the Parish
-  Registration page (spaced apart, with "Sacraments" capitalized), linking to the Parishioner
-  Information Form; change both together.
+  opens with the latest news. Parish Registration comes right after it (since December 26,
+  2026; it was first until then): the same three paragraphs as the Parish Registration page
+  (spaced apart, with "Sacraments" capitalized), linking to the Parishioner Information Form;
+  change both together.
   To show a link there as a brown button (like "All 2026 Fatima Conference Lectures"), copy that line:
   `<p class="rich__button"><a class="btn" href="…" target="_blank" rel="noopener">Button words</a></p>`.
   The "Updated …" date line is `updated:` in `_data/notices.yml`; change its date when you
