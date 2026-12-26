@@ -168,7 +168,7 @@ es:
   in_language: { English: "En inglés", Japanese: "En japonés", Vietnamese: "En vietnamita", Polish: "En polaco" }
   home_button: "Página en español"
   flag: es
-  hero_alt: "El altar mayor adornado para la Navidad, entre flores de Nochebuena rojas, con el Niño Jesús recostado al pie del crucifijo, bajo el mural de Nuestra Señora coronada por la Santísima Trinidad; a la izquierda, una imagen de Nuestra Señora, y a la derecha, una de San José con el Niño Jesús"
+  hero_alt: "El Nacimiento en el presbiterio: el Niño Jesús en el pesebre, con Nuestra Señora arrodillada en oración, San José, un ángel con una trompeta y los tres Reyes Magos, rodeados de flores de Nochebuena rojas; detrás, una imagen de Nuestra Señora con las manos extendidas y, a la derecha, el altar con su crucifijo y sus velas"
   donate_appeal: "Para el mayor amor y gloria de Dios Todopoderoso, la Santísima Trinidad, por medio de la verdadera devoción al Inmaculado Corazón de María, Nuestra Reina y Madre, por el reinado de Nuestro Divino Señor y Salvador Jesucristo Rey y la salvación de las almas, ¿nos ayudaría usted, por favor, en Our Lady of the Most Holy Trinity Church, también conocida como Our Lady of the Most Holy Trinity Chapel, en Corpus Christi, con sus oraciones y con el donativo que desee hacer para esta santa misión? Haga usted un donativo o no, tenga la seguridad de nuestras oraciones por usted y por sus intenciones. Que Dios Todopoderoso lo bendiga aún más abundantemente, ahora y siempre... +"
 
 # Vietnamese (since 2026-12-15, the user's request "create a Vietnamese version"): the pages in
@@ -253,7 +253,7 @@ vi:
   # The heritage flag (yellow, three red stripes), the user's choice on 2026-12-16: many
   # Vietnamese Catholics in the United States use it, not the red flag with the yellow star.
   flag: vi
-  hero_alt: "Bàn thờ chính được trang hoàng mừng Lễ Giáng Sinh, giữa những chậu hoa trạng nguyên đỏ, với tượng Chúa Hài Đồng nằm dưới chân Thánh Giá, bên dưới bức tranh tường Đức Mẹ được Thiên Chúa Ba Ngôi Chí Thánh đội triều thiên; bên trái là tượng Đức Mẹ, bên phải là tượng Thánh Giuse bồng Chúa Hài Đồng"
+  hero_alt: "Cảnh Chúa Giáng Sinh trên cung thánh: Chúa Hài Đồng nằm trong máng cỏ, có Đức Mẹ quỳ cầu nguyện, Thánh Giuse, một thiên thần cầm kèn và Ba Vua, giữa những chậu hoa trạng nguyên đỏ; phía sau là tượng Đức Mẹ dang tay, bên phải là bàn thờ với Thánh Giá và nến"
   donate_appeal: "Vì lòng yêu mến và vinh quang lớn hơn của Thiên Chúa Toàn Năng, Ba Ngôi Chí Thánh, nhờ lòng sùng kính chân thật Trái Tim Vô Nhiễm Đức Mẹ Maria, Mẹ và Nữ Vương chúng ta, cho triều đại của Chúa Giêsu Kitô Vua, Chúa và Đấng Cứu Chuộc Chí Thánh của chúng ta, và cho phần rỗi các linh hồn, xin quý vị vui lòng giúp đỡ chúng tôi tại Our Lady of the Most Holy Trinity Church, cũng gọi là Our Lady of the Most Holy Trinity Chapel, ở Corpus Christi, bằng lời cầu nguyện và bất cứ sự đóng góp nào quý vị muốn dâng cho sứ mạng thánh này. Dù quý vị có đóng góp hay không, xin hãy tin chắc rằng chúng tôi luôn cầu nguyện cho quý vị và các ý chỉ của quý vị. Nguyện xin Thiên Chúa Toàn Năng chúc lành cho quý vị cách dồi dào hơn nữa, bây giờ và mãi mãi... +"
 
 # Japanese (since 2026-12-19, the user's request "Build the Japanese version of the website for
@@ -356,5 +356,5 @@ ja:
   in_language: { English: "英語", Spanish: "スペイン語", Vietnamese: "ベトナム語", Polish: "ポーランド語" }
   home_button: "日本語のページ"
   flag: ja
-  hero_alt: "御降誕のために赤いポインセチアで飾られた主祭壇。十字架像の足もとには幼きイエズスの御像が横たわる。上には至聖三位一体によって冠を授けられる聖母の壁画、左には聖母の像、右には幼きイエズスを抱く聖ヨゼフの像。"
+  hero_alt: "内陣に飾られた御降誕の場面。飼い葉桶に横たわる幼きイエズスを囲んで、ひざまずいて祈る聖母、聖ヨゼフ、ラッパを持つ天使、三人の博士の像が、赤いポインセチアの中に並ぶ。その後ろには両手を広げた聖母の像、右には十字架像とろうそくの立つ祭壇。"
   donate_appeal: "全能の天主、至聖三位一体のより大いなる愛と栄光のために、私たちの元后であり御母である聖母マリアの汚れなき御心へのまことの信心を通して、王なる我らの天主なる主、救い主イエズス・キリストの御支配と霊魂の救いのために、コーパスクリスティの Our Lady of the Most Holy Trinity Church（Our Lady of the Most Holy Trinity Chapel）を、お祈りと、この聖なる使命のためにお望みの献金とによって、どうかお助けいただけないでしょうか。献金をなさるかどうかにかかわらず、私たちは皆様と皆様の御意向のためにお祈りいたします。全能の天主が、今も、いつも、皆様をますます豊かに祝福してくださいますように…+"
