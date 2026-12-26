@@ -1,0 +1,465 @@
+<!doctype html>
+<!--
+  The Sunday bulletin in Vietnamese, a companion of bulletin.html and bulletin-es.html (same
+  design and styles; change them together). First made on 2026-12-12 for the Third Sunday of
+  Advent, December 13, 2026, at the user's request ("translate the bulletin into Vietnamese
+  and Japanese and make a button for each in the bulletin section").
+
+  No traditional Catholic Vietnamese Bible is available to copy from: Cố Chính Linh's
+  (Albert Schlicklin, MEP) Vulgate Bible of 1913-1916 isn't online, and the open project
+  transcribing it (github.com/VulgataAnnamita/AlbertusSchlicklin) had no text yet. So, the
+  user's choice, the Epistle, the Gospel, Psalm 118:1-2 and Leviticus 19:28 are translated
+  here from the Latin Vulgate, as the Missal reads them, with a note on page 2. The hymns
+  stay in English under Vietnamese headings, as in the Spanish bulletin. A Vietnamese
+  speaker should proofread it.
+
+  PT Serif has no Vietnamese letters (ả, ế, ự ...), so the text is in Georgia (Mac system
+  font, with Vietnamese); headings stay in Baskerville, which has them.
+
+  Render it from this folder with:
+
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+      --no-pdf-header-footer --virtual-time-budget=3000 \
+      --print-to-pdf="bulletin-YYYY-MM-DD-vietnamese.pdf" bulletin-vi.html
+
+  then move the PDF out of this folder (it goes on Google Drive, info@olmhtchurch.org,
+  public/pdf; never in the site's repository).
+
+  The Fourth Sunday of Advent, December 20, 2026 (made 2026-12-14, the user's request for all
+  four languages): the Epistle, 1 Corinthians 4:1-5, and the Gospel, Luke 3:1-6, translated
+  here from the Vulgate as the Missal reads them ("Anh em:" for "Fratres:"; the Gospel begins
+  at "Anno quintodécimo", with no "Khi ấy"), names in the older Catholic Vietnamese forms used
+  on December 13 (Gioan, Isaia, Giođan; Tibêriô Xêsa, Phongxiô Philatô, Giuđêa, Hêrôđê,
+  Galilêa, Philipphê, Iturê, Trakhônít, Lysania, Abilina, Anna, Caipha, Giacaria); Fr. Martin
+  Marie Sentman and his cell phone; the schedule from December 20; the December 6 bulletin's
+  picture, the sanctuary from behind the communion rail (see bulletin.html).
+  These need a Vietnamese speaker's review too.
+
+  The Nativity of Our Lord Jesus Christ, December 25, 2026: see the header of bulletin-vi.html.
+
+  St. John, Apostle and Evangelist, Sunday, December 27, 2026 (made 2026-12-24 in copies of the
+  December 25 sources; this file is bulletin-2026-12-27-vi.html, in step with
+  bulletin-2026-12-27.html, whose header gives the day and its Mass). The Lesson, Ecclesiasticus
+  15:1-6 (Huấn Ca), and the Gospel, John 21:19-24, translated here from the Latin as the Missal
+  reads it: the Lesson without the second half of verse 2, and with "Dóminus Deus noster" at its
+  end. The Latin of the Lesson says only "her" (illam); she is Wisdom (Scío's note: "Alcanzará
+  la sabiduría"), named "Đức Khôn Ngoan" so that she can be told from the man she teaches. Our
+  Lord says "Thầy" and "con" to St. Peter, as in the website's catechism, and "Thông hiểu" is
+  its word for understanding. All the new Vietnamese is on bulletin-2026-12-27-vi-review.html;
+  posted the evening of 2026-12-25 at the user's request, before a review of it. The hymns, in English under the
+  reviewed headings of December 20, and the picture: see bulletin-2026-12-27.html.
+  The closing line of the front is the user's Christmas sentence, translated here since the
+  night of 2026-12-24 (see bulletin.html); like it, in italics, and under the schedule's heading too.
+-->
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Tờ thông tin, Thánh Gioan, Tông đồ và Thánh sử, ngày 27 tháng 12 năm 2026</title>
+<style>
+  @page { size: 297mm 210mm; margin: 0; }
+  :root {
+    --gold: #a9853f;
+    --gold-light: #d8c08a;
+    --navy: #22314f;
+    --red: #c8202f;
+    --paper: #fffdf8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: "PT Serif", Georgia, serif; font-weight: 700; color: var(--navy);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .sheet {
+    width: 297mm; height: 210mm; position: relative; overflow: hidden;
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    background: radial-gradient(ellipse at 50% 40%, #fffefb 0%, var(--paper) 55%, #f8f1e2 100%);
+    break-after: page;
+  }
+  .sheet:last-child { break-after: auto; }
+  .panel { position: relative; padding: 9mm 9mm 8mm; display: flex; flex-direction: column; }
+  /* the double gold frame of each panel, with a small cross at the top */
+  .panel::before, .panel::after { content: ""; position: absolute; pointer-events: none; }
+  .panel::before { inset: 3.2mm; border: 0.5mm solid var(--gold-light); border-radius: 1.5mm; }
+  .panel::after  { inset: 4.4mm; border: 0.2mm solid var(--gold-light); border-radius: 1mm; }
+  .crown { position: absolute; top: 1.2mm; left: 50%; transform: translateX(-50%); width: 7mm; height: 4.6mm;
+           background: var(--paper); z-index: 1; }
+  .crown svg { display: block; width: 3.4mm; height: 4.4mm; margin: 0 auto; color: var(--gold); }
+
+  h1, h2, h3 { font-family: Baskerville, "Baskerville Old Face", Georgia, serif; font-weight: 600; color: var(--gold); text-align: center; }
+  h1 { font-size: 18.5pt; line-height: 1.18; }
+  h2 { font-size: 19pt; line-height: 1.15; }
+  h2.big { font-size: 27pt; }
+  h3 { font-size: 13pt; color: var(--navy); line-height: 1.2; }
+  .flourish { display: block; width: 42mm; height: 4mm; margin: 2.2mm auto; color: var(--gold); }
+  .flourish--wide { width: 56mm; }
+  .center { text-align: center; }
+  .ref { font-size: 11.5pt; text-align: center; color: #111; margin-top: -0.5mm; }
+
+  /* page 1, left: Announcements */
+  .announce { font-size: 10.2pt; line-height: 1.38; }
+  .announce h3 { margin-bottom: 2.2mm; }
+  .announce .who { text-align: center; margin: 1mm 0 0.8mm; }
+  .announce ul { list-style: none; }
+  .announce li { padding-left: 3.2mm; text-indent: -3.2mm; margin-bottom: 0.3mm; }
+  .announce li::before { content: "• "; }
+  .prohibited { color: var(--red); }
+  .resources { margin-top: 2.5mm; text-align: center; font-size: 10pt; color: #2a3f66; }
+  .verse { text-align: center; font-style: italic; font-size: 9.6pt; line-height: 1.34; margin: 0 1mm 1.2mm; }
+  .verse .cite { font-style: normal; white-space: nowrap; }
+
+  /* page 1, middle: the chapel, the picture, the Sunday */
+  .title { margin-top: 1mm; }
+  .picture { width: 60mm; height: 80mm; margin: 0 auto; border: 0.5mm solid var(--gold-light); padding: 0.8mm; background: #fff; }
+  .picture img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+  .sunday { margin-top: 2.6mm; text-align: center; font-size: 12.5pt; line-height: 1.3; }
+  .sunday sup { font-size: 0.6em; }
+  .celebrant { margin-top: 1.8mm; text-align: center; font-size: 11pt; line-height: 1.35; color: var(--gold); }
+  .celebrant span { display: block; color: var(--navy); font-size: 10pt; margin-top: 0.6mm; }
+  .contact { margin-top: 2.2mm; text-align: center; font-size: 9.6pt; line-height: 1.33; }
+  /* the Rosary and the Brown Scapular, at the foot of the middle panel (2026-12-05, the user's words) */
+  .devotion { margin-top: auto; text-align: center; font-style: italic; font-size: 9.5pt; line-height: 1.32; }
+  .devotion .flourish { margin: 1.4mm auto 1.2mm; }
+  /* the scapular line quotes Pope Pius XII, with an APA citation and its reference under it (since 2026-12-12) */
+  .devotion .cite { font-style: normal; }
+  .devotion p.ref { margin-top: 1.2mm; font-style: normal; font-size: 7.2pt; line-height: 1.3; color: #5a6275; }
+  .devotion p.ref i { font-style: italic; }
+  /* the closing lines, at the foot of the hymns panel since 2026-12-05 (the Psalm verse and the
+     tattoo rule took their room in the dress code panel, the note on Catechism and Holy Communion
+     theirs in the middle panel) */
+  .closing { margin-top: auto; }
+  .closing .resources + .resources { margin-top: 1.6mm; }
+  .announce .flourish { margin: 1.6mm auto; }
+
+  /* page 1, right: hymns */
+  .hymn { text-align: center; font-size: 12.8pt; line-height: 1.45; }
+  .hymn h2 { margin-top: 1.5mm; }
+  /* a welcome above the Opening Hymn (2026-12-05, for the Sacred Heart Singers) */
+  .welcome { font-style: italic; font-size: 12pt; line-height: 1.35; margin: 1.5mm 0 1.5mm; }
+  /* the Vocations Retreat under the Closing Hymn (2026-12-05, from the home page's button) */
+  .hymn { font-size: 11.3pt; line-height: 1.38; }
+  .hymn h2 { font-size: 17pt; }
+  .hymn .flourish { margin: 1.8mm auto; }
+  .hymn h3.vocations-title { color: var(--gold); font-size: 14pt; margin-top: 0.5mm; }
+  .vocations { font-size: 10pt; line-height: 1.35; margin-top: 1mm; }
+  .vocations .web { font-weight: 400; color: #2a3f66; }
+  .hymn p + p { margin-top: 3mm; }
+  .hymn .gap { margin-top: 4.5mm; }
+
+  /* page 2, left: the schedule */
+  .schedule { font-size: 8.9pt; line-height: 1.27; }
+  .schedule .note { text-align: center; font-size: 8.9pt; line-height: 1.3; margin-bottom: 1.2mm; }
+  .nowrap { white-space: nowrap; }
+  .schedule .priest { color: var(--gold); font-family: Baskerville, Georgia, serif; font-size: 11pt; font-weight: 600;
+                      text-align: center; margin: 2.2mm 0 0.8mm; padding-top: 1.8mm; border-top: 0.2mm solid var(--gold-light); }
+  .schedule .priest:first-of-type { border-top: 0; padding-top: 0; margin-top: 0.6mm; }
+  .schedule .mass { margin-bottom: 1.1mm; }
+  .schedule .when { color: #111; }
+  .schedule .feast { font-weight: 400; }
+  .schedule .after { font-weight: 400; font-style: italic; }
+  .holyday { display: inline-block; margin-left: 1mm; padding: 0 1.6mm; border-radius: 2mm; background: #854204; color: #fff;
+             font-size: 7pt; letter-spacing: .05em; text-transform: uppercase; line-height: 1.5; vertical-align: 0.2mm; }
+
+  /* page 2: the readings */
+  .reading { font-size: 11.2pt; line-height: 1.4; }
+  .reading--long { font-size: 10.6pt; line-height: 1.38; }
+  .reading p + p { margin-top: 2.4mm; }
+  .reading .lesson { font-weight: 400; font-style: italic; text-align: center; font-size: 9.6pt; margin-bottom: 2.4mm; }
+  .source { margin-top: auto; padding-top: 2mm; text-align: center; font-weight: 400; font-style: italic; font-size: 7.6pt; color: #5a6275; }
+
+  /* page 1, middle: a Holy Day of Obligation under the day (2026-12-08) */
+  .sunday .holyday { display: table; margin: 1.6mm auto 0; font-size: 7.6pt; }
+  /* the pill's line costs the middle panel 5mm: the picture is 57 × 76 mm (it was 60 × 80) */
+  .picture { width: 57mm; height: 76mm; }
+  /* page 2, left: a devotion under a Mass (the First Saturday, from schedule.yml) */
+  .schedule .devotion-line { font-weight: 400; font-style: italic; color: #2a3f66; }
+
+  /* page 2, middle and right (since 2026-12-08): the Epistle and the Gospel flow in two
+     columns across both panels, which are empty frames under them */
+  .readings { position: absolute; top: 0; bottom: 0; left: calc(297mm / 3); right: 0;
+              padding: 9mm 9mm 8mm; columns: 2; column-gap: 18mm; column-fill: auto; }
+  .readings .head { break-inside: avoid; break-after: avoid; }
+  .readings .head + .head, .readings p + .head { margin-top: 5mm; }
+  .readings .source { position: absolute; left: calc(50% + 9mm); right: 9mm; bottom: 8mm; margin: 0; }
+  .readings.reading { font-size: 12.3pt; line-height: 1.42; }
+
+  /* page 2 is printed upside down (since 2026-12-07, the user's request), so that it comes
+     out the right way up on the chapel's double-sided printer */
+  .sheet--back { transform: rotate(180deg); }
+</style>
+<style>
+  /* Spanish runs longer than English: a slightly smaller schedule so December fits */
+  .schedule h2 { font-size: 16.5pt; }
+  .schedule { font-size: 8.4pt; line-height: 1.24; }
+  .schedule .note { font-size: 8.4pt; margin-bottom: 0.8mm; }
+  .schedule .priest { font-size: 10.4pt; margin: 1.8mm 0 0.6mm; padding-top: 1.5mm; }
+  .schedule .mass { margin-bottom: 0.9mm; }
+  /* through January 3, 2027 (five priests): smaller still (2026-12-08) */
+  .schedule { font-size: 8.1pt; line-height: 1.22; }
+  .schedule .note { font-size: 8.1pt; margin-bottom: 0.5mm; }
+  .schedule .priest { font-size: 10.2pt; margin: 1.4mm 0 0.5mm; padding-top: 1.3mm; }
+  .schedule .mass { margin-bottom: 0.7mm; }
+  .schedule h2 { font-size: 15.5pt; }
+  .schedule .flourish { margin: 1.6mm auto; }
+  .schedule, .schedule .note { font-size: 7.9pt; }
+  /* the Spanish dress code runs longer */
+  .announce { font-size: 9.5pt; line-height: 1.36; }
+  .verse { font-size: 9pt; }
+  /* and so does its hymns panel */
+  .hymn { font-size: 11pt; line-height: 1.36; }
+  .welcome { font-size: 11.5pt; margin-bottom: 0.5mm; }
+  .hymn .gap { margin-top: 3mm; }
+  .hymn .flourish { margin: 1.4mm auto; }
+  /* 13 de diciembre de 2026: the priest's cell phone and contact form under his name, no
+     Holy Day pill, the Opening Hymn's four verses and chorus (as in bulletin.html) */
+  .priest-contact { margin-top: 1.4mm; text-align: center; font-size: 9.4pt; line-height: 1.3; }
+  .priest-contact .web { font-weight: 400; color: #2a3f66; font-size: 8.6pt; }
+  .picture { width: 70mm; height: 70mm; } /* the square photo of the singers' December 8 card (hero.jpg); 70 mm since the contact form line came off */
+  .contact { font-size: 9.1pt; }
+  .hymn { font-size: 9.2pt; line-height: 1.25; }
+  .hymn h2 { font-size: 13.5pt; }
+  .hymn .flourish { margin: 1.1mm auto; }
+  .hymn p + p { margin-top: 1.3mm; }
+  .hymn .gap { margin-top: 2.4mm; }
+  .hymn .chorus { font-style: italic; }
+  .hymn .hymn-source { font-weight: 400; font-style: italic; font-size: 7.6pt; color: #5a6275; margin-top: 1.2mm; }
+  .vocations { font-size: 8.9pt; }
+  .hymn h3.vocations-title { font-size: 12.5pt; }
+  /* the schedule from December 13 (four priests) */
+  .schedule, .schedule .note { font-size: 8.4pt; line-height: 1.24; }
+  .schedule .priest { font-size: 10.5pt; margin: 1.7mm 0 0.6mm; padding-top: 1.4mm; }
+  .schedule .mass { margin-bottom: 0.7mm; }
+  .schedule h2 { font-size: 16.5pt; }
+  .readings.reading { font-size: 13.2pt; line-height: 1.4; }
+  /* under the chapel's name, its description, address, phone and email (2026-12-11, the user's
+     words, as in the website's hero), and the priest's cell phone right under his name */
+  .chapel-info { margin-top: 1.2mm; text-align: center; font-size: 8.9pt; line-height: 1.32; }
+  .chapel-info .lines { font-weight: 400; }
+  .chapel-info + .flourish { margin-top: 1.6mm; }
+  .celebrant .cell { color: var(--navy); font-size: 9.6pt; margin-top: 0.3mm; }
+  .celebrant .cell + span { margin-top: 0.8mm; }
+  .chapel-info { font-size: 8.6pt; line-height: 1.3; }
+  .title + .chapel-info + .flourish { margin: 1.4mm auto 1.6mm; }
+  .contact { font-size: 9pt; line-height: 1.3; }
+  /* the four lines under the chapel's name take the middle panel's room: the picture is 60 mm since the blackletter name */
+  .picture { width: 60mm; height: 60mm; }
+  /* the chapel's name in the website heading's blackletter, Grenze Gotisch 600 (2026-12-11, the
+     user's request), from the site's own font files; normal capitalization, as on the site */
+  @font-face { font-family: 'Grenze Gotisch'; font-style: normal; font-weight: 600;
+    src: url('../assets/fonts/GrenzeGotisch-600-normal-latin.woff2') format('woff2'); }
+  h1.title { font-family: 'Grenze Gotisch', Baskerville, Georgia, serif; font-weight: 600;
+    font-size: 22pt; line-height: 1.08; letter-spacing: 0.1pt; }
+</style>
+<style>
+  /* Vietnamese: Georgia for the text (PT Serif lacks Vietnamese letters) */
+  body { font-family: Georgia, "Times New Roman", serif; }
+  [lang="en"] { font-family: "PT Serif", Georgia, serif; }
+  /* Georgia runs wider than PT Serif: the readings a little smaller, so they fit the two columns */
+  .readings.reading { font-size: 12.4pt; line-height: 1.4; }
+  /* room for the Pius XII quotation and its reference (2026-12-12) */
+  .picture { width: 53mm; height: 53mm; }
+  /* the picture (2026-12-14, the user's correction): Father Netzel elevating the Sacred Host,
+     December 6, 2026, a square frame of the recording, so the square frame shows all of it */
+  .contact { font-size: 8.8pt; }
+  /* ngày 20 tháng 12 năm 2026: the schedule from December 20 (three priests, eight Holy Latin
+     Masses) has room for larger type; the Gospel must fit the right column (as in bulletin.html) */
+  .schedule, .schedule .note { font-size: 9.4pt; line-height: 1.27; }
+  .schedule .note { margin-bottom: 1.6mm; }
+  .schedule .priest { font-size: 11.2pt; margin: 3.6mm 0 1.2mm; padding-top: 3mm; }
+  .schedule .mass { margin-bottom: 2.4mm; }
+  .readings.reading { font-size: 12.6pt; line-height: 1.4; }
+  /* December 25, 2026, Christmas Day (made 2026-12-21; since 2026-12-23, the user's request, for
+     the 8:00 AM Holy Latin Mass alone): the San Antonio line under the Mass's times, the hymns
+     to be announced, the Epistle in one column and the Gospel in the other */
+  .sheet { grid-template-rows: minmax(0, 1fr); }
+  .panel > * { flex-shrink: 0; }
+  .celebrant .sa { font-size: 8.6pt; font-weight: 400; margin-top: 0.8mm; line-height: 1.27; }
+  .celebrant .sa span { display: inline; font-size: inherit; margin: 0; color: inherit; }
+  .sunday { margin-top: 1.8mm; }
+  .sunday .holyday { margin-top: 1mm; }
+  .contact { margin-top: 1.6mm; font-size: 8.8pt; line-height: 1.28; }
+  .hymns-tba { flex: 1 1 0; min-height: 0; display: flex; align-items: center; justify-content: center; margin: 1mm 2mm;
+               border: 0.3mm dashed var(--gold-light); border-radius: 1.5mm; }
+  .hymns-tba p { font-style: italic; font-size: 13pt; color: var(--gold); padding: 4mm; }
+  .closing { margin-top: 5mm; }
+  .hymn .vocations-title { margin-top: 0; }
+  .schedule .after { display: inline; }
+  .schedule, .schedule .note { font-size: 9.6pt; line-height: 1.27; }
+  .schedule .priest { margin: 2.6mm 0 1mm; padding-top: 2.2mm; }
+  .schedule .mass { margin-bottom: 1.8mm; }
+  .readings p + .head { break-before: column; margin-top: 0; }
+  .readings h2.big { font-size: 21pt; }
+  .readings .head .flourish { margin: 1mm auto 1.4mm; }
+  .readings .head .lesson { margin-bottom: 1.8mm; }
+  /* Vietnamese in Georgia runs wider: smaller schedule and middle panel */
+  .schedule, .schedule .note { font-size: 9.4pt; line-height: 1.27; }
+  .schedule .priest { font-size: 10.6pt; margin: 2mm 0 0.8mm; padding-top: 1.8mm; }
+  .schedule .mass { margin-bottom: 1.3mm; }
+  .celebrant .sa { font-size: 8.3pt; line-height: 1.26; }
+  .contact { font-size: 8.4pt; line-height: 1.26; }
+  .picture { width: 40mm; height: 40mm; }
+  .readings.reading { font-size: 9.3pt; line-height: 1.33; }
+  /* December 27, 2026, St. John (made 2026-12-24): no Holy Day pill and no San Antonio line, so a
+     larger picture; four Holy Latin Masses and two short readings, so larger type on page 2 */
+  .sunday { margin-top: 2.6mm; }
+  .contact { margin-top: 2.2mm; font-size: 8.8pt; line-height: 1.28; text-wrap: pretty; }
+  .picture { width: 50mm; height: 50mm; }
+  .picture img { object-position: 50% 0%; }  /* the user's Nativity picture is upright: from the top, with all of Our Lady's statue, to the front row of poinsettias */
+  .hymn { font-size: 9.7pt; line-height: 1.26; }  /* two hymns with refrains, in place of the box */
+  .hymn h2 { font-size: 13.5pt; }
+  .hymn p { text-wrap: pretty; }
+  .hymn .hymn-source { text-wrap: balance; }
+  .closing { margin-top: auto; }
+  .schedule, .schedule .note { font-size: 11.8pt; line-height: 1.4; }
+  .schedule .note { margin-bottom: 3mm; text-wrap: balance; }
+  .schedule .priest { font-size: 12.8pt; margin: 6mm 0 2.4mm; padding-top: 5mm; }
+  .schedule .mass { margin-bottom: 4mm; text-wrap: pretty; }
+  .schedule .holyday { display: table; margin: 0.5mm 0 0.7mm; }
+  .schedule .holyday + br { display: none; }
+  .schedule .nb { display: inline-block; }
+  .readings h2.big { font-size: 27pt; }
+  .readings .head .flourish { margin: 2mm auto; }
+  .readings .head .lesson { font-size: 10.6pt; margin: 1mm 0 3.4mm; }
+  .readings .source { text-wrap: balance; }
+  .readings.reading { font-size: 11.7pt; line-height: 1.46; }
+  .readings.reading > p:not(.source) { text-wrap: pretty; }
+  /* the user's Christmas line (2026-12-24), in italics: at the foot of the front and right under
+     the schedule's heading; its + signs are set as upright crosses */
+  .panel .motto { font-style: italic; text-wrap: balance; }
+  .motto .nb { display: inline; white-space: nowrap; }
+  .motto .t { font-family: "Zapf Dingbats", "Apple Symbols"; font-style: normal; }
+  .schedule .motto { margin-top: 1.4mm; text-align: center; font-size: 9.6pt; line-height: 1.32; color: #2a3f66; }
+  .schedule .motto + .flourish { margin-top: 1.8mm; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="cross" viewBox="0 0 10 13"><path fill="currentColor" d="M4 0h2v3.6h3.4v2H6V13H4V5.6H.6v-2H4z"/></symbol>
+    <symbol id="flourish" viewBox="0 0 160 14">
+      <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+        <path d="M4 7H58"/><path d="M102 7H156"/>
+        <path d="M58 7c6-6 12-6 15 0c-3 6-9 6-15 0z"/><path d="M102 7c-6-6-12-6-15 0c3 6 9 6 15 0z"/>
+      </g>
+      <g fill="currentColor">
+        <path d="M80 1.5l5.5 5.5l-5.5 5.5l-5.5-5.5z"/>
+        <circle cx="4" cy="7" r="1.6"/><circle cx="156" cy="7" r="1.6"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ======================= Trang 1 (mặt ngoài) ======================= -->
+<section class="sheet">
+
+  <div class="panel announce">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>Thông Báo</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <h3>Lời nhắc nhở thân tình<br>Quy định về trang phục</h3>
+    <p class="verse">“Phúc cho những ai vẹn sạch trong đường lối, những người bước đi trong lề luật Chúa. Phúc cho những ai tìm hiểu các chứng ước của Người, những người hết lòng tìm kiếm Người.” <span class="cite">[Thánh Vịnh 118]</span></p>
+    <p class="who">Quý bà và các em gái:</p>
+    <ul>
+      <li>Che đầu bằng khăn voan hoặc khăn mantilla.</li>
+      <li>Ăn mặc nết na: mặc váy hoặc đầm phủ qua đầu gối, kể cả khi ngồi; dài gần tới mắt cá chân thì tốt hơn.</li>
+      <li><span class="prohibited">Tuyệt đối cấm</span>: phụ nữ mặc quần dài bất cứ loại nào, áo không tay, quần áo bó sát người, vải trong suốt hoặc xuyên thấu, và váy xẻ tà. Về độ dài tay áo, nên mặc áo tay dài ít nhất ba phần tư (3/4).</li>
+      <li>Vai và lưng phải được che kín, cổ áo phải kín đáo.</li>
+    </ul>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="who">Quý ông và các em trai:</p>
+    <ul>
+      <li>Xin ăn mặc trang trọng và cung kính khi dự Hy Tế Cực Thánh của Chúa Giêsu Kitô trên Bàn Thờ.</li>
+      <li>Nên mặc com-lê và thắt cà vạt; nếu không, mặc quần tây với áo sơ mi có cổ.</li>
+      <li><span class="prohibited">Tuyệt đối cấm</span>: quần soóc, áo thun thường, đồ thể thao, hoặc quần jean rách.</li>
+    </ul>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <ul>
+      <li>“Các ngươi chớ vì người chết mà rạch thịt mình, cũng đừng làm hình vẽ hay dấu vết nào trên mình. Ta là Chúa.” <span class="nowrap">[Lêvi 19, 28]</span> Vì thế, nếu quý vị có hình xăm, xin vui lòng che lại, hoặc nếu có xỏ khuyên trên mặt, xin vui lòng tháo ra.</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
+    <p class="chapel-info">Nhà Nguyện Công Giáo Rôma Truyền Thống<span class="lines"><br>4421 Carroll Lane, Corpus Christi, TX 78411, USA<br>điện thoại: 361-857-6279 (MARY)<br>email: info@olmhtchurch.org</span></p>
+    <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
+    <div class="picture"><img src="../../Church%20Photos/christmas-nativity-2026-12-25.jpg" alt=""></div>
+    <p class="sunday">Chúa Nhật, ngày 27 tháng 12:<br>Thánh Gioan, Tông đồ và Thánh sử</p>
+    <p class="celebrant">Cha Brendan Hughes, CMRI<span class="cell">Điện thoại di động: (509) 714-8366</span><span>Thánh Lễ Latinh 8:00 sáng<br>Xưng tội và Kinh Mân Côi 7:30 sáng</span></p>
+    <p class="contact">Về việc học Giáo lý hoặc lãnh nhận các Bí tích cho bản thân hay gia đình, xin vui lòng liên lạc với Cha. Ngoài ra, trừ khi quý vị chỉ tham dự duy nhất Thánh Lễ Latinh Tridentinô, xin quý vị đừng rước Mình Thánh Chúa cho đến khi đã có dịp gặp Cha.</p>
+    <div class="devotion">
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p>Gia đình nào cùng nhau lần hạt Mân Côi mỗi ngày, sẽ luôn được hiệp nhất. Hãy luôn mang Áo Đức Bà Núi Cát Minh (áo nâu), mà Đức Giáo Hoàng Piô&nbsp;XII (1950) gọi là “dấu chỉ và bảo chứng sự che chở của Mẹ Thiên&nbsp;Chúa”&nbsp;<span class="cite">(tr.&nbsp;390)</span>.</p>
+      <p class="ref">Piô XII. (1950). <i>Neminem profecto latet</i>. <i>Acta Apostolicae Sedis, 42</i>, 390–391. Lời trích được dịch từ tiếng Latinh.</p>
+    </div>
+  </div>
+
+  <div class="panel hymn">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>Ca Nhập Lễ:<br><span lang="en">O Come, All Ye Faithful</span></h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p lang="en">O&nbsp;come, all ye faithful, Joyful and triumphant, O&nbsp;come ye, O&nbsp;come ye to Bethlehem. Come and adore Him, Born the King of angels;</p>
+    <p lang="en" class="chorus">O&nbsp;come, let us adore Him, O&nbsp;come, let us adore Him, O&nbsp;come, let us adore Him, Christ the Lord.</p>
+    <p lang="en">God of God, Light of Light, Lo, He abhors not the Virgin’s womb. Very God, begotten, not created; <i>O&nbsp;come…</i></p>
+    <p lang="en">Sing, choirs of angels, Sing in exultation, Sing, all ye citizens of Heav’n above: Glory to God, in the highest; <i>O&nbsp;come…</i></p>
+    <p class="hymn-source"><span lang="en">The St. Gregory Hymnal</span> (1920), số&nbsp;4.</p>
+    <h2 class="gap">Ca Kết Lễ:<br><span lang="en">Angels We Have Heard on High</span></h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p lang="en">Angels we have heard on high, Sweetly singing o’er our plains, And the mountains in reply Echoing their joyous strains.</p>
+    <p lang="en" class="chorus">Gloria in excelsis Deo! Gloria in excelsis Deo!</p>
+    <p lang="en">Come to Bethlehem, and see Him Whose birth the angels sing; Come, adore on bended knee Christ the Lord, the new-born King. <i>Gloria…</i></p>
+    <p class="hymn-source"><span lang="en">The St. Gregory Hymnal</span> (1920), số&nbsp;7; <span lang="en">American Catholic Hymnal</span> (1913), số&nbsp;9.</p>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <h3 class="vocations-title">Tĩnh Tâm Ơn Gọi</h3>
+    <p class="vocations">Cuối Tuần Ơn Gọi 2027<br>Ngày 5–7 tháng 3 năm 2027<br><span lang="en">St. Michael’s Convent</span><br>Dành cho thiếu nữ độc thân:<br>từ học sinh lớp 11 đến 35 tuổi<br><span class="web">cmri.org/vocations-weekend</span></p>
+    <div class="closing">
+      <p class="resources motto">Cách tốt nhất để giữ Chúa Kitô trong Lễ Giáng Sinh là tham dự Thánh Lễ chân thật của Chúa <span class="nb">Kitô...<span class="t">✝&#xFE0E;</span></span></p>
+    </div>
+  </div>
+
+</section>
+
+<!-- ======================= Trang 2 (mặt trong) ======================= -->
+<section class="sheet sheet--back">
+
+  <div class="panel schedule">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>Lịch Thánh Lễ Latinh</h2>
+    <p class="motto">Cách tốt nhất để giữ Chúa Kitô trong Lễ Giáng Sinh là tham dự Thánh Lễ chân thật của Chúa <span class="nb">Kitô...<span class="t">✝&#xFE0E;</span></span></p>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="note">Lúc 8:00 sáng.<br>Xưng tội và Kinh Mân Côi 30 phút trước Thánh&nbsp;Lễ&nbsp;Latinh.</p>
+
+    <p class="priest">Cha Brendan Hughes, CMRI</p>
+    <p class="mass"><span class="when">Chúa Nhật, ngày 27 tháng 12</span><br><span class="feast">Thánh Gioan, Tông đồ và Thánh sử</span></p>
+
+    <p class="priest">Cha Adam Joseph Craig, CMRI</p>
+    <p class="mass"><span class="when">Thứ Sáu, ngày 1 tháng 1 năm 2027</span><span class="holyday">Lễ buộc</span><br><span class="feast">Lễ Chúa Chịu Cắt Bì</span><br><span class="after">Sau Thánh Lễ Latinh: Chầu và Phép Lành Mình Thánh Chúa.</span></p>
+    <p class="mass"><span class="when">Thứ Bảy, ngày 2 tháng 1</span><br><span class="feast">Đức Mẹ ngày thứ Bảy <span class="nb">(Thánh Gaspar del Bufalo, Hiển tu)</span></span><br><span class="devotion-line">Việc sùng kính Trái Tim Vô Nhiễm Đức Mẹ ngày Thứ Bảy Đầu Tháng</span></p>
+    <p class="mass"><span class="when">Chúa Nhật, ngày 3 tháng 1</span><br><span class="feast">Thánh Danh Chúa Giêsu <span class="nb">(Thánh Genoveva, Đồng trinh)</span></span></p>
+  </div>
+
+  <div class="panel"><span class="crown"><svg><use href="#cross"/></svg></span></div>
+  <div class="panel"><span class="crown"><svg><use href="#cross"/></svg></span></div>
+
+  <div class="readings reading">
+    <div class="head">
+      <h2 class="big">Thánh Thư</h2>
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="ref">Huấn Ca 15, 1–6</p>
+      <p class="lesson">Bài trích sách Khôn Ngoan.</p>
+    </div>
+    <p>Ai kính sợ Thiên Chúa sẽ làm điều lành; và ai giữ vững sự công chính sẽ nắm được Đức Khôn Ngoan, và Đức Khôn Ngoan sẽ ra đón người ấy như người mẹ đáng kính. Đức Khôn Ngoan sẽ nuôi người ấy bằng bánh của sự sống và sự thông hiểu, và cho người ấy uống nước của sự khôn ngoan đem lại ơn cứu rỗi. Đức Khôn Ngoan sẽ nên vững chắc nơi người ấy, và người ấy sẽ không lay chuyển; Đức Khôn Ngoan sẽ giữ vững người ấy, và người ấy sẽ không phải hổ thẹn; và sẽ nâng cao người ấy giữa những người lân cận, và sẽ mở miệng người ấy ở giữa Giáo Hội; sẽ cho người ấy được đầy thần trí khôn ngoan và thông hiểu, và sẽ mặc cho người ấy áo vinh quang. Chúa là Thiên Chúa chúng ta sẽ chất trên người ấy kho tàng vui mừng và hân hoan, và sẽ cho người ấy thừa hưởng một danh muôn đời.</p>
+    <div class="head">
+      <h2 class="big">Phúc Âm</h2>
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="ref">Gioan 21, 19–24</p>
+      <p class="lesson">✠ Tiếp Phúc Âm thánh theo thánh Gioan.</p>
+    </div>
+    <p>Khi ấy, Chúa Giêsu phán cùng ông Phêrô: Hãy theo Thầy. Ông Phêrô quay lại, thấy môn đệ Chúa Giêsu yêu mến đang theo sau, cũng là người đã tựa vào ngực Người trong bữa tiệc ly và đã thưa: Lạy Chúa, ai là kẻ sẽ nộp Chúa? Vậy khi thấy môn đệ ấy, ông Phêrô thưa cùng Chúa Giêsu: Lạy Chúa, còn người này thì sao? Chúa Giêsu phán cùng ông: Thầy muốn người ấy cứ ở lại như thế cho đến khi Thầy đến, việc ấy can gì đến con? Phần con, hãy theo Thầy. Vì thế, lời này được loan truyền giữa anh em, rằng môn đệ ấy sẽ không chết. Nhưng Chúa Giêsu không phán cùng ông rằng: Người ấy sẽ không chết; mà phán rằng: Thầy muốn người ấy cứ ở lại như thế cho đến khi Thầy đến, việc ấy can gì đến con? Đó chính là môn đệ làm chứng về những điều này và đã viết ra những điều này; và chúng tôi biết rằng lời chứng của người ấy là thật.</p>
+    <p class="source">Thánh Thư, Phúc Âm và hai câu Thánh Kinh ở trang ngoài: dịch từ bản Vulgata La-tinh cho tờ thông tin này.</p>
+  </div>
+
+</section>
+</body>
+</html>

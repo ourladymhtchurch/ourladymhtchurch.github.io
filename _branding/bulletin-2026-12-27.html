@@ -1,0 +1,497 @@
+<!doctype html>
+<!--
+  The Sunday bulletin (English): two A4 landscape pages, each in three panels, folded as a
+  trifold, made like the chapel's Canva bulletins (the November 29, 2026 one is the model:
+  Announcements with the dress code, the chapel's name with a picture and the Sunday, the
+  hymns; then the Epistle and the Gospel). First made on 2026-12-04, at the user's request,
+  for the Second Sunday of Advent, December 6, 2026: the picture is the first one on the
+  website (assets/img/hero.jpg), the Epistle and Gospel come from the 1937 Lasance missal
+  linked on the Resources page (ccwatershed.org), and the Holy Latin Mass schedule from
+  _data/schedule.yml takes the panel where "Postures for Low Mass" was.
+
+  Each week: change the Sunday and its priest (page 1, middle), the Epistle and Gospel
+  (page 2), and the schedule (page 2, left). Since 2026-12-07 (the bulletin for the Feast of
+  the Immaculate Conception, Tuesday, December 8, 2026, the user's request) the Epistle and
+  Gospel flow in two columns across the middle and right panels of page 2 (.readings), so a
+  long Epistle and a short Gospel share the room; the two panels are empty frames under it.
+  Render it from this folder with:
+
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+      --no-pdf-header-footer --virtual-time-budget=3000 \
+      --print-to-pdf="bulletin-YYYY-MM-DD-english.pdf" bulletin.html
+
+  then move the PDF out of this folder (PDFs never go in the site's repository: they go on
+  Google Drive, info@olmhtchurch.org, public/pdf; see CLAUDE.md, "PDFs and MP3s on Google
+  Drive"). This folder starts with "_", so Jekyll never publishes this source.
+  No QR code or Facebook address (the user had them removed on 2026-12-04).
+
+  Since 2026-12-11 (the bulletin for the Third Sunday of Advent, December 13, 2026, the
+  user's request) the Opening Hymn is "O Come, O Come, Emmanuel!" word for word from The
+  St. Gregory Hymnal and Catholic Choir Book (Nicola A. Montani, Philadelphia, 1920; Nihil
+  Obstat J. M. Corrigan, Imprimatur D. J. Dougherty, Archbishop of Philadelphia), No. 2,
+  pp. 2-3, J. M. Neale's translation, read from the scan of archive.org item
+  stgregoryhymnalc00montuoft (leaf n20); the scan's "Satans" lacks its apostrophe. The
+  middle panel gives the Sunday's priest's cell phone (his contact form too until the user had
+  it taken off the same night), from priests: in
+  _data/schedule.yml (the website's Mass cards show the same).
+
+  The picture, in a square frame so that the statues and the servers at the sides stay in it,
+  was the website's hero (../assets/img/hero.jpg) until December 13: from 2026-12-11 the photo
+  of the Sacred Heart Singers' YouTube card for the Feast of the Immaculate Conception
+  (BOra_KwYt3Y), Father Netzel at the high altar. Since the December 20 bulletin (2026-12-14,
+  the user's correction: "the photo from the previous Sunday bulletin that had Father Netzel at
+  the altar") it is that same photo from the user's Church Photos folder,
+  ../../Church Photos/high-altar-fr-netzel-2026-12-08.jpg (1080 x 1080, the same file the hero
+  was), while the website's hero is the Gaudete Sunday Elevation; so the two no longer match.
+  Later that day (the user's correction, "the picture from the bulletin on the second Sunday of
+  advent") it became the December 6 bulletin's picture, the sanctuary from behind the
+  communion rail, ../../Church Photos/sanctuary-communion-rail-2026-12-02.jpg (1500 x 2000, the
+  hero from 2026-12-02 to 12-07); December 6 showed it upright, 60 x 80 mm, but the panel has
+  no room for that now, so it stays in the square frame with object-position 50% 35%: the
+  whole mural, the altar and the statues, the floor's monogram, to the top of the rail.
+
+  The Fourth Sunday of Advent, December 20, 2026 (made 2026-12-14, the user's request, in all
+  four languages, "Use picture from top of the homepage"): the Epistle, 1 Corinthians 4:1-5,
+  and the Gospel, Luke 3:1-6, word for word from the Lasance missal, printed pp. 130-132 (PDF
+  pages 131-133; the Gospel begins "In the fifteenth year", with no "At that time", as the
+  Missal's "Anno quintodécimo"); Fr. Martin Marie Sentman and his cell phone (priests: in
+  _data/schedule.yml); the schedule from December 20 through January 3, 2027 (three priests);
+  the hymns as on December 13, and the December 6 bulletin's picture (above).
+
+  The Nativity of Our Lord Jesus Christ, December 25, 2026: see the header of bulletin.html.
+
+  St. John, Apostle and Evangelist, Sunday, December 27, 2026, within the Octave of Christmas
+  (made 2026-12-24, in all four languages, in copies of the December 25 sources; posted the
+  evening of 2026-12-25 at the user's request, "Publish everything". This file is bulletin-2026-12-27.html: render it with the
+  command above, naming it; the next bulletin can start from it). When the feast falls on a
+  Sunday its own Mass is said, and the Mass of the Sunday within the Octave on December 30 (the
+  Lasance missal, printed pp. 150 and 160, PDF pages 151 and 161); the chapel's printed calendar
+  has St. John too. The Lesson, Ecclesiasticus 15:1-6, printed p. 151 (PDF page 152), and the
+  Gospel, John 21:19-24, printed pp. 152-153 (PDF pages 153-154), word for word from the Lasance
+  missal but for one misprint: where Our Lord answers St. Peter the missal has "what is it to
+  Thee? follow thou Me", and in the next sentences the same words with "thee", as here both times.
+  (Its Latin beside them has a line out of place in verse 21, "non móritur. Et non dixit" for "cum
+  vidísset Petrus, dixit", so take the Latin from the Vulgate there.) The missal's heading is
+  "Lesson from the Book of Wisdom" though the text is Ecclesiasticus: the Missal calls all the
+  Wisdom books so. Fr. Brendan Hughes and his cell phone; _data/schedule.yml
+  has no note and no Holy Day on this Mass, so no pill and no San Antonio line; the schedule from
+  December 27: four Holy Latin Masses, all at 8:00 AM, so its note no longer says "unless another
+  time is given". The hymns are the user's choice of 2026-12-24, on a question card. Opening Hymn,
+  "O Come, All Ye Faithful": The St. Gregory Hymnal, No. 4 (archive.org stgregoryhymnalc00montuoft,
+  leaves n22-n23), its "traditional text", which it prints in small italics under Rt. Rev. Hugh T.
+  Henry's free translation, "Ye faithful, with gladness"; the italics leave out most commas, added
+  here, and have "Oh" twice, here "O" as in the title. Closing Hymn, "Angels We Have Heard on
+  High": No. 7 (leaf n27), by Bishop Chadwick, verses 1 and 3 of its four, as printed (all four
+  fit only below 8 pt; the closing hymn has had two verses before, and verse 2 is a question that
+  verse 3 answers). That hymnal sings it to a melody of Montani's own, without the refrain of the
+  familiar one, so "Gloria in excelsis Deo" (twice) is from the American Catholic Hymnal (the
+  Marist Brothers, 1913), No. 9, p. 47 (archive.org americancatholi00mari, leaf n50), which has
+  the same hymn with it. "O come…" and "Gloria…" call for the refrain again. The picture,
+  since the evening of Christmas Day, is the user's photo of the Nativity scene in the sanctuary
+  ("New picture for 1st picture of the home page and all bulletins."),
+  ../../Church Photos/christmas-nativity-2026-12-25.jpg, with object-position 50% 0%; until then
+  it was the Christmas Eve one of the December 25 bulletins, which keep it.
+  The closing line of the front is the user's, since the night of 2026-12-24: "The best way to
+  keep Christ in Chris+mas is to attend Christ's +rue Mass...+" (each + set as a cross, the
+  first two for the T; "Mass" kept as the user wrote it, for the play on "Christmas"). It
+  replaced "Please check the
+  website for the latest updates, or view more resources at: https://olmhtchurch.org", the
+  closing line of the earlier bulletins: after Christmastide, ask the user which it should be.
+  Later that night (the user's request) it went in italics, and right under the schedule's
+  heading on page 2 too, as on the home page (motto: in _data/schedule.yml).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bulletin, St. John, Apostle and Evangelist, December 27, 2026</title>
+<style>
+  @page { size: 297mm 210mm; margin: 0; }
+  :root {
+    --gold: #a9853f;
+    --gold-light: #d8c08a;
+    --navy: #22314f;
+    --red: #c8202f;
+    --paper: #fffdf8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: "PT Serif", Georgia, serif; font-weight: 700; color: var(--navy);
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .sheet {
+    width: 297mm; height: 210mm; position: relative; overflow: hidden;
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    background: radial-gradient(ellipse at 50% 40%, #fffefb 0%, var(--paper) 55%, #f8f1e2 100%);
+    break-after: page;
+  }
+  .sheet:last-child { break-after: auto; }
+  .panel { position: relative; padding: 9mm 9mm 8mm; display: flex; flex-direction: column; }
+  /* the double gold frame of each panel, with a small cross at the top */
+  .panel::before, .panel::after { content: ""; position: absolute; pointer-events: none; }
+  .panel::before { inset: 3.2mm; border: 0.5mm solid var(--gold-light); border-radius: 1.5mm; }
+  .panel::after  { inset: 4.4mm; border: 0.2mm solid var(--gold-light); border-radius: 1mm; }
+  .crown { position: absolute; top: 1.2mm; left: 50%; transform: translateX(-50%); width: 7mm; height: 4.6mm;
+           background: var(--paper); z-index: 1; }
+  .crown svg { display: block; width: 3.4mm; height: 4.4mm; margin: 0 auto; color: var(--gold); }
+
+  h1, h2, h3 { font-family: Baskerville, "Baskerville Old Face", Georgia, serif; font-weight: 600; color: var(--gold); text-align: center; }
+  h1 { font-size: 18.5pt; line-height: 1.18; }
+  h2 { font-size: 19pt; line-height: 1.15; }
+  h2.big { font-size: 27pt; }
+  h3 { font-size: 13pt; color: var(--navy); line-height: 1.2; }
+  .flourish { display: block; width: 42mm; height: 4mm; margin: 2.2mm auto; color: var(--gold); }
+  .flourish--wide { width: 56mm; }
+  .center { text-align: center; }
+  .ref { font-size: 11.5pt; text-align: center; color: #111; margin-top: -0.5mm; }
+
+  /* page 1, left: Announcements */
+  .announce { font-size: 10.2pt; line-height: 1.38; }
+  .announce h3 { margin-bottom: 2.2mm; }
+  .announce .who { text-align: center; margin: 1mm 0 0.8mm; }
+  .announce ul { list-style: none; }
+  .announce li { padding-left: 3.2mm; text-indent: -3.2mm; margin-bottom: 0.3mm; }
+  .announce li::before { content: "• "; }
+  .prohibited { color: var(--red); }
+  .resources { margin-top: 2.5mm; text-align: center; font-size: 10pt; color: #2a3f66; }
+  .verse { text-align: center; font-style: italic; font-size: 9.6pt; line-height: 1.34; margin: 0 1mm 1.2mm; }
+  .verse .cite { font-style: normal; white-space: nowrap; }
+
+  /* page 1, middle: the chapel, the picture, the Sunday */
+  .title { margin-top: 1mm; }
+  .picture { width: 60mm; height: 80mm; margin: 0 auto; border: 0.5mm solid var(--gold-light); padding: 0.8mm; background: #fff; }
+  .picture img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+  .sunday { margin-top: 2.6mm; text-align: center; font-size: 12.5pt; line-height: 1.3; }
+  .sunday sup { font-size: 0.6em; }
+  .celebrant { margin-top: 1.8mm; text-align: center; font-size: 11pt; line-height: 1.35; color: var(--gold); }
+  .celebrant span { display: block; color: var(--navy); font-size: 10pt; margin-top: 0.6mm; }
+  .contact { margin-top: 2.2mm; text-align: center; font-size: 9.6pt; line-height: 1.33; }
+  /* the Rosary and the Brown Scapular, at the foot of the middle panel (2026-12-05, the user's words) */
+  .devotion { margin-top: auto; text-align: center; font-style: italic; font-size: 9.5pt; line-height: 1.32; }
+  .devotion .flourish { margin: 1.4mm auto 1.2mm; }
+  /* the scapular line quotes Pope Pius XII, with an APA citation and its reference under it (since 2026-12-12) */
+  .devotion .cite { font-style: normal; }
+  .devotion p.ref { margin-top: 1.2mm; font-style: normal; font-size: 7.2pt; line-height: 1.3; color: #5a6275; }
+  .devotion p.ref i { font-style: italic; }
+  /* the closing lines, at the foot of the hymns panel since 2026-12-05 (the Psalm verse and the
+     tattoo rule took their room in the dress code panel, the note on Catechism and Holy Communion
+     theirs in the middle panel) */
+  .closing { margin-top: auto; }
+  .closing .resources + .resources { margin-top: 1.6mm; }
+  .announce .flourish { margin: 1.6mm auto; }
+
+  /* page 1, right: hymns */
+  .hymn { text-align: center; font-size: 12.8pt; line-height: 1.45; }
+  .hymn h2 { margin-top: 1.5mm; }
+  /* a welcome above the Opening Hymn (2026-12-05, for the Sacred Heart Singers) */
+  .welcome { font-style: italic; font-size: 12pt; line-height: 1.35; margin: 1.5mm 0 1.5mm; }
+  /* the Vocations Retreat under the Closing Hymn (2026-12-05, from the home page's button) */
+  .hymn { font-size: 11.3pt; line-height: 1.38; }
+  .hymn h2 { font-size: 17pt; }
+  .hymn .flourish { margin: 1.8mm auto; }
+  .hymn h3.vocations-title { color: var(--gold); font-size: 14pt; margin-top: 0.5mm; }
+  .vocations { font-size: 10pt; line-height: 1.35; margin-top: 1mm; }
+  .vocations .web { font-weight: 400; color: #2a3f66; }
+  .hymn p + p { margin-top: 3mm; }
+  .hymn .gap { margin-top: 4.5mm; }
+
+  /* page 2, left: the schedule */
+  .schedule { font-size: 8.9pt; line-height: 1.27; }
+  .schedule .note { text-align: center; font-size: 8.9pt; line-height: 1.3; margin-bottom: 1.2mm; }
+  .nowrap { white-space: nowrap; }
+  .schedule .priest { color: var(--gold); font-family: Baskerville, Georgia, serif; font-size: 11pt; font-weight: 600;
+                      text-align: center; margin: 2.2mm 0 0.8mm; padding-top: 1.8mm; border-top: 0.2mm solid var(--gold-light); }
+  .schedule .priest:first-of-type { border-top: 0; padding-top: 0; margin-top: 0.6mm; }
+  .schedule .mass { margin-bottom: 1.1mm; }
+  .schedule .when { color: #111; }
+  .schedule .feast { font-weight: 400; }
+  .schedule .after { font-weight: 400; font-style: italic; }
+  .holyday { display: inline-block; margin-left: 1mm; padding: 0 1.6mm; border-radius: 2mm; background: #854204; color: #fff;
+             font-size: 7pt; letter-spacing: .05em; text-transform: uppercase; line-height: 1.5; vertical-align: 0.2mm; }
+
+  /* page 2: the readings */
+  .reading { font-size: 11.2pt; line-height: 1.4; }
+  .reading--long { font-size: 10.6pt; line-height: 1.38; }
+  .reading p + p { margin-top: 2.4mm; }
+  .reading .lesson { font-weight: 400; font-style: italic; text-align: center; font-size: 9.6pt; margin-bottom: 2.4mm; }
+  .source { margin-top: auto; padding-top: 2mm; text-align: center; font-weight: 400; font-style: italic; font-size: 7.6pt; color: #5a6275; }
+
+  /* page 1, middle: a Holy Day of Obligation under the day (2026-12-08) */
+  .sunday .holyday { display: table; margin: 1.6mm auto 0; font-size: 7.6pt; }
+  /* the pill's line costs the middle panel 5mm: the picture is 57 × 76 mm (it was 60 × 80) */
+  .picture { width: 57mm; height: 76mm; }
+  /* page 2, left: a devotion under a Mass (the First Saturday, from schedule.yml) */
+  .schedule .devotion-line { font-weight: 400; font-style: italic; color: #2a3f66; }
+
+  /* page 2, middle and right (since 2026-12-08): the Epistle and the Gospel flow in two
+     columns across both panels, which are empty frames under them; the columns line up with
+     the panels' own padding (9mm each side, so an 18mm gap) */
+  .readings { position: absolute; top: 0; bottom: 0; left: calc(297mm / 3); right: 0;
+              padding: 9mm 9mm 8mm; columns: 2; column-gap: 18mm; column-fill: auto; }
+  .readings .head { break-inside: avoid; break-after: avoid; }
+  .readings .head + .head, .readings p + .head { margin-top: 5mm; }
+  .readings .source { position: absolute; left: calc(50% + 9mm); right: 9mm; bottom: 8mm; margin: 0; }
+  .readings.reading { font-size: 12.3pt; line-height: 1.42; }
+
+  /* page 2 is printed upside down (since 2026-12-07, the user's request), so that it comes
+     out the right way up on the chapel's double-sided printer */
+  .sheet--back { transform: rotate(180deg); }
+  /* the two-line aspiration above the Opening Hymn (2026-12-08) needs room in the hymns panel */
+  .welcome { font-size: 11.3pt; margin: 0.5mm 0 0.8mm; }
+  .hymn .gap { margin-top: 3mm; }
+  .hymn p + p { margin-top: 2.2mm; }
+  /* the schedule through January 3, 2027 (five priests): a little smaller to fit */
+  .schedule { font-size: 8.5pt; line-height: 1.24; }
+  .schedule .note { font-size: 8.5pt; margin-bottom: 0.6mm; }
+  .schedule .priest { font-size: 10.5pt; margin: 1.6mm 0 0.6mm; padding-top: 1.4mm; }
+  .schedule .mass { margin-bottom: 0.8mm; }
+
+  /* December 13, 2026: no Holy Day pill under the Sunday, and the priest's cell phone and
+     contact form under his name (from priests: in schedule.yml) */
+  .priest-contact { margin-top: 1.4mm; text-align: center; font-size: 9.4pt; line-height: 1.3; }
+  .priest-contact .web { font-weight: 400; color: #2a3f66; font-size: 8.6pt; }
+  /* the contact lines cost the middle panel room: the picture was 54 × 72 mm; since
+     2026-12-11 it is the square photo of the Sacred Heart Singers' December 8 card, 66 × 66 mm */
+  .picture { width: 72mm; height: 72mm; } /* 72 mm since the contact form line came off */
+  /* a short Epistle and a long Gospel: larger type fills the two columns */
+  .readings.reading { font-size: 13.4pt; line-height: 1.42; }
+  .contact { font-size: 9.3pt; }
+  /* the Opening Hymn has four verses and a chorus (the St. Gregory Hymnal, No. 2) */
+  .hymn { font-size: 9.5pt; line-height: 1.26; }
+  .hymn h2 { font-size: 14pt; }
+  .hymn .flourish { margin: 1.1mm auto; }
+  .hymn p + p { margin-top: 1.3mm; }
+  .welcome { font-size: 10pt; }
+  .hymn .gap { margin-top: 2.4mm; }
+  .vocations { font-size: 9.2pt; }
+  .hymn h3.vocations-title { font-size: 12.5pt; }
+  .hymn .chorus { font-style: italic; }
+  .hymn .hymn-source { font-weight: 400; font-style: italic; font-size: 7.6pt; color: #5a6275; margin-top: 1.2mm; }
+  /* the schedule from December 13 (four priests): back to the earlier size */
+  .schedule { font-size: 8.9pt; line-height: 1.27; }
+  .schedule .note { font-size: 8.9pt; margin-bottom: 1.2mm; }
+  .schedule .priest { font-size: 11pt; margin: 2.2mm 0 0.8mm; padding-top: 1.8mm; }
+  .schedule .mass { margin-bottom: 1.1mm; }
+  /* under the chapel's name, its description, address, phone and email (2026-12-11, the user's
+     words, as in the website's hero), and the priest's cell phone right under his name */
+  .chapel-info { margin-top: 1.2mm; text-align: center; font-size: 8.9pt; line-height: 1.32; }
+  .chapel-info .lines { font-weight: 400; }
+  .chapel-info + .flourish { margin-top: 1.6mm; }
+  .celebrant .cell { color: var(--navy); font-size: 9.6pt; margin-top: 0.3mm; }
+  .celebrant .cell + span { margin-top: 0.8mm; }
+  .chapel-info { font-size: 8.6pt; line-height: 1.3; }
+  .title + .chapel-info + .flourish { margin: 1.4mm auto 1.6mm; }
+  .contact { font-size: 9pt; line-height: 1.3; }
+  /* the four lines under the chapel's name take the middle panel's room: the picture is 64 mm */
+  .picture { width: 64mm; height: 64mm; }
+  /* the chapel's name in the website heading's blackletter, Grenze Gotisch 600 (2026-12-11, the
+     user's request), from the site's own font files; normal capitalization, as on the site */
+  @font-face { font-family: 'Grenze Gotisch'; font-style: normal; font-weight: 600;
+    src: url('../assets/fonts/GrenzeGotisch-600-normal-latin.woff2') format('woff2'); }
+  h1.title { font-family: 'Grenze Gotisch', Baskerville, Georgia, serif; font-weight: 600;
+    font-size: 22pt; line-height: 1.08; letter-spacing: 0.1pt; }
+  /* the tattoo and piercing rule in the user's longer wording (2026-12-12) took a line: a little
+     less leading in the dress code panel keeps it on the page */
+  .announce { line-height: 1.33; }
+  /* room for the Pius XII quotation and its reference (2026-12-12) */
+  .picture { width: 56mm; height: 56mm; }
+  /* the picture (2026-12-14, the user's correction): Father Netzel elevating the Sacred Host,
+     December 6, 2026, a square frame of the recording, so the square frame shows all of it */
+  /* the men's first line, longer since 2026-12-14 (the user's wording): smaller type to fit */
+  .announce { font-size: 9.9pt; line-height: 1.33; }
+  /* December 20, 2026: the schedule from December 20 (three priests, eight Holy Latin Masses)
+     has room for larger type; the Gospel, longer than the Epistle, must fit the right column */
+  .schedule, .schedule .note { font-size: 10.2pt; line-height: 1.3; }
+  .schedule .note { margin-bottom: 1.6mm; }
+  .schedule .priest { font-size: 11.6pt; margin: 3.6mm 0 1.2mm; padding-top: 3mm; }
+  .schedule .mass { margin-bottom: 2.6mm; }
+  .readings.reading { font-size: 12.6pt; line-height: 1.42; }
+  /* December 25, 2026, Christmas Day (made 2026-12-21; since 2026-12-23, the user's request, for
+     the 8:00 AM Holy Latin Mass alone): the San Antonio line under the Mass's times, the hymns
+     to be announced, the Epistle in one column and the Gospel in the other */
+  .sheet { grid-template-rows: minmax(0, 1fr); }
+  .panel > * { flex-shrink: 0; }
+  .celebrant .sa { font-size: 8.6pt; font-weight: 400; margin-top: 0.8mm; line-height: 1.27; }
+  .celebrant .sa span { display: inline; font-size: inherit; margin: 0; color: inherit; }
+  .sunday { margin-top: 1.8mm; }
+  .sunday .holyday { margin-top: 1mm; }
+  .contact { margin-top: 1.6mm; font-size: 8.8pt; line-height: 1.28; }
+  .hymns-tba { flex: 1 1 0; min-height: 0; display: flex; align-items: center; justify-content: center; margin: 1mm 2mm;
+               border: 0.3mm dashed var(--gold-light); border-radius: 1.5mm; }
+  .hymns-tba p { font-style: italic; font-size: 13pt; color: var(--gold); padding: 4mm; }
+  .closing { margin-top: 5mm; }
+  .hymn .vocations-title { margin-top: 0; }
+  .schedule .after { display: inline; }
+  .schedule, .schedule .note { font-size: 9.6pt; line-height: 1.27; }
+  .schedule .priest { margin: 2.6mm 0 1mm; padding-top: 2.2mm; }
+  .schedule .mass { margin-bottom: 1.8mm; }
+  .readings p + .head { break-before: column; margin-top: 0; }
+  .readings h2.big { font-size: 21pt; }
+  .readings .head .flourish { margin: 1mm auto 1.4mm; }
+  .readings .head .lesson { margin-bottom: 1.8mm; }
+  .picture { width: 43mm; height: 43mm; }
+  .readings.reading { font-size: 10pt; line-height: 1.37; }
+  /* December 27, 2026, St. John (made 2026-12-24): no Holy Day pill and no San Antonio line, so a
+     larger picture; four Holy Latin Masses and two short readings, so larger type on page 2 */
+  .sunday { margin-top: 2.6mm; }
+  .contact { margin-top: 2.2mm; font-size: 9pt; line-height: 1.3; text-wrap: pretty; }
+  .picture { width: 54mm; height: 54mm; }
+  .picture img { object-position: 50% 0%; }  /* the user's Nativity picture is upright: from the top, with all of Our Lady's statue, to the front row of poinsettias */
+  .hymn { font-size: 9.6pt; line-height: 1.27; }  /* two hymns with refrains, in place of the box */
+  .hymn h2 { font-size: 14pt; }
+  .hymn p { text-wrap: pretty; }
+  .hymn .hymn-source { text-wrap: balance; }
+  .closing { margin-top: auto; }
+  .schedule, .schedule .note { font-size: 12pt; line-height: 1.38; }
+  .schedule .note { margin-bottom: 3mm; text-wrap: balance; }
+  .schedule .priest { font-size: 12.3pt; margin: 6mm 0 2.4mm; padding-top: 5mm; }
+  .schedule .mass { margin-bottom: 4mm; text-wrap: pretty; }
+  .schedule .holyday { display: table; margin: 0.5mm 0 0.7mm; }
+  .schedule .holyday + br { display: none; }
+  .schedule .nb { display: inline-block; }
+  .readings h2.big { font-size: 27pt; }
+  .readings .head .flourish { margin: 2mm auto; }
+  .readings .head .lesson { font-size: 9.7pt; margin: 1mm 0 3.4mm; }
+  .readings .source { text-wrap: balance; }
+  .readings.reading { font-size: 13.2pt; line-height: 1.46; }
+  .readings.reading > p:not(.source) { text-wrap: pretty; }
+  /* the user's Christmas line (2026-12-24), in italics: at the foot of the front and right under
+     the schedule's heading; its + signs are set as upright crosses */
+  .panel .motto { font-style: italic; text-wrap: balance; }
+  .motto .nb { display: inline; white-space: nowrap; }
+  .motto .t { font-family: "Zapf Dingbats", "Apple Symbols"; font-style: normal; }
+  .schedule .motto { margin-top: 1.4mm; text-align: center; font-size: 10pt; line-height: 1.32; color: #2a3f66; }
+  .schedule .motto + .flourish { margin-top: 1.8mm; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="cross" viewBox="0 0 10 13"><path fill="currentColor" d="M4 0h2v3.6h3.4v2H6V13H4V5.6H.6v-2H4z"/></symbol>
+    <symbol id="flourish" viewBox="0 0 160 14">
+      <g fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+        <path d="M4 7H58"/><path d="M102 7H156"/>
+        <path d="M58 7c6-6 12-6 15 0c-3 6-9 6-15 0z"/><path d="M102 7c-6-6-12-6-15 0c3 6 9 6 15 0z"/>
+      </g>
+      <g fill="currentColor">
+        <path d="M80 1.5l5.5 5.5l-5.5 5.5l-5.5-5.5z"/>
+        <circle cx="4" cy="7" r="1.6"/><circle cx="156" cy="7" r="1.6"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ======================= Page 1 (outside) ======================= -->
+<section class="sheet">
+
+  <div class="panel announce">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>Announcements</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <h3>Friendly reminder<br>Dress Code</h3>
+    <p class="verse">“Blessed are the undefiled in the way, who walk in the law of the Lord. Blessed are they that search his testimonies that seek him with their whole heart.” <span class="cite">[Psalm 118]</span></p>
+    <p class="who">Ladies and girls:</p>
+    <ul>
+      <li>Cover your head with a veil or mantilla</li>
+      <li>Modest dress: Wear skirts or dresses that cover the knee, even when seated, closer to the ankles are preferable.</li>
+      <li><span class="prohibited">Strictly prohibited</span>: pants of any kind for women, sleeveless, tight or form-fitting clothing, transparent or translucent fabrics, and skirts with slits. Regarding sleeve length, at least 3/4 sleeves are recommended.</li>
+      <li>Shoulders and back must remain covered, and necklines should be modest.</li>
+    </ul>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="who">Men and boys</p>
+    <ul>
+      <li>Please dress formally and reverently for the Most Holy Sacrifice of Our Lord Jesus Christ on the Altar.</li>
+      <li>A suit and tie are recommended; otherwise, dress pants with a collared shirt.</li>
+      <li><span class="prohibited">Strictly Prohibited</span>: Shorts, casual T-shirts, athletic wear, or distressed denim jeans.</li>
+    </ul>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <ul>
+      <li>“You shall not make any cuttings in your flesh, for the dead; neither shall you make in yourselves any figures or marks. I am the Lord.” <span class="nowrap">[Leviticus 19: 28]</span> Therefore, if you have any tattoos please cover them, or if you have any facial piercings, please remove them.</li>
+    </ul>
+  </div>
+
+  <div class="panel">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h1 class="title">Our Lady of the Most<br>Holy Trinity Chapel</h1>
+    <p class="chapel-info">A Traditional Roman Catholic Chapel<span class="lines"><br>4421 Carroll Lane, Corpus Christi, TX 78411, USA<br>phone: 361-857-6279 (MARY)<br>email: info@olmhtchurch.org</span></p>
+    <svg class="flourish flourish--wide"><use href="#flourish"/></svg>
+    <div class="picture"><img src="../../Church%20Photos/christmas-nativity-2026-12-25.jpg" alt=""></div>
+    <p class="sunday">Sunday, December 27<sup>th</sup>:<br>St. John, Apostle and Evangelist</p>
+    <p class="celebrant">Rev. Father Brendan Hughes, CMRI<span class="cell">Cell phone: (509) 714-8366</span><span>Holy Latin Mass 8:00 AM<br>Confessions and Rosary 7:30 AM</span></p>
+    <p class="contact">Concerning Catechism or receiving the Sacraments for yourself or your family, please contact Father. Also, unless you have been attending the Tridentine Holy Latin Mass exclusively, you should refrain from receiving Holy Communion until you have had an opportunity to meet with Father.</p>
+    <div class="devotion">
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p>The family that prays the daily Rosary together, stays together. Always wear the Brown Scapular, which Pope Pius&nbsp;XII (1950) called “a sign and pledge of the protection of the Mother of&nbsp;God”&nbsp;<span class="cite">(p.&nbsp;390)</span>.</p>
+      <p class="ref">Pius XII. (1950). <i>Neminem profecto latet</i>. <i>Acta Apostolicae Sedis, 42</i>, 390–391. Quotation translated from the Latin.</p>
+    </div>
+  </div>
+
+  <div class="panel hymn">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>Opening Hymn:<br>O Come, All Ye Faithful</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p>O&nbsp;come, all ye faithful, Joyful and triumphant, O&nbsp;come ye, O&nbsp;come ye to Bethlehem. Come and adore Him, Born the King of angels;</p>
+    <p class="chorus">O&nbsp;come, let us adore Him, O&nbsp;come, let us adore Him, O&nbsp;come, let us adore Him, Christ the Lord.</p>
+    <p>God of God, Light of Light, Lo, He abhors not the Virgin’s womb. Very God, begotten, not created; <i>O&nbsp;come…</i></p>
+    <p>Sing, choirs of angels, Sing in exultation, Sing, all ye citizens of Heav’n above: Glory to God, in the highest; <i>O&nbsp;come…</i></p>
+    <p class="hymn-source">The St. Gregory Hymnal (1920), No.&nbsp;4.</p>
+    <h2 class="gap">Closing Hymn:<br>Angels We Have Heard on High</h2>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p>Angels we have heard on high, Sweetly singing o’er our plains, And the mountains in reply Echoing their joyous strains.</p>
+    <p class="chorus">Gloria in excelsis Deo! Gloria in excelsis Deo!</p>
+    <p>Come to Bethlehem, and see Him Whose birth the angels sing; Come, adore on bended knee Christ the Lord, the new-born King. <i>Gloria…</i></p>
+    <p class="hymn-source">The St. Gregory Hymnal (1920), No.&nbsp;7; refrain, American Catholic Hymnal (1913), No.&nbsp;9.</p>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <h3 class="vocations-title">Vocations Retreat</h3>
+    <p class="vocations">2027 Vocations Weekend<br>March 5–7, 2027<br>St. Michael’s Convent<br>Single young women:<br>juniors in high school to age 35<br><span class="web">cmri.org/vocations-weekend</span></p>
+    <div class="closing">
+      <p class="resources motto">The best way to keep Christ in <span class="nb">Chris<span class="t">✝&#xFE0E;</span>mas</span><br>is to attend Christ’s <span class="nb"><span class="t">✝&#xFE0E;</span>rue</span> <span class="nb">Mass...<span class="t">✝&#xFE0E;</span></span></p>
+    </div>
+  </div>
+
+</section>
+
+<!-- ======================= Page 2 (inside) ======================= -->
+<section class="sheet sheet--back">
+
+  <div class="panel schedule">
+    <span class="crown"><svg><use href="#cross"/></svg></span>
+    <h2>Holy Latin Mass Schedule</h2>
+    <p class="motto">The best way to keep Christ in <span class="nb">Chris<span class="t">✝&#xFE0E;</span>mas</span><br>is to attend Christ’s <span class="nb"><span class="t">✝&#xFE0E;</span>rue</span> <span class="nb">Mass...<span class="t">✝&#xFE0E;</span></span></p>
+    <svg class="flourish"><use href="#flourish"/></svg>
+    <p class="note">At 8:00 AM.<br>Confessions and Rosary 30 minutes before Holy&nbsp;Latin&nbsp;Mass.</p>
+
+    <p class="priest">Rev. Father Brendan Hughes, CMRI</p>
+    <p class="mass"><span class="when">Sunday, December 27</span><br><span class="feast">St. John, Apostle and Evangelist</span></p>
+
+    <p class="priest">Rev. Father Adam Joseph Craig, CMRI</p>
+    <p class="mass"><span class="when">Friday, January 1, 2027</span><span class="holyday">Holy Day of Obligation</span><br><span class="feast">Circumcision of Our Lord</span><br><span class="after">After the Holy Latin Mass: Adoration and Benediction of the Most Blessed Sacrament.</span></p>
+    <p class="mass"><span class="when">Saturday, January 2</span><br><span class="feast">Blessed Virgin Mary on Saturday <span class="nb">(St. Gaspar del Bufalo, C)</span></span><br><span class="devotion-line">First Saturday Immaculate Heart of Mary Devotion</span></p>
+    <p class="mass"><span class="when">Sunday, January 3</span><br><span class="feast">Holy Name of Jesus <span class="nb">(St. Genevieve, V)</span></span></p>
+  </div>
+
+  <div class="panel"><span class="crown"><svg><use href="#cross"/></svg></span></div>
+  <div class="panel"><span class="crown"><svg><use href="#cross"/></svg></span></div>
+
+  <div class="readings reading">
+    <div class="head">
+      <h2 class="big">The Epistle</h2>
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="ref">Ecclesiasticus 15:1–6</p>
+      <p class="lesson">Lesson from the Book of Wisdom.</p>
+    </div>
+    <p>He that feareth God, will do good: and he that possesseth justice, shall lay hold on her, and she will meet him as an honorable mother. With the bread of life and understanding she will feed him, and give him the water of wholesome wisdom to drink: and she shall be made strong in him, and he shall not be moved; and she shall hold him fast, and he shall not be confounded; and she shall exalt him among his neighbors, and in the midst of the church she shall open his mouth, and shall fill him with the spirit of wisdom and understanding, and shall clothe him with a robe of glory. The Lord our God shall heap upon him a treasure of joy and gladness, and shall cause him to inherit an everlasting name.</p>
+    <div class="head">
+      <h2 class="big">The Gospel</h2>
+      <svg class="flourish"><use href="#flourish"/></svg>
+      <p class="ref">John 21:19–24</p>
+      <p class="lesson">✠ Continuation of the holy Gospel according to St. John.</p>
+    </div>
+    <p>At that time, Jesus said to Peter, Follow Me. Peter, turning about, saw that disciple whom Jesus loved following, who also leaned on His breast at supper, and said, Lord, who is he that shall betray Thee? Him therefore when Peter had seen, he saith to Jesus, Lord, and what shall this man do? Jesus said to him, So I will have him to remain till I come, what is it to thee? follow thou Me. This saying therefore went abroad among the brethren, that that disciple should not die. And Jesus did not say to him, He should not die; but, So I will have him to remain till I come, what is it to thee? This is that disciple who giveth testimony of these things, and hath written these things: and we know that his testimony is true.</p>
+    <p class="source">The Epistle and Gospel: The New Roman Missal, Rev. F. X. Lasance (1937).</p>
+  </div>
+
+</section>
+</body>
+</html>
