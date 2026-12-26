@@ -7,8 +7,8 @@
 #            2026-11-27): title (the link's words), by (the author, shown after
 #            "by"), note (optional words after a comma) and url. A url with
 #            "://" (another website) opens in a new tab; a url on this site,
-#            like "/#st-andrew-christmas-novena" (a Devotions card's id), opens
-#            in the same tab. Leave it out, or empty, to show nothing there.
+#            like "/calendar/" or "/#" and a Devotions card's id, opens
+#            in the same tab. Leave it out, or empty ({}), to show nothing there.
 #            Its optional links: (since 2026-12-01) add buttons under it: title
 #            (the button's words), subtitle (optional, a second line) and url.
 #   buttons: buttons under the article line, right above the "Latest Sermon"
@@ -82,36 +82,13 @@ updated_videos:
     text_ja: "InPrincipio Podcastによる動画（英語）。"
     youtube: EJj9V3p0VIw
 
-article:
-  title: "Saint Andrew Christmas Novena"
-  note: "from November 30 until Christmas"
-  url: "/#st-andrew-christmas-novena"
-  # Spanish twins for the Spanish home page (since 2026-12-15): title_es, note_es, by_es,
-  # url_es (the Spanish page's own card, /es/#…), and a link's title_es / subtitle_es.
-  title_es: "Novena de Navidad de San Andrés"
-  title_vi: "Tuần Cửu Nhật Giáng Sinh kính Thánh Anrê"
-  title_ja: "聖アンデレの降誕祭ノベナ"
-  note_es: "del 30 de noviembre hasta la Navidad"
-  note_vi: "từ ngày 30 tháng 11 đến Lễ Giáng Sinh"
-  note_ja: "11月30日から降誕祭まで"
-  url_es: "/es/#st-andrew-christmas-novena"
-  url_vi: /vi/#st-andrew-christmas-novena
-  url_ja: "/ja/#st-andrew-christmas-novena"
-  # A video to go with it, as a button under it (added 2026-12-01 at the user's
-  # request, a link at first, then a button): the Catholic Family Podcast's
-  # "St Andrew and the Christmas Novena" (11 minutes 40 seconds, posted
-  # November 29, 2026; the title is the video's own). The same button is at
-  # the end of the novena's Devotions card (_data/devotions.yml).
-  links:
-    - title: "St Andrew and the Christmas&nbsp;Novena"
-      subtitle: "Video by the Catholic Family&nbsp;Podcast"
-      url: "https://www.youtube.com/watch?v=K-m813WPz0U"
-      title_es: "San Andrés y la Novena de&nbsp;Navidad"
-      title_vi: "Thánh Anrê và Tuần Cửu Nhật Giáng&nbsp;Sinh"
-      title_ja: "聖アンデレと降誕祭のノベナ"
-      subtitle_es: "Video del Catholic Family&nbsp;Podcast, en&nbsp;inglés"
-      subtitle_vi: "Video của Catholic Family&nbsp;Podcast, tiếng&nbsp;Anh"
-      subtitle_ja: "Catholic Family Podcastによる動画（英語）"
+# The Saint Andrew Christmas Novena's line, with its video button, was here from 2026-11-29 until
+# 2026-12-25, when the user had it removed ("Please remove the Saint Andrew Christmas Novena and
+# video.", then "keep in archives"), together with its Devotions card. The novena runs from
+# November 30 until Christmas. Both are kept, in the four languages and ready to put back, in the
+# chapel's files, Church Archives/saint-andrew-christmas-novena/ (beside this website's folder,
+# not in it), and in the Git history: git show 1cc04f9:_data/notices.yml (and devotions.yml).
+article: {}
 
 # The buttons, in this order since 2026-12-21 (the user's request: "remove all the tabs under
 # the dateline except for: Baltimore catechism number two, Douay Rheims Bible, Tridentine Missal,

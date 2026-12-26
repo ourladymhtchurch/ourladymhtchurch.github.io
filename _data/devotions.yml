@@ -33,76 +33,9 @@ intro:
   attribution_ja: "モンフォール『聖母への真の信心』（英訳、1863年）38頁より訳出"
 
 items:
-  - group: "Advent"
-    title: "Saint Andrew Christmas Novena"
-    id: st-andrew-christmas-novena
-    wide: true
-    group_es: "Adviento"
-    group_vi: "Mùa Vọng"
-    group_ja: "待降節"
-    title_es: "Novena de Navidad de San Andrés"
-    title_vi: "Tuần Cửu Nhật Giáng Sinh kính Thánh Anrê"
-    title_ja: "聖アンデレの降誕祭ノベナ"
-    text_es: |
-      **Aspiración**
-
-      Salve y bendita sea la hora y el momento en que el Hijo de Dios nació de la purísima Virgen María, a medianoche, en Belén, en el frío penetrante. En esa hora dígnate, ¡oh Dios mío!, oír mi oración y conceder mis deseos, por los méritos de Nuestro Salvador Jesucristo y de Su bendita Madre. Amén.
-
-      *Se cree piadosamente que quien rece la oración anterior quince veces al día, desde la fiesta de San Andrés (30 de noviembre) hasta la Navidad, obtendrá lo que pide.* (Lings, 1897, [p. 29](https://archive.org/details/ourfavoritenoven0000revd/page/29/mode/1up))
-
-      **Nihil Obstat:** Thomas L. Kinkead, *Censor Librorum*<br>
-      **Imprimatur:** +Michael Augustine, *Arzobispo de Nueva York*<br>
-      Nueva York, [6 de febrero de 1897](https://archive.org/details/ourfavoritenoven0000revd/page/n7/mode/1up)
-
-      Fuente: Lings, A. A. (Comp.). (1897). *Our favorite novenas*. Benziger Brothers. [https://archive.org/details/ourfavoritenoven0000revd](https://archive.org/details/ourfavoritenoven0000revd). La oración y la nota, traducidas del inglés.
-    text_vi: |
-      **Lời nguyện tắt**
-
-      Kính chào và chúc tụng giờ phút Con Thiên Chúa đã sinh ra bởi Đức Trinh Nữ Maria rất thanh sạch, lúc nửa đêm, tại Bêlem, trong giá lạnh buốt thấu xương. Trong giờ phút ấy, lạy Chúa con, xin đoái nghe lời con cầu nguyện và ban cho con những điều con ước nguyện, nhờ công nghiệp của Chúa Giêsu Kitô Đấng Cứu Thế, và của Đức Mẹ rất thánh của Người. Amen.
-
-      *Người ta đạo đức tin rằng ai đọc lời nguyện trên đây mười lăm lần mỗi ngày, từ lễ Thánh Anrê (ngày 30 tháng 11) cho đến Lễ Giáng Sinh, sẽ được điều mình xin.* (Lings, 1897, [tr. 29](https://archive.org/details/ourfavoritenoven0000revd/page/29/mode/1up))
-
-      **Nihil Obstat:** Thomas L. Kinkead, *Censor Librorum*<br>
-      **Imprimatur:** +Michael Augustine, *Tổng Giám mục New York*<br>
-      New York, [ngày 6 tháng 2 năm 1897](https://archive.org/details/ourfavoritenoven0000revd/page/n7/mode/1up)
-
-      Nguồn: Lings, A. A. (Comp.). (1897). *Our favorite novenas*. Benziger Brothers. [https://archive.org/details/ourfavoritenoven0000revd](https://archive.org/details/ourfavoritenoven0000revd). Lời nguyện và lời chú thích được dịch từ tiếng Anh.
-    text_ja: |
-      **射祷**
-
-      天主の御子が、ベツレヘムにおいて、身を刺すような寒さの中、真夜中に、いと清き童貞マリアからお生まれになったその時、その瞬間は、祝せられ、讃えられますように。わが天主よ、その時にあたって、我らの救い主イエズス・キリストとその祝せられた御母の功徳によって、私の祈りを聞き入れ、私の願いをかなえてくださいますように。アーメン。
-
-      *上の祈りを、聖アンデレの祝日（11月30日）から降誕祭まで一日に十五回唱える人は、願うものを得ると敬虔に信じられています。*（Lings, 1897, [29頁](https://archive.org/details/ourfavoritenoven0000revd/page/29/mode/1up)。英語より訳出）
-
-      **Nihil Obstat:** Thomas L. Kinkead, *Censor Librorum*<br>
-      **Imprimatur:** +Michael Augustine, *ニューヨーク大司教*<br>
-      ニューヨーク、[1897年2月6日](https://archive.org/details/ourfavoritenoven0000revd/page/n7/mode/1up)
-
-      出典：Lings, A. A.（編）(1897). *Our favorite novenas*. Benziger Brothers. [https://archive.org/details/ourfavoritenoven0000revd](https://archive.org/details/ourfavoritenoven0000revd)
-    text: |
-      **Aspiration**
-
-      Hail and blessed be the hour and moment in which the Son of God was born of the most pure Virgin Mary at midnight in Bethlehem in the piercing cold. In that hour vouchsafe, O my God! to hear my prayer and grant my desires, through the merits of Our Saviour Jesus Christ, and of His blessed Mother. Amen.
-
-      *It is piously believed that whoever recites the above prayer fifteen times a day, from the feast of St. Andrew (Nov. 30) until Christmas, will obtain what is asked.* (Lings, 1897, [p. 29](https://archive.org/details/ourfavoritenoven0000revd/page/29/mode/1up))
-
-      **Nihil Obstat:** Thomas L. Kinkead, *Censor Librorum*<br>
-      **Imprimatur:** +Michael Augustine, *Archbishop of New York*<br>
-      New York, [February 6, 1897](https://archive.org/details/ourfavoritenoven0000revd/page/n7/mode/1up)
-
-      Source: Lings, A. A. (Comp.). (1897). *Our favorite novenas*. Benziger Brothers. [https://archive.org/details/ourfavoritenoven0000revd](https://archive.org/details/ourfavoritenoven0000revd)
-    # The same video button as under the date line (_data/notices.yml), since 2026-12-01.
-    buttons:
-      - title: "St Andrew and the Christmas&nbsp;Novena"
-        subtitle: "Video by the Catholic Family&nbsp;Podcast"
-        url: "https://www.youtube.com/watch?v=K-m813WPz0U"
-        title_es: "San Andrés y la Novena de&nbsp;Navidad"
-        title_vi: "Thánh Anrê và Tuần Cửu Nhật Giáng&nbsp;Sinh"
-        title_ja: "聖アンデレと降誕祭のノベナ"
-        subtitle_es: "Video del Catholic Family&nbsp;Podcast, en&nbsp;inglés"
-        subtitle_vi: "Video của Catholic Family&nbsp;Podcast, tiếng&nbsp;Anh"
-        subtitle_ja: "Catholic Family Podcastによる動画（英語）"
-
+  # From 2026-11-29 until 2026-12-25 the first card was the Saint Andrew Christmas Novena (prayed
+  # from November 30 until Christmas). The user had it removed, with its video, and kept: how to put
+  # it back is said in _data/notices.yml, above "article:".
   - group: "The Holy Rosary"
     title: "The Importance of the Daily Rosary for Our Times"
     youtube: eWWGWhkJ8BQ

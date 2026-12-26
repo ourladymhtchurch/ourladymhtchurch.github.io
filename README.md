@@ -186,10 +186,10 @@ resources exactly as written.
   the Chapel News heading. An article can be linked on its own line under the date line with
   `article:` in the same file (`title`, `by`, optional `note` words after a comma, `url`);
   a `url` on another website opens in a new tab, one on this site (like
-  `/#st-andrew-christmas-novena`, a Devotions card) in the same tab. Under it, `links:`
-  adds buttons (`title`, an optional second line `subtitle`, `url`); since December 1, 2026
-  it holds a button to the Catholic Family Podcast's video "St Andrew and the Christmas
-  Novena". Delete those lines to remove it. Since December 20, 2026, buttons follow, right
+  `/calendar/`) in the same tab. Under it, `links:` adds buttons (`title`, an optional
+  second line `subtitle`, `url`). It is empty (`article: {}`) since December 25, 2026, when
+  the Saint Andrew Christmas Novena, its video button and its Devotions card came off; the
+  comment there says how to bring them back. Since December 20, 2026, buttons follow, right
   above the Latest Sermon heading; since December 21 there are eight: Baltimore Catechism No. 2
   and its audiobook, the Douay-Rheims Bible, the Tridentine Mass missal, the 1937 Lasance
   missal, The Secret of the Rosary and its audiobook, and the CMRI's "How to Pray the Rosary".
@@ -289,8 +289,7 @@ resources exactly as written.
   `group` label, a `title`, a `youtube` id or an `image` (or neither, for a text card), optional
   `text`, `wide: true` for a whole row, and an optional `id` for linking straight to the card
   (`/#that-id`). Optional `buttons:` go at the bottom of a card (`title`, an optional second
-  line `subtitle`, `url`; another website opens in a new tab), like the video button on the
-  Saint Andrew Christmas Novena card. Write `&nbsp;` between two words to keep them together
+  line `subtitle`, `url`; another website opens in a new tab). Write `&nbsp;` between two words to keep them together
   when a button's words wrap on a phone.
 - **Menus**: `_data/navigation.yml`. Since December 17, 2026 the site has one menu,
   `primary`: on a computer or a wide tablet (1024 pixels and wider) it is the row of links
