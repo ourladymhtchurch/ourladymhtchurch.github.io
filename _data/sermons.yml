@@ -99,6 +99,21 @@ mass_videos:
 home_videos: []
 
 videos:
+  - title: "Sermon for Christmas Day"
+    by: "Rev. Father Mary Brendan Hughes, CMRI"
+    text: "Friday, December 25, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    title_es: "Sermón del Día de Navidad"
+    title_vi: "Bài giảng Lễ Giáng Sinh"
+    title_ja: "主の御降誕（クリスマス）の説教"
+    text_es: "Viernes 25 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
+    text_vi: "Thứ Sáu, ngày 25 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
+    text_ja: "2026年12月25日（金）、Our Lady of the Most Holy Trinity Chapel にて。"
+    # On the chapel's YouTube channel since 2026-12-25 ("God Became Man to Win Our Love");
+    # the video opens with Father reading the Epistle and Gospel of the second Holy Latin
+    # Mass of Christmas Day, and zooms in where he speaks with emphasis.
+    youtube: rFEe4e8dooM
+    audio: https://drive.google.com/file/d/1GHAjWWQpCqfWVpV0hHKogdVOMN_vdCL9/view
+
   - title: "Sermon for the Fourth Sunday of Advent"
     by: "Rev. Father Martin Marie Sentman, CMRI"
     text: "Sunday, December 20, 2026, at Our Lady of the Most Holy Trinity Chapel."
@@ -361,6 +376,17 @@ groups:
     description_vi: "Bản ghi âm các bài giảng tại Our Lady of the Most Holy Trinity Chapel, bằng tiếng Anh, từ mới nhất đến cũ nhất. Các bài giảng có ghi hình nằm trong mục Bài Giảng Video."
     description_ja: "Our Lady of the Most Holy Trinity Chapel で行われた説教の録音。新しいものから順に並んでいます。動画にも撮られた説教は「動画の説教」にあります。"
     sermons:
+      - title: "Christmas Day"
+        by: "Father Mary Brendan Hughes, CMRI"
+        text: "Friday, December 25, 2026."
+        title_es: "Día de Navidad"
+        title_vi: "Lễ Giáng Sinh"
+        title_ja: "主の御降誕（クリスマス）"
+        text_es: "Viernes 25 de diciembre de 2026."
+        text_vi: "Thứ Sáu, ngày 25 tháng 12 năm 2026."
+        text_ja: "2026年12月25日（金）。"
+        url: https://drive.google.com/file/d/1GHAjWWQpCqfWVpV0hHKogdVOMN_vdCL9/view
+
       - title: "Fourth Sunday of Advent"
         by: "Father Martin Marie Sentman, CMRI"
         text: "Sunday, December 20, 2026."

@@ -48,6 +48,31 @@
 # ---------------------------------------------------------------------------
 
 items:
+  # The Sacred Heart Singers at the second Holy Latin Mass of Christmas Day (uploaded
+  # 2026-12-25 through the YouTube pipeline, step 9; at the top, above December 8's, like
+  # their earlier videos): four sung parts of that Holy Latin Mass, joined. The MP3 of the
+  # same four parts is on Google Drive, public/mp3/mass-2026-12-25-hughes-excerpt.mp3.
+  - type: video
+    wide: true
+    label: "Holy Latin Mass"
+    title: "Christmas with the Sacred Heart Singers"
+    by: "At the Holy Latin Mass offered by Rev. Father Mary Brendan Hughes, CMRI"
+    text: "“O Come, All Ye Faithful” as the Holy Latin Mass begins, “O Magnum Mysterium” at the Offertory, their singing at Holy Communion, and “Angels We Have Heard on High” at the end. Friday, December 25, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    label_es: "Santa Misa en latín"
+    label_vi: "Thánh Lễ Latinh"
+    label_ja: "ラテン語聖ミサ"
+    title_es: "Navidad con los Sacred Heart Singers"
+    title_vi: "Giáng Sinh với ca đoàn Sacred Heart Singers"
+    title_ja: "Sacred Heart Singers と祝うクリスマス"
+    by_es: "En la Santa Misa en latín ofrecida por el Rvdo. P. Mary Brendan Hughes, CMRI"
+    by_vi: "Trong Thánh Lễ Latinh do Cha Mary Brendan Hughes, CMRI dâng"
+    by_ja: "メアリー・ブレンダン・ヒューズ神父（CMRI）が捧げたラテン語聖ミサにて"
+    text_es: "“O Come, All Ye Faithful” al comenzar la Santa Misa en latín, “O Magnum Mysterium” en el Ofertorio, su canto en la Sagrada Comunión, y “Angels We Have Heard on High” al final. Viernes 25 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
+    text_vi: "Bài “O Come, All Ye Faithful” khi Thánh Lễ Latinh bắt đầu, bài “O Magnum Mysterium” lúc Dâng Lễ, tiếng hát của ca đoàn lúc Rước Lễ, và bài “Angels We Have Heard on High” lúc kết lễ. Thứ Sáu, ngày 25 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
+    text_ja: "ラテン語聖ミサの始めに「O Come, All Ye Faithful」、奉献の時に「O Magnum Mysterium」、聖体拝領の時の聖歌、そして終わりに「Angels We Have Heard on High」。2026年12月25日（金）、Our Lady of the Most Holy Trinity Chapel にて。"
+    youtube: 6BkcPklUx1w
+    audio: https://drive.google.com/file/d/1MX_cyJd5Vn_ZCwxnQI6hNzEAIAfzJDrm/view
+
   # The Sacred Heart Singers at the Holy Latin Mass for the Feast of the Immaculate
   # Conception (uploaded 2026-12-08 through the YouTube pipeline, step 9; at the top at
   # the user's request, above December 6's): four sung parts of that Holy Latin Mass,
