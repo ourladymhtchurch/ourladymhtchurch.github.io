@@ -187,24 +187,6 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
-  # Moved from 8:00 AM to 4:00 PM on 2026-12-19 (the user's request: "please update Saturday,
-  # December 26 Mass to 4 PM"); Confessions and Rosary 30 minutes before, as usual (3:30 PM).
-  - date: "Saturday, December 26, 2026"
-    time: "4:00 PM"
-    label: "UPDATE:"
-    feast: "St. Stephen, Protomartyr"
-    feast_es: "San Esteban, Protomártir"
-    feast_vi: "Thánh Têphanô, Tử đạo Tiên khởi"
-    feast_ja: "最初の殉教者聖ステファノ"
-    celebrant: "Rev. Father Brendan Hughes, CMRI"
-  - date: "Sunday, December 27, 2026"
-    time: "8:00 AM"
-    also_next: true   # under December 26's in the box at the top (the user's request, 2026-12-25)
-    feast: "St. John, Apostle and Evangelist"
-    feast_es: "San Juan, Apóstol y Evangelista"
-    feast_vi: "Thánh Gioan, Tông đồ và Thánh sử"
-    feast_ja: "使徒福音史家聖ヨハネ"
-    celebrant: "Rev. Father Brendan Hughes, CMRI"
   - date: "Friday, January 1, 2027"
     highlight: "Holy Day of Obligation"
     time: "8:00 AM"
