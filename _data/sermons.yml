@@ -99,20 +99,22 @@ mass_videos:
 home_videos: []
 
 videos:
-  - title: "Suggested Resolution: Feed Your Soul with Pious Daily Reading"
+  - title: "Daily Resolve to Feed Your Soul: Take and Read"
     by: "Rev. Father Mary Brendan Hughes, CMRI"
     text: "Sunday, December 27, 2026, the Feast of St. John, Apostle and Evangelist, at Our Lady of the Most Holy Trinity Chapel."
-    title_es: "Propósito sugerido: alimente su alma con la lectura piadosa diaria"
-    title_vi: "Gợi ý quyết tâm: Nuôi dưỡng linh hồn bằng việc đọc sách đạo đức hằng\_ngày"
-    title_ja: "決心のすすめ：日々の敬虔な読書で霊魂を養いましょう"
+    title_es: "Propósito diario de alimentar el alma: toma y lee"
+    title_vi: "Quyết tâm hằng ngày nuôi dưỡng linh hồn: Hãy cầm lấy mà\_đọc"
+    title_ja: "霊魂を養う日々の決心：取りて読め"
     text_es: "Domingo 27 de diciembre de 2026, fiesta de San Juan, Apóstol y Evangelista, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Chúa Nhật, ngày 27 tháng 12 năm 2026, Lễ Thánh Gioan, Tông đồ và Thánh sử, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年12月27日（日）、使徒福音史家聖ヨハネの祝日、Our Lady of the Most Holy Trinity Chapel にて。"
     # The title is the user's since 2026-12-28 ("Sermon for St. John, Apostle and Evangelist"
-    # before; on YouTube "A Good Book Is a Faithful Friend"). On the chapel's YouTube channel
-    # since 2026-12-27; the video opens with Father reading the Epistle and Gospel, and zooms
-    # in where he emphasizes a point.
-    youtube: FpC8rOb-6qw
+    # before; on YouTube "A Good Book Is a Faithful Friend"); "Take and Read" are the words
+    # St. Augustine heard, with which Father ends. On the chapel's YouTube channel since
+    # 2026-12-27, and uploaded again on 2026-12-28 with this title on its opening card (the
+    # first upload was FpC8rOb-6qw); the video opens with Father reading the Epistle and
+    # Gospel, and zooms in where he emphasizes a point.
+    youtube: VpOhhlehffk
     audio: https://drive.google.com/file/d/1BuhGAN0w2gyH34NhH-1sSPo45CaLEcU5/view
 
   - title: "Sermon for Christmas Day"
@@ -392,12 +394,12 @@ groups:
     description_vi: "Bản ghi âm các bài giảng tại Our Lady of the Most Holy Trinity Chapel, bằng tiếng Anh, từ mới nhất đến cũ nhất. Các bài giảng có ghi hình nằm trong mục Bài Giảng Video."
     description_ja: "Our Lady of the Most Holy Trinity Chapel で行われた説教の録音。新しいものから順に並んでいます。動画にも撮られた説教は「動画の説教」にあります。"
     sermons:
-      - title: "Suggested Resolution: Feed Your Soul with Pious Daily Reading"
+      - title: "Daily Resolve to Feed Your Soul: Take and Read"
         by: "Father Mary Brendan Hughes, CMRI"
         text: "Sunday, December 27, 2026, the Feast of St. John, Apostle and Evangelist."
-        title_es: "Propósito sugerido: alimente su alma con la lectura piadosa diaria"
-        title_vi: "Gợi ý quyết tâm: Nuôi dưỡng linh hồn bằng việc đọc sách đạo đức hằng\_ngày"
-        title_ja: "決心のすすめ：日々の敬虔な読書で霊魂を養いましょう"
+        title_es: "Propósito diario de alimentar el alma: toma y lee"
+        title_vi: "Quyết tâm hằng ngày nuôi dưỡng linh hồn: Hãy cầm lấy mà\_đọc"
+        title_ja: "霊魂を養う日々の決心：取りて読め"
         text_es: "Domingo 27 de diciembre de 2026, fiesta de San Juan, Apóstol y Evangelista."
         text_vi: "Chúa Nhật, ngày 27 tháng 12 năm 2026, Lễ Thánh Gioan, Tông đồ và Thánh sử."
         text_ja: "2026年12月27日（日）、使徒福音史家聖ヨハネの祝日。"
