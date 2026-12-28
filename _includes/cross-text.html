@@ -1,0 +1,24 @@
+{%- comment -%}
+A line of text in which the user's + is drawn as a small upright cross: in a word it stands for
+the letter t ("Chris+mas", "+rue"), and in "...+" at the end it is only a cross. Screen readers
+get the text with those letters. A word with a cross in it doesn't break across lines. Used by
+the line in italics (motto.html) and, since 2026-12-28 (the user's title "Angelic Voices Soar at
+Chris+mas"), by a card's title (featured-tile.html). Styles: .motto__word and .motto__cross in
+_home.scss.
+  text  the text
+In Japanese, which has no spaces, a space only marks where a line may break.
+{%- endcomment -%}
+{%- include lang.html -%}
+{%- assign ct = include.text -%}
+{%- capture ct_cross -%}<svg class="motto__cross" viewBox="0 0 10 16" focusable="false"><path d="M4 0h2v4.3h4v2H6V16H4V6.3H0v-2h4z"/></svg>{%- endcapture -%}
+{%- assign ct_words = ct | split: " " -%}
+{%- if lang == "ja" -%}{%- assign ct_gap = "<wbr>" -%}{%- assign ct = ct | remove: " " -%}{%- else -%}{%- assign ct_gap = " " -%}{%- endif -%}
+<span class="visually-hidden">{{ ct | replace: "...+", "..." | replace: "+", "t" }}</span><span aria-hidden="true">
+{%- for w in ct_words -%}
+{%- if w contains "...+" -%}{{ w | remove: "...+" }}<span class="motto__word">...{{ ct_cross }}</span>
+{%- elsif w contains "+" -%}<span class="motto__word">{{ w | replace: "+", ct_cross }}</span>
+{%- else -%}{{ w }}
+{%- endif -%}
+{%- unless forloop.last -%}{{ ct_gap }}{%- endunless -%}
+{%- endfor -%}
+</span>{%- comment -%} nothing after this: a new line would be a space in the page {%- endcomment -%}

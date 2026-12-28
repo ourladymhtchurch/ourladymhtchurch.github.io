@@ -37,6 +37,9 @@
 # book: (optional, since 2026-12-21) the title of the book a card's chapter or reading comes
 # from, shown in italics above the card's title (twins book_es, book_vi, book_ja).
 #
+# A + in a word of the title ("Chris+mas") is drawn as a small cross, as in the line in italics
+# (motto: in _data/schedule.yml).
+#
 # On the site, always write "Holy Latin Mass", not "Mass" (see README.md).
 #
 # The Spanish home page (/es/, since 2026-12-15) shows the same cards. A card can have Spanish
@@ -48,6 +51,32 @@
 # ---------------------------------------------------------------------------
 
 items:
+  # The Sacred Heart Singers at the second Holy Latin Mass of Christmas Day: only the second and
+  # third songs of the video under it (the user's request, 2026-12-28, with the title and "Excerpt
+  # from CHRIST'S MASS" in place of "Holy Latin Mass"; uploaded that day, and placed above the
+  # first video at the user's choice). The MP3 of the same two songs is on Google Drive,
+  # public/mp3/mass-2026-12-25-hughes-excerpt-2.mp3.
+  - type: video
+    wide: true
+    label: "Excerpt from Christ’s Mass"
+    title: "Angelic Voices Soar at Chris+mas"
+    by: "The Sacred Heart Singers, at Christ’s Mass offered by Rev. Father Mary Brendan Hughes, CMRI"
+    text: "“O Magnum Mysterium” at the Offertory, and their singing at Holy Communion. Friday, December 25, 2026, at Our Lady of the Most Holy Trinity Chapel."
+    label_es: "Extracto de la Misa de Cristo"
+    label_vi: "Trích đoạn Thánh Lễ của Chúa Kitô"
+    label_ja: "キリストの聖ミサより（抜粋）"
+    title_es: "Voces angelicales se elevan en Navidad"
+    title_vi: "Tiếng hát thiên thần vút cao trong Lễ Giáng Sinh"
+    title_ja: "クリスマスに高らかに響く天使の歌声"
+    by_es: "Los Sacred Heart Singers, en la Misa de Cristo ofrecida por el Rvdo. P. Mary Brendan Hughes, CMRI"
+    by_vi: "Ca đoàn Sacred Heart Singers, trong Thánh Lễ của Chúa Kitô do Cha Mary Brendan Hughes, CMRI dâng"
+    by_ja: "Sacred Heart Singers、メアリー・ブレンダン・ヒューズ神父（CMRI）が捧げたキリストの聖ミサにて"
+    text_es: "“O Magnum Mysterium” en el Ofertorio, y su canto en la Sagrada Comunión. Viernes 25 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
+    text_vi: "Bài “O Magnum Mysterium” lúc Dâng Lễ, và tiếng hát của ca đoàn lúc Rước Lễ. Thứ Sáu, ngày 25 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
+    text_ja: "奉献の時に「O Magnum Mysterium」、そして聖体拝領の時の聖歌。2026年12月25日（金）、Our Lady of the Most Holy Trinity Chapel にて。"
+    youtube: 0NXQunXAf5s
+    audio: https://drive.google.com/file/d/18qm60-bMzgrvaa1QKkrYpwKEcZWgaTlu/view
+
   # The Sacred Heart Singers at the second Holy Latin Mass of Christmas Day (uploaded
   # 2026-12-25 through the YouTube pipeline, step 9; at the top, above December 8's, like
   # their earlier videos): four sung parts of that Holy Latin Mass, joined. The MP3 of the
