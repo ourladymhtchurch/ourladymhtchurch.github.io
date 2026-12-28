@@ -94,22 +94,22 @@ bulletins:
   # With no entries in "files" (files: []) the whole box, the hymn button included, is hidden,
   # as on 2026-12-23 and 24. For the next bulletins, change the day in title (and title_es,
   # title_vi, title_ja) and the buttons' links, and "hymns" further down.
-  title: "St. John, Apostle and Evangelist, December 27, 2026"
-  title_es: "San Juan, Apóstol y Evangelista, 27 de diciembre de 2026"
-  title_vi: "Thánh Gioan, Tông đồ và Thánh sử, ngày 27 tháng 12 năm 2026"
-  title_ja: "使徒福音史家聖ヨハネ（2026年12月27日）"
+  title: "The Circumcision of Our Lord, January 1, 2027"
+  title_es: "Circuncisión de Nuestro Señor, 1 de enero de 2027"
+  title_vi: "Lễ Chúa Chịu Cắt Bì, ngày 1 tháng 1 năm 2027"
+  title_ja: "主の御割礼（2027年1月1日）"
   files:
     - title: "Bulletin in English"
-      url: https://drive.google.com/file/d/1vPVilV8lBxunu7IUrtDILbMiZ1wmQSO_/view
+      url: https://drive.google.com/file/d/1k74g27uHM7DmCIUKtvxtbKqFK0K-CSrr/view
     - title: "Boletín en español"
       lang: es
-      url: https://drive.google.com/file/d/1oH_lg-pTqrC_usO_5NmHo9XRsG8ascmk/view
+      url: https://drive.google.com/file/d/11J0SfyMH6526qudeqGYdAnA4rciBeYSE/view
     - title: "Bản tin tiếng Việt"
       lang: vi
-      url: https://drive.google.com/file/d/1R92FcCkBk1aV8OL2mAfWTgE2raLBqBD7/view
+      url: https://drive.google.com/file/d/1wMD4sF8MgVSr_RYBVTmpYq7addQILeMr/view
     - title: "日本語の週報"
       lang: ja
-      url: https://drive.google.com/file/d/1Hbd6iGv1nSqSMz4paqIX9g80gCb5hIbS/view
+      url: https://drive.google.com/file/d/1cyr9sh8TpY-2NFo_VxM1RG-V6Af6xumP/view
     # lang: marks a button's language. Vietnamese and Japanese bulletins (made from
     # _branding/bulletin-vi.html and bulletin-ja.html, lang: vi and ja) were here for a few
     # hours on 2026-12-12; the user had them taken off until a native speaker reviews them.
@@ -124,7 +124,8 @@ bulletins:
     # The December 25 Vietnamese and Japanese ones were added the night of 2026-12-24 at the
     # user's request ("Commit and push the Vietnamese and Japanese bulletins to the website."),
     # before a review of their new readings; so were the December 27 ones, with the English and
-    # Spanish, the evening of 2026-12-25 ("Publish everything").
+    # Spanish, the evening of 2026-12-25 ("Publish everything"), and the January 1, 2027 ones on
+    # 2026-12-28 ("Post all four").
   # Recordings of the Sunday's two hymns, as buttons under the bulletins (since
   # 2026-12-12, the user's request): title, optional subtitle (a second line), url;
   # <span>…</span> keeps a hymn's name or a date together, so on phones it goes whole to a
@@ -136,11 +137,13 @@ bulletins:
   # had it removed the same day. December 25: none. December 27 (the user's "Add the hymns",
   # 2026-12-25): the two printed in its bulletins, by the Singers at the Christmas Day Holy
   # Latin Mass (the chapel's own video, from 0:09 and 8:20, where the organ begins each).
-  # With one hymn, write "Hymn for This Sunday" / "Himno para este domingo".
-  hymns_title: "Hymns for This Sunday"
-  hymns_title_es: "Himnos para este domingo"
-  hymns_title_vi: "Thánh ca cho Chúa Nhật này"
-  hymns_title_ja: "今主日の聖歌"
+  # With one hymn, write "Hymn for This Sunday" / "Himno para este domingo". January 1, 2027, a
+  # Friday: the same two hymns, under "Hymns for This Holy Day". For a Sunday's bulletins put back
+  # "Hymns for This Sunday" / "Himnos para este domingo" / "Thánh ca cho Chúa Nhật này" / "今主日の聖歌".
+  hymns_title: "Hymns for This Holy Day"
+  hymns_title_es: "Himnos para esta fiesta"
+  hymns_title_vi: "Thánh ca cho ngày lễ này"
+  hymns_title_ja: "この祝日の聖歌"
   hymns:
     - title: "Opening Hymn: <span>O Come, All Ye Faithful</span>"
       subtitle: "The Sacred Heart Singers, <span>December 25, 2026</span>"

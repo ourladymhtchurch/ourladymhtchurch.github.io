@@ -80,14 +80,15 @@ resources exactly as written.
   Devotion, linked to `/documents/our-ladys-fatima-message/#first-saturday-devotion`
   (item 11 of Our Lady's Fatima Message). Delete it to hide the line.
   The **Bulletins** under the Mass cards are `bulletins:` in the same file: a `title` (the
-  Sunday) and `files`, each a button with `title`, `url` and `lang` (the bulletin's language,
+  Sunday or feast) and `files`, each a button with `title`, `url` and `lang` (the bulletin's language,
   such as `es`; none for English), English first, then Spanish. Upload
   each week's PDFs to the chapel's Google Drive, folder `public` → `pdf` (named like
   `bulletin-2026-11-29-english.pdf`), share them and paste their links as the `url`s (see
   "MP3s and PDFs on Google Drive" below), then remove last week's from that folder.
   Under them, `hymns:` makes a button for each recording of that Sunday's hymns: a `title`, an
   optional `subtitle` and a `url` (for a YouTube video, `?t=500` at the end starts it 500 seconds
-  in, at the hymn). Their heading is `hymns_title`. Write `hymns: []` for none.
+  in, at the hymn). Their heading is `hymns_title` ("Hymns for This Sunday"; for a feast on
+  a weekday, "Hymns for This Holy Day"). Write `hymns: []` for none.
   The box under the Mass cards (the San Antonio mission notice) is `notice:` at the top of
   the same file. Delete it, or leave it empty, to hide the box.
   The line in italics under **Next Holy Latin Mass**, under the schedule heading and at the end
