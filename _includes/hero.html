@@ -1,7 +1,7 @@
 {%- comment -%}
 The top of the home page. On the Spanish home page (since 2026-12-15) the words come from
 _data/i18n.yml (es:), the photo has its Spanish description (change both when the photo changes),
-and the music's credit and occasion their Spanish twins in _data/music.yml (credit_es, occasion_es).
+and the music's credit, title and occasion their Spanish twins in _data/music.yml (credit_es …).
 {%- endcomment -%}
 {%- include lang.html -%}
 <section class="hero">
@@ -17,9 +17,10 @@ and the music's credit and occasion their Spanish twins in _data/music.yml (cred
     {% assign music = site.data.music %}
     {%- assign music_credit = music.credit %}{% assign music_occasion = music.occasion %}
     {%- assign music_credit = music[k_credit] | default: music_credit %}{% assign music_occasion = music[k_occasion] | default: music_occasion %}
+    {%- assign music_title = music[k_title] | default: music.title %}
     {% if music.file and music.file != "" %}
     <div class="hero-music" data-music>
-      <p class="hero-music__credit"><strong>{{ music_credit }}</strong>{% if music_occasion %}<br>{{ music_occasion }}{% endif %}</p>
+      <p class="hero-music__credit"><strong>{{ music_credit }}</strong>{% if music_title %}<br>{% if music_title contains "+" %}{% include cross-text.html text=music_title %}{% else %}{{ music_title }}{% endif %}{% endif %}{% if music_occasion %}<br>{{ music_occasion }}{% endif %}</p>
       <p class="hero-music__buttons">
         {% comment %} YouTube first, then the MP3 (the user's order, 2026-12-07) {% endcomment %}
         {% if music.youtube %}<a class="btn btn--light-outline" href="https://www.youtube.com/watch?v={{ music.youtube }}" target="_blank" rel="noopener" data-music-youtube>{{ t.play_youtube }}</a>{% endif %}

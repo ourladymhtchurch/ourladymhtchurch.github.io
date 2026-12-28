@@ -7,8 +7,11 @@
 # Browsers don't let a page start sound by itself until the visitor has tapped, clicked or
 # pressed a key on it, so the music starts at the visitor's first tap or click anywhere on
 # the home page (or at once, where the browser allows it). A visitor who pauses it isn't
-# played it again on later visits (the browser remembers). It also pauses when a video on
+# played it again during that visit; the next visit plays it. It also pauses when a video on
 # the page starts.
+#
+# The credit has three lines: credit (in bold), title (since 2026-12-28; optional, the recording's
+# title, in which a + in a word is drawn as a small cross, as on its card) and occasion.
 #
 # file is the copy the page plays, in assets/music/. It is the one exception to the rule that
 # MP3s live only on Google Drive (the user's choice, 2026-12-07): Drive refuses to let other
@@ -21,28 +24,35 @@
 # music and the credit off.
 # ---------------------------------------------------------------------------
 
-# Since 2026-12-25 (the user's request): the Sacred Heart Singers at the second Holy Latin Mass
-# of Christmas Day (YouTube 6BkcPklUx1w). The page's copy leaves out the recording's first 4.5
-# quiet seconds, before the organ begins, so visitors hear it at once; Drive's has them.
-# From 2026-12-08 until then: their singing at the Holy
+# Since 2026-12-28 (the user's request, "Update website background music with: Angelic Voices Soar
+# at Chris+mas"): two songs of the Sacred Heart Singers on Christmas Day, "O Magnum Mysterium" at
+# the Offertory and their singing at Holy Communion (YouTube 0NXQunXAf5s). It says "Christ's Mass"
+# and not "Holy Latin Mass", in the user's words for this recording. The page's copy begins right
+# at the music, without the quiet first second and the last; Drive's has them.
+# From 2026-12-25 until then: all four songs of that Holy Latin Mass (YouTube 6BkcPklUx1w, Drive
+# 1MX_cyJd5Vn_ZCwxnQI6hNzEAIAfzJDrm). From 2026-12-08 until December 25: their singing at the Holy
 # Latin Mass for the Feast of the Immaculate Conception (YouTube BOra_KwYt3Y, Drive
 # 1gDU4xelD2GKiUn9f92tSvq0SclcAlwUp), and from 2026-12-07 until December 8: their
 # singing at the Holy Latin Mass for the Second Sunday of Advent (YouTube ghBkkhXShpo, Drive
 # 1NMpXk7k18VHxA4Z9NtdWQcz1_X8DHECO).
 
 credit: "Music by the Sacred Heart Singers"
-occasion: "Holy Latin Mass on Christmas Day, December&nbsp;25,&nbsp;2026"
-# The credit and occasion in Spanish, for the Spanish home page (since 2026-12-15); change them
-# with the two lines above.
+title: "Angelic Voices Soar at Chris+mas"
+occasion: "Excerpt from Christ’s Mass, December&nbsp;25,&nbsp;2026"
+# The credit, title and occasion in Spanish, for the Spanish home page (since 2026-12-15); change
+# them with the three lines above.
 # Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
 # place of _es (title_vi, text_vi …); keep them in step with the English too.
 credit_es: "Música de los Sacred Heart Singers"
-credit_vi: "Âm nhạc do ca đoàn Sacred Heart Singers"
+credit_vi: "Âm nhạc do ca đoàn Sacred&nbsp;Heart&nbsp;Singers"
 credit_ja: "音楽：Sacred Heart Singers"
-occasion_es: "Santa Misa en latín del Día de Navidad, 25&nbsp;de&nbsp;diciembre&nbsp;de&nbsp;2026"
-occasion_vi: "Thánh Lễ Latinh mừng Lễ Giáng Sinh, ngày&nbsp;25&nbsp;tháng&nbsp;12&nbsp;năm&nbsp;2026"
-occasion_ja: "主の御降誕（クリスマス）のラテン語聖ミサ（2026年12月25日）"
-file: /assets/music/mass-2026-12-25-hughes-excerpt.mp3
-drive_id: 1MX_cyJd5Vn_ZCwxnQI6hNzEAIAfzJDrm
-youtube: 6BkcPklUx1w
+title_es: "Voces angelicales se elevan en Navidad"
+title_vi: "Tiếng hát thiên thần vút cao trong Lễ&nbsp;Giáng&nbsp;Sinh"
+title_ja: "クリスマスに高らかに響く天使の歌声"
+occasion_es: "Extracto de la Misa de Cristo, 25&nbsp;de&nbsp;diciembre&nbsp;de&nbsp;2026"
+occasion_vi: "Trích đoạn Thánh Lễ của Chúa Kitô, ngày&nbsp;25&nbsp;tháng&nbsp;12&nbsp;năm&nbsp;2026"
+occasion_ja: 'キリストの聖ミサより（抜粋）、<span style="white-space: nowrap">2026年12月25日</span>'
+file: /assets/music/mass-2026-12-25-hughes-excerpt-2.mp3
+drive_id: 18qm60-bMzgrvaa1QKkrYpwKEcZWgaTlu
+youtube: 0NXQunXAf5s
 volume: 0.6

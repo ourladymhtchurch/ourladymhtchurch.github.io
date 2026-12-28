@@ -127,18 +127,19 @@ resources exactly as written.
   takes visitors down to the Latest Sermon on the same page, on every language's home page
   (its words are `latest_sermon` in `_data/i18n.yml`).
 - **Background music** (since December 7, 2026): the home page plays the Sacred Heart
-  Singers (since December 25, 2026, the second Holy Latin Mass of Christmas Day) on a loop,
+  Singers (since December 28, 2026, two songs from Christmas Day, "Angelic Voices Soar at
+  Chris+mas") on a loop,
   and under the Next Holy Latin Mass card (since December 20, 2026; under the Church
   Calendar button before) a credit names them, with a **Play on YouTube** button and, to its right, a **Play MP3** /
-  **Pause MP3** button. Edit `_data/music.yml`: `credit` and `occasion` (the two lines of the
-  credit), `file` (the MP3 the page plays, in `assets/music/`), `drive_id` (the same MP3's
+  **Pause MP3** button. Edit `_data/music.yml`: `credit`, `title` and `occasion` (the three
+  lines of the credit; a + in a word of the title is drawn as a small cross), `file` (the MP3 the page plays, in `assets/music/`), `drive_id` (the same MP3's
   Google Drive file ID, opened by the MP3 button when a browser runs no scripts), `youtube`
   (the video's ID) and `volume` (0 to 1). Browsers don't let a page start sound by itself
   until the visitor taps, clicks or presses a key on it, so most visitors hear the music from
   their first tap or click on the home page. Pause MP3 keeps it quiet for the rest of that
   visit; the next visit plays it again. This MP3 is the one exception to "MP3s and PDFs on Google Drive"
   below: Drive won't let other websites play its files. To change the music, put the new MP3
-  in `assets/music/`, delete the old one, and change `file`, `drive_id` and `youtube`. To turn
+  in `assets/music/`, delete the old one, and change `title`, `occasion`, `file`, `drive_id` and `youtube`. To turn
   it off, leave `file` empty (`file: ""`).
 - **Church Calendar page** (`calendar.html`): each month is one `<figure>`, in order, then
   the guide page. The guide page is a picture on Immaculate Conception's website (that
