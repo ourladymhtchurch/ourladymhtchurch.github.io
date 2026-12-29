@@ -107,6 +107,8 @@ items:
   # the user's request, above December 6's): four sung parts of that Holy Latin Mass,
   # joined. The MP3 of the same four parts is on Google Drive,
   # public/mp3/mass-2026-12-08-netzel-excerpt.mp3.
+  # Under it, until the user had it removed on 2026-12-28, was their December 6 card, "Second
+  # Sunday of Advent" (YouTube ghBkkhXShpo); to put it back: git show 403280c:_data/featured.yml.
   - type: video
     wide: true
     label: "Holy Latin Mass"
@@ -127,31 +129,6 @@ items:
     text_ja: "ラテン語聖ミサの始めに聖母への聖歌、奉献と聖体拝領の時にアヴェ・マリア、終わりに「Immaculate Mary」。2026年12月8日（火）、Our Lady of the Most Holy Trinity Chapel にて。"
     youtube: BOra_KwYt3Y
     audio: https://drive.google.com/file/d/1gDU4xelD2GKiUn9f92tSvq0SclcAlwUp/view
-
-  # The Sacred Heart Singers at the Holy Latin Mass for the Second Sunday of Advent
-  # (uploaded 2026-12-06 through the YouTube pipeline, step 9; at the top at the
-  # user's request): four sung parts of that Holy Latin Mass, joined. The MP3 of the
-  # same four parts is on Google Drive, public/mp3/mass-2026-12-06-netzel-excerpt.mp3.
-  - type: video
-    wide: true
-    label: "Holy Latin Mass"
-    title: "Second Sunday of Advent"
-    by: "The Sacred Heart Singers, at the Holy Latin Mass offered by Rev. Father Thomas Netzel, CMRI"
-    text: "“Come, Thou Long-Expected Jesus”, “O Sanctissima” at the Offertory, and their hymns at Holy Communion and at the end of the Holy Latin Mass. Sunday, December 6, 2026, at Our Lady of the Most Holy Trinity Chapel."
-    label_es: "Santa Misa en latín"
-    label_vi: "Thánh Lễ Latinh"
-    label_ja: "ラテン語聖ミサ"
-    title_es: "Segundo Domingo de Adviento"
-    title_vi: "Chúa Nhật thứ Hai Mùa Vọng"
-    title_ja: "待降節第二主日"
-    by_es: "Los Sacred Heart Singers, en la Santa Misa en latín ofrecida por el Rvdo. P. Thomas Netzel, CMRI"
-    by_vi: "Ca đoàn Sacred Heart Singers, trong Thánh Lễ Latinh do Cha Thomas Netzel, CMRI dâng"
-    by_ja: "トーマス・ネッツェル神父（CMRI）が捧げたラテン語聖ミサでの Sacred Heart Singers"
-    text_es: "“Come, Thou Long-Expected Jesus”, “O Sanctissima” en el Ofertorio, y sus himnos en la Sagrada Comunión y al final de la Santa Misa en latín. Domingo 6 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
-    text_vi: "Bài “Come, Thou Long-Expected Jesus”, bài “O Sanctissima” lúc Dâng Lễ, và các bài thánh ca lúc Rước Lễ và lúc kết thúc Thánh Lễ Latinh. Chúa Nhật, ngày 6 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
-    text_ja: "「Come, Thou Long-Expected Jesus」、奉献の時に「O Sanctissima」、そして聖体拝領の時とラテン語聖ミサの終わりの聖歌。2026年12月6日（日）、Our Lady of the Most Holy Trinity Chapel にて。"
-    youtube: ghBkkhXShpo
-    audio: https://drive.google.com/file/d/1NMpXk7k18VHxA4Z9NtdWQcz1_X8DHECO/view
 
   # The CMRI article also linked under the date line (added 2026-11-27, the day of
   # Our Lady of the Miraculous Medal, at the user's request, at the top). The
