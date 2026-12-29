@@ -50,7 +50,8 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 "Mass", "Holy Mass" or "Latin Mass". For example: "Holy Latin Mass Schedule", "After the
 Holy Latin Mass: Adoration and Benediction". Leave quoted texts by other authors (papal
 documents, the Profession of Faith, Bishop Thuc's declaration) and the titles of outside
-resources exactly as written.
+resources exactly as written. Write **Sacraments** (Spanish: Sacramentos) with a capital S,
+except in those quoted texts.
 
 - **Mass times**: edit `_data/schedule.yml`. Each Mass is a block with `date`, `time`, `feast`,
   `celebrant` (the priest) and an optional `note`. Add or remove blocks as needed.
@@ -160,7 +161,7 @@ resources exactly as written.
   (`parish-registration.html`, `/parish-registration/`): how to become a parishioner with a
   Parishioner Information Form from the vestibule, then Contact Us, Call and New to the
   Chapel? buttons. Edit its three paragraphs there. "Parishioner Information Form" in the
-  first paragraph opens the chapel's printable form, `parishioner-information-form.pdf` on Google Drive
+  first paragraph opens the chapel's printable form, `parishioner-information-form-2026-12-28.pdf` on Google Drive
   (`public` → `pdf`)   (front and back, each 8.5 × 5.5 inches, with the chapel's mural and name). To change the
   form, edit `_branding/parishioner-information-form.html` and render the PDF again with the
   Chrome command at the top of that file (it writes the PDF into the Drive folder).
@@ -186,7 +187,7 @@ resources exactly as written.
   centered column (the side-altar photo beside it was removed that day). The text
   opens with the latest news. Parish Registration comes right after it (since December 26,
   2026; it was first until then): the same three paragraphs as the Parish Registration page
-  (spaced apart, with "Sacraments" capitalized), linking to the Parishioner Information Form;
+  (spaced apart), linking to the Parishioner Information Form;
   change both together.
   To show a link there as a brown button (like "All 2026 Fatima Conference Lectures"), copy that line:
   `<p class="rich__button"><a class="btn" href="…" target="_blank" rel="noopener">Button words</a></p>`.
