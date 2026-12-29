@@ -50,37 +50,13 @@ updated: "Updated 12.28.26, Holy Innocents, pray for us...+"
 # _data/featured.yml. Empty list ([]) for none. The first: the Catholic Family
 # Podcast's "Our Lady of Guadalupe", for her feast day; on December 13 the user had it
 # moved under The Liturgical Year card (videos: in _data/liturgical_year.yml).
-updated_videos:
-  # Added 2026-12-18 at the user's request ("Please put this under the dateline: Christ Renews
-  # His Life in the Mass — Fr. Martin von Cochem (Audiobook, Ch. 6)"): the sixth video of the
-  # InPrincipio Podcast's audiobook playlist of Fr. Cochem's book (list
-  # PLZKdyYnV_bkgm1BUAsp5JndFfo4WZABrF); "Mass" is the chapter's own title. On 2026-12-24 the
-  # user had chapter 5, "Christ Renews His Nativity in the Mass" (34 minutes 31 seconds), put
-  # here in place of that chapter 6 (youtube: Ipf8ZsnSEc0). The list runs from the newest
-  # chapter to the oldest. To change the chapter: label, title (with _vi and _ja) and youtube.
-  - type: video
-    wide: true
-    label: "Audiobook, Ch. 5"
-    title: "Christ Renews His Nativity in the Mass"
-    # The book it comes from, in italics above the chapter's title (2026-12-21, the user's
-    # request: "Please put the title of the book that this chapter comes from"): the
-    # InPrincipio Podcast's playlist is "Explanation of the Holy Sacrifice of the Mass by
-    # Fr. Martin von Cochem Audiobook Playlist", and the video's thumbnail gives the same title.
-    # The Vietnamese and Japanese titles were translated here (unreviewed).
-    book: "Explanation of the Holy Sacrifice of the Mass"
-    book_vi: "Giải Thích Hy Tế Thánh Lễ"
-    book_ja: "『ミサ聖祭の解説』"
-    by: "Fr. Martin von Cochem"
-    text: "Video by the InPrincipio Podcast."
-    label_vi: "Sách nói, chương 5"
-    label_ja: "オーディオブック、第5章"
-    title_vi: "Chúa Kitô Tái Hiện Cuộc Giáng Sinh của Người trong Thánh Lễ"
-    title_ja: "キリストはミサにおいて御降誕を新たにされる"
-    by_vi: "Cha Martin von Cochem"
-    by_ja: "マルティン・フォン・コッヘム神父"
-    text_vi: "Video của InPrincipio Podcast, tiếng Anh."
-    text_ja: "InPrincipio Podcastによる動画（英語）。"
-    youtube: EJj9V3p0VIw
+# From 2026-12-18 until 2026-12-28 one was here from the InPrincipio Podcast's audiobook of Fr.
+# Martin von Cochem's "Explanation of the Holy Sacrifice of the Mass" (YouTube playlist
+# PLZKdyYnV_bkgm1BUAsp5JndFfo4WZABrF): chapter 6, "Christ Renews His Life in the Mass", then from
+# December 24 chapter 5, "Christ Renews His Nativity in the Mass", which the user had removed
+# ("Remove: Christ Renews His Nativity in the Mass"). The card, in the four languages, is in the
+# Git history: git show b0a022a:_data/notices.yml
+updated_videos: []
 
 # The Saint Andrew Christmas Novena's line, with its video button, was here from 2026-11-29 until
 # 2026-12-25, when the user had it removed ("Please remove the Saint Andrew Christmas Novena and
