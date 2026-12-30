@@ -173,8 +173,13 @@ items:
 
   # The Pledge of Modesty, word for word from Archbishop Albert G. Meyer's pastoral letter
   # "Decency and Modesty" (Milwaukee, May 1, 1956), printed p. 42 ("a) Pledge of Modesty",
-  # PDF page 23 of the archdiocese's scan, now gone from archmil.org; the Wayback Machine
-  # copy linked below). APA 7 citation and reference since 2026-12-13, the user's request.
+  # PDF page 23 of the archdiocese's scan). APA 7 since 2026-12-13, the user's request;
+  # corrected 2026-12-29: a block quotation (40 words or more: "> ", no quotation marks, the
+  # citation after the last period), the label "Reference" (one source) and a hanging indent
+  # ({: .tile__ref}). The link is the archdiocese's own copy, on its old website
+  # (intranet.archmil.org; www.archmil.org no longer has it). If that one ever goes, use the
+  # Internet Archive's: https://web.archive.org/web/20240405025427/https://www.archmil.org/
+  # ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf
   - group: "Modesty and Purity"
     title: "Protect Purity with Modesty: The Pledge of Modesty"
     wide: true
@@ -192,32 +197,44 @@ items:
     text_es: |
       **Nuestra Bendita siempre Virgen Reina y Madre, la INMACULADA CONCEPCIÓN, Santa María Bambina, ruega por nosotros...**
 
-      “Creo en la virtud de la modestia como guardiana de la castidad. Me comprometo a vivir y a luchar por los ideales de la virtud de la pureza y por la observancia de la modestia. En particular, me comprometo a vivir y a luchar por más decencia en la palabra impresa y hablada, y por una modestia semejante a la de María en el vestir y en el obrar. Prometo también dar ejemplo a mi familia y a mis compañeros, y hacer saber a los demás cuál es mi postura en estos asuntos, con la esperanza de llevarlos a una mayor pureza de vida. Espero mantener estos ideales cultivando una fuerte devoción personal al Sagrado Corazón de Jesús y al Inmaculado Corazón de María.” (Meyer, 1956, p. 42; traducido del inglés)
+      > Creo en la virtud de la modestia como guardiana de la castidad. Me comprometo a vivir y a luchar por los ideales de la virtud de la pureza y por la observancia de la modestia. En particular, me comprometo a vivir y a luchar por más decencia en la palabra impresa y hablada, y por una modestia semejante a la de María en el vestir y en el obrar. Prometo también dar ejemplo a mi familia y a mis compañeros, y hacer saber a los demás cuál es mi postura en estos asuntos, con la esperanza de llevarlos a una mayor pureza de vida. Espero mantener estos ideales cultivando una fuerte devoción personal al Sagrado Corazón de Jesús y al Inmaculado Corazón de María. (Meyer, 1956, p. 42; traducido del inglés)
 
       Amén +
 
-      Fuente: Meyer, A. G. (1956, 1 de mayo). *Decency and modesty* [Carta pastoral]. Archdiocese of Milwaukee. [https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
+      **Referencia**
+
+      Meyer, A. G. (1956, 1 de mayo). *Decency and modesty* [Carta pastoral]. Archdiocese of Milwaukee. [https://intranet.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://intranet.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
+      {: .tile__ref}
     text_vi: |
       **Lạy Đức Trinh Nữ Nữ Vương và là Mẹ diễm phúc của chúng con, Đấng VÔ NHIỄM NGUYÊN TỘI, Santa Maria Bambina, cầu cho chúng con...**
 
-      “Tôi tin vào nhân đức nết na như người canh giữ đức khiết tịnh. Tôi hứa sống và chiến đấu cho những lý tưởng của nhân đức trong sạch và cho việc giữ sự nết na. Đặc biệt, tôi hứa sống và chiến đấu cho sự đứng đắn hơn trong lời viết và lời nói, và cho sự nết na giống như Đức Maria trong cách ăn mặc và cách cư xử. Tôi cũng hứa nêu gương cho gia đình và bạn bè, và cho người khác biết lập trường của tôi về những điều này, với hy vọng đưa họ đến một đời sống trong sạch hơn. Tôi hy vọng giữ được những lý tưởng này bằng cách vun trồng lòng sùng kính cá nhân mạnh mẽ đối với Thánh Tâm Chúa Giêsu và Trái Tim Vô Nhiễm Đức Mẹ Maria.” (Meyer, 1956, tr. 42; dịch từ tiếng Anh)
+      > Tôi tin vào nhân đức nết na như người canh giữ đức khiết tịnh. Tôi hứa sống và chiến đấu cho những lý tưởng của nhân đức trong sạch và cho việc giữ sự nết na. Đặc biệt, tôi hứa sống và chiến đấu cho sự đứng đắn hơn trong lời viết và lời nói, và cho sự nết na giống như Đức Maria trong cách ăn mặc và cách cư xử. Tôi cũng hứa nêu gương cho gia đình và bạn bè, và cho người khác biết lập trường của tôi về những điều này, với hy vọng đưa họ đến một đời sống trong sạch hơn. Tôi hy vọng giữ được những lý tưởng này bằng cách vun trồng lòng sùng kính cá nhân mạnh mẽ đối với Thánh Tâm Chúa Giêsu và Trái Tim Vô Nhiễm Đức Mẹ Maria. (Meyer, 1956, tr. 42; dịch từ tiếng Anh)
 
       Amen +
 
-      Nguồn: Meyer, A. G. (1956, ngày 1 tháng 5). *Decency and modesty* [Thư mục vụ]. Archdiocese of Milwaukee. [https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
+      **Tài liệu tham khảo**
+
+      Meyer, A. G. (1956, ngày 1 tháng 5). *Decency and modesty* [Thư mục vụ]. Archdiocese of Milwaukee. [https://intranet.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://intranet.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
+      {: .tile__ref}
     text_ja: |-
       **終生童貞なる私たちの元后、御母、無原罪の御宿り、サンタ・マリア・バンビーナ、私たちのために祈りたまえ…**
 
-      「私は、純潔の守り手としての慎みの徳を信じます。私は、純潔の徳の理想と慎みの遵守のために生き、戦うことを誓います。特に、印刷された言葉と話される言葉がより品位あるものとなるよう、また服装と行いにおいてマリアにならう慎みのために生き、戦うことを誓います。また、私の家族と仲間の模範となり、これらの事柄について私の立場を人々に知らせ、彼らをより清らかな生活へと導くことを望みます。私は、イエズスの聖心と聖母の汚れなき御心への強い個人的な信心を育むことによって、これらの理想を守りたいと望みます。」（Meyer, 1956, 42頁。英語より訳出）
+      > 私は、純潔の守り手としての慎みの徳を信じます。私は、純潔の徳の理想と慎みの遵守のために生き、戦うことを誓います。特に、印刷された言葉と話される言葉がより品位あるものとなるよう、また服装と行いにおいてマリアにならう慎みのために生き、戦うことを誓います。また、私の家族と仲間の模範となり、これらの事柄について私の立場を人々に知らせ、彼らをより清らかな生活へと導くことを望みます。私は、イエズスの聖心と聖母の汚れなき御心への強い個人的な信心を育むことによって、これらの理想を守りたいと望みます。（Meyer, 1956, 42頁。英語より訳出）
 
       アーメン +
 
-      出典：Meyer, A. G. (1956, May 1). *Decency and modesty* [Pastoral letter]. Archdiocese of Milwaukee. [https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
+      **参考文献**
+
+      Meyer, A. G. (1956, May 1). *Decency and modesty* [Pastoral letter]. Archdiocese of Milwaukee. [https://intranet.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://intranet.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
+      {: .tile__ref}
     text: |
       **Our Blessed Ever-Virgin Queen Mother, The IMMACULATE CONCEPTION, Santa Maria Bambina, pray for us...**
 
-      "I believe in the virtue of modesty as the guardian of chastity. I pledge myself to live and fight for the ideals of the virtue of purity and the observance of modesty. In particular, I pledge myself to live and fight for more decency in the printed and spoken word, and for a Mary-like modesty in dress and action. I promise also to set an example for my family and my associates, and to let others know where I stand in such matters, in the hope of leading them to greater purity of life. I hope to maintain these ideals by cultivating a strong personal devotion to the Sacred Heart of Jesus and to the Immaculate Heart of Mary." (Meyer, 1956, p. 42)
+      > I believe in the virtue of modesty as the guardian of chastity. I pledge myself to live and fight for the ideals of the virtue of purity and the observance of modesty. In particular, I pledge myself to live and fight for more decency in the printed and spoken word, and for a Mary-like modesty in dress and action. I promise also to set an example for my family and my associates, and to let others know where I stand in such matters, in the hope of leading them to greater purity of life. I hope to maintain these ideals by cultivating a strong personal devotion to the Sacred Heart of Jesus and to the Immaculate Heart of Mary. (Meyer, 1956, p. 42)
 
       Amen +
 
-      Source: Meyer, A. G. (1956, May 1). *Decency and modesty* [Pastoral letter]. Archdiocese of Milwaukee. [https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
+      **Reference**
+
+      Meyer, A. G. (1956, May 1). *Decency and modesty* [Pastoral letter]. Archdiocese of Milwaukee. [https://intranet.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://intranet.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
+      {: .tile__ref}

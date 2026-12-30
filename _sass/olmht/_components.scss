@@ -49,6 +49,7 @@
 .tile__by { font-size: 16px; font-weight: 700; color: var(--slate); margin-top: 6px; }
 .tile__text { font-size: 16px; line-height: 1.65; color: var(--gray); margin-top: 8px; overflow-wrap: anywhere; }
 .tile__text.rich p + p { margin-top: 10px; }
+.tile__text.rich .tile__ref { margin-top: 2px; padding-left: 1.5em; text-indent: -1.5em; }   /* an APA reference under its label, with a hanging indent (since 2026-12-29) */
 .tile__actions { margin-top: auto; padding-top: 18px; }
 .tile__actions--row { display: flex; flex-wrap: wrap; gap: 10px; }   /* more than one button */
 .tile--audio { border-top: 4px solid var(--brown); }
