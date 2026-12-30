@@ -190,6 +190,13 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
+  - date: "Thursday, December 31, 2026"
+    time: "8:00 AM"
+    feast: "St. Sylvester, Pope and Confessor"
+    feast_es: "San Silvestre, Papa y Confesor"
+    feast_vi: "Thánh Sylvester, Giáo hoàng, Hiển tu"
+    feast_ja: "教皇証聖者聖シルヴェストロ"
+    celebrant: "Rev. Father Adam Joseph Craig, CMRI"
   - date: "Friday, January 1, 2027"
     highlight: "Holy Day of Obligation"
     time: "8:00 AM"
