@@ -155,7 +155,7 @@
       url: http://www.catholicapologetics.info/thechurch/catechism/trentc.htm
       kind: Website
       cover: "Catechism of Trent"
-      summary: "The Catechism of the Council of Trent for parish priests, issued under Pope St. Pius V."
+      summary: "The Catechism of the Council of Trent for parish Priests, issued under Pope St. Pius V."
       title_es: "Catecismo Romano del Concilio de Trento"
       title_vi: "Sách Giáo Lý Rôma của Công đồng Triđentinô"
       title_ja: "トリエント公会議のローマ公教要理"
@@ -1177,15 +1177,15 @@
 - id: clergy-and-congregation
   old_ids: [bishop-thuc]
   title: Clergy and Congregation
-  description: Archbishop Thuc, Bishop Pivarunas, and the congregation whose priests serve our Chapel.
+  description: Archbishop Thuc, Bishop Pivarunas, and the congregation whose Priests serve our Chapel.
   title_es: "Clero y congregación"
   title_vi: "Giáo sĩ và hội dòng"
   title_ja: "聖職者と修道会"
   title_it: "Clero e congregazione"
-  description_es: "El Arzobispo Thuc, el Obispo Pivarunas y la congregación cuyos sacerdotes atienden nuestra Capilla."
-  description_vi: "Đức Tổng Giám mục Ngô Đình Thục, Đức Cha Pivarunas và hội dòng có các linh mục phục vụ Nhà Nguyện chúng tôi."
+  description_es: "El Arzobispo Thuc, el Obispo Pivarunas y la congregación cuyos Sacerdotes atienden nuestra Capilla."
+  description_vi: "Đức Tổng Giám mục Ngô Đình Thục, Đức Cha Pivarunas và hội dòng có các Linh mục phục vụ Nhà Nguyện chúng tôi."
   description_ja: "トゥック大司教、ピヴァルーナス司教、そして司祭たちが私たちの礼拝堂に奉仕している修道会。"
-  description_it: "L’Arcivescovo Thuc, Mons. Pivarunas e la congregazione i cui sacerdoti assistono la nostra Cappella."
+  description_it: "L’Arcivescovo Thuc, Mons. Pivarunas e la congregazione i cui Sacerdoti assistono la nostra Cappella."
   items:
     - doc: declaration-bishop-thuc
       url_es: https://www.cmri.org/indice-en-espanol/declaracion-del-arzobispo-ngo-dinh-thuc/
@@ -1224,17 +1224,17 @@
       kind: Website
       image: /assets/img/cmri-emblem.jpg
       frame: true
-      summary: "The religious congregation of priests, Brothers and Sisters whose priests serve our Chapel."
+      summary: "The religious congregation of Priests, Brothers and Sisters whose Priests serve our Chapel."
       title_es: "Congregación María Reina Inmaculada (CMRI)"
       url_es: https://www.cmri.org/indice-en-espanol/
       title_vi: "Hội Dòng Đức Maria Vô Nhiễm Nữ Vương (CMRI)"
       title_ja: "無原罪の女王マリア修道会（CMRI）"
       title_it: "Congregazione di Maria Immacolata Regina (CMRI)"
       url_it: https://cmri.org/cmri-home/indice-testi-in-italiano/
-      summary_es: "La congregación religiosa de sacerdotes, Hermanos y Hermanas cuyos sacerdotes atienden nuestra Capilla."
-      summary_vi: "Hội dòng gồm các linh mục, tu sĩ nam và nữ tu, có các linh mục phục vụ Nhà Nguyện chúng tôi."
+      summary_es: "La congregación religiosa de Sacerdotes, Hermanos y Hermanas cuyos Sacerdotes atienden nuestra Capilla."
+      summary_vi: "Hội dòng gồm các Linh mục, tu sĩ nam và nữ tu, có các Linh mục phục vụ Nhà Nguyện chúng tôi."
       summary_ja: "司祭たちが私たちの礼拝堂に奉仕している、司祭、修道士、修道女の修道会。"
-      summary_it: "La congregazione religiosa di sacerdoti, Fratelli e Suore i cui sacerdoti assistono la nostra Cappella."
+      summary_it: "La congregazione religiosa di Sacerdoti, Fratelli e Suore i cui Sacerdoti assistono la nostra Cappella."
 
 - id: modesty
   title: Modesty
