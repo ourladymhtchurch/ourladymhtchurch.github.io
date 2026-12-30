@@ -1132,6 +1132,25 @@
       summary_es: "Su carta pastoral del 1 de mayo de 1956, copia archivada del PDF de la arquidiócesis."
       summary_vi: "Thư mục vụ của ngài ngày 1 tháng 5 năm 1956, bản lưu trữ của tập tin PDF của tổng giáo phận."
       summary_ja: "1956年5月1日付の司牧書簡。大司教区のPDFの保存された写し。"
+    # Since 2026-12-30 (the user's request: "upload Cardinal Siri's article on Modesty in Dress
+    # under the Dress Code"); also in the Dress Code menus. His letter to Genoa of June 12, 1960,
+    # "Notification Concerning Men's Dress Worn by Women", whole, in English, at Our Lady of the
+    # Rosary Library, which adds a translator's notes of 1997 after it. It is linked, not copied
+    # here or to Google Drive: the letter and its translation may still be under copyright.
+    - title: "Cardinal Siri on Modesty in Dress: “Men’s Dress Worn by Women” (1960)"
+      url: https://www.olrl.org/mens-dress-women/
+      kind: Website
+      cover: "Men’s Dress Worn by Women"
+      summary: "Giuseppe Cardinal Siri, Archbishop of Genoa, to his clergy, teaching sisters, Catholic Action and educators, June 12, 1960."
+      title_es: "El Cardenal Siri sobre la modestia en el vestir: «La ropa de hombre usada por mujeres» (1960)"
+      title_vi: "Đức Hồng Y Siri nói về sự nết na trong cách ăn mặc: “Phụ nữ mặc y phục nam giới” (1960)"
+      title_ja: "シリ枢機卿、服装の慎みについて：『女性が着る男性の服』（1960年）"
+      cover_es: "La ropa de hombre usada por mujeres"
+      cover_vi: "Phụ Nữ Mặc Y Phục Nam Giới"
+      cover_ja: "女性が着る<wbr>男性の服"
+      summary_es: "El Cardenal Giuseppe Siri, Arzobispo de Génova, a su clero, a las religiosas maestras, a la Acción Católica y a los educadores, el 12 de junio de 1960."
+      summary_vi: "Đức Hồng Y Giuseppe Siri, Tổng Giám mục Genova, gửi hàng giáo sĩ, các nữ tu dạy học, Công giáo Tiến hành và các nhà giáo dục, ngày 12 tháng 6 năm 1960."
+      summary_ja: "ジェノヴァ大司教ジュゼッペ・シリ枢機卿が、聖職者、教職の修道女、カトリック・アクション、教育者に宛てた1960年6月12日付の書簡。"
     # The next two since 2026-12-20 (the user's request: "these two videos concerning modesty"),
     # both by Fr. Carlos Zepeda, CMRI; also at the end of the Dress Code menus. The first is the
     # CMRI's Polish channel's (its sound and transcript are Polish; YouTube dubs it, and the
