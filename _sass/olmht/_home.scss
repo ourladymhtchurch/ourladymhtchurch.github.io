@@ -139,14 +139,31 @@
 .liturgical-year__group { text-align: center; margin: 48px 0 24px; }
 
 /* Featured Content: books under their own heading, each with the brown cover of its card on the
-   Resources page (groups: in _data/featured.yml, _includes/featured-groups.html, since 2026-12-29) */
+   Resources page (groups: in _data/featured.yml, _includes/featured-groups.html, since 2026-12-29).
+   The cover stands beside the words, so that ten books don't make the page too long: two to a row
+   from 768px, and below 1024px the cover shows only its drawing, as on the Resources page. */
 .featured__group { text-align: center; margin: 48px 0 24px; }
-@media (min-width: 768px) { .tiles--books { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.tiles--books { gap: 16px; }
+.tiles--books .tile { flex-direction: row; }
+.tiles--books .tile__body { min-width: 0; padding: 16px 16px 18px; }
+.tiles--books .tile__title { font-size: 18px; }
+.tiles--books .tile__text { font-size: 15px; line-height: 1.5; margin-top: 6px; }
+.tiles--books .tile__actions { padding-top: 14px; }
 .tile__cover {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
-  min-height: 150px; padding: 20px; text-align: center; background: var(--brown); color: #fff;
+  flex: none; width: 72px; padding: 16px 12px; text-align: center; background: var(--brown); color: #fff;
 }
-.tile__cover-title { font-family: var(--font-logo); font-weight: 600; font-size: 30px; line-height: 1.1; text-wrap: balance; }
+.tile__cover-title { display: none; font-family: var(--font-logo); font-weight: 600; font-size: 23px; line-height: 1.12; text-wrap: balance; }
 /* a Japanese title breaks only where its cover_ja has a <wbr> */
-.tile__cover-title:lang(ja) { word-break: keep-all; }
-@media (min-width: 768px) { .tile__cover { min-height: 190px; } }
+.tile__cover-title:lang(ja) { font-size: 19px; line-height: 1.3; word-break: keep-all; }
+@media (min-width: 768px) {
+  .tiles--books { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .tiles--books .tile:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 12px); }   /* the last of an odd number stands in the middle */
+}
+@media (min-width: 1024px) {
+  .tiles--books .tile__body { padding: 20px 22px 22px; }
+  .tiles--books .tile__title { font-size: 20px; }
+  .tiles--books .tile__text { font-size: 16px; line-height: 1.55; }
+  .tile__cover { width: 164px; }
+  .tile__cover-title { display: block; }
+}

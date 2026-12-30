@@ -184,6 +184,23 @@
 # of the Midland District of England; his devotion to the Holy See earned him the title of "the English
 # Athanasius" (Catholic Encyclopedia). Don't use the Archive's wherewegotbibleo00grah: it is listed as
 # 1924 but is a 1987 reprint; nor its Laux "Catholic Apologetics", which is TAN's edition of 2008.
+# The same night the user asked for more: "One True Church, The Church or The Bible, by Fr. Arnold Damien"
+# (Father Damen, S.J.; one pamphlet with both lectures, No. 5 of the Catholic Truth Society of America,
+# St. Paul, no date, printed after he died on January 1, 1890), "Catholic Church Proved by Protestant Bible
+# by unknown author" (the Catholic Truth Society of Oregon's "The Catholic Religion Proved by the Protestant
+# Bible", revised 1953 and again 1956, "with Ecclesiastical Authority"; no scan of it is free, and no
+# renewal of its copyright was found, so the card opens its text at Our Lady of the Rosary Library, a
+# traditional Catholic library, which brought its numbers up to date and left out its closing parable of the
+# forest; the whole 1953 text is at catholicfidelity.com; don't link the copy at catholicism.org, the Saint
+# Benedict Center's), "Christian
+# Denominations" (no author given: Father Krull's, fifth edition, 1913, imprimatur of 1911; Father
+# Algermissen's of 1945 isn't free), then St. Alphonsus's (Dublin, second edition, 1857, the New York Public
+# Library's copy) and Father Devivier's (Benziger, 1903, imprimatur of Archbishop Farley), and an English
+# Summa Theologica (New Advent, the second edition of 1920, with its approvals) and Summa Contra Gentiles
+# (Burns & Oates, 1905, imprimatur of that year). The complete Summa Contra Gentiles of the English
+# Dominicans is at the Archive in five volumes (1923-1929): summacontragenti01thomuoft,
+# summacontragenti02thomuoft, summacontragenti0000lond, summacontragenti0000unse_l9e4 and
+# summacontragenti0000vari_m0e0. The PDFs were opened that night (1, 3, 26, 18 and 13 MB).
 - id: catholic-apologetics
   title: Catholic Apologetics
   description: Classic books that explain and defend the Catholic Faith.
@@ -236,6 +253,104 @@
       summary_es: "El P. Henry G. Graham, converso de la Iglesia de Escocia y más tarde obispo, sobre lo que debemos a la Iglesia católica por la Sagrada Biblia (publicado por primera vez en 1911)."
       summary_vi: "Cha Henry G. Graham, người trở lại đạo từ Giáo Hội Scotland và về sau làm giám mục, viết về món nợ của chúng ta đối với Giáo Hội Công Giáo vì bộ Thánh Kinh (xuất bản lần đầu năm 1911)."
       summary_ja: "スコットランド国教会から改宗し、後に司教となったヘンリー・G・グラハム神父が、聖書について私たちがカトリック教会に負っているものを説いた書（初版1911年）。"
+    - title: "“The One True Church” and “The Church or the Bible”"
+      url: https://archive.org/download/churchorbiblewhi00dame/churchorbiblewhi00dame.pdf
+      kind: PDF
+      cover: "The One True Church"
+      summary: "Two lectures by Fr. Arnold Damen, S.J. (1815–1890): Christ founded one Church, and He appointed her, not the Bible alone, to teach mankind."
+      title_es: "“La única Iglesia verdadera” y “La Iglesia o la Biblia”"
+      title_vi: "“Giáo Hội chân thật duy nhất” và “Giáo Hội hay Thánh Kinh”"
+      title_ja: "「唯一のまことの教会」と「教会か聖書か」"
+      cover_es: "La Única Iglesia Verdadera"
+      cover_vi: "Giáo Hội Chân Thật Duy Nhất"
+      cover_ja: "唯一の<wbr>まことの教会"
+      summary_es: "Dos conferencias del P. Arnold Damen, S.J. (1815–1890): Cristo fundó una sola Iglesia y a ella, no a la sola Biblia, le encargó enseñar a los hombres."
+      summary_vi: "Hai bài thuyết giảng của Cha Arnold Damen, S.J. (1815–1890): Chúa Kitô đã lập một Giáo Hội duy nhất, và Người trao cho Giáo Hội ấy, chứ không phải cho một mình Thánh Kinh, việc dạy dỗ loài người."
+      summary_ja: "アーノルド・ダーメン神父（イエズス会、1815–1890年）の二つの講話。キリストは唯一の教会を立て、聖書のみにではなく、その教会に人類を教える務めを委ねられた。"
+    - title: "The Catholic Religion Proved by the Protestant Bible"
+      url: https://www.olrl.org/catholic-religion-proved/
+      kind: Website
+      cover: "The Catholic Religion Proved"
+      summary: "Questions and answers on the New Testament, then the marks and doctrines of the Church shown from the Protestant Bible itself; no author is named (Catholic Truth Society of Oregon, 1950s)."
+      title_es: "La religión católica probada por la Biblia protestante"
+      title_vi: "Đạo Công Giáo được chứng minh bằng Thánh Kinh Tin Lành"
+      title_ja: "プロテスタントの聖書が証明するカトリック教"
+      cover_es: "La Religión Católica Probada"
+      cover_vi: "Đạo Công Giáo Được Chứng Minh"
+      cover_ja: "聖書が証明する<wbr>カトリック教"
+      summary_es: "Preguntas y respuestas sobre el Nuevo Testamento y, después, las notas y doctrinas de la Iglesia mostradas con la misma Biblia protestante; no se indica el autor (Catholic Truth Society of Oregon, década de 1950)."
+      summary_vi: "Hỏi và đáp về Tân Ước, rồi các đặc tính và giáo lý của Giáo Hội được chứng tỏ bằng chính Thánh Kinh Tin Lành; không ghi tên tác giả (Catholic Truth Society of Oregon, thập niên 1950)."
+      summary_ja: "新約聖書についての問答に続いて、教会のしるしと教義を、プロテスタントの聖書そのものから示した小冊子。著者名は記されていない（Catholic Truth Society of Oregon、1950年代）。"
+    - title: "Christian Denominations"
+      url: https://archive.org/download/ChristianDenominations/ChristianDenominations.pdf
+      kind: PDF
+      cover: "Christian Denominations"
+      summary: "Fr. Vigilius H. Krull, C.PP.S., on the Church that Christ founded, then on the denominations: who began them, when, and what they teach (1913)."
+      title_es: "Las denominaciones cristianas"
+      title_vi: "Các giáo phái Kitô giáo"
+      title_ja: "キリスト教の諸教派"
+      cover_es: "Las Denominaciones Cristianas"
+      cover_vi: "Các Giáo Phái Kitô Giáo"
+      cover_ja: "キリスト教の<wbr>諸教派"
+      summary_es: "El P. Vigilius H. Krull, C.PP.S., sobre la Iglesia que Cristo fundó y, después, sobre las denominaciones: quién las inició, cuándo y qué enseñan (1913)."
+      summary_vi: "Cha Vigilius H. Krull, C.PP.S., viết về Giáo Hội mà Chúa Kitô đã lập, rồi về các giáo phái: ai khởi xướng, khi nào và dạy những gì (1913)."
+      summary_ja: "ヴィジリウス・H・クルル神父（C.PP.S.）が、キリストの立てられた教会と、諸教派の創始者、起源の時、教えを述べた書（1913年）。"
+    - title: "The History of Heresies and Their Refutation"
+      url: https://archive.org/download/historyheresies00ligugoog/historyheresies00ligugoog.pdf
+      kind: PDF
+      cover: "The History of Heresies"
+      summary: "St. Alphonsus Liguori, Doctor of the Church, recounts the heresies from the Apostles’ time to his own and refutes them, in Bishop Mullock’s translation (1857)."
+      title_es: "Historia de las herejías y su refutación"
+      title_vi: "Lịch sử các lạc giáo và lời bác bỏ"
+      title_ja: "異端の歴史とその反駁"
+      cover_es: "Historia de las Herejías"
+      cover_vi: "Lịch Sử Các Lạc Giáo"
+      cover_ja: "異端の歴史と<wbr>その反駁"
+      summary_es: "San Alfonso María de Ligorio, Doctor de la Iglesia, relata las herejías desde el tiempo de los Apóstoles hasta el suyo y las refuta, en la traducción inglesa del Obispo Mullock (1857)."
+      summary_vi: "Thánh Anphongsô Liguori, Tiến Sĩ Hội Thánh, thuật lại các lạc giáo từ thời các Tông Đồ đến thời của ngài và bác bỏ chúng, bản dịch tiếng Anh của Đức Cha Mullock (1857)."
+      summary_ja: "教会博士の聖アルフォンソ・デ・リグオリが、使徒の時代から自らの時代までの異端を述べ、反駁した書。マロック司教の英訳（1857年）。"
+    - title: "Christian Apologetics"
+      url: https://archive.org/download/ChristianApologeticsADefense/ChristianApologeticsADefense.pdf
+      kind: PDF
+      cover: "Christian Apologetics"
+      summary: "Fr. W. Devivier, S.J., proves the truth of the Christian religion and of the Catholic Church, and answers objections raised in the name of science and history (1903)."
+      title_es: "Apologética cristiana"
+      title_vi: "Hộ giáo Kitô giáo"
+      title_ja: "キリスト教護教論"
+      cover_es: "Apologética Cristiana"
+      cover_vi: "Hộ Giáo Kitô Giáo"
+      cover_ja: "キリスト教<wbr>護教論"
+      summary_es: "El P. W. Devivier, S.J., prueba la verdad de la religión cristiana y de la Iglesia católica, y responde a las objeciones hechas en nombre de la ciencia y de la historia (1903)."
+      summary_vi: "Cha W. Devivier, S.J., chứng minh sự thật của đạo Chúa Kitô và của Giáo Hội Công Giáo, và trả lời những vấn nạn nêu ra nhân danh khoa học và lịch sử (1903)."
+      summary_ja: "W・ドヴィヴィエ神父（イエズス会）が、キリスト教とカトリック教会の真理を証明し、科学と歴史の名による異論に答えた書（1903年）。"
+    - title: "Summa Theologica"
+      url: https://www.newadvent.org/summa/
+      kind: Website
+      cover: "Summa Theologica"
+      summary: "The great work of St. Thomas Aquinas, the Angelic Doctor, complete in English and free to read online, translated by the English Dominican Fathers (1920)."
+      title_es: "Suma teológica"
+      title_vi: "Tổng luận Thần học"
+      title_ja: "神学大全"
+      cover_es: "Suma Teológica"
+      cover_vi: "Tổng Luận Thần Học"
+      cover_ja: "神学大全"
+      summary_es: "La gran obra de Santo Tomás de Aquino, el Doctor Angélico, completa en inglés y gratis en línea, traducida por los Padres Dominicos ingleses (1920)."
+      summary_vi: "Tác phẩm lớn của Thánh Tôma Aquinô, Tiến Sĩ Thiên Thần, trọn bộ bằng tiếng Anh, đọc miễn phí trên mạng, do các Cha Đa Minh nước Anh dịch (1920)."
+      summary_ja: "天使的博士、聖トマス・アクィナスの大著。英国のドミニコ会司祭たちによる英訳の全文を、オンラインで無料で読める（1920年）。"
+    - title: "Summa Contra Gentiles"
+      url: https://archive.org/download/OfGodAndHisCreatures/OfGodAndHisCreatures.pdf
+      kind: PDF
+      cover: "Summa Contra Gentiles"
+      summary: "St. Thomas Aquinas defends the truth of the Catholic Faith against unbelievers; one volume, “Of God and His Creatures,” translated, annotated and somewhat shortened by Fr. Joseph Rickaby, S.J. (1905)."
+      title_es: "Suma contra los gentiles"
+      title_vi: "Tổng luận chống lại dân ngoại"
+      title_ja: "対異教徒大全"
+      cover_es: "Suma contra los Gentiles"
+      cover_vi: "Tổng Luận Chống Lại Dân Ngoại"
+      cover_ja: "対異教徒<wbr>大全"
+      summary_es: "Santo Tomás de Aquino defiende la verdad de la fe católica frente a los incrédulos; en un tomo, “Of God and His Creatures”, traducida al inglés, anotada y algo abreviada por el P. Joseph Rickaby, S.J. (1905)."
+      summary_vi: "Thánh Tôma Aquinô bênh vực sự thật của Đức Tin Công Giáo trước những người không tin; trong một cuốn, “Of God and His Creatures”, do Cha Joseph Rickaby, S.J., dịch sang tiếng Anh, chú giải và rút gọn đôi chút (1905)."
+      summary_ja: "聖トマス・アクィナスが、不信仰者に対してカトリックの信仰の真理を擁護した書。ジョセフ・リッカビー神父（イエズス会）が英訳と注を付け、やや短くして一巻にまとめた『Of God and His Creatures』（1905年）。"
 
 - id: holy-scripture
   title: Holy Scripture

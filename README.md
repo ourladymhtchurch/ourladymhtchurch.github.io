@@ -223,7 +223,7 @@ except in those quoted texts.
   (`wide: true` makes one fill a row, picture or video on the left). After the cards, books can
   stand under their own heading: `groups:` at the end of the file names a section of the Resources
   page, and the home page shows that section's heading and books, each with a "Read the book"
-  button (since December 29, 2026: Catholic Apologetics, three books). Add, change or take off
+  button (since December 29, 2026: Catholic Apologetics, ten books). Add, change or take off
   such a book in `_data/resources.yml` only; the home page and the Resources page both follow.
 - **Media page** (`/sermons/`, "Media" in both menus; it was called the Sermons page until
   November 17, 2026, and keeps its address so old links work): edit `_data/sermons.yml`.

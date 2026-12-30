@@ -88,6 +88,8 @@
 }
 .resource-card__icon { width: 34px; height: 34px; color: var(--peach); }
 .resource-card__cover-title { font-family: var(--font-logo); font-weight: 600; font-size: 30px; line-height: 1.1; }
+/* a Japanese cover breaks where its cover_ja has a <wbr>, if it has one */
+.resource-card__cover-title:lang(ja):has(wbr) { word-break: keep-all; }
 @media (min-width: 1920px) { .resource-card__cover-title { font-size: 34px; } }
 .resource-card__kind {
   font-family: var(--font-display); font-weight: 600; font-size: 12px; letter-spacing: .08em; line-height: 1.4;
