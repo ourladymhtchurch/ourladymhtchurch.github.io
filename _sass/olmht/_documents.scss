@@ -100,6 +100,9 @@
 .resource-card__link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
 .resource-card__out { width: 13px; height: 13px; margin-left: 6px; vertical-align: 0; color: var(--brown); }
 .resource-card__summary { font-size: 16px; color: var(--gray); margin-top: 6px; line-height: 1.6; }
+/* A book's recordings (media:): over the card's stretched link, so each button is its own */
+.resource-card__media { font-size: 15px; line-height: 1.5; color: var(--gray); margin-top: 10px; }
+.resource-card__buttons { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .resource-card:hover .resource-card__link { color: var(--brown); }
 .resource-card:hover .resource-card__thumb img { opacity: .88; }
 .resource-card:hover .resource-card__cover { background: var(--brown-hover); }

@@ -34,6 +34,11 @@
 #   cover:    with no picture, the words on the card's brown cover (default: the title);
 #             the cover's small drawing follows the kind
 #   id:       an address for the card itself (/resources/#oath-of-fidelity), optional
+#   media:    recordings of the book, as "Listen" (kind: Audio) and "Watch" (kind: Video) buttons
+#             under it, here and on the home page: each has a url and, when a book has several,
+#             a text naming the part ("Book I"), with twins text_es, _vi, _ja and _it
+#   media_note: one sentence saying what the recordings are and how much of the book they have
+#             (twins media_note_es ...; say there that they are in English)
 #
 # Spanish and Vietnamese (the /es/ and /vi/ Resources pages, on the live site since 2026-12-19): a section's
 # title_es / title_vi and description_es / description_vi; a card's title_es, summary_es,
@@ -223,6 +228,15 @@
 # summacontragenti0000vari_m0e0. The PDFs were opened that night (1, 3, 26, 18 and 13 MB).
 # The order is the user's: on 2026-12-30 "Christian Apologetics" and "Christian Denominations" went
 # before "Where We Got the Bible".
+# Recordings (2026-12-30, the user's request: "Add audios or videos or both to the apologetics books"):
+# readings of the books themselves, never talks about them. Checked that day against the books' text by
+# their YouTube transcripts: The Catholic Controversy (Canon Mackey's translation, 25 videos of the
+# channel Misshappycatholic, still being added to in 2025: if Part II goes past chapter 11, change the
+# note), Father Damen's lectures (Crossing the Trail) and The History of Heresies (Giovanni: Bishop
+# Mullock's translation, chapters 1 to 3 and Donatism, nothing since January 2022). LibriVox's are in the
+# public domain; its Summa Theologica is in 14 parts, and the YouTube series "Academic Audiobooks" is
+# made from them (Part 16 was missing). No recording was found of The End of Religious Controversy,
+# Christian Apologetics, Christian Denominations or The Catholic Religion Proved by the Protestant Bible.
 - id: catholic-apologetics
   title: Catholic Apologetics
   description: Classic books that explain and defend the Catholic Faith.
@@ -252,6 +266,14 @@
       summary_vi: "Thánh Phanxicô Salêsiô, Tiến Sĩ Hội Thánh, trả lời những người theo Calvin về Giáo Hội, Thánh Kinh, Thánh Truyền và Đức Giáo Hoàng, bản dịch tiếng Anh của Kinh sĩ Mackey (ấn bản thứ ba, năm 1909)."
       summary_ja: "教会博士の聖フランシスコ・サレジオが、教会、聖書、聖伝、教皇についてカルヴァン派に答えた書。マッキー参事会員の英訳（第3版、1909年刊）。"
       summary_it: "San Francesco di Sales, Dottore della Chiesa, risponde ai calvinisti sulla Chiesa, la Sacra Scrittura, la Tradizione e il Papa, nella traduzione inglese del canonico Mackey (terza edizione, 1909)."
+      media:
+        - kind: Video
+          url: https://www.youtube.com/watch?v=H2AcX8ZEDTE&list=PL-xrQ8Hh0KUOf53dM6S4BmhZMEam_fn-i
+      media_note: "Read aloud on YouTube, chapter by chapter: Part I and the first eleven chapters of Part II."
+      media_note_es: "Leído en voz alta en YouTube, en inglés, capítulo por capítulo: la Parte I y los once primeros capítulos de la Parte II."
+      media_note_vi: "Đọc thành tiếng trên YouTube, bằng tiếng Anh, từng chương một: Phần I và mười một chương đầu của Phần II."
+      media_note_ja: "YouTubeでの英語の朗読（一章ずつ）。第1部と、第2部の最初の11章。"
+      media_note_it: "Letto ad alta voce su YouTube, in inglese, capitolo per capitolo: la Parte I e i primi undici capitoli della Parte II."
     - title: "The End of Religious Controversy"
       url: https://archive.org/download/a592890400milnuoft/a592890400milnuoft.pdf
       kind: PDF
@@ -320,6 +342,16 @@
       summary_vi: "Cha Henry G. Graham, người trở lại đạo từ Giáo Hội Scotland và về sau làm giám mục, viết về món nợ của chúng ta đối với Giáo Hội Công Giáo vì bộ Thánh Kinh (xuất bản lần đầu năm 1911)."
       summary_ja: "スコットランド国教会から改宗し、後に司教となったヘンリー・G・グラハム神父が、聖書について私たちがカトリック教会に負っているものを説いた書（初版1911年）。"
       summary_it: "Padre Henry G. Graham, convertito dalla Chiesa di Scozia e in seguito vescovo, su quanto dobbiamo alla Chiesa cattolica per la Sacra Bibbia (pubblicato per la prima volta nel 1911)."
+      media:
+        - kind: Audio
+          url: https://librivox.org/where-we-got-the-bible-by-rev-henry-grey-graham/
+        - kind: Video
+          url: https://www.youtube.com/watch?v=_-L14c1vSRo
+      media_note: "The whole book read aloud by LibriVox volunteers (4 hours 43 minutes)."
+      media_note_es: "El libro completo leído en voz alta, en inglés, por voluntarios de LibriVox (4 horas y 43 minutos)."
+      media_note_vi: "Trọn cuốn sách do các thiện nguyện viên LibriVox đọc thành tiếng, bằng tiếng Anh (4 giờ 43 phút)."
+      media_note_ja: "LibriVoxのボランティアによる全巻の英語の朗読（4時間43分）。"
+      media_note_it: "Il libro intero letto ad alta voce, in inglese, dai volontari di LibriVox (4 ore e 43 minuti)."
     - title: "“The One True Church” and “The Church or the Bible”"
       url: https://archive.org/download/churchorbiblewhi00dame/churchorbiblewhi00dame.pdf
       kind: PDF
@@ -337,6 +369,26 @@
       summary_vi: "Hai bài thuyết giảng của Cha Arnold Damen, S.J. (1815–1890): Chúa Kitô đã lập một Giáo Hội duy nhất, và Người trao cho Giáo Hội ấy, chứ không phải cho một mình Thánh Kinh, việc dạy dỗ loài người."
       summary_ja: "アーノルド・ダーメン神父（イエズス会、1815–1890年）の二つの講話。キリストは唯一の教会を立て、聖書のみにではなく、その教会に人類を教える務めを委ねられた。"
       summary_it: "Due conferenze di Padre Arnold Damen, S.J. (1815–1890): Cristo fondò una sola Chiesa e a lei, non alla sola Bibbia, affidò il compito di insegnare agli uomini."
+      media:
+        - kind: Video
+          url: https://www.youtube.com/watch?v=P9O7ac18lqI
+          text: "The One True Church"
+          text_es: "La única Iglesia verdadera"
+          text_vi: "Giáo Hội chân thật duy nhất"
+          text_ja: "唯一のまことの教会"
+          text_it: "L’unica vera Chiesa"
+        - kind: Video
+          url: https://www.youtube.com/watch?v=h1btpBhz4tM
+          text: "The Church or the Bible"
+          text_es: "La Iglesia o la Biblia"
+          text_vi: "Giáo Hội hay Thánh Kinh"
+          text_ja: "教会か聖書か"
+          text_it: "La Chiesa o la Bibbia"
+      media_note: "Both lectures read aloud on YouTube (29 and 27 minutes)."
+      media_note_es: "Las dos conferencias leídas en voz alta en YouTube, en inglés (29 y 27 minutos)."
+      media_note_vi: "Cả hai bài thuyết giảng được đọc thành tiếng trên YouTube, bằng tiếng Anh (29 và 27 phút)."
+      media_note_ja: "二つの講話のYouTubeでの英語の朗読（29分と27分）。"
+      media_note_it: "Le due conferenze lette ad alta voce su YouTube, in inglese (29 e 27 minuti)."
     - title: "The Catholic Religion Proved by the Protestant Bible"
       url: https://www.olrl.org/catholic-religion-proved/
       kind: Website
@@ -371,6 +423,19 @@
       summary_vi: "Thánh Anphongsô Liguori, Tiến Sĩ Hội Thánh, thuật lại các lạc giáo từ thời các Tông Đồ đến thời của ngài và bác bỏ chúng, bản dịch tiếng Anh của Đức Cha Mullock (1857)."
       summary_ja: "教会博士の聖アルフォンソ・デ・リグオリが、使徒の時代から自らの時代までの異端を述べ、反駁した書。マロック司教の英訳（1857年）。"
       summary_it: "Sant’Alfonso Maria de’ Liguori, Dottore della Chiesa, racconta le eresie dal tempo degli Apostoli fino al suo e le confuta, nella traduzione inglese del Vescovo Mullock (1857)."
+      media:
+        - kind: Video
+          url: https://www.youtube.com/watch?v=4U-3giqMIdU
+          text: "Chapter 1"
+          text_es: "Capítulo 1"
+          text_vi: "Chương 1"
+          text_ja: "第1章"
+          text_it: "Capitolo 1"
+      media_note: "The opening chapters only, read aloud on YouTube; chapters 2, 3 and the start of 4 are on the same channel."
+      media_note_es: "Solo los primeros capítulos, leídos en voz alta en YouTube, en inglés; los capítulos 2, 3 y el comienzo del 4 están en el mismo canal."
+      media_note_vi: "Chỉ có những chương đầu, đọc thành tiếng trên YouTube, bằng tiếng Anh; chương 2, chương 3 và phần đầu chương 4 ở cùng kênh ấy."
+      media_note_ja: "YouTubeでの英語の朗読（冒頭の章のみ）。第2章、第3章と第4章の初めは同じチャンネルにある。"
+      media_note_it: "Solo i primi capitoli, letti ad alta voce su YouTube, in inglese; i capitoli 2, 3 e l’inizio del 4 sono sullo stesso canale."
     - title: "Summa Theologica"
       url: https://www.newadvent.org/summa/
       kind: Website
@@ -388,6 +453,16 @@
       summary_vi: "Tác phẩm lớn của Thánh Tôma Aquinô, Tiến Sĩ Thiên Thần, trọn bộ bằng tiếng Anh, đọc miễn phí trên mạng, do các Cha Đa Minh nước Anh dịch (1920)."
       summary_ja: "天使的博士、聖トマス・アクィナスの大著。英国のドミニコ会司祭たちによる英訳の全文を、オンラインで無料で読める（1920年）。"
       summary_it: "La grande opera di San Tommaso d’Aquino, il Dottore Angelico, completa in inglese e gratuita online, tradotta dai Padri Domenicani inglesi (1920)."
+      media:
+        - kind: Audio
+          url: https://librivox.org/summa-theologica-prima-pars-questions-1-26-by-thomas-aquinas/
+        - kind: Video
+          url: https://www.youtube.com/watch?v=qVhrdpLRN9Y&list=PLqwGeo1mU4ifyXdYr85GrbMRnNpi0_DaI
+      media_note: "Read aloud by LibriVox volunteers: “Listen” opens the first 26 questions (12 hours 45 minutes), “Watch” the long series on YouTube."
+      media_note_es: "Leída en voz alta, en inglés, por voluntarios de LibriVox: “Escuchar” abre las primeras 26 cuestiones (12 horas y 45 minutos); “Ver”, la larga serie en YouTube."
+      media_note_vi: "Do các thiện nguyện viên LibriVox đọc thành tiếng, bằng tiếng Anh: “Nghe” mở 26 vấn đề đầu tiên (12 giờ 45 phút), “Xem” mở loạt bài dài trên YouTube."
+      media_note_ja: "LibriVoxのボランティアによる英語の朗読。「聴く」は最初の26問（12時間45分）、「見る」はYouTubeの長いシリーズを開く。"
+      media_note_it: "Letta ad alta voce, in inglese, dai volontari di LibriVox: “Ascolta” apre le prime 26 questioni (12 ore e 45 minuti), “Guarda” la lunga serie su YouTube."
     - title: "Summa Contra Gentiles"
       url: https://archive.org/download/OfGodAndHisCreatures/OfGodAndHisCreatures.pdf
       kind: PDF
@@ -405,6 +480,33 @@
       summary_vi: "Thánh Tôma Aquinô bênh vực sự thật của Đức Tin Công Giáo trước những người không tin; trong một cuốn, “Of God and His Creatures”, do Cha Joseph Rickaby, S.J., dịch sang tiếng Anh, chú giải và rút gọn đôi chút (1905)."
       summary_ja: "聖トマス・アクィナスが、不信仰者に対してカトリックの信仰の真理を擁護した書。ジョセフ・リッカビー神父（イエズス会）が英訳と注を付け、やや短くして一巻にまとめた『Of God and His Creatures』（1905年）。"
       summary_it: "San Tommaso d’Aquino difende la verità della fede cattolica contro gli increduli; in un volume, “Of God and His Creatures”, tradotta in inglese, annotata e alquanto abbreviata da Padre Joseph Rickaby, S.J. (1905)."
+      media:
+        - kind: Audio
+          url: https://librivox.org/summa-contra-gentiles-first-book-on-god-by-saint-thomas-aquinas/
+          text: "Book I"
+          text_es: "Libro I"
+          text_vi: "Quyển I"
+          text_ja: "第1巻"
+          text_it: "Libro I"
+        - kind: Audio
+          url: https://librivox.org/summa-contra-gentiles-second-book-on-creation-by-saint-thomas-aquinas/
+          text: "Book II"
+          text_es: "Libro II"
+          text_vi: "Quyển II"
+          text_ja: "第2巻"
+          text_it: "Libro II"
+        - kind: Video
+          url: https://www.youtube.com/watch?v=3Pt5EbfIO2I
+          text: "Book I"
+          text_es: "Libro I"
+          text_vi: "Quyển I"
+          text_ja: "第1巻"
+          text_it: "Libro I"
+      media_note: "The first two of its four books, read aloud for LibriVox in the English Dominican Fathers’ complete translation."
+      media_note_es: "Los dos primeros de sus cuatro libros, leídos en voz alta para LibriVox en la traducción inglesa completa de los Padres Dominicos."
+      media_note_vi: "Hai quyển đầu trong bốn quyển, đọc thành tiếng cho LibriVox theo bản dịch tiếng Anh trọn bộ của các Cha Đa Minh nước Anh."
+      media_note_ja: "全4巻のうち最初の2巻。英国のドミニコ会司祭たちによる英語の全訳を、LibriVoxのために朗読したもの。"
+      media_note_it: "I primi due dei suoi quattro libri, letti ad alta voce per LibriVox nella traduzione inglese completa dei Padri Domenicani."
 
 - id: holy-scripture
   title: Holy Scripture

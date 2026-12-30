@@ -4,7 +4,7 @@ Groups of books under their own heading, at the end of Featured Content on the f
 "Catholic Apologetics" label there and on the Resources page. A group is a section of the
 Resources page (_data/resources.yml) shown here too: the same heading and, for each book, its
 brown cover, the line saying what it is and where it opens, its title, its sentence and a "Read
-the book" button (read_book in _data/i18n.yml). So the books are added, changed and taken off in
+the book" button (read_book in _data/i18n.yml), then its recordings (book-media.html). So the books are added, changed and taken off in
 resources.yml only, with their Spanish, Vietnamese, Japanese and Italian twins. For sections of links: a
 card that is a document of this site (doc:) is left out. Styles: _sass/olmht/_home.scss.
 Usage: {% include featured-groups.html %}
@@ -12,6 +12,7 @@ Usage: {% include featured-groups.html %}
 {%- include lang.html -%}
 {%- assign k_summary = "summary" | append: sfx -%}
 {%- assign k_cover = "cover" | append: sfx -%}
+{%- assign k_media_note = "media_note" | append: sfx -%}
 {%- for group in site.data.featured.groups -%}
 {%- assign group_section = site.data.resources | where: "id", group.resources | first -%}
 {%- if group_section %}
@@ -33,7 +34,8 @@ Usage: {% include featured-groups.html %}
           <p class="tile__label">{{ t.kinds[b_kind] | default: b_kind }} · {{ b_source }}{% if b_language %} · {{ b_language }}{% endif %}</p>
           <h4 class="tile__title">{{ b_title }}</h4>
           {% if b_summary %}<p class="tile__text">{{ b_summary }}</p>{% endif %}
-          <p class="tile__actions"><a class="btn" href="{{ b_url }}" target="_blank" rel="noopener" aria-label="{{ t.read_book }}: {{ b_title | escape }}">{{ t.read_book }}</a></p>
+          {% if book[k_media_note] or book.media_note %}<p class="tile__text tile__text--media">{{ book[k_media_note] | default: book.media_note }}</p>{% endif %}
+          <p class="tile__actions tile__actions--row"><a class="btn" href="{{ b_url }}" target="_blank" rel="noopener" aria-label="{{ t.read_book }}: {{ b_title | escape }}">{{ t.read_book }}</a>{% include book-media.html item=book title=b_title %}</p>
         </div>
       </article>
       {%- endif -%}

@@ -149,6 +149,7 @@
 .tiles--books .tile__title { font-size: 18px; }
 .tiles--books .tile__text { font-size: 15px; line-height: 1.5; margin-top: 6px; }
 .tiles--books .tile__actions { padding-top: 14px; }
+.tiles--books .tile__text--media { font-size: 14px; color: var(--gray); }
 .tile__cover {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
   flex: none; width: 72px; padding: 16px 12px; text-align: center; background: var(--brown); color: #fff;

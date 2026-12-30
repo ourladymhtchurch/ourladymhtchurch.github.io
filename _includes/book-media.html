@@ -1,0 +1,12 @@
+{%- comment -%}
+A book's recordings (media: and media_note: in _data/resources.yml), since 2026-12-30: "Listen" and
+"Watch" buttons that open in a new tab. Used by resource-card.html and featured-groups.html, which
+put it inside their own row of buttons. Needs lang.html included first.
+Usage: {% include book-media.html item=item title=title %}
+{%- endcomment -%}
+{%- assign k_mtext = "text" | append: sfx -%}
+{%- for m in include.item.media -%}
+{%- if m.kind == "Audio" %}{% assign m_word = t.listen_book %}{% else %}{% assign m_word = t.watch_book %}{% endif -%}
+{%- assign m_part = m[k_mtext] | default: m.text -%}
+<a class="btn btn--outline" href="{{ m.url }}" target="_blank" rel="noopener" aria-label="{{ m_word }}{% if m_part %}: {{ m_part | escape }}{% endif %} ({{ include.title | escape }}) {{ t.new_tab_note }}">{{ m_word }}{% if m_part %}: {{ m_part }}{% endif %}</a>
+{%- endfor -%}

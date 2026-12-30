@@ -6,7 +6,8 @@ Usage: {% include resource-card.html item=item %}, item from _data/resources.yml
   or title + url + kind (+ source, language, summary, image + frame or image_position, youtube,
   cover, id).
 A YouTube card shows the video's own thumbnail (from i.ytimg.com, as the home page's video
-cards do); a card with neither picture nor video gets a brown cover with its "cover" words and
+cards do); a book with recordings (media:) has Listen and Watch buttons under it, above the
+card's own link; a card with neither picture nor video gets a brown cover with its "cover" words and
 a small drawing for its kind (_includes/resource-icon.html). Styles: _sass/olmht/_documents.scss.
 On the Spanish and Vietnamese pages (es/recursos.html, vi/tham-khao.html) the card shows its
 twins (title_es, summary_es, cover_es, url_es; a document's own title_es and summary_es), the
@@ -79,5 +80,12 @@ any other card.
   </h3>
   {%- if c_summary %}
   <p class="resource-card__summary">{{ c_summary }}</p>
+  {%- endif %}
+  {%- if it.media %}
+  {%- assign k_media_note = "media_note" | append: sfx %}
+  <div class="resource-card__media">
+    {% if it[k_media_note] or it.media_note %}<p>{{ it[k_media_note] | default: it.media_note }}</p>{% endif %}
+    <div class="resource-card__buttons">{% include book-media.html item=it title=c_title %}</div>
+  </div>
   {%- endif %}
 </article>
