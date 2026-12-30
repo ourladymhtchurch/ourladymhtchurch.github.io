@@ -64,6 +64,10 @@ defaults:
   # with en_url:.
   - scope: { path: "ja" }
     values: { lang: ja }
+  # The Italian pages (since 2026-12-30, the user's request "add an Italian translation to the
+  # website"): every page in the it/ folder is in Italian and names its English twin with en_url:.
+  - scope: { path: "it" }
+    values: { lang: it }
 
 plugins:
   - jekyll-seo-tag

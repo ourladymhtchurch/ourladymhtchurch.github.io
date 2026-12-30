@@ -136,6 +136,7 @@
    in CSS, no picture: Spain's red and yellow (the civil flag, without the arms). */
 .btn--lang .flag { width: 20px; height: 20px; margin: -2px 9px -2px -4px; flex: none; border-radius: 50%; box-shadow: 0 0 0 1px rgba(0, 0, 0, .18); }
 .flag--es { background: linear-gradient(#aa151b 0 25%, #f1bf00 25% 75%, #aa151b 75%); }
+.flag--it { background: linear-gradient(90deg, #008c45 0 33.33%, #f4f9ff 33.33% 66.67%, #cd212a 66.67%); }   /* Italy: green, white and red, upright */
 /* Vietnamese: the yellow heritage flag with three red stripes across its middle third (each
    stripe and gap a fifth of it), the user's choice on 2026-12-16. */
 .flag--ja { background: radial-gradient(circle closest-side, #bc002d 0 60%, #fff calc(60% + .5px)); }   /* Japan: the red disc, 3/5 of the height */

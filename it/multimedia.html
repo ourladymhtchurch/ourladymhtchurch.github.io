@@ -1,0 +1,46 @@
+---
+layout: page
+title: Multimedia
+permalink: /it/multimedia/
+en_url: /sermons/
+description: Registrazioni della Santa Messa in latino e sermoni di Our Lady of the Most Holy Trinity Chapel, a Corpus Christi, Texas, da vedere o ascoltare online, con sermoni e conferenze di Mons. Pivarunas e sermoni dei Santi.
+---
+{%- comment %}
+The Italian Media page (since 2026-12-30): the English Media page (sermons.html, /sermons/) in
+Italian, from the same _data/sermons.yml, in the same order. Each entry shows its Italian twins
+(title_it, text_it, label_it, a group's title_it, description_it and id_it) when it has them;
+the sermons and talks themselves are in English, so cards without label_it say "(in inglese)".
+The section ids are Italian (id_it); the Multimedia menus in _data/navigation_it.yml link to them.
+{% endcomment %}
+{%- assign videos = site.data.sermons.videos -%}
+<p class="narrow text text--md text--center page-intro rich">Registrazioni della Santa Messa in latino, sermoni e conferenze da vedere o ascoltare online, dai più recenti ai meno recenti. I sermoni e le conferenze sono in inglese. Le registrazioni MP3 si aprono in una nuova scheda.</p>
+{% if videos.size > 0 %}
+<div class="doc-category" id="sermoni-in-video">
+  <h2 class="doc-category__title">Sermoni in video</h2>
+  <p class="doc-category__desc">Il sermone più recente presso Our Lady of the Most Holy Trinity Chapel, con i video dei sermoni precedenti nell’archivio qui sotto. I sermoni sono in inglese.</p>
+  <div class="tiles tiles--two">
+    {% include sermon-video-tile.html item=videos.first label="Latest Sermon" label_it="Ultimo sermone (in inglese)" wide=true no_mp3=true %}
+  </div>
+  {% if videos.size > 1 %}
+  <h3 class="sermon-archive__title" id="archivio-dei-video">Archivio dei sermoni in video</h3>
+  <div class="tiles tiles--two">
+    {% for item in videos offset:1 %}{% include sermon-video-tile.html item=item no_mp3=true %}
+    {% endfor %}
+  </div>
+  {% endif %}
+</div>
+{% endif %}
+{% if site.data.sermons.mass_videos.videos.size > 0 %}{% include video-group.html group=site.data.sermons.mass_videos %}{% endif %}
+{% for group in site.data.sermons.video_groups %}{% include video-group.html group=group %}
+{% endfor %}
+{% for group in site.data.sermons.groups %}
+<div class="doc-category" id="{{ group.id_it | default: group.title | slugify }}">
+  <h2 class="doc-category__title">{{ group.title_it | default: group.title }}</h2>
+  {%- assign g_desc = group.description_it | default: group.description %}
+  {% if g_desc %}<p class="doc-category__desc">{{ g_desc }}</p>{% endif %}
+  <div class="tiles tiles--three">
+    {% for item in group.sermons %}{% include sermon-tile.html item=item %}
+    {% endfor %}
+  </div>
+</div>
+{% endfor %}

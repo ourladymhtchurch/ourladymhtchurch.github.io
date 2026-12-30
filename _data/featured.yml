@@ -35,7 +35,7 @@
 # (useful when there is an odd number of large cards).
 #
 # book: (optional, since 2026-12-21) the title of the book a card's chapter or reading comes
-# from, shown in italics above the card's title (twins book_es, book_vi, book_ja).
+# from, shown in italics above the card's title (twins book_es, book_vi, book_ja, book_it).
 #
 # A + in a word of the title ("Chris+mas") is drawn as a small cross, as in the line in italics
 # (motto: in _data/schedule.yml).
@@ -52,7 +52,8 @@
 # url_es. Without them it shows the English. Say "en inglés" in label_es (or text_es) when the
 # video, article or page is in English.
 # Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
-# place of _es (title_vi, text_vi …); keep them in step with the English too.
+# place of _es (title_vi, text_vi …); keep them in step with the English too. The same with _ja for
+# Japanese (/ja/, since 2026-12-19) and with _it for Italian (/it/, since 2026-12-30).
 # ---------------------------------------------------------------------------
 
 items:
@@ -70,15 +71,19 @@ items:
     label_es: "Extracto de la Misa de Cristo"
     label_vi: "Trích đoạn Thánh Lễ của Chúa Kitô"
     label_ja: "キリストの聖ミサより（抜粋）"
+    label_it: "Estratto dalla Messa di Cristo"
     title_es: "Voces angelicales se elevan en Navidad"
     title_vi: "Tiếng hát thiên thần vút cao trong Lễ Giáng Sinh"
     title_ja: "クリスマスに高らかに響く天使の歌声"
+    title_it: "Voci angeliche si levano a Natale"
     by_es: "Los Sacred Heart Singers, en la Misa de Cristo ofrecida por el Rvdo. P. Mary Brendan Hughes, CMRI"
     by_vi: "Ca đoàn Sacred Heart Singers, trong Thánh Lễ của Chúa Kitô do Cha Mary Brendan Hughes, CMRI dâng"
     by_ja: "Sacred Heart Singers、メアリー・ブレンダン・ヒューズ神父（CMRI）が捧げたキリストの聖ミサにて"
+    by_it: "I Sacred Heart Singers, alla Messa di Cristo offerta dal Rev. Padre Mary Brendan Hughes, CMRI"
     text_es: "“O Magnum Mysterium” en el Ofertorio, y su canto en la Sagrada Comunión. Viernes 25 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Bài “O Magnum Mysterium” lúc Dâng Lễ, và tiếng hát của ca đoàn lúc Rước Lễ. Thứ Sáu, ngày 25 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "奉献の時に「O Magnum Mysterium」、そして聖体拝領の時の聖歌。2026年12月25日（金）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "“O Magnum Mysterium” all’Offertorio, e il loro canto alla Santa Comunione. Venerdì 25 dicembre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     youtube: 0NXQunXAf5s
     audio: https://drive.google.com/file/d/18qm60-bMzgrvaa1QKkrYpwKEcZWgaTlu/view
 
@@ -95,15 +100,19 @@ items:
     label_es: "Santa Misa en latín"
     label_vi: "Thánh Lễ Latinh"
     label_ja: "ラテン語聖ミサ"
+    label_it: "Santa Messa in latino"
     title_es: "Navidad con los Sacred Heart Singers"
     title_vi: "Giáng Sinh với ca đoàn Sacred Heart Singers"
     title_ja: "Sacred Heart Singers と祝うクリスマス"
+    title_it: "Natale con i Sacred Heart Singers"
     by_es: "En la Santa Misa en latín ofrecida por el Rvdo. P. Mary Brendan Hughes, CMRI"
     by_vi: "Trong Thánh Lễ Latinh do Cha Mary Brendan Hughes, CMRI dâng"
     by_ja: "メアリー・ブレンダン・ヒューズ神父（CMRI）が捧げたラテン語聖ミサにて"
+    by_it: "Alla Santa Messa in latino offerta dal Rev. Padre Mary Brendan Hughes, CMRI"
     text_es: "“O Come, All Ye Faithful” al comenzar la Santa Misa en latín, “O Magnum Mysterium” en el Ofertorio, su canto en la Sagrada Comunión, y “Angels We Have Heard on High” al final. Viernes 25 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Bài “O Come, All Ye Faithful” khi Thánh Lễ Latinh bắt đầu, bài “O Magnum Mysterium” lúc Dâng Lễ, tiếng hát của ca đoàn lúc Rước Lễ, và bài “Angels We Have Heard on High” lúc kết lễ. Thứ Sáu, ngày 25 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "ラテン語聖ミサの始めに「O Come, All Ye Faithful」、奉献の時に「O Magnum Mysterium」、聖体拝領の時の聖歌、そして終わりに「Angels We Have Heard on High」。2026年12月25日（金）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "“O Come, All Ye Faithful” all’inizio della Santa Messa in latino, “O Magnum Mysterium” all’Offertorio, il loro canto alla Santa Comunione e “Angels We Have Heard on High” alla fine. Venerdì 25 dicembre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     youtube: 6BkcPklUx1w
     audio: https://drive.google.com/file/d/1MX_cyJd5Vn_ZCwxnQI6hNzEAIAfzJDrm/view
 
@@ -123,15 +132,19 @@ items:
     label_es: "Santa Misa en latín"
     label_vi: "Thánh Lễ Latinh"
     label_ja: "ラテン語聖ミサ"
+    label_it: "Santa Messa in latino"
     title_es: "Fiesta de la Inmaculada Concepción"
     title_vi: "Lễ Đức Mẹ Vô Nhiễm Nguyên Tội"
     title_ja: "無原罪の御宿りの祝日"
+    title_it: "Festa dell’Immacolata Concezione"
     by_es: "Los Sacred Heart Singers, en la Santa Misa en latín ofrecida por el Rvdo. P. Thomas Netzel, CMRI"
     by_vi: "Ca đoàn Sacred Heart Singers, trong Thánh Lễ Latinh do Cha Thomas Netzel, CMRI dâng"
     by_ja: "トーマス・ネッツェル神父（CMRI）が捧げたラテン語聖ミサでの Sacred Heart Singers"
+    by_it: "I Sacred Heart Singers, alla Santa Messa in latino offerta dal Rev. Padre Thomas Netzel, CMRI"
     text_es: "Un himno a Nuestra Señora al comenzar la Santa Misa en latín, el Ave María en el Ofertorio y otra vez en la Sagrada Comunión, e “Immaculate Mary” al final. Martes 8 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Một bài thánh ca kính Đức Mẹ khi Thánh Lễ Latinh bắt đầu, kinh Ave Maria lúc Dâng Lễ và một lần nữa lúc Rước Lễ, và bài “Immaculate Mary” lúc kết lễ. Thứ Ba, ngày 8 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "ラテン語聖ミサの始めに聖母への聖歌、奉献と聖体拝領の時にアヴェ・マリア、終わりに「Immaculate Mary」。2026年12月8日（火）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Un inno alla Madonna all’inizio della Santa Messa in latino, l’Ave Maria all’Offertorio e di nuovo alla Santa Comunione, e “Immaculate Mary” alla fine. Martedì 8 dicembre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     youtube: BOra_KwYt3Y
     audio: https://drive.google.com/file/d/1gDU4xelD2GKiUn9f92tSvq0SclcAlwUp/view
 
@@ -147,19 +160,24 @@ items:
     label_es: "Artículo"
     label_vi: "Bài viết, tiếng Anh"
     label_ja: "記事"
+    label_it: "Articolo in inglese"
     title_es: "La Medalla Milagrosa"
     title_vi: "Mề Đay Phép Lạ"
     title_ja: "不思議のメダイ"
+    title_it: "La Medaglia Miracolosa"
     text_es: "La medalla que Nuestra Señora mostró a Santa Catalina Labouré en 1830: su historia, el significado de cada lado y las gracias que prometió a quienes la llevan."
     text_vi: "Chiếc mề đay Đức Mẹ đã cho Thánh Catarina Labouré thấy năm 1830: lịch sử của nó, ý nghĩa của mỗi mặt, và những ơn Đức Mẹ đã hứa ban cho những ai đeo nó."
     text_ja: "1830年に聖母が聖カタリナ・ラブレに示されたメダイ：その歴史、両面の意味、そしてそれを身に着ける人々に聖母が約束された恵み。"
+    text_it: "La medaglia che la Madonna mostrò a Santa Caterina Labouré nel 1830: la sua storia, il significato di ciascun lato e le grazie che Ella promise a chi la porta."
     button_es: "Leer el artículo"
     url_es: https://www.cmri.org/indice-en-espanol/la-medalla-milagrosa/
     button_vi: "Đọc bài viết"
     button_ja: "記事を読む"
+    button_it: "Leggi l’articolo (in inglese)"
     url: https://cmri.org/articles-on-the-traditional-catholic-faith/the-miraculous-medal/
     image: /assets/img/miraculous-medal.jpg
     image_alt: "The front and back of the Miraculous Medal"
+    image_alt_it: "Le due facce della Medaglia Miracolosa"
     button: "Read the article"
 
   # The chapel's own video on its YouTube channel (added 2026-11-17 through the
@@ -174,15 +192,19 @@ items:
     label_es: "Santa Misa en latín"
     label_vi: "Thánh Lễ Latinh"
     label_ja: "ラテン語聖ミサ"
+    label_it: "Santa Messa in latino"
     title_es: "Fiesta de Cristo Rey"
     title_vi: "Lễ Chúa Kitô Vua"
     title_ja: "王たるキリストの祝日"
+    title_it: "Festa di Cristo Re"
     by_es: "Fragmento de la Santa Misa en latín ofrecida por el Rvdo. P. Brendan Hughes, CMRI"
     by_vi: "Đoạn trích Thánh Lễ Latinh do Cha Brendan Hughes, CMRI dâng"
     by_ja: "ブレンダン・ヒューズ神父（CMRI）が捧げたラテン語聖ミサの抜粋"
+    by_it: "Estratto della Santa Messa in latino offerta dal Rev. Padre Brendan Hughes, CMRI"
     text_es: "Domingo 25 de octubre de 2026, en Our Lady of the Most Holy Trinity Chapel, con el canto de los Sacred Heart Singers."
     text_vi: "Chúa Nhật, ngày 25 tháng 10 năm 2026, tại Our Lady of the Most Holy Trinity Chapel, với phần hát của ca đoàn Sacred Heart Singers."
     text_ja: "2026年10月25日（日）、Our Lady of the Most Holy Trinity Chapel にて。聖歌は Sacred Heart Singers。"
+    text_it: "Domenica 25 ottobre 2026, presso Our Lady of the Most Holy Trinity Chapel, con il canto dei Sacred Heart Singers."
 
   # The sermon of that Holy Latin Mass, on the chapel's YouTube channel (uploaded
   # 2026-11-19; taken off this list on 2026-11-21 with the other sermon cards,
@@ -196,12 +218,15 @@ items:
     label_es: "Sermón, en inglés"
     label_vi: "Bài giảng, tiếng Anh"
     label_ja: "説教"
+    label_it: "Sermone, in inglese"
     title_es: "La realeza de Cristo"
     title_vi: "Vương Quyền của Chúa Kitô"
     title_ja: "キリストの王権"
+    title_it: "La regalità di Cristo"
     text_es: "Sermón de la fiesta de Cristo Rey, domingo 25 de octubre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Bài giảng Lễ Chúa Kitô Vua, Chúa Nhật, ngày 25 tháng 10 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "王たるキリストの祝日の説教。2026年10月25日（日）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Sermone per la festa di Cristo Re, domenica 25 ottobre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     youtube: 6-WruuWnCNw
     audio: https://drive.google.com/file/d/1gcyQvHNW4ZtiKbu1F1n0dLZPcmi9SKGi/view
 
@@ -213,18 +238,23 @@ items:
     label_es: "Conferencia de Fátima de la CMRI"
     label_vi: "Hội nghị Fatima của CMRI"
     label_ja: "CMRIファチマ会議"
+    label_it: "Convegno di Fatima della CMRI"
     title_es: "Grabaciones de la Conferencia de Fátima 2026"
     title_vi: "Các bản ghi hình Hội nghị Fatima 2026"
     title_ja: "2026年ファチマ会議の録画"
+    title_it: "Registrazioni del Convegno di Fatima 2026"
     text_es: "Vea las diez conferencias, el discurso principal, el Día de Recogimiento y la Santa Misa en latín Pontifical de la Conferencia de Fátima 2026 de la CMRI (en inglés)."
     text_vi: "Xem mười bài thuyết trình, bài diễn văn chính, Ngày Tĩnh Tâm và Thánh Lễ Latinh Đại Trào do Đức Giám Mục cử hành trong Hội nghị Fatima 2026 của CMRI (tiếng Anh)."
     text_ja: "CMRIの2026年ファチマ会議の十の講演、基調講演、黙想の日、そして司教によって捧げられた荘厳なラテン語聖ミサをご覧ください。"
+    text_it: "Guardi le dieci conferenze, il discorso principale, la giornata di ritiro e la Santa Messa pontificale in latino del Convegno di Fatima 2026 della CMRI (in inglese)."
     button_es: "Ver las grabaciones"
     button_vi: "Xem các bản ghi hình"
     button_ja: "録画を見る"
+    button_it: "Guarda le registrazioni"
     url: https://cmri.org/about-cmri/fatima-apostolate/annual-fatima-conference/2026-fatima-conference-lectures-and-pontifical-high-mass/
     image: /assets/img/fatima.jpg
     image_alt: "The chapel's mural of Our Lady holding the Rosary and the Brown Scapular, crowned by the Most Holy Trinity"
+    image_alt_it: "Il murale della Cappella: la Madonna con il Rosario e lo scapolare marrone, incoronata dalla Santissima Trinità"
     button: "Watch the recordings"
 
 # Books under their own heading, after the cards (see groups: at the top of this file).

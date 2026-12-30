@@ -3,7 +3,7 @@
 # the top of every page. Its sections, in order: videos, mass_videos,
 # video_groups, groups (below; since 2026-12-20, at the user's request,
 # mass_videos comes after videos: it was the first section until then). The
-# Media menus in _data/navigation.yml (and its _es, _vi and _ja twins) link to
+# Media menus in _data/navigation.yml (and its _es, _vi, _ja and _it twins) link to
 # each section, in the same order; update them when a section is added,
 # renamed or moved.
 #
@@ -50,7 +50,8 @@
 #
 # On the site, always write "Holy Latin Mass", not "Mass" (see README.md).
 # Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
-# place of _es (title_vi, text_vi …); keep them in step with the English too.
+# place of _es (title_vi, text_vi …); keep them in step with the English too. The same with _ja for
+# Japanese (/ja/, since 2026-12-19) and with _it for Italian (/it/, since 2026-12-30).
 # ---------------------------------------------------------------------------
 
 mass_videos:
@@ -58,13 +59,16 @@ mass_videos:
   title_es: "Santa Misa en latín y fragmentos"
   title_vi: "Thánh Lễ Latinh và các đoạn trích"
   title_ja: "ラテン語聖ミサとその抜粋"
+  title_it: "Santa Messa in latino ed estratti"
   id_es: santa-misa-en-latin
   id_vi: thanh-le-latinh
   id_ja: "holy-latin-mass-and-excerpts"
+  id_it: "santa-messa-in-latino"
   description: "Recordings of the Holy Latin Mass at Our Lady of the Most Holy Trinity Chapel, whole or in part, newest first."
   description_es: "Grabaciones de la Santa Misa en latín en Our Lady of the Most Holy Trinity Chapel, completas o en parte, de la más reciente a la más antigua."
   description_vi: "Các bản ghi hình Thánh Lễ Latinh tại Our Lady of the Most Holy Trinity Chapel, trọn vẹn hoặc một phần, từ mới nhất đến cũ nhất."
   description_ja: "Our Lady of the Most Holy Trinity Chapel でのラテン語聖ミサの録画（全体または一部）。新しいものから順に並んでいます。"
+  description_it: "Registrazioni della Santa Messa in latino presso Our Lady of the Most Holy Trinity Chapel, intere o in parte, dalla più recente alla meno recente."
   videos:
     - label: "Excerpt"
       title: "Feast of Christ the King"
@@ -73,15 +77,19 @@ mass_videos:
       label_es: "Fragmento"
       label_vi: "Đoạn trích"
       label_ja: "抜粋"
+      label_it: "Estratto"
       title_es: "Fiesta de Cristo Rey"
       title_vi: "Lễ Chúa Kitô Vua"
       title_ja: "王たるキリストの祝日"
+      title_it: "Festa di Cristo Re"
       by_es: "Santa Misa en latín ofrecida por el Rvdo. P. Brendan Hughes, CMRI"
       by_vi: "Thánh Lễ Latinh do Cha Brendan Hughes, CMRI dâng"
       by_ja: "ブレンダン・ヒューズ神父（CMRI）が捧げたラテン語聖ミサ"
+      by_it: "Santa Messa in latino offerta dal Rev. Padre Brendan Hughes, CMRI"
       text_es: "Domingo 25 de octubre de 2026, en Our Lady of the Most Holy Trinity Chapel, con el canto de los Sacred Heart Singers."
       text_vi: "Chúa Nhật, ngày 25 tháng 10 năm 2026, tại Our Lady of the Most Holy Trinity Chapel, với phần hát của ca đoàn Sacred Heart Singers."
       text_ja: "2026年10月25日（日）、Our Lady of the Most Holy Trinity Chapel にて。聖歌は Sacred Heart Singers。"
+      text_it: "Domenica 25 ottobre 2026, presso Our Lady of the Most Holy Trinity Chapel, con il canto dei Sacred Heart Singers."
       # On the chapel's YouTube channel since 2026-11-17 (16:9, with the opening and
       # closing cards); the self-hosted upright MP4 was removed then.
       youtube: T1iqo-P0lz8
@@ -105,9 +113,11 @@ videos:
     title_es: "Propósito diario de alimentar el alma: toma y lee"
     title_vi: "Quyết tâm hằng ngày nuôi dưỡng linh hồn: Hãy cầm lấy mà\_đọc"
     title_ja: "霊魂を養う日々の決心：取りて読め"
+    title_it: "Proposito quotidiano per nutrire l’anima: prendi e leggi"
     text_es: "Domingo 27 de diciembre de 2026, fiesta de San Juan, Apóstol y Evangelista, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Chúa Nhật, ngày 27 tháng 12 năm 2026, Lễ Thánh Gioan, Tông đồ và Thánh sử, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年12月27日（日）、使徒福音史家聖ヨハネの祝日、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Domenica 27 dicembre 2026, festa di San Giovanni, Apostolo ed Evangelista, presso Our Lady of the Most Holy Trinity Chapel."
     # The title is the user's since 2026-12-28 ("Sermon for St. John, Apostle and Evangelist"
     # before; on YouTube "A Good Book Is a Faithful Friend"); "Take and Read" are the words
     # St. Augustine heard, with which Father ends. On the chapel's YouTube channel since
@@ -123,9 +133,11 @@ videos:
     title_es: "Sermón del Día de Navidad"
     title_vi: "Bài giảng Lễ Giáng Sinh"
     title_ja: "主の御降誕（クリスマス）の説教"
+    title_it: "Sermone per il giorno di Natale"
     text_es: "Viernes 25 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Thứ Sáu, ngày 25 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年12月25日（金）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Venerdì 25 dicembre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-12-25 ("God Became Man to Win Our Love");
     # the video opens with Father reading the Epistle and Gospel of the second Holy Latin
     # Mass of Christmas Day, and zooms in where he speaks with emphasis.
@@ -138,9 +150,11 @@ videos:
     title_es: "Sermón del Cuarto Domingo de Adviento"
     title_vi: "Bài giảng Chúa Nhật thứ Tư Mùa Vọng"
     title_ja: "待降節第四主日の説教"
+    title_it: "Sermone per la Quarta Domenica d’Avvento"
     text_es: "Domingo 20 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Chúa Nhật, ngày 20 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年12月20日（日）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Domenica 20 dicembre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-12-20 ("Where Is the Child?"); the
     # video opens with Father reading the Epistle and Gospel.
     youtube: jGZEUIzQ2Cw
@@ -152,9 +166,11 @@ videos:
     title_es: "Sermón del Tercer Domingo de Adviento"
     title_vi: "Bài giảng Chúa Nhật thứ Ba Mùa Vọng"
     title_ja: "待降節第三主日の説教"
+    title_it: "Sermone per la Terza Domenica d’Avvento"
     text_es: "Domingo 13 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Chúa Nhật, ngày 13 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年12月13日（日）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Domenica 13 dicembre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-12-13 ("Am I Not Here, Who Am Your
     # Mother?"); the video opens with Father's greeting, the Ember Days notice, and the
     # Epistle and Gospel.
@@ -167,9 +183,11 @@ videos:
     title_es: "Sermón de la fiesta de la Inmaculada Concepción"
     title_vi: "Bài giảng Lễ Đức Mẹ Vô Nhiễm Nguyên Tội"
     title_ja: "無原罪の御宿りの祝日の説教"
+    title_it: "Sermone per la festa dell’Immacolata Concezione"
     text_es: "Martes 8 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Thứ Ba, ngày 8 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年12月8日（火）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Martedì 8 dicembre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-12-08 ("All Fair, Without Stain");
     # the video opens with Father reading the Lesson and Gospel.
     youtube: 6eL4ljwEIRA
@@ -181,9 +199,11 @@ videos:
     title_es: "Sermón del Segundo Domingo de Adviento"
     title_vi: "Bài giảng Chúa Nhật thứ Hai Mùa Vọng"
     title_ja: "待降節第二主日の説教"
+    title_it: "Sermone per la Seconda Domenica d’Avvento"
     text_es: "Domingo 6 de diciembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Chúa Nhật, ngày 6 tháng 12 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年12月6日（日）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Domenica 6 dicembre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-12-06 ("Zeal Like St. John the Baptist");
     # the video opens with Father reading the Epistle and Gospel.
     youtube: 52vH6gFCZcw
@@ -195,9 +215,11 @@ videos:
     title_es: "Sermón del Primer Domingo de Adviento"
     title_vi: "Bài giảng Chúa Nhật thứ Nhất Mùa Vọng"
     title_ja: "待降節第一主日の説教"
+    title_it: "Sermone per la Prima Domenica d’Avvento"
     text_es: "Domingo 29 de noviembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Chúa Nhật, ngày 29 tháng 11 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年11月29日（日）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Domenica 29 novembre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-29 ("Put On the Armor of Light");
     # the video opens with Father reading the Epistle and Gospel.
     youtube: 44L4F5ykirk
@@ -209,9 +231,11 @@ videos:
     title_es: "Sermón del Último Domingo después de Pentecostés"
     title_vi: "Bài giảng Chúa Nhật cuối cùng sau Lễ Hiện Xuống"
     title_ja: "聖霊降臨後最終主日の説教"
+    title_it: "Sermone per l’Ultima Domenica dopo Pentecoste"
     text_es: "Domingo 22 de noviembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Chúa Nhật, ngày 22 tháng 11 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年11月22日（日）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Domenica 22 novembre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-22 ("Our End of the World").
     youtube: 43em923Zbks
     audio: https://drive.google.com/file/d/1RsK3f3E7NQzF4toHBYP5yXr1WopQS3xa/view
@@ -222,9 +246,11 @@ videos:
     title_es: "Sermón del Domingo XXV después de Pentecostés"
     title_vi: "Bài giảng Chúa Nhật thứ 25 sau Lễ Hiện Xuống"
     title_ja: "聖霊降臨後第二十五主日の説教"
+    title_it: "Sermone per la XXV Domenica dopo Pentecoste"
     text_es: "Domingo 15 de noviembre de 2026, 8:00 AM, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Chúa Nhật, ngày 15 tháng 11 năm 2026, 8:00 sáng, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年11月15日（日）午前8時、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Domenica 15 novembre 2026, ore 8:00, presso Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-20 ("Mustard Seed: True Church");
     # the self-hosted MP4 and its poster were removed then, at the user's request.
     youtube: Iyhg2ummA8o
@@ -236,9 +262,11 @@ videos:
     title_es: "Sermón del Domingo XXIV después de Pentecostés (V Domingo después de Epifanía, reanudado)"
     title_vi: "Bài giảng Chúa Nhật thứ 24 sau Lễ Hiện Xuống (Chúa Nhật thứ 5 sau Lễ Hiển Linh, được dời lại)"
     title_ja: "聖霊降臨後第二十四主日（御公現後第五主日の繰り越し）の説教"
+    title_it: "Sermone per la XXIV Domenica dopo Pentecoste (V Domenica dopo l’Epifania, trasferita)"
     text_es: "Domingo 8 de noviembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Chúa Nhật, ngày 8 tháng 11 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年11月8日（日）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Domenica 8 novembre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-19 ("Seeing Souls as God Sees
     # Them"); the self-hosted MP4 and its poster were removed then, at the user's request.
     youtube: NGYm8lWSghI
@@ -250,9 +278,11 @@ videos:
     title_es: "Sermón de la fiesta de Todos los Santos"
     title_vi: "Bài giảng Lễ Các Thánh"
     title_ja: "諸聖人の祝日の説教"
+    title_it: "Sermone per la festa di Tutti i Santi"
     text_es: "Domingo 1 de noviembre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Chúa Nhật, ngày 1 tháng 11 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年11月1日（日）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Domenica 1° novembre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-19 ("Called to Become Saints").
     youtube: cicsNVla_YQ
     audio: https://drive.google.com/file/d/1LwWQSv8LhA5QL7QK_XQqKYAIv8SnQRmS/view
@@ -263,9 +293,11 @@ videos:
     title_es: "Sermón de la fiesta de Cristo Rey"
     title_vi: "Bài giảng Lễ Chúa Kitô Vua"
     title_ja: "王たるキリストの祝日の説教"
+    title_it: "Sermone per la festa di Cristo Re"
     text_es: "Domingo 25 de octubre de 2026, en Our Lady of the Most Holy Trinity Chapel."
     text_vi: "Chúa Nhật, ngày 25 tháng 10 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
     text_ja: "2026年10月25日（日）、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Domenica 25 ottobre 2026, presso Our Lady of the Most Holy Trinity Chapel."
     # On the chapel's YouTube channel since 2026-11-19 ("The Kingship of Christ").
     youtube: 6-WruuWnCNw
   # Father Martin Sentman's "First Sermon (after ordination April 28, 2025)"
@@ -277,13 +309,16 @@ video_groups:
     title_es: "Sermones o conferencias selectos del Obispo Pivarunas"
     title_vi: "Các bài giảng hoặc bài thuyết trình chọn lọc của Đức Cha Pivarunas"
     title_ja: "ピヴァルーナス司教の説教・講演選"
+    title_it: "Sermoni e conferenze scelti di Mons. Pivarunas"
     id_es: obispo-pivarunas
     id_vi: duc-cha-pivarunas
     id_ja: "selected-sermons-or-lectures-of-bishop-pivarunas"
+    id_it: "mons-pivarunas"
     description: "Talks by His Excellency Bishop Mark A. Pivarunas, CMRI, Superior General of the Congregation of Mary Immaculate Queen, newest first. The videos play from YouTube."
     description_es: "Pláticas de Su Excelencia el Obispo Mark A. Pivarunas, CMRI, Superior General de la Congregación María Reina Inmaculada, de la más reciente a la más antigua, en inglés. Los videos se reproducen desde YouTube."
     description_vi: "Các bài nói chuyện của Đức Cha Mark A. Pivarunas, CMRI, Bề trên Tổng quyền Hội Dòng Đức Maria Vô Nhiễm Nữ Vương, từ mới nhất đến cũ nhất, bằng tiếng Anh. Các video được phát từ YouTube."
     description_ja: "無原罪の女王マリア修道会の総長、マーク・A・ピヴァルーナス司教閣下（CMRI）の講話。新しいものから順に並んでいます。動画はYouTubeで再生されます。"
+    description_it: "Discorsi di Sua Eccellenza Mons. Mark A. Pivarunas, CMRI, Superiore Generale della Congregazione di Maria Immacolata Regina, dal più recente al meno recente, in inglese. I video si riproducono da YouTube."
     videos:
       - label: "Lecture"
         title: "“Strike the Shepherd and the Sheep Shall Be Scattered” (Zach. 13:7)"
@@ -292,18 +327,22 @@ video_groups:
         label_es: "Conferencia, en inglés"
         label_vi: "Bài thuyết trình, tiếng Anh"
         label_ja: "講演"
+        label_it: "Conferenza, in inglese"
         by_es: "Su Excelencia el Obispo Mark Pivarunas, CMRI"
         by_vi: "Đức Cha Mark Pivarunas, CMRI"
         by_ja: "マーク・ピヴァルーナス司教閣下（CMRI）"
+        by_it: "Sua Eccellenza Mons. Mark Pivarunas, CMRI"
         text_es: "9 de octubre de 2026. 7.ª conferencia de la Conferencia de Fátima 2026."
         text_vi: "Ngày 9 tháng 10 năm 2026. Bài thuyết trình thứ 7 của Hội nghị Fatima 2026."
         text_ja: "2026年10月9日。2026年ファチマ会議の第7講演。"
+        text_it: "9 ottobre 2026. 7ª conferenza del Convegno di Fatima 2026."
         youtube: v6ElD6rhY74
         links:
           - title: "False Ecumenism Booklet"
             title_es: "Folleto sobre el falso ecumenismo (en inglés)"
             title_vi: "Tập sách về thuyết đại kết sai lạc (tiếng Anh)"
             title_ja: "偽りのエキュメニズムについての小冊子"
+            title_it: "Opuscolo sul falso ecumenismo (in inglese)"
             url: https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view
 
       - label: "Talk"
@@ -313,12 +352,15 @@ video_groups:
         label_es: "Plática, en inglés"
         label_vi: "Bài nói chuyện, tiếng Anh"
         label_ja: "講話"
+        label_it: "Discorso, in inglese"
         by_es: "Su Excelencia el Obispo Mark Pivarunas, CMRI"
         by_vi: "Đức Cha Mark Pivarunas, CMRI"
         by_ja: "マーク・ピヴァルーナス司教閣下（CMRI）"
+        by_it: "Sua Eccellenza Mons. Mark Pivarunas, CMRI"
         text_es: "Una breve plática sobre la unidad católica (3 minutos), publicada el 13 de abril de 2026 por Traditional Catholic Sermons."
         text_vi: "Một bài nói chuyện ngắn về sự hiệp nhất Công giáo (3 phút), do Traditional Catholic Sermons đăng ngày 13 tháng 4 năm 2026."
         text_ja: "カトリックの一致についての短い講話（3分）。2026年4月13日に Traditional Catholic Sermons が公開。"
+        text_it: "Un breve discorso sull’unità cattolica (3 minuti), pubblicato il 13 aprile 2026 da Traditional Catholic Sermons."
         youtube: VijomUKdPpw
 
       - label: "Interview"
@@ -328,12 +370,15 @@ video_groups:
         label_es: "Entrevista, en inglés"
         label_vi: "Phỏng vấn, tiếng Anh"
         label_ja: "インタビュー"
+        label_it: "Intervista, in inglese"
         by_es: "Su Excelencia el Obispo Mark Pivarunas, CMRI"
         by_vi: "Đức Cha Mark Pivarunas, CMRI"
         by_ja: "マーク・ピヴァルーナス司教閣下（CMRI）"
+        by_it: "Sua Eccellenza Mons. Mark Pivarunas, CMRI"
         text_es: "3 de marzo de 2026, en el Catholic Family Podcast."
         text_vi: "Ngày 3 tháng 3 năm 2026, trên Catholic Family Podcast."
         text_ja: "2026年3月3日、Catholic Family Podcast にて。"
+        text_it: "3 marzo 2026, al Catholic Family Podcast."
         youtube: mqegmBCrYSI
 
       - label: "Lecture"
@@ -343,12 +388,15 @@ video_groups:
         label_es: "Conferencia, en inglés"
         label_vi: "Bài thuyết trình, tiếng Anh"
         label_ja: "講演"
+        label_it: "Conferenza, in inglese"
         by_es: "Su Excelencia el Obispo Mark Pivarunas, CMRI"
         by_vi: "Đức Cha Mark Pivarunas, CMRI"
         by_ja: "マーク・ピヴァルーナス司教閣下（CMRI）"
+        by_it: "Sua Eccellenza Mons. Mark Pivarunas, CMRI"
         text_es: "10 de octubre de 2025. 7.ª conferencia de la Conferencia de Fátima 2025."
         text_vi: "Ngày 10 tháng 10 năm 2025. Bài thuyết trình thứ 7 của Hội nghị Fatima 2025."
         text_ja: "2025年10月10日。2025年ファチマ会議の第7講演。"
+        text_it: "10 ottobre 2025. 7ª conferenza del Convegno di Fatima 2025."
         youtube: egYmct__sBU
 
       - label: "Interview"
@@ -358,12 +406,15 @@ video_groups:
         label_es: "Entrevista, en inglés"
         label_vi: "Phỏng vấn, tiếng Anh"
         label_ja: "インタビュー"
+        label_it: "Intervista, in inglese"
         by_es: "Su Excelencia el Obispo Mark Pivarunas, CMRI"
         by_vi: "Đức Cha Mark Pivarunas, CMRI"
         by_ja: "マーク・ピヴァルーナス司教閣下（CMRI）"
+        by_it: "Sua Eccellenza Mons. Mark Pivarunas, CMRI"
         text_es: "11 de enero de 2023, en el Catholic Family Podcast."
         text_vi: "Ngày 11 tháng 1 năm 2023, trên Catholic Family Podcast."
         text_ja: "2023年1月11日、Catholic Family Podcast にて。"
+        text_it: "11 gennaio 2023, al Catholic Family Podcast."
         youtube: cpnvANWHNDQ
 
       - label: "Lecture"
@@ -373,12 +424,15 @@ video_groups:
         label_es: "Conferencia, en inglés"
         label_vi: "Bài thuyết trình, tiếng Anh"
         label_ja: "講演"
+        label_it: "Conferenza, in inglese"
         by_es: "Su Excelencia el Obispo Mark Pivarunas, CMRI"
         by_vi: "Đức Cha Mark Pivarunas, CMRI"
         by_ja: "マーク・ピヴァルーナス司教閣下（CMRI）"
+        by_it: "Sua Eccellenza Mons. Mark Pivarunas, CMRI"
         text_es: "Octubre de 2012."
         text_vi: "Tháng 10 năm 2012."
         text_ja: "2012年10月。"
+        text_it: "Ottobre 2012."
         youtube: nqgIlh5PGuE
 
 groups:
@@ -386,13 +440,16 @@ groups:
     title_es: "Sermones en la Capilla"
     title_vi: "Các bài giảng tại Nhà Nguyện"
     title_ja: "礼拝堂での説教"
+    title_it: "Sermoni nella Cappella"
     id_es: sermones-en-la-capilla
     id_vi: bai-giang-tai-nha-nguyen
     id_ja: "sermons-at-the-chapel"
+    id_it: "sermoni-nella-cappella"
     description: "Audio recordings of sermons preached at Our Lady of the Most Holy Trinity Chapel, newest first. Sermons that were also filmed are under Video Sermons."
     description_es: "Grabaciones de audio de los sermones predicados en Our Lady of the Most Holy Trinity Chapel, en inglés, del más reciente al más antiguo. Los sermones que también se filmaron están en Sermones en video."
     description_vi: "Bản ghi âm các bài giảng tại Our Lady of the Most Holy Trinity Chapel, bằng tiếng Anh, từ mới nhất đến cũ nhất. Các bài giảng có ghi hình nằm trong mục Bài Giảng Video."
     description_ja: "Our Lady of the Most Holy Trinity Chapel で行われた説教の録音。新しいものから順に並んでいます。動画にも撮られた説教は「動画の説教」にあります。"
+    description_it: "Registrazioni audio dei sermoni predicati presso Our Lady of the Most Holy Trinity Chapel, in inglese, dal più recente al meno recente. I sermoni che sono stati anche filmati si trovano in Sermoni in video."
     sermons:
       - title: "Daily Resolve to Feed Your Soul: Take and Read"
         by: "Father Mary Brendan Hughes, CMRI"
@@ -400,9 +457,11 @@ groups:
         title_es: "Propósito diario de alimentar el alma: toma y lee"
         title_vi: "Quyết tâm hằng ngày nuôi dưỡng linh hồn: Hãy cầm lấy mà\_đọc"
         title_ja: "霊魂を養う日々の決心：取りて読め"
+        title_it: "Proposito quotidiano per nutrire l’anima: prendi e leggi"
         text_es: "Domingo 27 de diciembre de 2026, fiesta de San Juan, Apóstol y Evangelista."
         text_vi: "Chúa Nhật, ngày 27 tháng 12 năm 2026, Lễ Thánh Gioan, Tông đồ và Thánh sử."
         text_ja: "2026年12月27日（日）、使徒福音史家聖ヨハネの祝日。"
+        text_it: "Domenica 27 dicembre 2026, festa di San Giovanni, Apostolo ed Evangelista."
         url: https://drive.google.com/file/d/1BuhGAN0w2gyH34NhH-1sSPo45CaLEcU5/view
 
       - title: "Christmas Day"
@@ -411,9 +470,11 @@ groups:
         title_es: "Día de Navidad"
         title_vi: "Lễ Giáng Sinh"
         title_ja: "主の御降誕（クリスマス）"
+        title_it: "Giorno di Natale"
         text_es: "Viernes 25 de diciembre de 2026."
         text_vi: "Thứ Sáu, ngày 25 tháng 12 năm 2026."
         text_ja: "2026年12月25日（金）。"
+        text_it: "Venerdì 25 dicembre 2026."
         url: https://drive.google.com/file/d/1GHAjWWQpCqfWVpV0hHKogdVOMN_vdCL9/view
 
       - title: "Fourth Sunday of Advent"
@@ -422,9 +483,11 @@ groups:
         title_es: "Cuarto Domingo de Adviento"
         title_vi: "Chúa Nhật thứ Tư Mùa Vọng"
         title_ja: "待降節第四主日"
+        title_it: "Quarta Domenica d’Avvento"
         text_es: "Domingo 20 de diciembre de 2026."
         text_vi: "Chúa Nhật, ngày 20 tháng 12 năm 2026."
         text_ja: "2026年12月20日（日）。"
+        text_it: "Domenica 20 dicembre 2026."
         url: https://drive.google.com/file/d/169a3F2DU8UaU2PdB_7KXD69kCY9xj6JU/view
 
       - title: "Third Sunday of Advent"
@@ -433,9 +496,11 @@ groups:
         title_es: "Tercer Domingo de Adviento"
         title_vi: "Chúa Nhật thứ Ba Mùa Vọng"
         title_ja: "待降節第三主日"
+        title_it: "Terza Domenica d’Avvento"
         text_es: "Domingo 13 de diciembre de 2026."
         text_vi: "Chúa Nhật, ngày 13 tháng 12 năm 2026."
         text_ja: "2026年12月13日（日）。"
+        text_it: "Domenica 13 dicembre 2026."
         url: https://drive.google.com/file/d/1OWKaBx_jV94e0xEbx0V48ZQRBie-2ZUH/view
 
       - title: "Feast of the Immaculate Conception"
@@ -444,9 +509,11 @@ groups:
         title_es: "Fiesta de la Inmaculada Concepción"
         title_vi: "Lễ Đức Mẹ Vô Nhiễm Nguyên Tội"
         title_ja: "無原罪の御宿りの祝日"
+        title_it: "Festa dell’Immacolata Concezione"
         text_es: "Martes 8 de diciembre de 2026."
         text_vi: "Thứ Ba, ngày 8 tháng 12 năm 2026."
         text_ja: "2026年12月8日（火）。"
+        text_it: "Martedì 8 dicembre 2026."
         url: https://drive.google.com/file/d/1m6e54KNWkc0oJ9-cwxUJSgJtjm61c3wp/view
 
       - title: "Second Sunday of Advent"
@@ -455,9 +522,11 @@ groups:
         title_es: "Segundo Domingo de Adviento"
         title_vi: "Chúa Nhật thứ Hai Mùa Vọng"
         title_ja: "待降節第二主日"
+        title_it: "Seconda Domenica d’Avvento"
         text_es: "Domingo 6 de diciembre de 2026."
         text_vi: "Chúa Nhật, ngày 6 tháng 12 năm 2026."
         text_ja: "2026年12月6日（日）。"
+        text_it: "Domenica 6 dicembre 2026."
         url: https://drive.google.com/file/d/1PZNbWxZ42kzffI_UALdCMMyO7t5KvkUY/view
 
       - title: "First Sunday of Advent"
@@ -466,9 +535,11 @@ groups:
         title_es: "Primer Domingo de Adviento"
         title_vi: "Chúa Nhật thứ Nhất Mùa Vọng"
         title_ja: "待降節第一主日"
+        title_it: "Prima Domenica d’Avvento"
         text_es: "Domingo 29 de noviembre de 2026."
         text_vi: "Chúa Nhật, ngày 29 tháng 11 năm 2026."
         text_ja: "2026年11月29日（日）。"
+        text_it: "Domenica 29 novembre 2026."
         url: https://drive.google.com/file/d/19CkoS1oxcD95toAewaKqE1F5JR_tme7f/view
 
       - title: "Last Sunday after Pentecost"
@@ -477,9 +548,11 @@ groups:
         title_es: "Último Domingo después de Pentecostés"
         title_vi: "Chúa Nhật cuối cùng sau Lễ Hiện Xuống"
         title_ja: "聖霊降臨後最終主日"
+        title_it: "Ultima Domenica dopo Pentecoste"
         text_es: "Domingo 22 de noviembre de 2026."
         text_vi: "Chúa Nhật, ngày 22 tháng 11 năm 2026."
         text_ja: "2026年11月22日（日）。"
+        text_it: "Domenica 22 novembre 2026."
         url: https://drive.google.com/file/d/1RsK3f3E7NQzF4toHBYP5yXr1WopQS3xa/view
 
       - title: "25th Sunday after Pentecost"
@@ -488,9 +561,11 @@ groups:
         title_es: "Domingo XXV después de Pentecostés"
         title_vi: "Chúa Nhật thứ 25 sau Lễ Hiện Xuống"
         title_ja: "聖霊降臨後第二十五主日"
+        title_it: "XXV Domenica dopo Pentecoste"
         text_es: "Domingo 15 de noviembre de 2026."
         text_vi: "Chúa Nhật, ngày 15 tháng 11 năm 2026."
         text_ja: "2026年11月15日（日）。"
+        text_it: "Domenica 15 novembre 2026."
         url: https://drive.google.com/file/d/113ijeotb0Wg7jBieGPhMtU2Jh3uQ-D_y/view
 
       - title: "24th Sunday after Pentecost (Resumed Fifth Sunday after Epiphany)"
@@ -499,9 +574,11 @@ groups:
         title_es: "Domingo XXIV después de Pentecostés (V Domingo después de Epifanía, reanudado)"
         title_vi: "Chúa Nhật thứ 24 sau Lễ Hiện Xuống (Chúa Nhật thứ 5 sau Lễ Hiển Linh, được dời lại)"
         title_ja: "聖霊降臨後第二十四主日（御公現後第五主日の繰り越し）"
+        title_it: "XXIV Domenica dopo Pentecoste (V Domenica dopo l’Epifania, trasferita)"
         text_es: "Domingo 8 de noviembre de 2026."
         text_vi: "Chúa Nhật, ngày 8 tháng 11 năm 2026."
         text_ja: "2026年11月8日（日）。"
+        text_it: "Domenica 8 novembre 2026."
         url: https://drive.google.com/file/d/12izjGcIvGBjWpP90cO-l4Oz696S8REk3/view
 
       - title: "Feast of All Saints"
@@ -510,9 +587,11 @@ groups:
         title_es: "Fiesta de Todos los Santos"
         title_vi: "Lễ Các Thánh"
         title_ja: "諸聖人の祝日"
+        title_it: "Festa di Tutti i Santi"
         text_es: "Domingo 1 de noviembre de 2026."
         text_vi: "Chúa Nhật, ngày 1 tháng 11 năm 2026."
         text_ja: "2026年11月1日（日）。"
+        text_it: "Domenica 1° novembre 2026."
         url: https://drive.google.com/file/d/1LwWQSv8LhA5QL7QK_XQqKYAIv8SnQRmS/view
 
       - title: "Feast of Christ the King"
@@ -521,22 +600,27 @@ groups:
         title_es: "Fiesta de Cristo Rey"
         title_vi: "Lễ Chúa Kitô Vua"
         title_ja: "王たるキリストの祝日"
+        title_it: "Festa di Cristo Re"
         text_es: "Domingo 25 de octubre de 2026, en Our Lady of the Most Holy Trinity Chapel."
         text_vi: "Chúa Nhật, ngày 25 tháng 10 năm 2026, tại Our Lady of the Most Holy Trinity Chapel."
         text_ja: "2026年10月25日（日）、Our Lady of the Most Holy Trinity Chapel にて。"
+        text_it: "Domenica 25 ottobre 2026, presso Our Lady of the Most Holy Trinity Chapel."
         url: https://drive.google.com/file/d/1gcyQvHNW4ZtiKbu1F1n0dLZPcmi9SKGi/view
 
   - title: "Sermons of the Saints"
     title_es: "Sermones de los Santos"
     title_vi: "Các bài giảng của các Thánh"
     title_ja: "聖人たちの説教"
+    title_it: "Sermoni dei Santi"
     id_es: sermones-de-los-santos
     id_vi: bai-giang-cua-cac-thanh
     id_ja: "sermons-of-the-saints"
+    id_it: "sermoni-dei-santi"
     description: "Sermons by St. Alphonsus Maria de Liguori and St. John Marie Vianney, recorded by other websites."
     description_es: "Sermones de San Alfonso María de Ligorio y de San Juan María Vianney, grabados en inglés por otros sitios web."
     description_vi: "Các bài giảng của Thánh Anphongsô Ligôri và Thánh Gioan Maria Vianney, do các trang web khác ghi âm bằng tiếng Anh."
     description_ja: "聖アルフォンソ・マリア・デ・リグオリと聖ヨハネ・マリア・ヴィアンネの説教。ほかのウェブサイトによる録音です。"
+    description_it: "Sermoni di Sant’Alfonso Maria de’ Liguori e di San Giovanni Maria Vianney, registrati in inglese da altri siti."
     sermons:
       - title: "On the Death of the Just"
         by: "St. Alphonsus Maria de Liguori"
@@ -544,12 +628,15 @@ groups:
         title_es: "Sobre la muerte de los justos"
         title_vi: "Về cái chết của người công chính"
         title_ja: "義人の死について"
+        title_it: "Sulla morte dei giusti"
         by_es: "San Alfonso María de Ligorio"
         by_vi: "Thánh Anphongsô Ligôri"
         by_ja: "聖アルフォンソ・マリア・デ・リグオリ"
+        by_it: "Sant’Alfonso Maria de’ Liguori"
         text_es: "Sermón del Domingo XXV después de Pentecostés (VI Domingo después de Epifanía, reanudado)"
         text_vi: "Bài giảng Chúa Nhật thứ 25 sau Lễ Hiện Xuống (Chúa Nhật thứ 6 sau Lễ Hiển Linh, được dời lại)"
         text_ja: "聖霊降臨後第二十五主日（御公現後第六主日の繰り越し）の説教"
+        text_it: "Sermone per la XXV Domenica dopo Pentecoste (VI Domenica dopo l’Epifania, trasferita)"
         url: https://traditionalcatholicsermons.org/index_files/StAlphonsus_ForTheSixthSundayAfterEpiphany_OnTheDeathOfTheJust.mp3
 
       - title: "On Blasphemy"
@@ -558,12 +645,15 @@ groups:
         title_es: "Sobre la blasfemia"
         title_vi: "Về tội phạm thượng"
         title_ja: "冒涜について"
+        title_it: "Sulla bestemmia"
         by_es: "San Alfonso María de Ligorio"
         by_vi: "Thánh Anphongsô Ligôri"
         by_ja: "聖アルフォンソ・マリア・デ・リグオリ"
+        by_it: "Sant’Alfonso Maria de’ Liguori"
         text_es: "Sermón del Domingo XXIV después de Pentecostés"
         text_vi: "Bài giảng Chúa Nhật thứ 24 sau Lễ Hiện Xuống"
         text_ja: "聖霊降臨後第二十四主日の説教"
+        text_it: "Sermone per la XXIV Domenica dopo Pentecoste"
         url: https://traditionalcatholicsermons.org/index_files/StAlphonsus_TwentyFourthSundayAfterPentecost_OnBlasphemy.mp3
 
       - title: "On Impurity"
@@ -572,12 +662,15 @@ groups:
         title_es: "Sobre la impureza"
         title_vi: "Về tội ô uế"
         title_ja: "不潔について"
+        title_it: "Sull’impurità"
         by_es: "San Alfonso María de Ligorio"
         by_vi: "Thánh Anphongsô Ligôri"
         by_ja: "聖アルフォンソ・マリア・デ・リグオリ"
+        by_it: "Sant’Alfonso Maria de’ Liguori"
         text_es: "Sermón del Domingo XVI después de Pentecostés"
         text_vi: "Bài giảng Chúa Nhật thứ 16 sau Lễ Hiện Xuống"
         text_ja: "聖霊降臨後第十六主日の説教"
+        text_it: "Sermone per la XVI Domenica dopo Pentecoste"
         url: https://traditionalcatholicsermons.org/index_files/StAlphonsus_SixteenthSundayAfterPentecost_OnImpurity.mp3
 
       - title: "The Holy Family"
@@ -586,10 +679,13 @@ groups:
         title_es: "La Sagrada Familia"
         title_vi: "Thánh Gia"
         title_ja: "聖家族"
+        title_it: "La Sacra Famiglia"
         by_es: "San Juan María Vianney"
         by_vi: "Thánh Gioan Maria Vianney"
         by_ja: "聖ヨハネ・マリア・ヴィアンネ"
+        by_it: "San Giovanni Maria Vianney"
         text_es: "La vida de familia en una condición turbada y vacilante; el ejemplo de la Sagrada Familia; la triple misión de la familia"
         text_vi: "Đời sống gia đình trong hoàn cảnh xáo trộn và chao đảo; gương mẫu của Thánh Gia; sứ mạng ba mặt của gia đình"
         text_ja: "乱れ揺らぐ家庭生活、聖家族の模範、家庭の三つの使命"
+        text_it: "La vita di famiglia in una condizione turbata e vacillante; l’esempio della Sacra Famiglia; la triplice missione della famiglia"
         url: https://www.jmjsite.com/ars/14_3Epiphany_Holy_Family.mp3

@@ -29,8 +29,8 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | `_data/about.yml` | The summaries below the chapel's story on the About page (Bishop Thuc, Bishop Carmona, Bishop Pivarunas, the CMRI, Submission to the Magisterium, Our Lady of Fatima) |
 | `_data/true_papacy.yml` | The three parts of the True Papacy page and the talks and writings summarized in each |
 | `_data/navigation.yml` | The menus: the main menu (the row of links, and the ☰ menu on phones) and the footer links |
-| `_data/navigation_es.yml`, `_data/navigation_vi.yml`, `_data/navigation_ja.yml` | The same menus for the Spanish, Vietnamese and Japanese pages (keep them in step) |
-| `_data/i18n.yml` | The small words of the layout (buttons, labels, "Next Holy Latin Mass" …) in English, Spanish, Vietnamese and Japanese |
+| `_data/navigation_es.yml`, `_data/navigation_vi.yml`, `_data/navigation_ja.yml`, `_data/navigation_it.yml` | The same menus for the Spanish, Vietnamese, Japanese and Italian pages (keep them in step) |
+| `_data/i18n.yml` | The small words of the layout (buttons, labels, "Next Holy Latin Mass" …) in English, Spanish, Vietnamese, Japanese and Italian |
 | `_data/resources.yml` | **Resources page** (`/resources/`): its sections and their cards (documents of this site and links to other websites) |
 | `_documents/` | One file per document: creeds, catechisms, papal documents, Fatima, etc. (listed on the Resources page) |
 | `index.html` | Home page layout, the Chapel News text and the "New to the Chapel?" text |
@@ -39,6 +39,7 @@ Requires Ruby 3.2 (the `.ruby-version` file selects it automatically when rbenv 
 | `es/` | The Spanish pages (`/es/`): the home page and the Spanish twins of the pages above; see "The Spanish pages" |
 | `vi/` | The Vietnamese pages (`/vi/`): the home page and the Vietnamese twins of the pages above; see "The Vietnamese pages" |
 | `ja/` | The Japanese pages (`/ja/`): the home page and the Japanese twins of the pages above; see "The Japanese pages" |
+| `it/` | The Italian pages (`/it/`): the home page and the Italian twins of the pages above; see "The Italian pages" |
 | `_layouts/`, `_includes/`, `_sass/` | The theme: page skeletons, reusable pieces, styles |
 | `assets/img`, `assets/fonts`, `assets/js` | Images, web fonts, menu script (the PDFs and MP3s are on Google Drive, see "MP3s and PDFs on Google Drive") |
 | `.github/workflows/jekyll.yml` | Builds and publishes the site on GitHub Pages |
@@ -95,7 +96,7 @@ except in those quoted texts.
   The line in italics under **Next Holy Latin Mass** and under the schedule heading is `motto:`
   at the top of the same file (since December 24, 2026). Type a `+` for a small cross: in a
   word it stands for the letter t (`Chris+mas`, `+rue`). Each language has its own (`motto_es`,
-  `motto_vi`, `motto_ja`): change them together, or delete all four to hide the line.
+  `motto_vi`, `motto_ja`, `motto_it`): change them together, or delete all five to hide the line.
   For urgent news such as a cancellation, `alert:` (also at the top of the file) shows a red
   box in two places: at the very top of the home page, above the Next Holy Latin Mass card,
   and right under the schedule heading. Delete it, or leave it empty, once it no longer
@@ -203,11 +204,11 @@ except in those quoted texts.
   and its audiobook, the Douay-Rheims Bible, the Tridentine Mass missal, the 1937 Lasance
   missal, The Secret of the Rosary and its audiobook, and the CMRI's "How to Pray the Rosary".
   They are `buttons:` in the same file (`title`, `url`, an optional second line `subtitle`,
-  and the translated `title_es`/`_vi`/`_ja`); add, reorder or delete them there, or write
+  and the translated `title_es`/`_vi`/`_ja`/`_it`); add, reorder or delete them there, or write
   `buttons: []` for none. On a computer the first two share the first row and the rest go
   three to a row; on a tablet or a phone they are one under another. On the Spanish,
-  Vietnamese and Japanese home pages a button says "in English" under its title unless it has
-  a link in that language (`url_es`, `url_vi`, `url_ja`). Short
+  Vietnamese, Japanese and Italian home pages a button says "in English" under its title unless
+  it has a link in that language (`url_es`, `url_vi`, `url_ja`, `url_it`). Short
   extra notices go in the same file under `items:`, each as a
   `text:` block (links are written as `[words](https://address)`).
 - **Featured Content** (the CMRI article "The Miraculous Medal" by Rev. Fr. Dominic Radecki,
@@ -229,8 +230,8 @@ except in those quoted texts.
   November 17, 2026, and keeps its address so old links work): edit `_data/sermons.yml`.
   The Media menu lists the page's sections in the page's order; when you add, rename or
   move a section, update the Media lists in `_data/navigation.yml` and its Spanish,
-  Vietnamese and Japanese twins (`navigation_es.yml`, `navigation_vi.yml`,
-  `navigation_ja.yml`) too (see Menus below).
+  Vietnamese, Japanese and Italian twins (`navigation_es.yml`, `navigation_vi.yml`,
+  `navigation_ja.yml`, `navigation_it.yml`) too (see Menus below).
   - **Video Sermons** (the top of the page): the `videos:` list, newest first. The first
     video is shown large as the Latest Sermon, and also in the Latest Sermon section of the home page;
     the others form the Video Sermon Archive under it. Each has `title`, `by`, `text`, either
@@ -484,6 +485,25 @@ could review them (the review sheet, from `_branding/site-review.py ja`, waits f
 make the corrections here when it comes back). Every page has the **日本語** link in the
 language switch, the ☰ menu and the footer, and the English home page has a **日本語のページ**
 button.
+
+## The Italian pages
+
+The same ten pages in Italian are in `it/` (addresses `/it/`, `/it/chi-siamo/`,
+`/it/vero-papato/`, `/it/codice-di-abbigliamento/`, `/it/multimedia/`, `/it/risorse/`,
+`/it/contatti/`, `/it/donazioni/`, `/it/registrazione-parrocchiale/`, `/it/calendario/`), with
+their menus in `_data/navigation_it.yml` and twins named with `_it` (`feast_it`, `title_it` …)
+beside the `_ja` ones, kept up the same way. In Italian, "Holy Latin Mass" is always **Santa
+Messa in latino**, "Holy Day of Obligation" is **Festa di precetto**, and **Sacramenti** has a
+capital S. Dates, days, times and "Father" ("Padre") are put into Italian by themselves.
+
+They were made on December 30, 2026, and an Italian speaker has not reviewed them yet. Bible
+verses are quoted from Archbishop Antonio Martini's Catholic translation of the Vulgate. Where
+another website has the same text in Italian, the Italian pages link it (`url_it`: Archbishop
+Thuc's declaration, Bishop Carmona's letter, Bishop Pivarunas's biography and his pastoral
+letter on modesty on cmri.org, and the Open Letter on unamsanctam.org). Every page has the
+**Italiano** link in the language switch, the ☰ menu and the footer, and the English home page
+has a **Pagina in italiano** button. On phones the switch is two rows of two short names, so that
+the chapel's name keeps its room.
 
 ## Publishing on GitHub Pages (free hosting)
 

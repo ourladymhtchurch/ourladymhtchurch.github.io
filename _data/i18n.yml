@@ -1,12 +1,13 @@
 # ---------------------------------------------------------------------------
-# The words of the site's buttons, labels and headings, in English (en), Spanish (es) and
-# Vietnamese (vi).
+# The words of the site's buttons, labels and headings, in English (en), Spanish (es),
+# Vietnamese (vi), Japanese (ja) and Italian (it, since 2026-12-30).
 # The Spanish pages (made from 2026-12-15, the user's request, "a Spanish version of the
 # website on as many places as possible"; on the live site since 2026-12-19) live under /es/,
-# the Vietnamese ones under /vi/ (_config.yml gives every file there lang: es or vi). The shared parts of the site (header, menu, footer, the Next Holy
-# Latin Mass card, the schedule, the cards, the Donate band) take their words from here:
-# en: for the English pages, es: for the Spanish ones, vi: for the Vietnamese ones. Change a
-# word in every language. The English words must stay exactly as they were, so the English
+# the Vietnamese ones under /vi/, the Japanese ones under /ja/ and the Italian ones under /it/
+# (_config.yml gives every file there its lang). The shared parts of the site (header, menu,
+# footer, the Next Holy Latin Mass card, the schedule, the cards, the Donate band) take their words
+# from here: en: for the English pages, es: for the Spanish ones, and so on. Change a word in
+# every language. The English words must stay exactly as they were, so the English
 # pages don't change.
 #
 # A language is another block here with the same keys, plus its menus
@@ -19,15 +20,15 @@
 # pages, ja:, begun that day, were published that night, before their review).
 #
 # Text in the other data files (feasts, titles, ...) is English; an entry can have a Spanish
-# twin with _es at the end of its name (feast_es:, title_es:, text_es: ...) and a Vietnamese
-# one with _vi, which those pages show in its place. Without a twin, they show the English
+# twin with _es at the end of its name (feast_es:, title_es:, text_es: ...), a Vietnamese
+# one with _vi, a Japanese one with _ja and an Italian one with _it, which those pages show in its place. Without a twin, they show the English
 # (so the date line and the Liturgical Year title, which change every night, have none).
 #
 # Wording: "Holy Latin Mass" is "Santa Misa en latín" (plural "Santas Misas en latín"),
 # "Holy Day of Obligation" is "Día de precepto", as in the Spanish bulletins (checked against
 # cmri.org's Spanish pages on 2026-12-19: "Rvdo. P." for Rev. Father, "Congregación María Reina
 # Inmaculada"); in Vietnamese "Thánh Lễ Latinh" and "Lễ buộc", as in the reviewed Vietnamese
-# bulletins.
+# bulletins; in Italian "Santa Messa in latino" and "Festa di precetto".
 # ---------------------------------------------------------------------------
 
 en:
@@ -362,3 +363,92 @@ ja:
   flag: ja
   hero_alt: "内陣に飾られた御降誕の場面。飼い葉桶に横たわる幼きイエズスを囲んで、ひざまずいて祈る聖母、聖ヨゼフ、ラッパを持つ天使、三人の博士の像が、赤いポインセチアの中に並ぶ。その後ろには両手を広げた聖母の像、右には十字架像とろうそくの立つ祭壇。"
   donate_appeal: "全能の天主、至聖三位一体のより大いなる愛と栄光のために、私たちの元后であり御母である聖母マリアの汚れなき御心へのまことの信心を通して、王なる我らの天主なる主、救い主イエズス・キリストの御支配と霊魂の救いのために、コーパスクリスティの Our Lady of the Most Holy Trinity Church（Our Lady of the Most Holy Trinity Chapel）を、お祈りと、この聖なる使命のためにお望みの献金とによって、どうかお助けいただけないでしょうか。献金をなさるかどうかにかかわらず、私たちは皆様と皆様の御意向のためにお祈りいたします。全能の天主が、今も、いつも、皆様をますます豊かに祝福してくださいますように…+"
+
+# Italian (since 2026-12-30, the user's request "add an Italian translation to the website"):
+# the pages in it/. "Santa Messa in latino" (plural "Sante Messe in latino") for Holy Latin
+# Mass, "Festa di precetto" for Holy Day of Obligation, "Sacramenti" with a capital S, "Rev.
+# Padre" for Rev. Father; for the CMRI, the words of its own Italian pages
+# (https://cmri.org/cmri-home/indice-testi-in-italiano/): "S.E. Mons. Mark A. Pivarunas, CMRI",
+# "Congregazione di Maria Immacolata Regina", "sedevacantista", "falso ecumenismo". Dates
+# "Venerdì 1° gennaio 2027" (day_one is the first of the month), times "8:00 del mattino",
+# "4:00 del pomeriggio", from 6 PM "6:30 di sera".
+it:
+  lang_name: "Italiano"
+  home_url: /it/
+  open_menu: "Apri il menu"
+  close_menu: "Chiudi il menu"
+  main_nav: "Principale"
+  site_menu: "Menu del sito"
+  language: "Lingua"
+  rights: "Tutti i diritti riservati."
+  days: ["Domenica", "Lunedì", "Martedì", "Mercoledì", "Giovedì", "Venerdì", "Sabato"]
+  months: ["", "gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre"]
+  date_long: "[dow] [d] [month] [y]"
+  date_short: "[dow] [d] [month]"
+  day_one: "1°"
+  am: "del mattino"
+  pm: "del pomeriggio"
+  evening: "di sera"
+  terms:
+    "Holy Day of Obligation": "Festa di precetto"
+    "UPDATE:": "AGGIORNAMENTO:"
+  tagline: "Cappella Cattolica Romana Tradizionale"
+  phone: "telefono:"
+  email: "e-mail:"
+  calendar: "Calendario liturgico"
+  calendar_url: /it/calendario/
+  play_youtube: "Riproduci su YouTube"
+  play_mp3: "Riproduci MP3"
+  pause_mp3: "Pausa MP3"
+  latest_sermon: "Ultimo sermone"
+  next_mass: "Prossima Santa Messa in latino"
+  being_updated: "Gli orari della Santa Messa in latino di questa settimana sono in corso di aggiornamento."
+  please_call: "Si prega di telefonare al"
+  for_schedule: "per conoscere gli orari."
+  directions: "Come arrivare"
+  call: "Chiama"
+  full_schedule: "Orario completo"
+  confessions_rosary: "Confessioni e Rosario"
+  confessions: "Confessioni"
+  rosary: "Rosario"
+  schedule_title: "Orario della Santa Messa tradizionale in latino"
+  at: "alle"
+  at_one: "alle ore"
+  contact_email: "E-mail"
+  cell_phone: "Cellulare:"
+  sermon: "Sermone"
+  listen_mp3: "Ascolta (MP3)"
+  bulletins: "Bollettini"
+  hymns: "Inni"
+  more_sermons: "Altri sermoni"
+  more_sermons_url: /it/multimedia/#sermoni-in-video
+  download_video: "Scarica il video"
+  play_video: "Riproduci il video:"
+  open: "Apri"
+  read_book: "Leggi il libro"
+  in_english: "in inglese"
+  in_spanish: "in spagnolo"
+  donate: "Donazioni"
+  paypal_image: "https://www.paypalobjects.com/it_IT/i/btn/btn_donate_LG.gif"
+  paypal_title: "PayPal, il modo più sicuro e semplice per pagare online"
+  paypal_alt: "Pulsante per donare con PayPal"
+  titles:
+    - { from: "Rev. Father", to: "Rev. Padre" }
+    - { from: "Rev. Fr. ", to: "Rev. Padre " }
+    - { from: "Father", to: "Padre" }
+  resources_url: /it/risorse/
+  # la pagina Risorse e le sue schede
+  show_links_under: "Mostra i link di"
+  resources_sections: "Sezioni"
+  resources_sections_label: "Sezioni della pagina Risorse"
+  item_one: "elemento"
+  item_many: "elementi"
+  back_to_sections: "Torna all’elenco delle sezioni"
+  on_this_site: "Su questo sito"
+  new_tab_note: "(si apre in una nuova scheda)"
+  kinds: { Website: "Sito web", PDF: "PDF", Book: "Libro", Article: "Articolo", Video: "Video", Audio: "Audio", Page: "Pagina", Store: "Negozio", Document: "Documento", "Document and PDF": "Documento e PDF" }
+  in_language: { English: "In inglese", Spanish: "In spagnolo", Japanese: "In giapponese", Vietnamese: "In vietnamita", Polish: "In polacco" }
+  home_button: "Pagina in italiano"
+  flag: it
+  hero_alt: "Il Presepe nel presbiterio: il Bambino Gesù nella mangiatoia, con la Madonna inginocchiata in preghiera, San Giuseppe, un angelo con la tromba e i tre Re Magi, tra le stelle di Natale rosse; dietro, una statua della Madonna con le mani tese e, a destra, l’altare con il crocifisso e le candele"
+  donate_appeal: "Per il maggior amore e la maggior gloria di Dio Onnipotente, la Santissima Trinità, per mezzo della vera devozione al Cuore Immacolato di Maria, nostra Regina e Madre, per il regno del nostro Divin Signore e Salvatore Gesù Cristo Re e per la salvezza delle anime, vorrebbe per favore aiutare noi di Our Lady of the Most Holy Trinity Church, detta anche Our Lady of the Most Holy Trinity Chapel, a Corpus Christi, con le Sue preghiere e con la donazione che desidera offrire per questa santa missione? Che Lei faccia o no una donazione, sia certo delle nostre preghiere per Lei e per le Sue intenzioni. Che Dio Onnipotente La benedica ancora più abbondantemente, ora e sempre... +"

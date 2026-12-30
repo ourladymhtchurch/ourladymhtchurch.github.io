@@ -15,9 +15,9 @@
 #            heading (since 2026-12-20), drawn by _includes/home-buttons.html:
 #            title (the button's words), url, and an optional subtitle (a second
 #            line). Twins: title_es, subtitle_es and url_es (a page in that
-#            language, when the site has one), and the same with _vi and _ja. On
-#            the Spanish, Vietnamese and Japanese home pages a button without its
-#            own url or subtitle says under its title that the link is in English.
+#            language, when the site has one), and the same with _vi, _ja and _it. On
+#            those languages' home pages a button without its own url or subtitle
+#            says under its title that the link is in English.
 #            On a computer the first two share the first row and the rest go
 #            three to a row; on a tablet or a phone they are one under another.
 #            Write buttons: [] to show none.
@@ -37,11 +37,11 @@
 # was removed on 2026-11-30, at the user's request).
 # ---------------------------------------------------------------------------
 updated: "Updated 12.30.26, Within the Octave of the Nativity, St. Sabinus, Bishop and Martyr, pray for us...+"
-# This line has no Spanish or Vietnamese twin (since 2026-12-19): the Spanish and Vietnamese
-# home pages show the English line, which the nightly update changes every day (it deletes an
-# updated_es or updated_vi left here, which would go stale). Vietnamese (/vi/, since 2026-12-15;
-# on the live site since 2026-12-19): elsewhere in this file the twins with _vi in place of _es
-# (title_vi, text_vi …) are kept in step with the English, like the Spanish ones.
+# This line has no twin in the other languages (since 2026-12-19): their home pages show the
+# English line, which the nightly update changes every day (it deletes an updated_es, updated_vi,
+# updated_ja or updated_it left here, which would go stale). Elsewhere in this file the twins with
+# _es (Spanish), _vi (Vietnamese), _ja (Japanese) and _it (Italian, since 2026-12-30) are kept in
+# step with the English.
 
 # Videos in the Latest Sermon section (since 2026-12-12, the user's request): right under
 # the date line, above the article, until 2026-12-20, when the user had the article (the
@@ -100,42 +100,50 @@ buttons:
     title_es: "Catecismo de Baltimore n.º 2"
     title_vi: "Sách Giáo Lý Baltimore số 2"
     title_ja: "ボルチモア公教要理 第2号"
+    title_it: "Catechismo di Baltimora n. 2"
   - title: "Baltimore Catechism No. 2 Audiobook"
     url: "https://www.youtube.com/watch?v=EaYTkl0tibk"
     title_es: "Catecismo de Baltimore n.º 2 (audiolibro)"
     title_vi: "Sách Giáo Lý Baltimore số 2 (sách nói)"
     title_ja: "ボルチモア公教要理 第2号（オーディオブック）"
+    title_it: "Catechismo di Baltimora n. 2 (audiolibro)"
   - title: "Holy Bible – Douay&#8209;Rheims"
     url: "https://drbo.org"
     title_es: "Santa Biblia, versión Douay&#8209;Rheims"
     title_vi: "Thánh Kinh, bản Douay&#8209;Rheims"
     title_ja: "聖書（ドゥエ・リームズ訳）"
+    title_it: "Sacra Bibbia, versione Douay&#8209;Rheims"
   - title: "The Tridentine Mass (Missal)"
     url: "http://traditionalcatholic.net/Tradition/Mass/Missal/index.html"
     title_es: "Misal tridentino"
     title_vi: "Sách lễ Triđentinô"
     title_ja: "トリエント・ミサ（ミサ典書）"
+    title_it: "Messale tridentino"
   - title: "1937 Latin-English Missal (Fr. Lasance)"
     url: "https://www.ccwatershed.org/pdfs/km0_misc-tome_1937_fr_lasance_missal/download/"
     title_es: "Misal latín-inglés de 1937 (P. Lasance)"
     title_vi: "Sách lễ Latinh-Anh năm 1937 (Cha Lasance)"
     title_ja: "1937年のラテン語・英語ミサ典書（ラサンス神父）"
+    title_it: "Messale latino-inglese del 1937 (Padre Lasance)"
   - title: "The Secret of the Rosary"
     url: "http://www.saintsbooks.net/books/St.%20Louis%20Marie%20de%20Montfort%20-%20The%20Secret%20of%20the%20Rosary.pdf"
     title_es: "El secreto admirable del Santísimo Rosario"
     title_vi: "Bí Mật Kinh Mân Côi"
     title_ja: "ロザリオの秘密"
+    title_it: "Il segreto ammirabile del Santo Rosario"
     url_es: "http://dulcecorazondemaria.com/libros/El%20Secreto%20Admirable%20del%20Santo%20Rosario.pdf"
   - title: "The Secret of the Rosary Audiobook"
     url: "https://www.youtube.com/watch?v=Gv3wN35c1qc"
     title_es: "El secreto admirable del Santísimo Rosario (audiolibro)"
     title_vi: "Bí Mật Kinh Mân Côi (sách nói)"
     title_ja: "ロザリオの秘密（オーディオブック）"
+    title_it: "Il segreto ammirabile del Santo Rosario (audiolibro)"
   - title: "How to Pray the Most Holy Rosary"
     url: "https://cmri.org/about-cmri/fatima-apostolate/how-to-pray-the-rosary/"
     title_es: "Cómo rezar el Santísimo Rosario"
     title_vi: "Cách lần hạt Mân Côi Rất Thánh"
     title_ja: "至聖なるロザリオの祈り方"
+    title_it: "Come recitare il Santo Rosario"
 
 # Father Netzel's sermon at his First Solemn High Mass (qKzSS7ftpis) and that
 # whole Holy Latin Mass (fhwGqZNHDI8), from Mater Dei Seminary's channel, were

@@ -30,7 +30,7 @@ the title of the book a chapter comes from. Since 2026-12-28 a + in a word of th
         </video>
         {% elsif featured_item.type == "video" and featured_item.rumble_id %}{% include rumble-facade.html id=featured_item.rumble_id url=featured_item.rumble poster=featured_item.poster title=f_title %}
         {% elsif featured_item.type == "video" %}{% assign f_title_plain = f_title | replace: "+", "t" %}{% include youtube-facade.html id=featured_item.youtube start=featured_item.start title=f_title_plain %}
-        {% elsif featured_item.image %}<div class="tile__media"><img src="{{ featured_item.image | relative_url }}" alt="{{ featured_item.image_alt | escape }}" loading="lazy"></div>{% endif %}
+        {% elsif featured_item.image %}<div class="tile__media"><img src="{{ featured_item.image | relative_url }}" alt="{{ featured_item[k_image_alt] | default: featured_item.image_alt | escape }}" loading="lazy"></div>{% endif %}
         <div class="tile__body">
           {% if f_label %}<p class="tile__label">{{ f_label }}</p>{% endif %}
           {% if f_book %}<p class="tile__book"><cite>{{ f_book }}</cite></p>{% endif %}

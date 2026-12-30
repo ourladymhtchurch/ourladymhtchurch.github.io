@@ -51,8 +51,10 @@ body.drawer-open .drawer-backdrop { opacity: 1; visibility: visible; }
   body.drawer-open { overflow: visible; }
 }
 
-/* English · Español at the top of the menu (since 2026-12-15) */
+/* English · Español … at the top of the menu (since 2026-12-15); smaller on phones since
+   2026-12-30, so that the five languages fit on one line. */
 .drawer__lang { margin: 0; padding: 4px 24px 0 40px; font-size: 18px; color: var(--gray-2); }
 .drawer__lang a { color: var(--drawer-link); text-decoration: none; }
 .drawer__lang a[aria-current] { color: var(--brown); font-weight: 700; }
 .drawer__lang a:hover { color: var(--brown); text-decoration: underline; }
+@media (max-width: 479px) { .drawer__lang { padding-right: 12px; font-size: 15px; } }

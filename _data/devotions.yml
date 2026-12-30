@@ -19,7 +19,8 @@
 # subtitle_es, and the intro's text_es and attribution_es. Without them, the English. The
 # Spanish texts are translations made here from the English sources (each says so).
 # Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
-# place of _es (title_vi, text_vi …); keep them in step with the English too.
+# place of _es (title_vi, text_vi …); keep them in step with the English too. The same with _ja for
+# Japanese (/ja/, since 2026-12-19) and with _it for Italian (/it/, since 2026-12-30).
 # ---------------------------------------------------------------------------
 
 intro:
@@ -28,9 +29,11 @@ intro:
   text_es: "\"No se nos ha dado bajo el cielo otro nombre, sino el nombre de Jesús, por el cual podamos ser salvos. Dios no ha puesto otro fundamento de nuestra salvación, de nuestra perfección y de nuestra gloria, sino a Jesucristo. [...] Si, pues, establecemos la sólida devoción a la Santísima Virgen, es solo para establecer más perfectamente la devoción a Jesucristo, y para proponer un medio fácil y seguro de hallar a Jesucristo\""
   text_vi: "\"Dưới gầm trời này, không có danh nào khác được ban cho để chúng ta phải nhờ vào danh đó mà được cứu độ, ngoài danh Chúa Giêsu. Thiên Chúa đã không đặt nền móng nào khác cho ơn cứu độ, cho sự trọn lành và cho vinh quang của chúng ta, ngoài Chúa Giêsu Kitô. [...] Vậy, nếu chúng ta thiết lập lòng sùng kính vững chắc đối với Đức Mẹ, thì chỉ là để thiết lập cách hoàn hảo hơn lòng sùng kính đối với Chúa Giêsu Kitô, và để đưa ra một phương thế dễ dàng và chắc chắn để gặp được Chúa Giêsu Kitô\""
   text_ja: "「天の下に、イエズスの御名のほかに、私たちが救われるべき名は与えられていない。天主は、私たちの救い、完徳、栄光の土台として、イエズス・キリストのほかに何も置かれなかった。[…] それゆえ、私たちが聖母への堅固な信心を確立するのは、ただイエズス・キリストへの信心をより完全に確立し、イエズス・キリストを見いだすための容易で確実な手段を示すためにほかならない。」"
+  text_it: "“Non è stato dato altro nome sotto il cielo, se non il nome di Gesù, per il quale possiamo essere salvati. Dio non ha posto altro fondamento della nostra salvezza, della nostra perfezione e della nostra gloria, se non Gesù Cristo. [...] Se dunque stabiliamo la solida devozione alla Santissima Vergine, è solo per stabilire più perfettamente la devozione a Gesù Cristo, e per offrire un mezzo facile e sicuro per trovare Gesù Cristo”"
   attribution_es: "Tratado de la verdadera devoción a la Santísima Virgen, San Luis María de Montfort (traducción inglesa de 1863, p. 38; traducido del inglés)"
   attribution_vi: "Khảo luận về Lòng Sùng Kính Chân Thật Đối Với Đức Trinh Nữ Maria, Thánh Louis Marie de Montfort (bản dịch tiếng Anh năm 1863, tr. 38; dịch từ tiếng Anh)"
   attribution_ja: "モンフォール『聖母への真の信心』（英訳、1863年）38頁より訳出"
+  attribution_it: "Trattato della vera devozione a Maria, San Luigi Maria Grignion de Montfort (traduzione inglese del 1863, p. 38; tradotto dall’inglese)"
 
 items:
   # From 2026-11-29 until 2026-12-25 the first card was the Saint Andrew Christmas Novena (prayed
@@ -42,9 +45,11 @@ items:
     group_es: "El santo rosario"
     group_vi: "Kinh Mân Côi"
     group_ja: "ロザリオ"
+    group_it: "Il Santo Rosario"
     title_es: "La importancia del rosario diario para nuestros tiempos"
     title_vi: "Tầm quan trọng của việc lần hạt Mân Côi mỗi ngày trong thời đại chúng ta"
     title_ja: "現代における毎日のロザリオの大切さ"
+    title_it: "L’importanza del Rosario quotidiano per i nostri tempi"
     text_es: |
       **Por qué la Batalla de Lepanto es importante para nuestros tiempos: Nuestra Señora de las Victorias y la Batalla de Lepanto**
 
@@ -61,6 +66,7 @@ items:
       **レパントの海戦が現代にとって大切な理由：勝利の聖母とレパントの海戦**
 
       10月7日、終生童貞なる聖母マリアの至聖なるロザリオの祝日（レパントにおける勝利の聖母、1571年）
+    text_it: "**Perché la Battaglia di Lepanto è importante per i nostri tempi: la Madonna della Vittoria e la Battaglia di Lepanto**\n\n7 ottobre, festa del Santissimo Rosario della Beata sempre Vergine Maria (Madonna della Vittoria a Lepanto, 1571)\n\n*Video in inglese.*\n"
     text: |
       **Why the Battle of Lepanto is important for our times: Our Lady of Victory and the Battle of Lepanto**
 
@@ -73,12 +79,15 @@ items:
     group_es: "El santo rosario"
     group_vi: "Kinh Mân Côi"
     group_ja: "ロザリオ"
+    group_it: "Il Santo Rosario"
     title_es: "El Secreto del Rosario (audiolibro completo, en inglés)"
     title_vi: "Bí Mật Kinh Mân Côi (trọn bộ sách nói, tiếng Anh)"
     title_ja: "ロザリオの秘密（オーディオブック全編、英語）"
+    title_it: "Il segreto del Rosario (audiolibro completo, in inglese)"
     text_es: "Por San Luis María Grignion de Montfort. En español: [El Secreto Admirable del Santísimo Rosario](http://dulcecorazondemaria.com/libros/El%20Secreto%20Admirable%20del%20Santo%20Rosario.pdf)."
     text_vi: "Của Thánh Louis Marie Grignion de Montfort. *Sách nói tiếng Anh.*"
     text_ja: "聖ルイ・マリー・ド・モンフォール著"
+    text_it: "Di San Luigi Maria Grignion de Montfort"
 
   - group: "Our Lady"
     title: "Prophecy and Message from Our Lady of La Salette"
@@ -86,12 +95,15 @@ items:
     group_es: "Nuestra Señora"
     group_vi: "Đức Mẹ"
     group_ja: "聖母"
+    group_it: "La Madonna"
     title_es: "Profecía y mensaje de Nuestra Señora de La Salette"
     title_vi: "Lời tiên báo và sứ điệp của Đức Mẹ La Salette"
     title_ja: "ラ・サレットの聖母の預言とメッセージ"
+    title_it: "Profezia e messaggio della Madonna de La Salette"
     text_es: "*Video en inglés.*"
     text_vi: "*Video tiếng Anh.*"
     text_ja: "*英語の動画です。*"
+    text_it: "*Video in inglese.*"
 
   - group: "Our Lady"
     title: "True Devotion to Mary"
@@ -100,12 +112,15 @@ items:
     group_es: "Nuestra Señora"
     group_vi: "Đức Mẹ"
     group_ja: "聖母"
+    group_it: "La Madonna"
     title_es: "La verdadera devoción a María"
     title_vi: "Lòng Sùng Kính Chân Thật Đối Với Đức Mẹ"
     title_ja: "聖母マリアへのまことの信心"
+    title_it: "La vera devozione a Maria"
     text_es: "Por San Luis María Grignion de Montfort. *Video en inglés.*"
     text_vi: "Của Thánh Louis Marie Grignion de Montfort. *Video tiếng Anh.*"
     text_ja: "聖ルイ・マリー・ド・モンフォール著"
+    text_it: "Di San Luigi Maria Grignion de Montfort. *Video in inglese.*"
 
   - group: "Our Lady"
     title: "History of the Brown Scapular of Our Lady of Mount Carmel"
@@ -113,9 +128,11 @@ items:
     group_es: "Nuestra Señora"
     group_vi: "Đức Mẹ"
     group_ja: "聖母"
+    group_it: "La Madonna"
     title_es: "Historia del escapulario café de Nuestra Señora del Carmen"
     title_vi: "Lịch sử Áo Đức Bà Núi Cát Minh (áo nâu)"
     title_ja: "カルメル山の聖母の茶色のスカプラリオの歴史"
+    title_it: "Storia dello scapolare marrone della Madonna del Carmine"
     text_es: |
       **“¡Quien muera con este escapulario no padecerá el fuego eterno!”** *(Nuestra Señora a San Simón Stock)*
 
@@ -132,6 +149,7 @@ items:
       **「このスカプラリオを身に着けて死ぬ者は、永遠の火に苦しむことはない！」** *（聖母より聖シモン・ストックへ）*
 
       「これを敬虔に、たゆまず身に着けなさい。これは私の衣です。これをまとうことは、あなたがいつも私のことを思っているということであり、私もまた、いつもあなたのことを思い、あなたが永遠の救いを得られるよう助けています。」（英語より訳出）
+    text_it: "**“Chi morirà rivestito di questo scapolare non soffrirà il fuoco eterno!”** *(La Madonna a San Simone Stock)*\n\n“Portalo con devozione e con perseveranza: è il mio abito. Esserne rivestito significa che pensi continuamente a me, e io, a mia volta, penso sempre a te e ti aiuto ad assicurarti la salvezza eterna.”\n\n*Tradotto dall’inglese. Video in inglese.*\n"
     text: |
       **"Those who die wearing this scapular shall not suffer eternal fire!"** *(Our Lady to St. Simon Stock)*
 
@@ -143,9 +161,11 @@ items:
     group_es: "La Santa Faz"
     group_vi: "Thánh Nhan"
     group_ja: "聖顔"
+    group_it: "Il Santo Volto"
     title_es: "Las 8 promesas de Jesús a los devotos de Su Santísima Faz"
     title_vi: "8 lời hứa của Chúa Giêsu cho những ai sùng kính Thánh Nhan Cực Thánh của Người"
     title_ja: "至聖なる御顔の信心者へのイエズスの八つの約束"
+    title_it: "Le 8 promesse di Gesù ai devoti del Suo Santissimo Volto"
     text_es: |
       **Aspiración al Padre Eterno, para rezarse con frecuencia durante el día**
 
@@ -164,6 +184,7 @@ items:
       永遠の御父よ、共産主義者と冒涜者の罪、また聖なる御名と聖なる日を汚す者たちの罪の償いとして、血と汗と塵とつばきに覆われたイエズスの聖顔を、御身に捧げます。アーメン。
 
       出典：Scanlan (2012). *The Golden Arrow*. TAN Books.（英語より訳出）
+    text_it: "**Aspirazione all’Eterno Padre, da recitare spesso durante il giorno**\n\nEterno Padre, Ti offriamo il Santo Volto di Gesù, coperto di sangue, di sudore, di polvere e di sputi, in riparazione dei delitti dei comunisti, dei bestemmiatori e dei profanatori del Santo Nome e del Giorno del Signore. Amen.\n\nFonte: Scanlan, (2012). *The Golden Arrow*. TAN Books. Tradotta dall’inglese. *Video in inglese.*\n"
     text: |
       **An Aspiration to the Eternal Father to be Frequently Recited during the Day**
 
@@ -188,12 +209,15 @@ items:
     group_es: "Modestia y pureza"
     group_vi: "Nết na và trong sạch"
     group_ja: "慎みと純潔"
+    group_it: "Modestia e purezza"
     title_es: "Proteger la pureza con la modestia: el Compromiso de Modestia"
     title_vi: "Bảo vệ đức trong sạch bằng sự nết na: Lời Hứa Nết Na"
     title_ja: "慎みによって純潔を守る：慎みの誓い"
+    title_it: "Proteggere la purezza con la modestia: la Promessa di Modestia"
     image_alt_es: "La imagen de Santa María Bambina, la Virgen María niña, recostada entre flores blancas ante el altar"
     image_alt_vi: "Tượng Santa Maria Bambina, Đức Trinh Nữ Maria lúc còn thơ ấu, nằm giữa những bông hoa trắng trước bàn thờ"
     image_alt_ja: "祭壇の前、白い花の間に安置された幼子マリア（サンタ・マリア・バンビーナ）の像"
+    image_alt_it: "La statua di Santa Maria Bambina, adagiata tra fiori bianchi davanti all’altare"
     text_es: |
       **Nuestra Bendita siempre Virgen Reina y Madre, la INMACULADA CONCEPCIÓN, Santa María Bambina, ruega por nosotros...**
 
@@ -227,6 +251,7 @@ items:
 
       Meyer, A. G. (1956, May 1). *Decency and modesty* [Pastoral letter]. Archdiocese of Milwaukee. [https://intranet.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://intranet.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)
       {: .tile__ref}
+    text_it: "**Nostra Benedetta sempre Vergine Regina e Madre, l’IMMACOLATA CONCEZIONE, Santa Maria Bambina, prega per noi...**\n\n> Credo nella virtù della modestia come custode della castità. Mi impegno a vivere e a combattere per gli ideali della virtù della purezza e per l’osservanza della modestia. In particolare, mi impegno a vivere e a combattere per una maggiore decenza nella parola stampata e parlata, e per una modestia simile a quella di Maria nel vestire e nell’agire. Prometto anche di dare l’esempio alla mia famiglia e ai miei compagni, e di far sapere agli altri quale sia la mia posizione in queste cose, nella speranza di condurli a una maggiore purezza di vita. Spero di mantenere questi ideali coltivando una forte devozione personale al Sacro Cuore di Gesù e al Cuore Immacolato di Maria. (Meyer, 1956, p. 42; tradotto dall’inglese)\n\nAmen +\n\n**Riferimento bibliografico**\n\nMeyer, A. G. (1956, 1 maggio). *Decency and modesty* [Lettera pastorale]. Archdiocese of Milwaukee. [https://intranet.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf](https://intranet.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf)\n{: .tile__ref}\n"
     text: |
       **Our Blessed Ever-Virgin Queen Mother, The IMMACULATE CONCEPTION, Santa Maria Bambina, pray for us...**
 

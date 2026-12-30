@@ -38,7 +38,8 @@
 # Spanish and Vietnamese (the /es/ and /vi/ Resources pages, on the live site since 2026-12-19): a section's
 # title_es / title_vi and description_es / description_vi; a card's title_es, summary_es,
 # cover_es and url_es (its Spanish twin page, or since 2026-12-19 the same text in Spanish on
-# cmri.org, with kind_es when that is another kind of page) and the same with _vi. A document's own
+# cmri.org, with kind_es when that is another kind of page) and the same with _vi,
+# _ja (Japanese) and _it (Italian, since 2026-12-30). A document's own
 # title_es / summary_es (in its front matter) are used unless the card gives its own. Words
 # in another language than the page's are marked by the card's kind line ("En inglés",
 # "Tiếng Anh"): language is English unless the card says otherwise, and a card with a url_es /
@@ -57,21 +58,25 @@
   title_es: "Credos católicos"
   title_vi: "Các Kinh Tin Kính Công Giáo"
   title_ja: "カトリックの信経"
+  title_it: "Simboli della fede cattolica"
   description_es: "Profesiones de la fe católica."
   description_vi: "Những lời tuyên xưng Đức Tin Công Giáo."
   description_ja: "カトリックの信仰の宣言。"
+  description_it: "Professioni della fede cattolica."
   items:
     - doc: profession-of-faith
       summary: "The profession of faith that Pope Pius IV prescribed after the Council of Trent."
       summary_es: "La profesión de fe que el Papa Pío IV prescribió después del Concilio de Trento."
       summary_vi: "Bản tuyên xưng đức tin mà Đức Giáo Hoàng Piô IV truyền dạy sau Công đồng Triđentinô."
       summary_ja: "トリエント公会議の後、教皇ピオ四世が定めた信仰宣言。"
+      summary_it: "La professione di fede che Papa Pio IV prescrisse dopo il Concilio di Trento."
     - doc: athanasian-creed
       url_es: https://www.cmri.org/indice-en-espanol/el-credo-atanasiano/
       summary: "The ancient creed on the Holy Trinity and the Incarnation that begins “Whosoever will be saved.”"
       summary_es: "El antiguo credo sobre la Santísima Trinidad y la Encarnación que comienza “Todo el que quiera salvarse”."
       summary_vi: "Kinh Tin Kính cổ xưa về Chúa Ba Ngôi và mầu nhiệm Nhập Thể, bắt đầu bằng chữ Latinh “Quicumque vult”."
       summary_ja: "「救われんと欲する者は」で始まる、至聖三位一体と御託身についての古来の信経。"
+      summary_it: "L’antico simbolo sulla Santissima Trinità e sull’Incarnazione che comincia “Chiunque voglia salvarsi”."
 
 - id: catechisms
   old_ids: [catechisms-english, catecismos-español]
@@ -80,9 +85,11 @@
   title_es: "Catecismos"
   title_vi: "Sách Giáo Lý"
   title_ja: "公教要理"
+  title_it: "Catechismi"
   description_es: "Instrucción en la doctrina cristiana, en español, inglés, japonés y vietnamita."
   description_vi: "Học hỏi giáo lý Kitô giáo, bằng tiếng Việt, tiếng Anh, tiếng Tây Ban Nha và tiếng Nhật."
   description_ja: "英語、スペイン語、日本語、ベトナム語による、キリスト教の教理の教え。"
+  description_it: "Istruzione nella dottrina cristiana, in inglese, spagnolo, giapponese e vietnamita."
   items:
     - title: "Baltimore Catechism No. 2"
       url: https://www.cmri.org/baltimore-catechism-no-2/
@@ -92,12 +99,15 @@
       title_es: "Catecismo de Baltimore n.º 2"
       title_vi: "Sách Giáo Lý Baltimore số 2"
       title_ja: "ボルチモア公教要理 第2号"
+      title_it: "Catechismo di Baltimora n. 2"
       cover_es: "Catecismo de Baltimore n.º 2"
       cover_vi: "Giáo Lý Baltimore số 2"
       cover_ja: "ボルチモア公教要理 第2号"
+      cover_it: "Catechismo di Baltimora n. 2"
       summary_es: "El clásico catecismo estadounidense, lección por lección, en el sitio de la CMRI."
       summary_vi: "Sách giáo lý cổ điển của Hoa Kỳ, từng bài một, trên trang web của CMRI."
       summary_ja: "CMRIのウェブサイトにある、アメリカの古典的な公教要理を一課ずつ。"
+      summary_it: "Il classico catechismo americano, lezione per lezione, sul sito della CMRI."
     - title: "Baltimore Catechism No. 3"
       url: https://archive.org/download/BALTIMORECATECHISM/BALTIMORE_CATECHISM.pdf
       kind: PDF
@@ -106,12 +116,15 @@
       title_es: "Catecismo de Baltimore n.º 3"
       title_vi: "Sách Giáo Lý Baltimore số 3"
       title_ja: "ボルチモア公教要理 第3号"
+      title_it: "Catechismo di Baltimora n. 3"
       cover_es: "Catecismo de Baltimore n.º 3"
       cover_vi: "Giáo Lý Baltimore số 3"
       cover_ja: "ボルチモア公教要理 第3号"
+      cover_it: "Catechismo di Baltimora n. 3"
       summary_es: "La edición más completa del Catecismo de Baltimore, en PDF."
       summary_vi: "Ấn bản đầy đủ nhất của Sách Giáo Lý Baltimore, dạng PDF."
       summary_ja: "ボルチモア公教要理の最も詳しい版（PDF）。"
+      summary_it: "L’edizione più completa del Catechismo di Baltimora, in PDF."
     - doc: penny-catechism-pdf
     - title: "The Penny Catechism (audiobook)"
       url: https://www.youtube.com/watch?v=HOzDn_oauKo
@@ -122,9 +135,11 @@
       title_es: "Penny Catechism (audiolibro)"
       title_vi: "Penny Catechism (sách nói)"
       title_ja: "ペニー・カテキズム（オーディオブック）"
+      title_it: "Penny Catechism (audiolibro)"
       summary_es: "Todo el Penny Catechism leído en voz alta, una grabación de LibriVox."
       summary_vi: "Toàn bộ sách Penny Catechism được đọc thành tiếng, bản ghi âm của LibriVox."
       summary_ja: "ペニー・カテキズム全体の朗読（LibriVoxの録音）。"
+      summary_it: "Tutto il Penny Catechism letto ad alta voce, una registrazione di LibriVox."
     # The Penny Catechism translated for the chapel (2026-12-19, the user's request): documents of
     # this site whose title and text are in Japanese and Vietnamese (content_lang in their front matter)
     - doc: penny-catechism-japanese
@@ -144,12 +159,15 @@
       title_es: "Catecismo Romano del Concilio de Trento"
       title_vi: "Sách Giáo Lý Rôma của Công đồng Triđentinô"
       title_ja: "トリエント公会議のローマ公教要理"
+      title_it: "Catechismo Romano del Concilio di Trento"
       cover_es: "Catecismo de Trento"
       cover_vi: "Giáo Lý Triđentinô"
       cover_ja: "トリエント公教要理"
+      cover_it: "Catechismo di Trento"
       summary_es: "El Catecismo del Concilio de Trento para los párrocos, publicado bajo el Papa San Pío V."
       summary_vi: "Sách Giáo Lý của Công đồng Triđentinô dành cho các cha xứ, được ban hành dưới thời Đức Giáo Hoàng Thánh Piô V."
       summary_ja: "教皇聖ピオ五世のもとで発布された、主任司祭のためのトリエント公会議の公教要理。"
+      summary_it: "Il Catechismo del Concilio di Trento per i parroci, pubblicato sotto Papa San Pio V."
     - doc: catecismo-mons-carmona
       title: "Catecismo Católico para la Primera Comunión (Mons. Moisés Carmona)"
       language: Spanish
@@ -159,6 +177,7 @@
       summary_es: "El catecismo de Mons. Moisés Carmona para la Primera Comunión, con el PDF."
       summary_vi: "Sách giáo lý của Đức Cha Moisés Carmona để dọn mình Rước Lễ Lần Đầu, kèm bản PDF."
       summary_ja: "モイセス・カルモナ司教による初聖体のための公教要理（PDF付き）。"
+      summary_it: "Il catechismo di Mons. Moisés Carmona per la Prima Comunione, con il PDF."
     - title: "Catecismo Romano del Concilio de Trento"
       url: https://www.mercaba.org/Catecismo/ROMANO/catecismo_romano_concilio_Trento.htm
       kind: Website
@@ -170,6 +189,7 @@
       summary_es: "El Catecismo del Concilio de Trento en español."
       summary_vi: "Sách Giáo Lý của Công đồng Triđentinô bằng tiếng Tây Ban Nha."
       summary_ja: "スペイン語によるトリエント公会議の公教要理。"
+      summary_it: "Il Catechismo del Concilio di Trento in spagnolo."
 
 # Since 2026-12-29 (the user's request: "3 good traditional Catholic books", from 1958 or earlier,
 # "under a Catholic Apologetics label under Featured Content and under Resources"). The home page
@@ -207,9 +227,11 @@
   title_es: "Apologética católica"
   title_vi: "Hộ giáo Công Giáo"
   title_ja: "カトリック護教論"
+  title_it: "Apologetica cattolica"
   description_es: "Libros clásicos que explican y defienden la fe católica."
   description_vi: "Những cuốn sách kinh điển giải thích và bảo vệ Đức Tin Công Giáo."
   description_ja: "カトリックの信仰を説明し、擁護する古典。"
+  description_it: "Libri classici che spiegano e difendono la fede cattolica."
   items:
     - title: "The Catholic Controversy"
       url: https://archive.org/download/catholiccontrove00sain/catholiccontrove00sain.pdf
@@ -219,12 +241,15 @@
       title_es: "Las Controversias"
       title_vi: "Cuộc tranh luận Công Giáo"
       title_ja: "カトリック論争"
+      title_it: "Le Controversie"
       cover_es: "Las Controversias"
       cover_vi: "Cuộc Tranh Luận Công Giáo"
       cover_ja: "カトリック<wbr>論争"
+      cover_it: "Le Controversie"
       summary_es: "San Francisco de Sales, Doctor de la Iglesia, responde a los calvinistas sobre la Iglesia, la Sagrada Escritura, la Tradición y el Papa, en la traducción inglesa del canónigo Mackey (tercera edición, 1909)."
       summary_vi: "Thánh Phanxicô Salêsiô, Tiến Sĩ Hội Thánh, trả lời những người theo Calvin về Giáo Hội, Thánh Kinh, Thánh Truyền và Đức Giáo Hoàng, bản dịch tiếng Anh của Kinh sĩ Mackey (ấn bản thứ ba, năm 1909)."
       summary_ja: "教会博士の聖フランシスコ・サレジオが、教会、聖書、聖伝、教皇についてカルヴァン派に答えた書。マッキー参事会員の英訳（第3版、1909年刊）。"
+      summary_it: "San Francesco di Sales, Dottore della Chiesa, risponde ai calvinisti sulla Chiesa, la Sacra Scrittura, la Tradizione e il Papa, nella traduzione inglese del canonico Mackey (terza edizione, 1909)."
     - title: "The End of Religious Controversy"
       url: https://archive.org/download/a592890400milnuoft/a592890400milnuoft.pdf
       kind: PDF
@@ -233,12 +258,15 @@
       title_es: "El fin de la controversia religiosa"
       title_vi: "Chấm dứt cuộc tranh luận tôn giáo"
       title_ja: "宗教論争の終結"
+      title_it: "La fine della controversia religiosa"
       cover_es: "El Fin de la Controversia Religiosa"
       cover_vi: "Chấm Dứt Cuộc Tranh Luận Tôn Giáo"
       cover_ja: "宗教論争の<wbr>終結"
+      cover_it: "La fine della controversia religiosa"
       summary_es: "El Obispo John Milner, llamado “el Atanasio inglés”, muestra a una sociedad de protestantes las notas de la verdadera Iglesia y responde a sus objeciones, en cartas amistosas (publicado por primera vez en 1818)."
       summary_vi: "Đức Cha John Milner, được gọi là “Athanasiô của nước Anh”, chỉ cho một nhóm người Tin Lành thấy những đặc tính của Giáo Hội thật và trả lời những vấn nạn của họ, qua các bức thư thân tình (xuất bản lần đầu năm 1818)."
       summary_ja: "「英国のアタナシオ」と呼ばれたジョン・ミルナー司教が、プロテスタントの人々にまことの教会のしるしを示し、その反論に答えた友好的な書簡集（初版1818年）。"
+      summary_it: "Il Vescovo John Milner, detto “l’Atanasio inglese”, mostra a una società di protestanti le note della vera Chiesa e risponde alle loro obiezioni, in lettere amichevoli (pubblicato per la prima volta nel 1818)."
     - title: "Where We Got the Bible"
       url: https://archive.org/download/wherewegotbibleo0000unse_q8q8/wherewegotbibleo0000unse_q8q8.pdf
       kind: PDF
@@ -247,12 +275,15 @@
       title_es: "De dónde recibimos la Biblia"
       title_vi: "Chúng ta nhận được Thánh Kinh từ đâu"
       title_ja: "聖書はどこから来たのか"
+      title_it: "Da dove abbiamo ricevuto la Bibbia"
       cover_es: "De Dónde Recibimos la Biblia"
       cover_vi: "Chúng Ta Nhận Được Thánh Kinh Từ Đâu"
       cover_ja: "聖書はどこから<wbr>来たのか"
+      cover_it: "Da dove abbiamo ricevuto la Bibbia"
       summary_es: "El P. Henry G. Graham, converso de la Iglesia de Escocia y más tarde obispo, sobre lo que debemos a la Iglesia católica por la Sagrada Biblia (publicado por primera vez en 1911)."
       summary_vi: "Cha Henry G. Graham, người trở lại đạo từ Giáo Hội Scotland và về sau làm giám mục, viết về món nợ của chúng ta đối với Giáo Hội Công Giáo vì bộ Thánh Kinh (xuất bản lần đầu năm 1911)."
       summary_ja: "スコットランド国教会から改宗し、後に司教となったヘンリー・G・グラハム神父が、聖書について私たちがカトリック教会に負っているものを説いた書（初版1911年）。"
+      summary_it: "Padre Henry G. Graham, convertito dalla Chiesa di Scozia e in seguito vescovo, su quanto dobbiamo alla Chiesa cattolica per la Sacra Bibbia (pubblicato per la prima volta nel 1911)."
     - title: "“The One True Church” and “The Church or the Bible”"
       url: https://archive.org/download/churchorbiblewhi00dame/churchorbiblewhi00dame.pdf
       kind: PDF
@@ -261,12 +292,15 @@
       title_es: "“La única Iglesia verdadera” y “La Iglesia o la Biblia”"
       title_vi: "“Giáo Hội chân thật duy nhất” và “Giáo Hội hay Thánh Kinh”"
       title_ja: "「唯一のまことの教会」と「教会か聖書か」"
+      title_it: "“L’unica vera Chiesa” e “La Chiesa o la Bibbia”"
       cover_es: "La Única Iglesia Verdadera"
       cover_vi: "Giáo Hội Chân Thật Duy Nhất"
       cover_ja: "唯一の<wbr>まことの教会"
+      cover_it: "L’unica vera Chiesa"
       summary_es: "Dos conferencias del P. Arnold Damen, S.J. (1815–1890): Cristo fundó una sola Iglesia y a ella, no a la sola Biblia, le encargó enseñar a los hombres."
       summary_vi: "Hai bài thuyết giảng của Cha Arnold Damen, S.J. (1815–1890): Chúa Kitô đã lập một Giáo Hội duy nhất, và Người trao cho Giáo Hội ấy, chứ không phải cho một mình Thánh Kinh, việc dạy dỗ loài người."
       summary_ja: "アーノルド・ダーメン神父（イエズス会、1815–1890年）の二つの講話。キリストは唯一の教会を立て、聖書のみにではなく、その教会に人類を教える務めを委ねられた。"
+      summary_it: "Due conferenze di Padre Arnold Damen, S.J. (1815–1890): Cristo fondò una sola Chiesa e a lei, non alla sola Bibbia, affidò il compito di insegnare agli uomini."
     - title: "The Catholic Religion Proved by the Protestant Bible"
       url: https://www.olrl.org/catholic-religion-proved/
       kind: Website
@@ -275,12 +309,15 @@
       title_es: "La religión católica probada por la Biblia protestante"
       title_vi: "Đạo Công Giáo được chứng minh bằng Thánh Kinh Tin Lành"
       title_ja: "プロテスタントの聖書が証明するカトリック教"
+      title_it: "La religione cattolica provata con la Bibbia protestante"
       cover_es: "La Religión Católica Probada"
       cover_vi: "Đạo Công Giáo Được Chứng Minh"
       cover_ja: "聖書が証明する<wbr>カトリック教"
+      cover_it: "La religione cattolica provata"
       summary_es: "Preguntas y respuestas sobre el Nuevo Testamento y, después, las notas y doctrinas de la Iglesia mostradas con la misma Biblia protestante; no se indica el autor (Catholic Truth Society of Oregon, década de 1950)."
       summary_vi: "Hỏi và đáp về Tân Ước, rồi các đặc tính và giáo lý của Giáo Hội được chứng tỏ bằng chính Thánh Kinh Tin Lành; không ghi tên tác giả (Catholic Truth Society of Oregon, thập niên 1950)."
       summary_ja: "新約聖書についての問答に続いて、教会のしるしと教義を、プロテスタントの聖書そのものから示した小冊子。著者名は記されていない（Catholic Truth Society of Oregon、1950年代）。"
+      summary_it: "Domande e risposte sul Nuovo Testamento, poi le note e le dottrine della Chiesa mostrate con la stessa Bibbia protestante; l’autore non è indicato (Catholic Truth Society of Oregon, anni Cinquanta)."
     - title: "Christian Denominations"
       url: https://archive.org/download/ChristianDenominations/ChristianDenominations.pdf
       kind: PDF
@@ -289,12 +326,15 @@
       title_es: "Las denominaciones cristianas"
       title_vi: "Các giáo phái Kitô giáo"
       title_ja: "キリスト教の諸教派"
+      title_it: "Le denominazioni cristiane"
       cover_es: "Las Denominaciones Cristianas"
       cover_vi: "Các Giáo Phái Kitô Giáo"
       cover_ja: "キリスト教の<wbr>諸教派"
+      cover_it: "Le denominazioni cristiane"
       summary_es: "El P. Vigilius H. Krull, C.PP.S., sobre la Iglesia que Cristo fundó y, después, sobre las denominaciones: quién las inició, cuándo y qué enseñan (1913)."
       summary_vi: "Cha Vigilius H. Krull, C.PP.S., viết về Giáo Hội mà Chúa Kitô đã lập, rồi về các giáo phái: ai khởi xướng, khi nào và dạy những gì (1913)."
       summary_ja: "ヴィジリウス・H・クルル神父（C.PP.S.）が、キリストの立てられた教会と、諸教派の創始者、起源の時、教えを述べた書（1913年）。"
+      summary_it: "Padre Vigilius H. Krull, C.PP.S., sulla Chiesa fondata da Cristo e poi sulle denominazioni: chi le ha iniziate, quando e che cosa insegnano (1913)."
     - title: "The History of Heresies and Their Refutation"
       url: https://archive.org/download/historyheresies00ligugoog/historyheresies00ligugoog.pdf
       kind: PDF
@@ -303,12 +343,15 @@
       title_es: "Historia de las herejías y su refutación"
       title_vi: "Lịch sử các lạc giáo và lời bác bỏ"
       title_ja: "異端の歴史とその反駁"
+      title_it: "Storia delle eresie e loro confutazione"
       cover_es: "Historia de las Herejías"
       cover_vi: "Lịch Sử Các Lạc Giáo"
       cover_ja: "異端の歴史と<wbr>その反駁"
+      cover_it: "Storia delle eresie"
       summary_es: "San Alfonso María de Ligorio, Doctor de la Iglesia, relata las herejías desde el tiempo de los Apóstoles hasta el suyo y las refuta, en la traducción inglesa del Obispo Mullock (1857)."
       summary_vi: "Thánh Anphongsô Liguori, Tiến Sĩ Hội Thánh, thuật lại các lạc giáo từ thời các Tông Đồ đến thời của ngài và bác bỏ chúng, bản dịch tiếng Anh của Đức Cha Mullock (1857)."
       summary_ja: "教会博士の聖アルフォンソ・デ・リグオリが、使徒の時代から自らの時代までの異端を述べ、反駁した書。マロック司教の英訳（1857年）。"
+      summary_it: "Sant’Alfonso Maria de’ Liguori, Dottore della Chiesa, racconta le eresie dal tempo degli Apostoli fino al suo e le confuta, nella traduzione inglese del Vescovo Mullock (1857)."
     - title: "Christian Apologetics"
       url: https://archive.org/download/ChristianApologeticsADefense/ChristianApologeticsADefense.pdf
       kind: PDF
@@ -317,12 +360,15 @@
       title_es: "Apologética cristiana"
       title_vi: "Hộ giáo Kitô giáo"
       title_ja: "キリスト教護教論"
+      title_it: "Apologetica cristiana"
       cover_es: "Apologética Cristiana"
       cover_vi: "Hộ Giáo Kitô Giáo"
       cover_ja: "キリスト教<wbr>護教論"
+      cover_it: "Apologetica cristiana"
       summary_es: "El P. W. Devivier, S.J., prueba la verdad de la religión cristiana y de la Iglesia católica, y responde a las objeciones hechas en nombre de la ciencia y de la historia (1903)."
       summary_vi: "Cha W. Devivier, S.J., chứng minh sự thật của đạo Chúa Kitô và của Giáo Hội Công Giáo, và trả lời những vấn nạn nêu ra nhân danh khoa học và lịch sử (1903)."
       summary_ja: "W・ドヴィヴィエ神父（イエズス会）が、キリスト教とカトリック教会の真理を証明し、科学と歴史の名による異論に答えた書（1903年）。"
+      summary_it: "Padre W. Devivier, S.J., dimostra la verità della religione cristiana e della Chiesa cattolica, e risponde alle obiezioni mosse in nome della scienza e della storia (1903)."
     - title: "Summa Theologica"
       url: https://www.newadvent.org/summa/
       kind: Website
@@ -331,12 +377,15 @@
       title_es: "Suma teológica"
       title_vi: "Tổng luận Thần học"
       title_ja: "神学大全"
+      title_it: "Somma teologica"
       cover_es: "Suma Teológica"
       cover_vi: "Tổng Luận Thần Học"
       cover_ja: "神学大全"
+      cover_it: "Somma teologica"
       summary_es: "La gran obra de Santo Tomás de Aquino, el Doctor Angélico, completa en inglés y gratis en línea, traducida por los Padres Dominicos ingleses (1920)."
       summary_vi: "Tác phẩm lớn của Thánh Tôma Aquinô, Tiến Sĩ Thiên Thần, trọn bộ bằng tiếng Anh, đọc miễn phí trên mạng, do các Cha Đa Minh nước Anh dịch (1920)."
       summary_ja: "天使的博士、聖トマス・アクィナスの大著。英国のドミニコ会司祭たちによる英訳の全文を、オンラインで無料で読める（1920年）。"
+      summary_it: "La grande opera di San Tommaso d’Aquino, il Dottore Angelico, completa in inglese e gratuita online, tradotta dai Padri Domenicani inglesi (1920)."
     - title: "Summa Contra Gentiles"
       url: https://archive.org/download/OfGodAndHisCreatures/OfGodAndHisCreatures.pdf
       kind: PDF
@@ -345,12 +394,15 @@
       title_es: "Suma contra los gentiles"
       title_vi: "Tổng luận chống lại dân ngoại"
       title_ja: "対異教徒大全"
+      title_it: "Somma contro i Gentili"
       cover_es: "Suma contra los Gentiles"
       cover_vi: "Tổng Luận Chống Lại Dân Ngoại"
       cover_ja: "対異教徒<wbr>大全"
+      cover_it: "Somma contro i Gentili"
       summary_es: "Santo Tomás de Aquino defiende la verdad de la fe católica frente a los incrédulos; en un tomo, “Of God and His Creatures”, traducida al inglés, anotada y algo abreviada por el P. Joseph Rickaby, S.J. (1905)."
       summary_vi: "Thánh Tôma Aquinô bênh vực sự thật của Đức Tin Công Giáo trước những người không tin; trong một cuốn, “Of God and His Creatures”, do Cha Joseph Rickaby, S.J., dịch sang tiếng Anh, chú giải và rút gọn đôi chút (1905)."
       summary_ja: "聖トマス・アクィナスが、不信仰者に対してカトリックの信仰の真理を擁護した書。ジョセフ・リッカビー神父（イエズス会）が英訳と注を付け、やや短くして一巻にまとめた『Of God and His Creatures』（1905年）。"
+      summary_it: "San Tommaso d’Aquino difende la verità della fede cattolica contro gli increduli; in un volume, “Of God and His Creatures”, tradotta in inglese, annotata e alquanto abbreviata da Padre Joseph Rickaby, S.J. (1905)."
 
 - id: holy-scripture
   title: Holy Scripture
@@ -358,9 +410,11 @@
   title_es: "Sagrada Escritura"
   title_vi: "Thánh Kinh"
   title_ja: "聖書"
+  title_it: "Sacra Scrittura"
   description_es: "La Biblia Douay-Rheims y el comentario del Padre Haydock."
   description_vi: "Bản Thánh Kinh Douay-Rheims và bản chú giải của Cha Haydock."
   description_ja: "ドゥエ・リームズ聖書とヘイドック神父の注解。"
+  description_it: "La Bibbia Douay-Rheims e il commento di Padre Haydock."
   items:
     - title: "Holy Bible – Douay-Rheims"
       url: https://drbo.org
@@ -370,12 +424,15 @@
       title_es: "Santa Biblia, versión Douay-Rheims"
       title_vi: "Thánh Kinh, bản Douay-Rheims"
       title_ja: "聖書（ドゥエ・リームズ訳）"
+      title_it: "Sacra Bibbia, versione Douay-Rheims"
       cover_es: "Santa Biblia"
       cover_vi: "Thánh Kinh"
       cover_ja: "聖書"
+      cover_it: "Sacra Bibbia"
       summary_es: "La Biblia Douay-Rheims con las notas del Obispo Challoner, en línea y con buscador."
       summary_vi: "Thánh Kinh Douay-Rheims với các chú thích của Đức Giám mục Challoner, đọc trực tuyến và có thể tìm kiếm."
       summary_ja: "チャロナー司教の注釈付きのドゥエ・リームズ聖書。オンラインで検索できます。"
+      summary_it: "La Bibbia Douay-Rheims con le note del Vescovo Challoner, online e con la ricerca nel testo."
     - title: "Haydock Bible Commentary"
       url: https://web.archive.org/web/20160405100303/http://haydock1859.tripod.com/id94.html
       kind: Website
@@ -384,12 +441,15 @@
       title_es: "Comentario bíblico de Haydock"
       title_vi: "Chú giải Thánh Kinh của Haydock"
       title_ja: "ヘイドック聖書注解"
+      title_it: "Commento biblico di Haydock"
       cover_es: "Comentario de Haydock"
       cover_vi: "Chú Giải Haydock"
       cover_ja: "ヘイドック注解"
+      cover_it: "Commento di Haydock"
       summary_es: "El comentario del Padre George Leo Haydock sobre la Biblia Douay-Rheims (edición de 1859), copia archivada."
       summary_vi: "Bản chú giải Thánh Kinh Douay-Rheims của Cha George Leo Haydock (ấn bản năm 1859), bản lưu trữ."
       summary_ja: "ジョージ・レオ・ヘイドック神父によるドゥエ・リームズ聖書の注解（1859年版）、保存された写し。"
+      summary_it: "Il commento di Padre George Leo Haydock alla Bibbia Douay-Rheims (edizione del 1859), copia archiviata."
 
 - id: holy-latin-mass
   title: The Holy Latin Mass
@@ -397,9 +457,11 @@
   title_es: "La Santa Misa en latín"
   title_vi: "Thánh Lễ Latinh"
   title_ja: "ラテン語聖ミサ"
+  title_it: "La Santa Messa in latino"
   description_es: "Misales en latín y en inglés para seguir la Santa Misa en latín."
   description_vi: "Sách lễ bằng tiếng Latinh và tiếng Anh để theo dõi Thánh Lễ Latinh."
   description_ja: "ラテン語と英語でラテン語聖ミサにあずかるためのミサ典書。"
+  description_it: "Messali in latino e in inglese per seguire la Santa Messa in latino."
   items:
     - title: "The Tridentine Mass (Missal)"
       url: http://traditionalcatholic.net/Tradition/Mass/Missal/index.html
@@ -409,12 +471,15 @@
       title_es: "Misal tridentino"
       title_vi: "Sách lễ Triđentinô"
       title_ja: "トリエント・ミサ（ミサ典書）"
+      title_it: "Messale tridentino"
       cover_es: "Misal latín-inglés"
       cover_vi: "Sách Lễ Latinh-Anh"
       cover_ja: "ラテン語・英語ミサ典書"
+      cover_it: "Messale latino-inglese"
       summary_es: "Un misal latín-inglés de la Santa Misa en latín, en línea."
       summary_vi: "Sách lễ Latinh-Anh của Thánh Lễ Latinh, đọc trực tuyến."
       summary_ja: "ラテン語聖ミサのラテン語・英語対訳ミサ典書（オンライン）。"
+      summary_it: "Un messale latino-inglese della Santa Messa in latino, online."
     - title: "1937 Latin-English Missal (Fr. Lasance)"
       url: https://www.ccwatershed.org/pdfs/km0_misc-tome_1937_fr_lasance_missal/download/
       kind: PDF
@@ -423,12 +488,15 @@
       title_es: "Misal latín-inglés de 1937 (P. Lasance)"
       title_vi: "Sách lễ Latinh-Anh năm 1937 (Cha Lasance)"
       title_ja: "1937年のラテン語・英語ミサ典書（ラサンス神父）"
+      title_it: "Messale latino-inglese del 1937 (Padre Lasance)"
       cover_es: "Misal de 1937"
       cover_vi: "Sách Lễ 1937"
       cover_ja: "1937年ミサ典書"
+      cover_it: "Messale del 1937"
       summary_es: "El misal latín-inglés del Padre F. X. Lasance, de 1937, en PDF."
       summary_vi: "Sách lễ Latinh-Anh năm 1937 của Cha F. X. Lasance, dạng PDF."
       summary_ja: "F・X・ラサンス神父による1937年のラテン語・英語ミサ典書（PDF）。"
+      summary_it: "Il messale latino-inglese di Padre F. X. Lasance, del 1937, in PDF."
 
 - id: prayer-and-devotion
   old_ids: [prayer-scripture-and-spiritual-reading]
@@ -437,9 +505,11 @@
   title_es: "Oración y devoción"
   title_vi: "Cầu nguyện và sùng kính"
   title_ja: "祈りと信心"
+  title_it: "Preghiera e devozione"
   description_es: "Ayudas para la confesión y la oración, el santo rosario y los sacramentales."
   description_vi: "Những trợ giúp cho việc xưng tội và cầu nguyện, Kinh Mân Côi và các á bí tích."
   description_ja: "告解と祈りの手引き、ロザリオ、準秘跡。"
+  description_it: "Aiuti per la confessione e la preghiera, il Santo Rosario e i sacramentali."
   items:
     - doc: examination-of-conscience
     - title: "Holy Rosary in Latin and English"
@@ -450,12 +520,15 @@
       title_es: "El santo rosario en latín y en inglés"
       title_vi: "Kinh Mân Côi bằng tiếng Latinh và tiếng Anh"
       title_ja: "ラテン語と英語のロザリオ"
+      title_it: "Il Santo Rosario in latino e in inglese"
       cover_es: "Santo Rosario"
       cover_vi: "Kinh Mân Côi"
       cover_ja: "ロザリオ"
+      cover_it: "Santo Rosario"
       summary_es: "Las oraciones del santo rosario en latín y en inglés."
       summary_vi: "Các kinh của chuỗi Mân Côi bằng tiếng Latinh và tiếng Anh."
       summary_ja: "ラテン語と英語によるロザリオの祈り。"
+      summary_it: "Le preghiere del Santo Rosario in latino e in inglese."
     - title: "Latin / English Prayers"
       url: https://www.holyromancatholicchurch.org/CollectionOfLatin.htm
       kind: Website
@@ -464,12 +537,15 @@
       title_es: "Oraciones en latín y en inglés"
       title_vi: "Kinh nguyện bằng tiếng Latinh và tiếng Anh"
       title_ja: "ラテン語・英語の祈り"
+      title_it: "Preghiere in latino e in inglese"
       cover_es: "Oraciones en latín"
       cover_vi: "Kinh Latinh"
       cover_ja: "ラテン語の祈り"
+      cover_it: "Preghiere in latino"
       summary_es: "Una colección de oraciones católicas tradicionales en latín y en inglés."
       summary_vi: "Tuyển tập các kinh nguyện Công giáo truyền thống bằng tiếng Latinh và tiếng Anh."
       summary_ja: "ラテン語と英語による伝統的なカトリックの祈りの集成。"
+      summary_it: "Una raccolta di preghiere cattoliche tradizionali in latino e in inglese."
     - title: "My Prayer Book"
       url: https://www.holyromancatholicchurch.org/articles/MyPrayerBook.pdf
       kind: PDF
@@ -478,12 +554,15 @@
       title_es: "Mi libro de oraciones"
       title_vi: "Sách kinh của tôi"
       title_ja: "My Prayer Book（祈祷書）"
+      title_it: "Il mio libro di preghiere"
       cover_es: "Libro de oraciones"
       cover_vi: "Sách Kinh"
       cover_ja: "祈祷書"
+      cover_it: "Libro di preghiere"
       summary_es: "Un libro de oraciones católico tradicional, en PDF."
       summary_vi: "Một cuốn sách kinh Công giáo truyền thống, dạng PDF."
       summary_ja: "伝統的なカトリックの祈祷書（PDF）。"
+      summary_it: "Un libro di preghiere cattolico tradizionale, in PDF."
     - title: "The Brown Scapular (video)"
       url: https://youtu.be/cqBwFHaZV0w
       youtube: cqBwFHaZV0w
@@ -493,9 +572,11 @@
       title_es: "El escapulario café (video)"
       title_vi: "Áo Đức Bà Núi Cát Minh (video)"
       title_ja: "茶色のスカプラリオ（動画）"
+      title_it: "Lo scapolare marrone (video)"
       summary_es: "Un documental sobre Nuestra Señora del Monte Carmelo y la historia del escapulario café."
       summary_vi: "Phim tài liệu về Đức Mẹ Núi Cát Minh và lịch sử của Áo Đức Bà."
       summary_ja: "カルメル山の聖母と茶色のスカプラリオの歴史についてのドキュメンタリー。"
+      summary_it: "Un documentario sulla Madonna del Carmine e sulla storia dello scapolare marrone."
     # Until 2026-12-17 this was a link in the ☰ menu (and the home page's Featured Content card).
     - title: "The Miraculous Medal"
       url: https://cmri.org/articles-on-the-traditional-catholic-faith/the-miraculous-medal/
@@ -506,9 +587,11 @@
       url_es: https://www.cmri.org/indice-en-espanol/la-medalla-milagrosa/
       title_vi: "Mề Đay Phép Lạ"
       title_ja: "不思議のメダイ"
+      title_it: "La Medaglia Miracolosa"
       summary_es: "El Rvdo. P. Dominic Radecki, CMRI, sobre la medalla que Nuestra Señora mostró a Santa Catalina Labouré en 1830."
       summary_vi: "Cha Dominic Radecki, CMRI, viết về chiếc mề đay Đức Mẹ đã cho Thánh Catarina Labouré thấy năm 1830."
       summary_ja: "ドミニク・ラデッキ神父（CMRI）による、1830年に聖母が聖カタリナ・ラブレに示されたメダイについて。"
+      summary_it: "Il Rev. Padre Dominic Radecki, CMRI, sulla medaglia che la Madonna mostrò a Santa Caterina Labouré nel 1830."
 
 - id: our-lady-of-fatima
   title: Our Lady of Fatima
@@ -516,21 +599,25 @@
   title_es: "Nuestra Señora de Fátima"
   title_vi: "Đức Mẹ Fatima"
   title_ja: "ファチマの聖母"
+  title_it: "La Madonna di Fatima"
   description_es: "Su mensaje de 1917 y enseñanzas relacionadas. Vea también [Nuestra Señora de Fátima](/es/acerca-de/#our-lady-of-fatima) en la página Acerca de."
   description_vi: "Sứ điệp của Đức Mẹ năm 1917 và các giáo huấn liên quan. Xem thêm [Đức Mẹ Fatima](/vi/gioi-thieu/#our-lady-of-fatima) trên trang Giới thiệu."
   description_ja: "1917年の聖母のメッセージと、それに関する教え。紹介ページの[ファチマの聖母](/ja/about/#our-lady-of-fatima)もご覧ください。"
+  description_it: "Il suo messaggio del 1917 e insegnamenti collegati. Si veda anche [La Madonna di Fatima](/it/chi-siamo/#our-lady-of-fatima) nella pagina Chi siamo."
   items:
     - doc: our-ladys-fatima-message
       summary: "Twelve points of Our Lady's message at Fatima, from the daily Rosary to the First Saturdays."
       summary_es: "Doce puntos del mensaje de Nuestra Señora en Fátima, desde el rosario diario hasta los primeros sábados."
       summary_vi: "Mười hai điểm trong sứ điệp của Đức Mẹ tại Fatima, từ việc lần hạt Mân Côi hằng ngày đến việc sùng kính các Thứ Bảy đầu tháng."
       summary_ja: "毎日のロザリオから初土曜日まで、ファチマでの聖母のメッセージの十二の要点。"
+      summary_it: "Dodici punti del messaggio della Madonna a Fatima, dal Rosario quotidiano ai primi sabati."
     - doc: sun-miracle-10-13
     - doc: pope-urban-viii-galileo
       summary: "The Holy Office's judgments against heliocentrism in the case of Galileo, quoted from Roberts (1885)."
       summary_es: "Los juicios del Santo Oficio contra el heliocentrismo en el caso de Galileo, citados de Roberts (1885)."
       summary_vi: "Các phán quyết của Tòa Thánh Vụ chống lại thuyết nhật tâm trong vụ Galilêô, trích từ Roberts (1885)."
       summary_ja: "ガリレオ事件における地動説に対する検邪聖省の判断。ロバーツ（1885年）より引用。"
+      summary_it: "I giudizi del Sant’Uffizio contro l’eliocentrismo nel caso di Galileo, citati da Roberts (1885)."
     - title: "Was the Fatima Prayer Changed?"
       url: https://christianity.stackexchange.com/questions/69083/who-changed-the-fatima-prayer
       kind: Website
@@ -539,12 +626,15 @@
       title_es: "¿Se cambió la oración de Fátima?"
       title_vi: "Lời nguyện Fatima có bị thay đổi không?"
       title_ja: "ファチマの祈りは変えられたのか"
+      title_it: "La preghiera di Fatima è stata cambiata?"
       cover_es: "La oración de Fátima"
       cover_vi: "Kinh Fatima"
       cover_ja: "ファチマの祈り"
+      cover_it: "La preghiera di Fatima"
       summary_es: "Preguntas y respuestas sobre el texto de la oración de Fátima que se reza después de cada misterio del rosario."
       summary_vi: "Hỏi đáp về lời của kinh Fatima được đọc sau mỗi chục kinh Mân Côi."
       summary_ja: "ロザリオの各連の後に唱えるファチマの祈りの文言についての質疑応答。"
+      summary_it: "Domande e risposte sul testo della preghiera di Fatima che si recita dopo ogni decina del Rosario."
 
 - id: st-louis-de-montfort
   title: St. Louis de Montfort
@@ -552,9 +642,11 @@
   title_es: "San Luis María Grignion de Montfort"
   title_vi: "Thánh Louis Marie Grignion de Montfort"
   title_ja: "聖ルイ・マリー・ド・モンフォール"
+  title_it: "San Luigi Maria Grignion de Montfort"
   description_es: "Sus escritos sobre la verdadera devoción a Nuestra Señora, el santo rosario y la Cruz."
   description_vi: "Các tác phẩm của ngài về lòng sùng kính chân thật đối với Đức Mẹ, Kinh Mân Côi và Thánh Giá."
   description_ja: "聖母へのまことの信心、ロザリオ、十字架についての著作。"
+  description_it: "I suoi scritti sulla vera devozione alla Madonna, sul Santo Rosario e sulla Croce."
   items:
     - title: "The Secret of the Rosary"
       url: http://www.saintsbooks.net/books/St.%20Louis%20Marie%20de%20Montfort%20-%20The%20Secret%20of%20the%20Rosary.pdf
@@ -564,12 +656,15 @@
       title_es: "El secreto admirable del Santísimo Rosario"
       title_vi: "Bí Mật Kinh Mân Côi"
       title_ja: "ロザリオの秘密"
+      title_it: "Il segreto ammirabile del Santo Rosario"
       cover_es: "Secreto del Rosario"
       cover_vi: "Bí Mật Kinh Mân Côi"
       cover_ja: "ロザリオの秘密"
+      cover_it: "Segreto del Rosario"
       summary_es: "San Luis María de Montfort sobre el poder del santo rosario y cómo rezarlo bien."
       summary_vi: "Thánh Louis de Montfort viết về sức mạnh của Kinh Mân Côi và cách lần hạt cho sốt sắng."
       summary_ja: "ロザリオの力と、それをよく祈る方法についての、聖ルイ・マリー・ド・モンフォールの著作。"
+      summary_it: "San Luigi Maria de Montfort sulla potenza del Santo Rosario e su come recitarlo bene."
     - title: "El Secreto Admirable del Santo Rosario"
       url: http://dulcecorazondemaria.com/libros/El%20Secreto%20Admirable%20del%20Santo%20Rosario.pdf
       kind: PDF
@@ -581,6 +676,7 @@
       summary_es: "El secreto admirable del Santísimo Rosario, en español."
       summary_vi: "Bí Mật Kinh Mân Côi, bằng tiếng Tây Ban Nha."
       summary_ja: "『ロザリオの秘密』のスペイン語版。"
+      summary_it: "Il segreto ammirabile del Santo Rosario, in spagnolo."
     - title: "The Secret of Mary"
       url: http://web.archive.org/web/20261104151111/http://www.catholictradition.org/Classics/secret-mary.htm
       kind: Website
@@ -589,12 +685,15 @@
       title_es: "El secreto de María"
       title_vi: "Bí Mật của Đức Maria"
       title_ja: "マリアの秘密"
+      title_it: "Il segreto di Maria"
       cover_es: "Secreto de María"
       cover_vi: "Bí Mật Đức Maria"
       cover_ja: "マリアの秘密"
+      cover_it: "Il segreto di Maria"
       summary_es: "Su breve tratado sobre la vida de santidad por medio de María, copia archivada."
       summary_vi: "Khảo luận ngắn của ngài về đời sống thánh thiện nhờ Đức Maria, bản lưu trữ."
       summary_ja: "マリアを通しての聖性の生活についての短い論文（保存された写し）。"
+      summary_it: "Il suo breve trattato sulla vita di santità per mezzo di Maria, copia archiviata."
     - title: "True Devotion to Mary"
       url: https://knightlibrary.files.wordpress.com/2017/03/montfort_the_true_devotion_to_the_blessed_virgin.pdf
       kind: PDF
@@ -603,12 +702,15 @@
       title_es: "Tratado de la verdadera devoción a la Santísima Virgen"
       title_vi: "Khảo luận về Lòng Sùng Kính Chân Thật Đối Với Đức Trinh Nữ Maria"
       title_ja: "聖母マリアへのまことの信心"
+      title_it: "Trattato della vera devozione a Maria"
       cover_es: "Verdadera Devoción"
       cover_vi: "Lòng Sùng Kính Chân Thật"
       cover_ja: "まことの信心"
+      cover_it: "Vera devozione"
       summary_es: "Su tratado sobre la consagración total a Jesús por medio de María."
       summary_vi: "Khảo luận của ngài về việc tận hiến trọn vẹn cho Chúa Giêsu nhờ Đức Maria."
       summary_ja: "マリアを通してイエズスに自らを全く奉献することについての論文。"
+      summary_it: "Il suo trattato sulla consacrazione totale a Gesù per mezzo di Maria."
     - title: "A Letter to the Friends of the Cross"
       url: http://www.montfortian.info/writings/files/A-Letter-to-the-Friends-of-the-Cross.pdf
       kind: PDF
@@ -617,12 +719,15 @@
       title_es: "Carta a los Amigos de la Cruz"
       title_vi: "Thư gửi các Bạn của Thánh Giá"
       title_ja: "十字架の友への手紙"
+      title_it: "Lettera agli Amici della Croce"
       cover_es: "Amigos de la Cruz"
       cover_vi: "Bạn của Thánh Giá"
       cover_ja: "十字架の友"
+      cover_it: "Amici della Croce"
       summary_es: "Su carta sobre llevar la propia cruz en pos de Nuestro Señor."
       summary_vi: "Lá thư của ngài về việc vác thập giá mình mà theo Chúa."
       summary_ja: "我主にならって自分の十字架を担うことについての手紙。"
+      summary_it: "La sua lettera sul portare la propria croce dietro a Nostro Signore."
     - title: "The Love of Eternal Wisdom"
       url: http://www.montfort.org/content/uploads/pdf/PDF_EN_25_1.pdf
       kind: PDF
@@ -631,12 +736,15 @@
       title_es: "El amor de la Sabiduría eterna"
       title_vi: "Tình yêu của Đức Khôn Ngoan Hằng Hữu"
       title_ja: "永遠の知恵への愛"
+      title_it: "L’amore dell’eterna Sapienza"
       cover_es: "Sabiduría Eterna"
       cover_vi: "Đức Khôn Ngoan Hằng Hữu"
       cover_ja: "永遠の知恵"
+      cover_it: "Eterna Sapienza"
       summary_es: "Su libro sobre Jesucristo, la Sabiduría eterna, y cómo adquirirla."
       summary_vi: "Cuốn sách của ngài về Chúa Giêsu Kitô, Đức Khôn Ngoan Hằng Hữu, và cách đạt được Ngài."
       summary_ja: "永遠の知恵であるイエズス・キリストと、その知恵を得る方法についての書。"
+      summary_it: "Il suo libro su Gesù Cristo, l’eterna Sapienza, e su come ottenerla."
 
 - id: spiritual-reading
   title: Spiritual Reading
@@ -644,9 +752,11 @@
   title_es: "Lectura espiritual"
   title_vi: "Sách thiêng liêng"
   title_ja: "霊的読書"
+  title_it: "Letture spirituali"
   description_es: "Libros clásicos para el alma y sobre las postrimerías."
   description_vi: "Những cuốn sách kinh điển cho linh hồn và về Bốn Sự Sau Cùng."
   description_ja: "霊魂のための古典と、四終についての書物。"
+  description_it: "Libri classici per l’anima e sui Novissimi."
   items:
     - title: "The Imitation of Christ"
       url: https://www.holyromancatholicchurch.org/articles/Of_the_imitation_of_Christ.pdf
@@ -656,12 +766,15 @@
       title_es: "La imitación de Cristo"
       title_vi: "Gương Chúa Giêsu"
       title_ja: "キリストにならいて"
+      title_it: "L’imitazione di Cristo"
       cover_es: "Imitación de Cristo"
       cover_vi: "Gương Chúa Giêsu"
       cover_ja: "キリストにならいて"
+      cover_it: "Imitazione di Cristo"
       summary_es: "El clásico de Tomás de Kempis sobre el seguimiento de Cristo."
       summary_vi: "Tác phẩm kinh điển của Tôma Kempis về việc bước theo Chúa Kitô."
       summary_ja: "キリストに従うことについての、トマス・ア・ケンピスの古典。"
+      summary_it: "Il classico di Tommaso da Kempis sulla sequela di Cristo."
     - title: "Introduction to the Devout Life"
       url: https://www.holyromancatholicchurch.org/articles/devout_life.pdf
       kind: PDF
@@ -670,12 +783,15 @@
       title_es: "Introducción a la vida devota"
       title_vi: "Dẫn vào đời sống đạo đức"
       title_ja: "信心生活の入門"
+      title_it: "Introduzione alla vita devota"
       cover_es: "Vida Devota"
       cover_vi: "Đời Sống Đạo Đức"
       cover_ja: "信心生活の入門"
+      cover_it: "Vita devota"
       summary_es: "La guía de San Francisco de Sales para la santidad en la vida diaria."
       summary_vi: "Sách hướng dẫn của Thánh Phanxicô Salêsiô để nên thánh trong đời sống hằng ngày."
       summary_ja: "日常生活における聖性についての、聖フランシスコ・サレジオの手引き。"
+      summary_it: "La guida di San Francesco di Sales alla santità nella vita di ogni giorno."
     - title: "The Happiness of Heaven"
       url: https://www.google.com/books/edition/The_Happiness_of_Heaven/7bw_AAAAYAAJ?hl=en&gbpv=1&printsec=frontcover
       kind: Book
@@ -685,12 +801,15 @@
       title_es: "La felicidad del Cielo"
       title_vi: "Hạnh phúc Thiên Đàng"
       title_ja: "天国の幸福"
+      title_it: "La felicità del Cielo"
       cover_es: "Felicidad del Cielo"
       cover_vi: "Hạnh Phúc Thiên Đàng"
       cover_ja: "天国の幸福"
+      cover_it: "La felicità del Cielo"
       summary_es: "El libro del Padre F. J. Boudreaux (1871) sobre los gozos de los bienaventurados en el Cielo."
       summary_vi: "Cuốn sách của Cha F. J. Boudreaux (1871) về niềm vui của các thánh trên Thiên Đàng."
       summary_ja: "天国における至福者の喜びについての、F・J・ブードロー神父の書（1871年）。"
+      summary_it: "Il libro di Padre F. J. Boudreaux (1871) sulle gioie dei beati in Cielo."
     # The next two since 2026-12-20 (the user's request), in this order. Trustful Surrender:
     # the whole book (Fr. Saint-Jure's treatise and St. Claude de la Colombière's part), a
     # 60-page copy on archive.org marked public domain by its uploader (2014); TAN Books'
@@ -704,12 +823,15 @@
       title_es: "Abandono confiado a la Divina Providencia: el secreto de la paz y de la felicidad"
       title_vi: "Phó Thác Trọn Vẹn cho Chúa Quan Phòng: Bí Quyết của Bình An và Hạnh Phúc"
       title_ja: "天主の御摂理への信頼に満ちた委託：平和と幸福の秘訣"
+      title_it: "Fiducioso abbandono alla Divina Provvidenza: il segreto della pace e della felicità"
       cover_es: "Abandono Confiado"
       cover_vi: "Phó Thác"
       cover_ja: "御摂理への委託"
+      cover_it: "Fiducioso abbandono"
       summary_es: "El P. Juan Bautista Saint-Jure, S.J., y San Claudio de la Colombière sobre cómo hallar la paz abandonándose a la voluntad de Dios en todas las cosas."
       summary_vi: "Cha Jean-Baptiste Saint-Jure, S.J., và Thánh Claude de la Colombière viết về việc tìm được bình an nhờ phó thác cho thánh ý Thiên Chúa trong mọi sự."
       summary_ja: "すべてにおいて天主の御旨に身を委ねることで平和を見いだすことについての、サン＝ジュール神父（イエズス会）と聖クロード・ド・ラ・コロンビエールの書。"
+      summary_it: "Padre Jean-Baptiste Saint-Jure, S.J., e San Claudio de la Colombière su come trovare la pace abbandonandosi in ogni cosa alla volontà di Dio."
     - title: "The Secret of the Rosary"
       url: http://www.saintsbooks.net/books/St.%20Louis%20Marie%20de%20Montfort%20-%20The%20Secret%20of%20the%20Rosary.pdf
       kind: PDF
@@ -718,12 +840,15 @@
       title_es: "El secreto admirable del Santísimo Rosario"
       title_vi: "Bí Mật Kinh Mân Côi"
       title_ja: "ロザリオの秘密"
+      title_it: "Il segreto ammirabile del Santo Rosario"
       cover_es: "Secreto del Rosario"
       cover_vi: "Bí Mật Kinh Mân Côi"
       cover_ja: "ロザリオの秘密"
+      cover_it: "Segreto del Rosario"
       summary_es: "San Luis María de Montfort sobre el poder del santo rosario y cómo rezarlo bien."
       summary_vi: "Thánh Louis de Montfort viết về sức mạnh của Kinh Mân Côi và cách lần hạt cho sốt sắng."
       summary_ja: "ロザリオの力と、それをよく祈る方法についての、聖ルイ・マリー・ド・モンフォールの著作。"
+      summary_it: "San Luigi Maria de Montfort sulla potenza del Santo Rosario e su come recitarlo bene."
     # The next eight since 2026-12-20 (the user's request, in the user's order; the last two
     # asked for later the same day). Public-domain editions (published 1930 or earlier) on the
     # Internet Archive, linked to the Archive's own PDFs (the user did not choose copies on the
@@ -764,12 +889,15 @@
       title_es: "Tratado de la verdadera devoción a la Santísima Virgen"
       title_vi: "Khảo luận về Lòng Sùng Kính Chân Thật Đối Với Đức Trinh Nữ Maria"
       title_ja: "聖母マリアへのまことの信心"
+      title_it: "Trattato della vera devozione alla Santa Vergine"
       cover_es: "Verdadera Devoción"
       cover_vi: "Lòng Sùng Kính Chân Thật"
       cover_ja: "まことの信心"
+      cover_it: "Vera devozione"
       summary_es: "San Luis María Grignion de Montfort sobre la consagración total a Jesús por medio de María, en la traducción inglesa del P. Faber (segunda edición, 1863)."
       summary_vi: "Thánh Louis Marie de Montfort viết về việc tận hiến trọn vẹn cho Chúa Giêsu nhờ Đức Maria, bản dịch tiếng Anh của Cha Faber (ấn bản thứ hai, năm 1863)."
       summary_ja: "マリアを通してイエズスに自らを全く奉献することについての、聖ルイ・マリー・ド・モンフォールの論文。フェイバー神父の英訳（第2版、1863年刊）。"
+      summary_it: "San Luigi Maria Grignion de Montfort sulla consacrazione totale a Gesù per mezzo di Maria, nella traduzione inglese di Padre Frederick Faber (seconda edizione, 1863)."
     - title: "The Soul of the Apostolate (The True Apostolate)"
       url: "https://drive.google.com/file/d/1_MZhHuf6X-caLocnKOabsZXttomdK5dU/view"
       kind: PDF
@@ -779,12 +907,15 @@
       title_es: "El alma de todo apostolado (The True Apostolate)"
       title_vi: "Linh hồn của mọi việc tông đồ (The True Apostolate)"
       title_ja: "使徒職の魂（The True Apostolate）"
+      title_it: "L’anima di ogni apostolato (The True Apostolate)"
       cover_es: "Alma del Apostolado"
       cover_vi: "Linh Hồn Việc Tông Đồ"
       cover_ja: "使徒職の魂"
+      cover_it: "Anima dell’apostolato"
       summary_es: "Dom Jean-Baptiste Chautard, O.C.S.O., sobre la vida interior como alma de todo apostolado, en su primera traducción inglesa (1918)."
       summary_vi: "Dom Jean-Baptiste Chautard, O.C.S.O., viết về đời sống nội tâm là linh hồn của mọi việc tông đồ, bản dịch tiếng Anh đầu tiên (1918)."
       summary_ja: "あらゆる使徒的活動の魂としての内的生活についての、ドン・ジャン＝バティスト・ショタール（トラピスト会）の書。最初の英訳（1918年）。"
+      summary_it: "Dom Jean-Baptiste Chautard, O.C.S.O., sulla vita interiore come anima di ogni apostolato, nella sua prima traduzione inglese (1918)."
     - title: "Story of a Soul"
       url: "https://archive.org/download/soeurthereseofli0000ther/soeurthereseofli0000ther.pdf"
       kind: PDF
@@ -793,12 +924,15 @@
       title_es: "Historia de un alma"
       title_vi: "Truyện Một Tâm Hồn"
       title_ja: "ある霊魂の物語"
+      title_it: "Storia di un’anima"
       cover_es: "Historia de un Alma"
       cover_vi: "Truyện Một Tâm Hồn"
       cover_ja: "ある霊魂の物語"
+      cover_it: "Storia di un’anima"
       summary_es: "La autobiografía de Santa Teresita del Niño Jesús, la Florecita, en la traducción inglesa del P. Thomas N. Taylor (1912)."
       summary_vi: "Tự truyện của Thánh Têrêsa Hài Đồng Giêsu, Bông Hoa Nhỏ, bản dịch tiếng Anh của Cha Thomas N. Taylor (1912)."
       summary_ja: "「小さき花」リジューの聖テレーズの自叙伝。トマス・N・テイラー神父の英訳（1912年）。"
+      summary_it: "L’autobiografia di Santa Teresa di Lisieux, Santa Teresina, nella traduzione inglese di Padre Thomas N. Taylor (1912)."
     - title: "The Spiritual Combat"
       url: "https://drive.google.com/file/d/1x1BYkZK2z9dxkLj6kWH0yZVdXaHllkOk/view"
       kind: PDF
@@ -808,12 +942,15 @@
       title_es: "El combate espiritual"
       title_vi: "Cuộc Chiến Đấu Thiêng Liêng"
       title_ja: "霊的闘い"
+      title_it: "Il combattimento spirituale"
       cover_es: "Combate Espiritual"
       cover_vi: "Chiến Đấu Thiêng Liêng"
       cover_ja: "霊的闘い"
+      cover_it: "Combattimento spirituale"
       summary_es: "El clásico de Dom Lorenzo Scupoli sobre la lucha contra uno mismo, con La paz del alma (Filadelfia, 1817)."
       summary_vi: "Tác phẩm kinh điển của Dom Lorenzo Scupoli về cuộc chiến đấu với chính mình, kèm theo Sự bình an của linh hồn (Philadelphia, 1817)."
       summary_ja: "自己との闘いについての、ドン・ロレンツォ・スクポリの古典。『霊魂の平和』を併載（フィラデルフィア、1817年）。"
+      summary_it: "Il classico di Padre Lorenzo Scupoli sulla lotta contro sé stessi, con La pace dell’anima (Filadelfia, 1817)."
     - title: "The Sinner’s Guide"
       url: "https://archive.org/download/sinnersguide00luis/sinnersguide00luis.pdf"
       kind: PDF
@@ -822,12 +959,15 @@
       title_es: "Guía de pecadores"
       title_vi: "Kim Chỉ Nam cho Người Tội Lỗi"
       title_ja: "罪人の導き"
+      title_it: "La guida dei peccatori"
       cover_es: "Guía de Pecadores"
       cover_vi: "Kim Chỉ Nam Người Tội Lỗi"
       cover_ja: "罪人の導き"
+      cover_it: "Guida dei peccatori"
       summary_es: "El Ven. Fray Luis de Granada, O.P., sobre dejar el pecado por el amor y el servicio de Dios (Boston, 1886)."
       summary_vi: "Đấng Đáng Kính Louis de Granada, O.P., viết về việc từ bỏ tội lỗi để yêu mến và phụng sự Thiên Chúa (Boston, 1886)."
       summary_ja: "罪を捨てて天主を愛し仕えることについての、尊者ルイス・デ・グラナダ（ドミニコ会）の書（ボストン、1886年）。"
+      summary_it: "Il Ven. Luigi di Granada, O.P., su come lasciare il peccato per l’amore e il servizio di Dio (Boston, 1886)."
     - title: "The Spiritual Exercises of St. Ignatius"
       url: "https://drive.google.com/file/d/1_d4QTI6ED235uQqhDm713Xfu2M1aKK0r/view"
       kind: PDF
@@ -837,12 +977,15 @@
       title_es: "Ejercicios espirituales de San Ignacio"
       title_vi: "Linh Thao của Thánh Inhaxiô"
       title_ja: "聖イグナチオの霊操"
+      title_it: "Gli Esercizi spirituali di Sant’Ignazio"
       cover_es: "Ejercicios Espirituales"
       cover_vi: "Linh Thao"
       cover_ja: "霊操"
+      cover_it: "Esercizi spirituali"
       summary_es: "Los Ejercicios espirituales de San Ignacio de Loyola, en la traducción inglesa literal del P. Elder Mullan, S.J. (1914)."
       summary_vi: "Sách Linh Thao của Thánh Inhaxiô Loyola, bản dịch sát nghĩa sang tiếng Anh của Cha Elder Mullan, S.J. (1914)."
       summary_ja: "ロヨラの聖イグナチオの『霊操』。エルダー・マラン神父（イエズス会）による逐語的な英訳（1914年）。"
+      summary_it: "Gli Esercizi spirituali di Sant’Ignazio di Loyola, nella traduzione inglese letterale di Padre Elder Mullan, S.J. (1914)."
     - title: "Uniformity with God’s Will"
       url: "https://drive.google.com/file/d/148Yt22wpCk_OlX51AwCfyEmau_KSTu76/view"
       kind: PDF
@@ -852,12 +995,15 @@
       title_es: "Uniformidad con la voluntad de Dios"
       title_vi: "Hợp Nhất với Thánh Ý Thiên Chúa"
       title_ja: "天主の御旨との一致"
+      title_it: "Uniformità alla volontà di Dio"
       cover_es: "Uniformidad con la Voluntad de Dios"
       cover_vi: "Hợp Nhất với Thánh Ý Chúa"
       cover_ja: "御旨との一致"
+      cover_it: "Uniformità alla volontà di Dio"
       summary_es: "El tratado de San Alfonso María de Ligorio, aquí titulado “Conformity to the Will of God”: págs. 353–390 de The Way of Salvation and of Perfection (1926), con su portada y su imprimátur."
       summary_vi: "Khảo luận của Thánh Anphongsô Liguori, ở đây mang tựa “Conformity to the Will of God”: trang 353–390 của cuốn The Way of Salvation and of Perfection (1926), kèm trang bìa và phép in (imprimatur)."
       summary_ja: "聖アルフォンソ・デ・リグオリの論文（ここでは「Conformity to the Will of God」の題）。『The Way of Salvation and of Perfection』（1926年）の353〜390ページに、その扉と出版許可（インプリマトゥル）を添えたもの。"
+      summary_it: "Il trattato di Sant’Alfonso Maria de’ Liguori, qui intitolato “Conformity to the Will of God”: pp. 353–390 di The Way of Salvation and of Perfection (1926), con il frontespizio e l’imprimatur."
     - title: "The Prodigal Son; or, The Sinner’s Return to God"
       url: "https://archive.org/download/theprodigalsonor00mulluoft/theprodigalsonor00mulluoft.pdf"
       kind: PDF
@@ -866,12 +1012,15 @@
       title_es: "El hijo pródigo, o el retorno del pecador a Dios"
       title_vi: "Người Con Hoang Đàng, hay Người Tội Lỗi Trở Về với Thiên Chúa"
       title_ja: "放蕩息子、すなわち罪人の天主への立ち帰り"
+      title_it: "Il figliuol prodigo, ossia il ritorno del peccatore a Dio"
       cover_es: "Retorno del Pecador a Dios"
       cover_vi: "Người Tội Lỗi Trở Về"
       cover_ja: "罪人の立ち帰り"
+      cover_it: "Il ritorno del peccatore a Dio"
       summary_es: "El P. Michael Müller, C.SS.R., sobre el camino del pecador de vuelta a Dios, según la parábola del hijo pródigo (Nueva York, 1875)."
       summary_vi: "Cha Michael Müller, C.SS.R., viết về con đường người tội lỗi trở về với Thiên Chúa, theo dụ ngôn người con hoang đàng (New York, 1875)."
       summary_ja: "放蕩息子のたとえにならって、罪人が天主のもとに立ち帰る道についての、ミヒャエル・ミュラー神父（レデンプトール会）の書（ニューヨーク、1875年）。"
+      summary_it: "Padre Michael Müller, C.SS.R., sul cammino del peccatore che ritorna a Dio, secondo la parabola del figliuol prodigo (New York, 1875)."
     # Gone from YouTube on 2026-12-17 ("A Soul in Hell - Annette (video)"):
     # - title: "A Soul in Hell - Annette (video)"
     #   url: https://www.youtube.com/watch?v=jwBhoJSqdHI
@@ -882,9 +1031,11 @@
   title_es: "Documentos papales"
   title_vi: "Văn kiện Giáo Hoàng"
   title_ja: "教皇文書"
+  title_it: "Documenti papali"
   description_es: "Bulas y enseñanzas de los Romanos Pontífices."
   description_vi: "Các sắc chỉ và giáo huấn của các Đức Giáo Hoàng Rôma."
   description_ja: "ローマ教皇の大勅書と教え。"
+  description_it: "Bolle e insegnamenti dei Romani Pontefici."
   items:
     - doc: cum-ex-apostolatus
     - doc: unam-sanctam
@@ -896,12 +1047,15 @@
       title_es: "Documentos de los Papas"
       title_vi: "Văn kiện của các Đức Giáo Hoàng"
       title_ja: "教皇文書集"
+      title_it: "Documenti dei Papi"
       cover_es: "Encíclicas papales"
       cover_vi: "Thông điệp Giáo Hoàng"
       cover_ja: "教皇回勅"
+      cover_it: "Encicliche papali"
       summary_es: "Encíclicas y otros documentos de los Papas, desde Pío XII hasta Gregorio IX, copia archivada."
       summary_vi: "Các thông điệp và văn kiện khác của các Đức Giáo Hoàng, từ Đức Piô XII trở về trước đến Đức Grêgôriô IX, bản lưu trữ."
       summary_ja: "ピオ十二世からグレゴリオ九世までの、教皇の回勅とその他の文書（保存された写し）。"
+      summary_it: "Encicliche e altri documenti dei Papi, da Pio XII risalendo fino a Gregorio IX, copia archiviata."
 
 - id: catholic-papacy-and-unity
   title: Catholic Papacy and Unity
@@ -909,9 +1063,11 @@
   title_es: "Papado católico y unidad"
   title_vi: "Ngôi Giáo Hoàng Công Giáo và sự hiệp nhất"
   title_ja: "カトリックの教皇職と一致"
+  title_it: "Papato cattolico e unità"
   description_es: "El Papado, la gran apostasía y el llamado a un verdadero Papa."
   description_vi: "Ngôi Giáo Hoàng, cuộc đại bội giáo và lời kêu gọi có một vị Giáo Hoàng chân chính."
   description_ja: "教皇職、大背教、そして真の教皇を求める呼びかけ。"
+  description_it: "Il Papato, la grande apostasia e l’appello per un vero Papa."
   items:
     - title: "True Papacy"
       url: /true-papacy/
@@ -921,15 +1077,19 @@
       title_es: "Verdadero Papado"
       title_vi: "Ngôi Giáo Hoàng Chân Chính"
       title_ja: "真の教皇職"
+      title_it: "Vero Papato"
       url_es: "/es/verdadero-papado/"
       url_vi: "/vi/ngoi-giao-hoang/"
       url_ja: "/ja/true-papacy/"
+      url_it: "/it/vero-papato/"
       cover_es: "Verdadero Papado"
       cover_vi: "Ngôi Giáo Hoàng Chân Chính"
       cover_ja: "真の教皇職"
+      cover_it: "Vero Papato"
       summary_es: "La página de la Capilla sobre el Papado, la gran apostasía y la esperanza de un verdadero Papa."
       summary_vi: "Trang của Nhà Nguyện về Ngôi Giáo Hoàng, cuộc đại bội giáo và niềm hy vọng có một vị Giáo Hoàng chân chính."
       summary_ja: "教皇職、大背教、真の教皇への希望についての、礼拝堂のページ。"
+      summary_it: "La pagina della Cappella sul Papato, sulla grande apostasia e sulla speranza di un vero Papa."
     # Until 2026-12-17 this was a link in the ☰ menu (also on the home page and the True Papacy page).
     - title: "False Ecumenism Booklet"
       url: https://drive.google.com/file/d/173jR-Tt4QJXgn49O6yhjZm-gzHDx_sF-/view
@@ -940,9 +1100,11 @@
       title_es: "Folleto sobre el falso ecumenismo"
       title_vi: "Tập sách về thuyết đại kết sai lạc"
       title_ja: "偽りのエキュメニズムについての小冊子"
+      title_it: "Opuscolo sul falso ecumenismo"
       summary_es: "El folleto del Obispo Pivarunas sobre el falso ecumenismo, el abandono de la religión revelada por Dios."
       summary_vi: "Tập sách của Đức Cha Pivarunas về thuyết đại kết sai lạc, tức là việc từ bỏ tôn giáo do Thiên Chúa mạc khải."
       summary_ja: "偽りのエキュメニズム、すなわち天主によって啓示された宗教の放棄についての、ピヴァルーナス司教の小冊子。"
+      summary_it: "L’opuscolo di Mons. Pivarunas sul falso ecumenismo, l’abbandono della religione rivelata da Dio."
     # Shown under the Resources page's links in a PDF viewer until 2026-12-17.
     - id: oath-of-fidelity
       title: "The Oath of Fidelity to the Magisterium of Bergoglio?"
@@ -954,9 +1116,11 @@
       title_es: "¿El juramento de fidelidad al magisterio de Bergoglio?"
       title_vi: "Lời thề trung thành với huấn quyền của Bergoglio?"
       title_ja: "ベルゴリオの教導権への忠誠の誓い？"
+      title_it: "Il giuramento di fedeltà al Magistero di Bergoglio?"
       summary_es: "Un folleto de Franco Adessa (Editrice Civiltà, Brescia) que cuestiona un juramento de fidelidad a la enseñanza de Jorge Bergoglio."
       summary_vi: "Tập sách của Franco Adessa (Editrice Civiltà, Brescia) đặt vấn đề về lời thề trung thành với giáo huấn của Jorge Bergoglio."
       summary_ja: "ホルヘ・ベルゴリオの教えへの忠誠の誓いに疑問を呈する、フランコ・アデッサの小冊子（Editrice Civiltà、ブレシア）。"
+      summary_it: "Un opuscolo di Franco Adessa (Editrice Civiltà, Brescia) che mette in discussione un giuramento di fedeltà all’insegnamento di Jorge Bergoglio."
     - title: "Liberalism Is a Sin"
       url: https://archive.org/details/whatisliberalis00pallgoog/page/n12/mode/2up?view=theater
       kind: Book
@@ -965,12 +1129,15 @@
       title_es: "El liberalismo es pecado"
       title_vi: "Chủ nghĩa tự do là tội"
       title_ja: "自由主義は罪である"
+      title_it: "Il liberalismo è peccato"
       cover_es: "El liberalismo es pecado"
       cover_vi: "Tự Do Là Tội"
       cover_ja: "自由主義は罪である"
+      cover_it: "Il liberalismo è peccato"
       summary_es: "El libro del Padre Félix Sardá y Salvany contra el liberalismo, en la traducción inglesa de Condé Pallen (1899)."
       summary_vi: "Cuốn sách của Cha Félix Sardá y Salvany chống lại chủ nghĩa tự do, theo bản dịch tiếng Anh của Condé Pallen (1899)."
       summary_ja: "フェリックス・サルダ・イ・サルバニ神父の、自由主義に反対する書。コンデ・パレンによる英訳（1899年）。"
+      summary_it: "Il libro di Padre Félix Sardá y Salvany contro il liberalismo, nella traduzione inglese di Condé Pallen (1899)."
     - title: "The Destruction of the Christian Tradition"
       url: https://www.holyromancatholicchurch.org/CatholicWritings.htm
       kind: Book
@@ -979,12 +1146,15 @@
       title_es: "La destrucción de la Tradición cristiana"
       title_vi: "Sự phá hủy Truyền Thống Kitô giáo"
       title_ja: "キリスト教の伝統の破壊"
+      title_it: "La distruzione della tradizione cristiana"
       cover_es: "Destrucción de la Tradición"
       cover_vi: "Phá Hủy Truyền Thống"
       cover_ja: "伝統の破壊"
+      cover_it: "Distruzione della tradizione"
       summary_es: "El libro de Rama P. Coomaraswamy sobre los cambios hechos a la fe y al culto católicos después del Vaticano II."
       summary_vi: "Cuốn sách của Rama P. Coomaraswamy về những thay đổi đối với Đức Tin và việc thờ phượng Công giáo sau Công đồng Vaticanô II."
       summary_ja: "第二バチカン公会議の後にカトリックの信仰と礼拝に加えられた変更についての、ラーマ・P・クマラスワミの書。"
+      summary_it: "Il libro di Rama P. Coomaraswamy sui cambiamenti apportati alla fede e al culto cattolici dopo il Vaticano II."
     - title: "The Case Against Roncalli"
       url: https://introiboadaltaredei2.blogspot.com/2019/05/the-case-against-roncalli.html?m=1
       kind: Article
@@ -994,12 +1164,15 @@
       title_es: "El caso contra Roncalli"
       title_vi: "Hồ sơ chống lại Roncalli"
       title_ja: "ロンカッリに対する論証"
+      title_it: "L’accusa contro Roncalli"
       cover_es: "Caso contra Roncalli"
       cover_vi: "Hồ Sơ Roncalli"
       cover_ja: "ロンカッリに対する論証"
+      cover_it: "L’accusa contro Roncalli"
       summary_es: "Un artículo que expone el caso contra Angelo Roncalli, quien tomó el nombre de Juan XXIII."
       summary_vi: "Bài viết trình bày hồ sơ chống lại Angelo Roncalli, người đã lấy tên là Gioan XXIII."
       summary_ja: "ヨハネ二十三世と名乗ったアンジェロ・ロンカッリに対する論証を示す記事。"
+      summary_it: "Un articolo che espone gli argomenti contro Angelo Roncalli, che prese il nome di Giovanni XXIII."
 
 - id: clergy-and-congregation
   old_ids: [bishop-thuc]
@@ -1008,12 +1181,15 @@
   title_es: "Clero y congregación"
   title_vi: "Giáo sĩ và hội dòng"
   title_ja: "聖職者と修道会"
+  title_it: "Clero e congregazione"
   description_es: "El Arzobispo Thuc, el Obispo Pivarunas y la congregación cuyos sacerdotes atienden nuestra Capilla."
   description_vi: "Đức Tổng Giám mục Ngô Đình Thục, Đức Cha Pivarunas và hội dòng có các linh mục phục vụ Nhà Nguyện chúng tôi."
   description_ja: "トゥック大司教、ピヴァルーナス司教、そして司祭たちが私たちの礼拝堂に奉仕している修道会。"
+  description_it: "L’Arcivescovo Thuc, Mons. Pivarunas e la congregazione i cui sacerdoti assistono la nostra Cappella."
   items:
     - doc: declaration-bishop-thuc
       url_es: https://www.cmri.org/indice-en-espanol/declaracion-del-arzobispo-ngo-dinh-thuc/
+      url_it: https://cmri.org/cmri-home/indice-testi-in-italiano/dichiarazione-di-s-e-larcivescovo-ngo-dinh-thuc/
     - title: "Bishop Thuc: Brief Biography (video)"
       url: https://www.youtube.com/watch?v=ZLAGCavIYUw
       youtube: ZLAGCavIYUw
@@ -1023,9 +1199,11 @@
       title_es: "El Arzobispo Thuc: breve biografía (video)"
       title_vi: "Đức Tổng Giám mục Ngô Đình Thục: tiểu sử vắn tắt (video)"
       title_ja: "トゥック大司教の略歴（動画）"
+      title_it: "L’Arcivescovo Thuc: breve biografia (video)"
       summary_es: "Un breve video sobre la vida del Arzobispo Pedro Martín Ngo-Dinh-Thuc, quien murió en 1984."
       summary_vi: "Video ngắn về cuộc đời Đức Tổng Giám mục Phêrô Máctinô Ngô Đình Thục, qua đời năm 1984."
       summary_ja: "1984年に亡くなったペトロ・マルチノ・ゴ・ディン・トゥック大司教の生涯についての短い動画。"
+      summary_it: "Un breve video sulla vita dell’Arcivescovo Pietro Martino Ngo-Dinh-Thuc, morto nel 1984."
     - title: "Bishop Mark A. Pivarunas, CMRI"
       url: https://cmri.org/priests-religious/superior-general-bishop-mark-a-pivarunas-cmri/
       kind: Website
@@ -1035,9 +1213,12 @@
       url_es: https://cmri.org/indice-en-espanol/superior-general-obispo-mark-pivarunas-cmri/
       title_vi: "Đức Cha Mark A. Pivarunas, CMRI"
       title_ja: "マーク・A・ピヴァルーナス司教（CMRI）"
+      title_it: "S.E. Mons. Mark A. Pivarunas, CMRI"
+      url_it: https://cmri.org/cmri-home/indice-testi-in-italiano/il-superiore-generale-s-e-mons-mark-a-pivarunas-cmri/
       summary_es: "Su biografía, en la página en español de cmri.org."
       summary_vi: "Tiểu sử và các thư mục vụ của ngài trên cmri.org."
       summary_ja: "cmri.orgにある略歴と司牧書簡。"
+      summary_it: "La sua biografia, nelle pagine in italiano di cmri.org."
     - title: "Congregation of Mary Immaculate Queen (CMRI)"
       url: https://cmri.org
       kind: Website
@@ -1048,9 +1229,12 @@
       url_es: https://www.cmri.org/indice-en-espanol/
       title_vi: "Hội Dòng Đức Maria Vô Nhiễm Nữ Vương (CMRI)"
       title_ja: "無原罪の女王マリア修道会（CMRI）"
+      title_it: "Congregazione di Maria Immacolata Regina (CMRI)"
+      url_it: https://cmri.org/cmri-home/indice-testi-in-italiano/
       summary_es: "La congregación religiosa de sacerdotes, Hermanos y Hermanas cuyos sacerdotes atienden nuestra Capilla."
       summary_vi: "Hội dòng gồm các linh mục, tu sĩ nam và nữ tu, có các linh mục phục vụ Nhà Nguyện chúng tôi."
       summary_ja: "司祭たちが私たちの礼拝堂に奉仕している、司祭、修道士、修道女の修道会。"
+      summary_it: "La congregazione religiosa di sacerdoti, Fratelli e Suore i cui sacerdoti assistono la nostra Cappella."
 
 - id: modesty
   title: Modesty
@@ -1058,9 +1242,11 @@
   title_es: "Modestia"
   title_vi: "Nết na"
   title_ja: "慎み"
+  title_it: "Modestia"
   description_es: "El código de vestimenta de la Capilla y la enseñanza de la Iglesia sobre la modestia en el vestir."
   description_vi: "Quy định về trang phục của Nhà Nguyện và giáo huấn của Giáo Hội về sự nết na trong cách ăn mặc."
   description_ja: "礼拝堂の服装の規定と、服装の慎みについての教会の教え。"
+  description_it: "Il codice di abbigliamento della Cappella e l’insegnamento della Chiesa sulla modestia nel vestire."
   items:
     - title: "Traditional Catholic Dress Code"
       url: /dress-code/
@@ -1071,12 +1257,15 @@
       title_es: "Código de vestimenta católico tradicional"
       title_vi: "Quy định về trang phục Công giáo truyền thống"
       title_ja: "伝統的カトリックの服装の規定"
+      title_it: "Codice di abbigliamento cattolico tradizionale"
       url_es: "/es/codigo-de-vestimenta/"
       url_vi: "/vi/trang-phuc/"
       url_ja: "/ja/dress-code/"
+      url_it: "/it/codice-di-abbigliamento/"
       summary_es: "Cómo vestirse para la Santa Misa en latín en nuestra Capilla."
       summary_vi: "Cách ăn mặc khi dự Thánh Lễ Latinh tại Nhà Nguyện chúng tôi."
       summary_ja: "私たちの礼拝堂のラテン語聖ミサにふさわしい服装について。"
+      summary_it: "Come vestirsi per la Santa Messa in latino nella nostra Cappella."
     - title: "Modesty in Dress"
       url: https://www.salvemariaregina.info/Modesty.html
       kind: Website
@@ -1085,12 +1274,15 @@
       title_es: "La modestia en el vestir"
       title_vi: "Ăn mặc nết na"
       title_ja: "服装の慎み"
+      title_it: "Modesty in Dress: le norme mariane"
       cover_es: "Modestia en el vestir"
       cover_vi: "Ăn Mặc Nết Na"
       cover_ja: "服装の慎み"
+      cover_it: "Le norme mariane"
       summary_es: "Las normas marianas de modestia en el vestir (Marylike Standards)."
       summary_vi: "Các tiêu chuẩn nết na theo gương Đức Maria trong cách ăn mặc (Marylike Standards)."
       summary_ja: "服装の慎みについての、聖母にならう基準（Marylike Standards）。"
+      summary_it: "Le norme mariane di modestia nel vestire (Marylike Standards)."
     - title: "Bishop Pivarunas’ Pastoral Letter on Modesty"
       url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/DIGITAL%20LIBRARY/Pastoral%20Letter%20on%20Modesty.pdf
       kind: PDF
@@ -1101,9 +1293,13 @@
       kind_es: Article
       title_vi: "Thư mục vụ của Đức Cha Pivarunas về sự nết na"
       title_ja: "ピヴァルーナス司教の、慎みについての司牧書簡"
+      title_it: "La modestia nel vestire: lettera pastorale di S.E. Mons. Pivarunas"
+      url_it: https://cmri.org/cmri-home/indice-testi-in-italiano/la-modestia-nel-vestire/
+      kind_it: Article
       summary_es: "Su carta pastoral de 1996 sobre el recato cristiano en el vestir, en cmri.org."
       summary_vi: "Thư mục vụ của ngài về sự nết na Kitô giáo trong cách ăn mặc."
       summary_ja: "服装におけるキリスト教的な慎みについての司牧書簡。"
+      summary_it: "La sua lettera pastorale del 1996 sulla modestia cristiana nel vestire, su cmri.org."
     - title: "Father Craig on Modesty (audio)"
       url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/SERMONS%20TALKS%20CONFERENCES/Sermons/Modesty%202025%20-Fr.%20Craig.mp3
       kind: Audio
@@ -1112,12 +1308,15 @@
       title_es: "El Padre Craig sobre la modestia (audio)"
       title_vi: "Cha Craig nói về sự nết na (bản ghi âm)"
       title_ja: "慎みについてのクレイグ神父の説教（音声）"
+      title_it: "Padre Craig sulla modestia (audio)"
       cover_es: "El Padre Craig sobre la modestia"
       cover_vi: "Cha Craig về Nết Na"
       cover_ja: "クレイグ神父の慎みの説教"
+      cover_it: "Padre Craig sulla modestia"
       summary_es: "Un sermón de 2025 sobre la modestia del Padre Adam Craig, CMRI."
       summary_vi: "Bài giảng năm 2025 về sự nết na của Cha Adam Craig, CMRI."
       summary_ja: "アダム・クレイグ神父（CMRI）による、慎みについての2025年の説教。"
+      summary_it: "Un sermone del 2025 sulla modestia, di Padre Adam Craig, CMRI."
     - title: "Decency and Modesty (1956, May) by Archbishop Albert G. Meyer of Milwaukee"
       url: https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf
       kind: PDF
@@ -1126,12 +1325,15 @@
       title_es: "Decencia y modestia (mayo de 1956), del Arzobispo Albert G. Meyer de Milwaukee"
       title_vi: "Đứng đắn và nết na (tháng 5 năm 1956), của Đức Tổng Giám mục Albert G. Meyer của Milwaukee"
       title_ja: "ミルウォーキーのアルバート・G・マイヤー大司教『品位と慎み』（1956年5月）"
+      title_it: "Decenza e modestia (maggio 1956), dell’Arcivescovo Albert G. Meyer di Milwaukee"
       cover_es: "Decencia y modestia"
       cover_vi: "Đứng Đắn và Nết Na"
       cover_ja: "品位と慎み"
+      cover_it: "Decenza e modestia"
       summary_es: "Su carta pastoral del 1 de mayo de 1956, copia archivada del PDF de la arquidiócesis."
       summary_vi: "Thư mục vụ của ngài ngày 1 tháng 5 năm 1956, bản lưu trữ của tập tin PDF của tổng giáo phận."
       summary_ja: "1956年5月1日付の司牧書簡。大司教区のPDFの保存された写し。"
+      summary_it: "La sua lettera pastorale del 1° maggio 1956, copia archiviata del PDF dell’arcidiocesi."
     # Since 2026-12-30 (the user's request: "upload Cardinal Siri's article on Modesty in Dress
     # under the Dress Code"); also in the Dress Code menus. His letter to Genoa of June 12, 1960,
     # "Notification Concerning Men's Dress Worn by Women", whole, in English, at Our Lady of the
@@ -1145,12 +1347,15 @@
       title_es: "El Cardenal Siri sobre la modestia en el vestir: «La ropa de hombre usada por mujeres» (1960)"
       title_vi: "Đức Hồng Y Siri nói về sự nết na trong cách ăn mặc: “Phụ nữ mặc y phục nam giới” (1960)"
       title_ja: "シリ枢機卿、服装の慎みについて：『女性が着る男性の服』（1960年）"
+      title_it: "Il Cardinale Siri sulla modestia nel vestire: “L’abito maschile portato dalle donne” (1960)"
       cover_es: "La ropa de hombre usada por mujeres"
       cover_vi: "Phụ Nữ Mặc Y Phục Nam Giới"
       cover_ja: "女性が着る<wbr>男性の服"
+      cover_it: "L’abito maschile portato dalle donne"
       summary_es: "El Cardenal Giuseppe Siri, Arzobispo de Génova, a su clero, a las religiosas maestras, a la Acción Católica y a los educadores, el 12 de junio de 1960."
       summary_vi: "Đức Hồng Y Giuseppe Siri, Tổng Giám mục Genova, gửi hàng giáo sĩ, các nữ tu dạy học, Công giáo Tiến hành và các nhà giáo dục, ngày 12 tháng 6 năm 1960."
       summary_ja: "ジェノヴァ大司教ジュゼッペ・シリ枢機卿が、聖職者、教職の修道女、カトリック・アクション、教育者に宛てた1960年6月12日付の書簡。"
+      summary_it: "Il Cardinale Giuseppe Siri, Arcivescovo di Genova, al suo clero, alle suore insegnanti, all’Azione Cattolica e agli educatori, 12 giugno 1960."
     # The next two since 2026-12-20 (the user's request: "these two videos concerning modesty"),
     # both by Fr. Carlos Zepeda, CMRI; also at the end of the Dress Code menus. The first is the
     # CMRI's Polish channel's (its sound and transcript are Polish; YouTube dubs it, and the
@@ -1164,9 +1369,11 @@
       title_es: "¿El sermón más impactante sobre la modestia? (video)"
       title_vi: "Bài giảng gây chấn động nhất về sự nết na? (video)"
       title_ja: "慎みについての最も衝撃的な説教？（動画）"
+      title_it: "Il sermone più sconvolgente sulla modestia? (video)"
       summary_es: "El Padre Carlos Zepeda, CMRI, en 2025, en el canal polaco de la CMRI: en polaco, con el doblaje automático de YouTube."
       summary_vi: "Cha Carlos Zepeda, CMRI, năm 2025, trên kênh tiếng Ba Lan của CMRI: bằng tiếng Ba Lan, có lồng tiếng tự động của YouTube."
       summary_ja: "カルロス・セペダ神父（CMRI）の2025年の説教。CMRIのポーランド語チャンネルより、ポーランド語で、YouTubeの自動吹き替え付き。"
+      summary_it: "Padre Carlos Zepeda, CMRI, nel 2025, sul canale polacco della CMRI: in polacco, con il doppiaggio automatico in inglese di YouTube."
     - title: "Women Be Beautiful and Modest! (video)"
       url: "https://www.youtube.com/watch?v=zEOdhLI7qTw"
       kind: Video
@@ -1175,9 +1382,11 @@
       title_es: "¡Mujeres, sean bellas y modestas! (video)"
       title_vi: "Phụ nữ hãy xinh đẹp và nết na! (video)"
       title_ja: "女性よ、美しく慎み深くあれ！（動画）"
+      title_it: "Donne, siate belle e modeste! (video)"
       summary_es: "El Padre Carlos Zepeda, CMRI, en The Catholic Wire (2024): qué es la modestia, por qué importa y reglas prácticas para vestir, también sobre los pantalones."
       summary_vi: "Cha Carlos Zepeda, CMRI, trên The Catholic Wire (2024): nết na là gì, vì sao quan trọng, và những quy tắc thực tế về cách ăn mặc, kể cả việc mặc quần dài."
       summary_ja: "カルロス・セペダ神父（CMRI）、The Catholic Wire（2024年）より。慎みとは何か、なぜ大切か、そしてズボンを含む服装の実際的な規則。"
+      summary_it: "Padre Carlos Zepeda, CMRI, su The Catholic Wire (2024): che cos’è la modestia, perché è importante e regole pratiche per l’abbigliamento, pantaloni compresi."
 
 - id: chapel-statements
   title: Chapel Statements
@@ -1185,9 +1394,11 @@
   title_es: "Declaraciones de la Capilla"
   title_vi: "Tuyên bố của Nhà Nguyện"
   title_ja: "礼拝堂の声明"
+  title_it: "Dichiarazioni della Cappella"
   description_es: "Cartas y declaraciones de Our Lady of the Most Holy Trinity Chapel."
   description_vi: "Các lá thư và tuyên bố của Our Lady of the Most Holy Trinity Chapel."
   description_ja: "Our Lady of the Most Holy Trinity Chapel からの書簡と声明。"
+  description_it: "Lettere e dichiarazioni di Our Lady of the Most Holy Trinity Chapel."
   items:
     - doc: submission-to-magisterium
 
@@ -1198,9 +1409,11 @@
   title_es: "Libros, artículos religiosos y música"
   title_vi: "Sách, đồ đạo và âm nhạc"
   title_ja: "書籍、信心用品、音楽"
+  title_it: "Libri, articoli religiosi e musica"
   description_es: "Dónde encontrar libros católicos tradicionales, artículos religiosos y música."
   description_vi: "Nơi tìm sách Công giáo truyền thống, đồ đạo và âm nhạc."
   description_ja: "伝統的なカトリックの書籍、信心用品、音楽を手に入れられるところ。"
+  description_it: "Dove trovare libri cattolici tradizionali, articoli religiosi e musica."
   items:
     - title: "Mary Immaculate Queen Center"
       url: https://www.miqcenter.com/
@@ -1210,3 +1423,4 @@
       summary_es: "Una tienda católica atendida por Hermanas católicas tradicionales: libros, artículos religiosos y música."
       summary_vi: "Cửa hàng Công giáo do các nữ tu Công giáo truyền thống phụ trách: sách, đồ đạo và âm nhạc."
       summary_ja: "伝統的なカトリックの修道女たちが営むカトリックの店：書籍、信心用品、音楽。"
+      summary_it: "Un negozio cattolico gestito da Suore cattoliche tradizionali: libri, articoli religiosi e musica."

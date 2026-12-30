@@ -20,7 +20,8 @@
 # their Spanish twins: label_es, title_es, text_es, image_alt_es, and each link's title_es
 # (and url_es, if the Spanish page should link elsewhere). Change a twin with its English.
 # Vietnamese (/vi/, since 2026-12-15; on the live site since 2026-12-19): the same twins with _vi in
-# place of _es (title_vi, text_vi …); keep them in step with the English too.
+# place of _es (title_vi, text_vi …); keep them in step with the English too. The same with _ja for
+# Japanese (/ja/, since 2026-12-19) and with _it for Italian (/it/, since 2026-12-30).
 # ---------------------------------------------------------------------------
 summaries:
   - id: bishop-thuc
@@ -41,20 +42,26 @@ summaries:
         url_es: https://www.cmri.org/indice-en-espanol/declaracion-del-arzobispo-ngo-dinh-thuc/
         title_vi: "Đọc bản tuyên bố (tiếng Anh)"
         title_ja: "宣言を読む（英語）"
+        title_it: "Leggi la dichiarazione"
+        url_it: https://cmri.org/cmri-home/indice-testi-in-italiano/dichiarazione-di-s-e-larcivescovo-ngo-dinh-thuc/
       - title: "Brief Biography (video)"
         url: https://www.youtube.com/watch?v=ZLAGCavIYUw
         title_es: "Breve biografía (video en inglés)"
         title_vi: "Tiểu sử vắn tắt (video tiếng Anh)"
         title_ja: "略歴（動画、英語）"
+        title_it: "Breve biografia (video in inglese)"
     label_es: "Declaración · Múnich, 1982"
     label_vi: "Tuyên bố · München, 1982"
     label_ja: "宣言・ミュンヘン、1982年"
+    label_it: "Dichiarazione · Monaco di Baviera, 1982"
     title_es: "Arzobispo Thuc"
     title_vi: "Đức Tổng Giám mục Ngô Đình Thục"
     title_ja: "トゥック大司教"
+    title_it: "Arcivescovo Thuc"
     image_alt_es: "El Arzobispo Pedro Martín Ngo-Dinh-Thuc con un bastón y un crucifijo"
     image_alt_vi: "Đức Tổng Giám mục Phêrô Máctinô Ngô Đình Thục cầm gậy và thánh giá"
     image_alt_ja: "杖と十字架を手にしたペトロ・マルチノ・ゴ・ディン・トゥック大司教"
+    image_alt_it: "L’Arcivescovo Pietro Martino Ngo-Dinh-Thuc con un bastone e un crocifisso"
     text_es: >-
       El 25 de febrero de 1982, en Múnich, el Arzobispo Pedro Martín Ngo-Dinh-Thuc, Arzobispo de
       Hue, Vietnam, declaró vacante la Sede de la Iglesia Católica en Roma. Rechazó los nuevos
@@ -64,6 +71,7 @@ summaries:
     text_vi: >-
       Ngày 25 tháng 2 năm 1982, tại München, Đức Tổng Giám mục Phêrô Máctinô Ngô Đình Thục, Tổng Giám mục Huế, Việt Nam, đã tuyên bố Tòa Thánh của Giáo Hội Công Giáo tại Rôma đang trống ngôi. Ngài bác bỏ các nghi lễ mới được đưa vào sau Công đồng Vaticanô II, giữ vững Thánh Lễ Latinh của Thánh Piô V, và cam kết, với tư cách là một giám mục Công giáo, làm mọi điều cần thiết để Giáo Hội Công Giáo tồn tại vì phần rỗi đời đời của các linh hồn.
     text_ja: "1982年2月25日、ミュンヘンにおいて、ベトナム・フエの大司教ペトロ・マルチノ・ゴ・ディン・トゥックは、ローマにあるカトリック教会の聖座が空位であると宣言しました。大司教は第二バチカン公会議の後に導入された新しい典礼を退け、聖ピオ五世のラテン語聖ミサを守り、カトリックの司教として、霊魂の永遠の救いのためにカトリック教会が存続するよう、必要なすべてを行うことを誓いました。"
+    text_it: "Il 25 febbraio 1982, a Monaco di Baviera, l’Arcivescovo Pietro Martino Ngo-Dinh-Thuc, Arcivescovo di Hue, in Vietnam, dichiarò vacante la Sede della Chiesa Cattolica a Roma. Rifiutò i nuovi riti introdotti dopo il Vaticano II, mantenne la Santa Messa in latino di San Pio V e si impegnò, come vescovo cattolico, a fare tutto il necessario perché la Chiesa Cattolica perduri per la salvezza eterna delle anime."
 
   - id: bishop-carmona
     label: "Letter · May 18, 1982"
@@ -84,18 +92,23 @@ summaries:
         url_es: https://www.cmri.org/indice-en-espanol/en-defensa-de-mi-consagracion-episcopal/
         title_vi: "Đọc thư của ngài trên cmri.org (tiếng Anh)"
         title_ja: "cmri.orgで書簡を読む（英語）"
+        title_it: "Leggi la sua lettera su cmri.org"
+        url_it: https://cmri.org/cmri-home/indice-testi-in-italiano/in-difesa-della-mia-consacrazione-episcopale/
     # The Spanish summary doesn't quote the letter; "necessity makes licit what is illicit" is
     # said here without quotation marks. The letter was written in Spanish: the Spanish page links
     # cmri.org's Spanish text (url_es, since 2026-12-19), the English page its translation.
     label_es: "Carta · 18 de mayo de 1982"
     label_vi: "Thư · Ngày 18 tháng 5 năm 1982"
     label_ja: "書簡・1982年5月18日"
+    label_it: "Lettera · 18 maggio 1982"
     title_es: "Obispo Moisés Carmona"
     title_vi: "Đức Cha Moisés Carmona"
     title_ja: "モイセス・カルモナ司教"
+    title_it: "S.E. Mons. Moisés Carmona"
     image_alt_es: "El Obispo Moisés Carmona en hábito coral, con una cruz pectoral"
     image_alt_vi: "Đức Cha Moisés Carmona trong lễ phục ca đoàn, đeo thánh giá trước ngực"
     image_alt_ja: "司教の歌隊服を着て、胸に十字架をかけたモイセス・カルモナ司教"
+    image_alt_it: "Mons. Moisés Carmona in abito corale, con una croce pettorale"
     text_es: >-
       El Obispo Moisés Carmona, de México, fue consagrado por el Arzobispo Thuc el 17 de octubre de
       1981. En su carta en defensa de su consagración episcopal explica por qué la aceptó: la Santa
@@ -105,6 +118,7 @@ summaries:
     text_vi: >-
       Đức Cha Moisés Carmona, người Mễ Tây Cơ, được Đức Tổng Giám mục Thục tấn phong giám mục ngày 17 tháng 10 năm 1981. Trong lá thư “Bênh vực việc tấn phong giám mục của tôi”, ngài giải thích tại sao ngài đã nhận lãnh: Tòa Thánh trống ngôi từ khi Đức Giáo Hoàng Piô XII qua đời, các tín hữu xin các Bí tích Công giáo, và “sự cần thiết làm cho điều bất hợp lệ trở thành hợp lệ”, để việc kế vị tông đồ của các giám mục được tiếp nối. Năm 1991, ngài tấn phong giám mục cho Đức Cha Mark A. Pivarunas.
     text_ja: "メキシコのモイセス・カルモナ司教は、1981年10月17日にトゥック大司教によって司教に聖別されました。書簡「わが司教聖別の弁護」の中で、司教はそれを受け入れた理由を説明しています。教皇ピオ十二世の死去以来、聖座は空位であり、信者たちはカトリックの秘跡を求めており、そして司教の継承が続くためには、「必要は不法を合法とする」というのです。1991年、司教はマーク・A・ピヴァルーナス司教を聖別しました。"
+    text_it: "Mons. Moisés Carmona, del Messico, fu consacrato dall’Arcivescovo Thuc il 17 ottobre 1981. Nella sua lettera “In difesa della mia consacrazione episcopale” spiega perché la accettò: la Santa Sede è vacante dalla morte di Papa Pio XII, i fedeli chiedono i Sacramenti cattolici, e “la necessità rende lecito ciò che è illecito”, affinché la successione episcopale possa continuare. Nel 1991 consacrò Mons. Mark A. Pivarunas."
 
   - id: bishop-pivarunas
     label: "Superior General of the CMRI"
@@ -126,15 +140,20 @@ summaries:
         url_es: https://cmri.org/indice-en-espanol/superior-general-obispo-mark-pivarunas-cmri/
         title_vi: "Tiểu sử và các thư mục vụ trên cmri.org (tiếng Anh)"
         title_ja: "cmri.orgの略歴と司牧書簡（英語）"
+        title_it: "Biografia su cmri.org"
+        url_it: https://cmri.org/cmri-home/indice-testi-in-italiano/il-superiore-generale-s-e-mons-mark-a-pivarunas-cmri/
     label_es: "Superior General de la CMRI"
     label_vi: "Bề trên Tổng quyền của CMRI"
     label_ja: "CMRI総長"
+    label_it: "Superiore Generale della CMRI"
     title_es: "Obispo Mark A. Pivarunas, CMRI"
     title_vi: "Đức Cha Mark A. Pivarunas, CMRI"
     title_ja: "マーク・A・ピヴァルーナス司教（CMRI）"
+    title_it: "S.E. Mons. Mark A. Pivarunas, CMRI"
     image_alt_es: "El Obispo Mark A. Pivarunas dando una conferencia, con una imagen de Nuestra Señora de Fátima detrás de él"
     image_alt_vi: "Đức Cha Mark A. Pivarunas đang thuyết trình, phía sau ngài là tượng Đức Mẹ Fatima"
     image_alt_ja: "講演をするマーク・A・ピヴァルーナス司教。後ろにファチマの聖母像"
+    image_alt_it: "Mons. Mark A. Pivarunas mentre tiene una conferenza, con una statua della Madonna di Fatima alle sue spalle"
     text_es: >-
       Su Excelencia el Obispo Mark Anthony Pivarunas entró en la Congregación María Reina
       Inmaculada en 1974, fue ordenado sacerdote en 1985, fue elegido Superior General en 1989 y fue
@@ -145,6 +164,7 @@ summaries:
     text_vi: >-
       Đức Cha Mark Anthony Pivarunas gia nhập Hội Dòng Đức Maria Vô Nhiễm Nữ Vương năm 1974, được thụ phong linh mục năm 1985, được bầu làm Bề trên Tổng quyền năm 1989, và được Đức Cha Moisés Carmona tấn phong giám mục ngày 24 tháng 9 năm 1991. Ngài đã sáng lập Chủng viện Mater Dei ở Omaha và đi khắp thế giới để ban Bí tích Thêm Sức và truyền chức, trung thành với khẩu hiệu của ngài *Animam pro ovibus ponere*, “Hy sinh mạng sống vì đoàn chiên”. Từ tháng 10 năm 2026, ngài đã ân cần gửi các linh mục Công giáo đến Nhà Nguyện chúng tôi.
     text_ja: "マーク・アンソニー・ピヴァルーナス司教閣下は、1974年に無原罪の女王マリア修道会に入会し、1985年に司祭に叙階され、1989年に総長に選ばれ、1991年9月24日にモイセス・カルモナ司教によって司教に聖別されました。オマハにマーテル・デイ神学校を創立し、「羊のために命を捨てる」（*Animam pro ovibus ponere*）という標語のとおり、堅振を授け、叙階を行うために世界中を巡っておられます。2026年10月から、私たちの礼拝堂にカトリックの司祭を快く遣わしてくださっています。"
+    text_it: "Sua Eccellenza Mons. Mark Anthony Pivarunas entrò nella Congregazione di Maria Immacolata Regina nel 1974, fu ordinato sacerdote nel 1985, fu eletto Superiore Generale nel 1989 e fu consacrato vescovo da Mons. Moisés Carmona il 24 settembre 1991. Ha fondato il Seminario Mater Dei a Omaha e viaggia in tutto il mondo per cresimare e per ordinare, fedele al suo motto *Animam pro ovibus ponere*, “Dare la vita per le pecore”. Dall’ottobre 2026 manda generosamente sacerdoti cattolici alla nostra Cappella."
 
   - id: cmri
     label: "Religious Congregation"
@@ -165,21 +185,27 @@ summaries:
         url_es: https://cmri.org/indice-en-espanol/la-historia-de-la-cmri/
         title_vi: "Lịch sử CMRI trên cmri.org (tiếng Anh)"
         title_ja: "cmri.orgのCMRIの歴史（英語）"
+        title_it: "Storia della CMRI su cmri.org (in inglese)"
       - title: "Visit cmri.org"
         url: https://cmri.org/
         title_es: "Visite cmri.org en español"
         url_es: https://www.cmri.org/indice-en-espanol/
         title_vi: "Truy cập cmri.org (tiếng Anh)"
         title_ja: "cmri.orgを訪ねる（英語）"
+        title_it: "Visita cmri.org in italiano"
+        url_it: https://cmri.org/cmri-home/indice-testi-in-italiano/
     label_es: "Congregación religiosa"
     label_vi: "Hội dòng"
     label_ja: "修道会"
+    label_it: "Congregazione religiosa"
     title_es: "La CMRI"
     title_vi: "CMRI"
     title_ja: "CMRI"
+    title_it: "La CMRI"
     image_alt_es: "El escudo de la Congregación María Reina Inmaculada: un escudo coronado, blanco y azul, con estrellas y el monograma de María bajo una cruz"
     image_alt_vi: "Huy hiệu của Hội Dòng Đức Maria Vô Nhiễm Nữ Vương: một tấm khiên trắng và xanh có vương miện, với các ngôi sao và chữ lồng tên Đức Maria dưới thánh giá"
     image_alt_ja: "無原罪の女王マリア修道会の紋章：冠をいただいた白と青の盾に、星と、十字架の下のマリアの組み文字"
+    image_alt_it: "Lo stemma della Congregazione di Maria Immacolata Regina: uno scudo coronato, bianco e azzurro, con stelle e il monogramma di Maria sotto una croce"
     text_es: >-
       La Congregación María Reina Inmaculada (CMRI) es una congregación religiosa de sacerdotes,
       Hermanos y Hermanas, fundada en 1967 en Coeur d’Alene, Idaho, para difundir el mensaje de
@@ -189,6 +215,7 @@ summaries:
     text_vi: >-
       Hội Dòng Đức Maria Vô Nhiễm Nữ Vương (CMRI) là một hội dòng gồm các linh mục, tu sĩ nam và nữ tu, được thành lập năm 1967 tại Coeur d’Alene, Idaho, để truyền bá sứ điệp của Đức Mẹ Fatima. Các linh mục của hội dòng phục vụ hơn 120 nơi cử hành Thánh Lễ Latinh tại Hoa Kỳ và ở nước ngoài, và các nữ tu dạy học trong các trường của hội dòng, tất cả để gìn giữ Đức Tin Công Giáo như đã được giảng dạy suốt 2.000 năm.
     text_ja: "無原罪の女王マリア修道会（CMRI）は、ファチマの聖母のメッセージを広めるため、1967年にアイダホ州コーダレーンで始まった、司祭、修道士、修道女の修道会です。その司祭たちは米国内外の120を超えるラテン語聖ミサの拠点に奉仕し、修道女たちは修道会の学校で教えています。すべては、2000年にわたって教えられてきたとおりのカトリックの信仰を守るためです。"
+    text_it: "La Congregazione di Maria Immacolata Regina (CMRI) è una congregazione religiosa di sacerdoti, Fratelli e Suore, nata nel 1967 a Coeur d’Alene, nell’Idaho, per diffondere il messaggio della Madonna di Fatima. I suoi sacerdoti assistono più di 120 centri della Santa Messa in latino negli Stati Uniti e all’estero, e le sue Suore insegnano nelle sue scuole, tutto per conservare la Fede cattolica come è stata insegnata per 2.000 anni."
 
   - id: submission-to-the-magisterium
     label: "Letter to the Members · February 2026"
@@ -208,15 +235,19 @@ summaries:
         title_es: "Leer la carta (en inglés)"
         title_vi: "Đọc lá thư (tiếng Anh)"
         title_ja: "書簡を読む（英語）"
+        title_it: "Leggi la lettera (in inglese)"
     label_es: "Carta a los miembros · Febrero de 2026"
     label_vi: "Thư gửi các thành viên · Tháng 2 năm 2026"
     label_ja: "会員への書簡・2026年2月"
+    label_it: "Lettera ai membri · Febbraio 2026"
     title_es: "Sumisión al Magisterio"
     title_vi: "Vâng phục Huấn Quyền"
     title_ja: "教導権への服従"
+    title_it: "Sottomissione al Magistero"
     image_alt_es: "Primera página de la carta “Dear Concerned Souls” del 6 de febrero de 2026"
     image_alt_vi: "Trang đầu của lá thư “Dear Concerned Souls” ngày 6 tháng 2 năm 2026"
     image_alt_ja: "2026年2月6日付の書簡「Dear Concerned Souls」の最初のページ"
+    image_alt_it: "La prima pagina della lettera “Dear Concerned Souls” del 6 febbraio 2026"
     text_es: >-
       En la fiesta de la Purificación de la Santísima Virgen María, el 2 de febrero de 2026, nuestra
       Capilla no aceptó unas condiciones que la habrían obligado a rechazar el Bautismo de deseo, el
@@ -226,6 +257,7 @@ summaries:
     text_vi: >-
       Vào lễ Đức Mẹ Dâng Chúa Giêsu trong Đền Thánh, ngày 2 tháng 2 năm 2026, Nhà Nguyện chúng tôi đã từ chối những điều kiện buộc phải bác bỏ Phép Rửa bằng lòng ước muốn, Phép Rửa bằng máu và việc tiết dục định kỳ, và đã vâng phục Huấn Quyền của Giáo Hội Công Giáo, trong khiêm nhường và noi gương Đức Mẹ. Lá thư này gửi các thành viên của Nhà Nguyện giải thích lý do, và xin quý vị cầu nguyện.
     text_ja: "2026年2月2日、聖母マリアのお清めの祝日に、私たちの礼拝堂は、望みの洗礼、血の洗礼、周期的禁欲を退けることを求める条件を断り、謙遜のうちに、また聖母にならって、カトリック教会の教導権に服しました。礼拝堂の会員へのこの書簡は、その理由を説明し、皆様のお祈りをお願いするものです。"
+    text_it: "Nella festa della Purificazione della Beata Vergine Maria, il 2 febbraio 2026, la nostra Cappella non accettò condizioni che l’avrebbero obbligata a rigettare il Battesimo di desiderio, il Battesimo di sangue e la continenza periodica, e si sottomise, in umiltà e a imitazione della nostra Santissima Madre, al Magistero della Chiesa Cattolica. Questa lettera ai membri della Cappella spiega perché, e chiede le Sue preghiere."
 
   # Our Lady of Fatima (since 2026-12-17, the user's request): the five links of the ☰ menu's
   # "Our Lady of Fatima" group, gathered here as one band and taken off the menus. The picture
@@ -249,35 +281,43 @@ summaries:
         title_es: "El mensaje de Nuestra Señora en Fátima (en inglés)"
         title_vi: "Sứ điệp của Đức Mẹ tại Fatima (tiếng Anh)"
         title_ja: "ファチマの聖母のメッセージ（英語）"
+        title_it: "Il messaggio della Madonna di Fatima (in inglese)"
       - title: "The Sun Miracle and Josue 10:13"
         url: /documents/sun-miracle-10-13/
         title_es: "El Milagro del Sol y Josué 10, 13 (en inglés)"
         title_vi: "Phép Lạ Mặt Trời và Giôsuê 10, 13 (tiếng Anh)"
         title_ja: "太陽の奇跡とヨズエ書10章13節（英語）"
+        title_it: "Il Miracolo del Sole e Giosuè 10, 13 (in inglese)"
       - title: "Pope Urban VIII and Galileo"
         url: /documents/pope-urban-viii-galileo/
         title_es: "El Papa Urbano VIII y Galileo (en inglés)"
         title_vi: "Đức Giáo Hoàng Urbanô VIII và Galilêô (tiếng Anh)"
         title_ja: "教皇ウルバノ八世とガリレオ（英語）"
+        title_it: "Papa Urbano VIII e Galileo (in inglese)"
       - title: "Was the Fatima Prayer Changed?"
         url: https://christianity.stackexchange.com/questions/69083/who-changed-the-fatima-prayer
         title_es: "¿Se cambió la oración de Fátima? (en inglés)"
         title_vi: "Lời nguyện Fatima có bị thay đổi không? (tiếng Anh)"
         title_ja: "ファチマの祈りは変えられたのか（英語）"
+        title_it: "La preghiera di Fatima è stata cambiata? (in inglese)"
       - title: "2026 Fatima Conference on cmri.org"
         url: https://cmri.org/about-cmri/fatima-apostolate/annual-fatima-conference/2026-fatima-conference-lectures-and-pontifical-high-mass/
         title_es: "Conferencia de Fátima 2026 en cmri.org (en inglés)"
         title_vi: "Hội nghị Fatima 2026 trên cmri.org (tiếng Anh)"
         title_ja: "cmri.orgの2026年ファチマ会議（英語）"
+        title_it: "Convegno di Fatima 2026 su cmri.org (in inglese)"
     label_es: "Fátima, Portugal · 1917"
     label_vi: "Fatima, Bồ Đào Nha · 1917"
     label_ja: "ポルトガル、ファチマ・1917年"
+    label_it: "Fatima, Portogallo · 1917"
     title_es: "Nuestra Señora de Fátima"
     title_vi: "Đức Mẹ Fatima"
     title_ja: "ファチマの聖母"
+    title_it: "La Madonna di Fatima"
     image_alt_es: "La imagen de Nuestra Señora de Fátima entre rosas blancas ante el altar mayor de nuestra Capilla"
     image_alt_vi: "Tượng Đức Mẹ Fatima giữa hoa hồng trắng trước bàn thờ chính của Nhà Nguyện chúng tôi"
     image_alt_ja: "私たちの礼拝堂の主祭壇の前、白いバラに囲まれたファチマの聖母像"
+    image_alt_it: "La statua della Madonna di Fatima tra rose bianche davanti all’altare maggiore della nostra Cappella"
     text_es: >-
       Del 13 de mayo al 13 de octubre de 1917, Nuestra Señora se apareció seis veces en Fátima,
       Portugal, a tres pastorcitos: Lucía, Francisco y Jacinta. Pidió el Rosario diario, la
@@ -289,3 +329,4 @@ summaries:
     text_vi: >-
       Từ ngày 13 tháng 5 đến ngày 13 tháng 10 năm 1917, Đức Mẹ đã hiện ra sáu lần tại Fatima, Bồ Đào Nha, với ba trẻ chăn chiên: Lucia, Phanxicô và Giaxinta. Đức Mẹ xin lần chuỗi Mân Côi mỗi ngày, cầu nguyện và hy sinh cho các tội nhân, sửa đổi đời sống, và sùng kính Trái Tim Vô Nhiễm của Mẹ. Ngày 13 tháng 10, khoảng 70.000 người đã chứng kiến Phép Lạ Mặt Trời, nhắc nhở chúng ta về ngày mặt trời đứng yên theo lời Giôsuê, và về phán quyết của Tòa Thánh Vụ trong vụ Galilêô. CMRI được thành lập để truyền bá sứ điệp của Đức Mẹ, và hằng năm tổ chức Hội nghị Fatima.
     text_ja: "1917年5月13日から10月13日まで、聖母はポルトガルのファチマで、三人の牧童ルシア、フランシスコ、ジャシンタに六回御出現になりました。聖母は毎日のロザリオ、罪人のための祈りと犠牲、生活の改善、そして御自分の汚れなき御心への信心を求められました。10月13日には約7万人が太陽の奇跡を目撃しました。それは、ヨズエのために太陽が止まった日と、ガリレオ事件における検邪聖省の判断とを思い起こさせます。CMRIは聖母のメッセージを広めるために始められ、毎年ファチマ会議を開いています。"
+    text_it: "Dal 13 maggio al 13 ottobre 1917 la Madonna apparve sei volte a Fatima, in Portogallo, a tre pastorelli: Lucia, Francesco e Giacinta. Chiese il Rosario quotidiano, la preghiera e il sacrificio per i peccatori, l’emendamento della vita e la devozione al suo Cuore Immacolato. Il 13 ottobre circa 70.000 persone videro il Miracolo del Sole, che ci ricorda il giorno in cui il sole si fermò per Giosuè, e il giudizio del Sant’Uffizio nel caso di Galileo. La CMRI è nata per diffondere il messaggio della Madonna, e ogni anno tiene un Convegno di Fatima."

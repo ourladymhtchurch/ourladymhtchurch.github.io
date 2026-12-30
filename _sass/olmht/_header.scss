@@ -75,26 +75,37 @@
 .primary-nav__list .primary-nav__sub a:focus-visible { background: rgba(255, 255, 255, .14); }
 
 /* The language switch at the right of the header (since 2026-12-15): a pill with a link to each
-   of the site's other languages ("ES", or "ES | VI", on phones; the same width as the ☰ button
-   on the left when there is one, so the chapel's name stays centered), and the whole word
-   ("Español", "English") from 768px. */
+   of the site's other languages, four since 2026-12-30 (Italian). On phones they are two rows of
+   two short codes ("ES VI" over "JA IT"), so the chapel's name keeps its room; from 480px one
+   row; from 768px the whole words ("Español", "English"), closer together until 1280px, because
+   the centered name and wider words don't both fit there. If another language is added, look at
+   the header again at 320, 390, 768 and 1024px. */
 .lang-switch {
-  flex: none; display: inline-flex; align-items: stretch; height: 32px; margin-right: -6px;
+  flex: none; display: inline-grid; grid-template-columns: 34px 34px; margin-right: -6px;
   border: 1px solid rgba(255, 255, 255, .55); border-radius: 16px; overflow: hidden;
 }
 .lang-switch__link {
-  display: inline-flex; align-items: center; justify-content: center; min-width: 34px; padding: 0 4px;
+  display: inline-flex; align-items: center; justify-content: center; min-height: 27px; padding: 0 4px;
   color: #fff; text-decoration: none; font-size: 12px; letter-spacing: .08em; font-weight: 700;
 }
-.lang-switch__link + .lang-switch__link { border-left: 1px solid rgba(255, 255, 255, .4); }
+.lang-switch__link:nth-child(even) { border-left: 1px solid rgba(255, 255, 255, .4); }
+.lang-switch__link:nth-child(n+3) { border-top: 1px solid rgba(255, 255, 255, .4); }
 .lang-switch__link:hover, .lang-switch__link:focus-visible { background: rgba(255, 255, 255, .14); }
 .lang-switch__link:focus-visible { outline: 2px solid #fff; outline-offset: -3px; border-radius: 16px; }
 .lang-switch__long { display: none; }
+@media (min-width: 480px) {
+  .lang-switch { display: inline-flex; align-items: stretch; height: 32px; }
+  .lang-switch__link { min-width: 34px; min-height: 0; border-top: 0; }
+  .lang-switch__link:nth-child(n+2) { border-left: 1px solid rgba(255, 255, 255, .4); border-top: 0; }
+}
 @media (min-width: 768px) {
   .lang-switch { margin-right: 0; }
-  .lang-switch__link { padding: 0 14px; font-size: 13px; letter-spacing: .04em; font-weight: 400; }
+  .lang-switch__link { padding: 0 7px; font-size: 12px; letter-spacing: .02em; font-weight: 400; }
   .lang-switch__short { display: none; }
   .lang-switch__long { display: inline; }
+}
+@media (min-width: 1280px) {
+  .lang-switch__link { padding: 0 14px; font-size: 13px; letter-spacing: .04em; }
 }
 @media (min-width: 1024px) {
   .lang-switch { position: absolute; right: 24px; top: 50%; transform: translateY(-50%); }

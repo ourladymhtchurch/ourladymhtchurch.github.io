@@ -1,0 +1,86 @@
+# ---------------------------------------------------------------------------
+# The Italian menus (since 2026-12-30, the user's request "add an Italian translation to the
+# website"), for the pages under /it/: the same menus as _data/navigation.yml (primary, footer)
+# and the same rules. Keep them in step with the English menus: when a link is added or removed
+# there, do the same here. The row of links has short titles, so that it fits on one line at
+# 1024px; the ☰ menu (phones) shows an item's drawer_title where it has one, and the Resources
+# item lists the sections of _data/resources.yml (their title_it).
+# A link to a page that has an Italian version goes to the Italian page (/it/...); a link to
+# something only in English (a document, a talk, another website) keeps its English address and
+# says "(in inglese)". Bishop Pivarunas's biography and his pastoral letter on modesty are in
+# Italian on cmri.org, so these menus link those.
+# The Italian pages: /it/ (Home), /it/chi-siamo/, /it/vero-papato/,
+# /it/codice-di-abbigliamento/, /it/multimedia/, /it/risorse/, /it/contatti/, /it/donazioni/,
+# /it/registrazione-parrocchiale/, /it/calendario/. The home page's sections keep their English
+# names after # (/it/#mass-schedule).
+# ---------------------------------------------------------------------------
+primary:
+  - title: "Home"
+    url: /it/
+  - title: "Chi siamo"
+    url: /it/chi-siamo/
+  - title: "Vero Papato"
+    url: /it/vero-papato/
+    children:
+      - title: "Il Papato"
+        url: /it/vero-papato/#the-papacy
+      - title: "La Grande Apostasia"
+        url: /it/vero-papato/#the-great-apostasy
+      - title: "Verso un vero Papa"
+        url: /it/vero-papato/#toward-a-true-pope
+  - title: "Abbigliamento"
+    url: /it/codice-di-abbigliamento/
+    drawer_title: "Codice di abbigliamento"
+    children:
+      - title: "Codice di abbigliamento cattolico tradizionale"
+        url: /it/codice-di-abbigliamento/
+      - title: "Modesty in Dress: norme mariane di modestia nel vestire (in inglese)"
+        url: https://www.salvemariaregina.info/Modesty.html
+      - title: "La modestia nel vestire, lettera pastorale di S.E. Mons. Pivarunas"
+        url: https://cmri.org/cmri-home/indice-testi-in-italiano/la-modestia-nel-vestire/
+      - title: "Padre Craig sulla modestia (audio in inglese)"
+        url: https://immaculateconceptioncmri.org/wp-content/uploads/ICC%20WEBSITE%20UPLOADS%20ORGANIZED/SERMONS%20TALKS%20CONFERENCES/Sermons/Modesty%202025%20-Fr.%20Craig.mp3
+      - title: "Decency and Modesty (maggio 1956), dell’Arcivescovo Albert G. Meyer di Milwaukee (in inglese)"
+        url: https://web.archive.org/web/20240405025427/https://www.archmil.org/ArchdioceseofMilwaukee/history/MC-021-B1-F15-Decency-and-Modesty-Pastoral.pdf
+      - title: "Il Cardinale Siri sulla modestia nel vestire: l’abito maschile portato dalle donne (1960, in inglese)"
+        url: https://www.olrl.org/mens-dress-women/
+      - title: "Il sermone più sconvolgente sulla modestia? (video in polacco, con doppiaggio automatico)"
+        url: "https://www.youtube.com/watch?v=D1pvhW9ai_k&vl=en-US"
+      - title: "Donne, siate belle e modeste! (video in inglese)"
+        url: "https://www.youtube.com/watch?v=zEOdhLI7qTw"
+  - title: "Orario"
+    url: /it/#mass-schedule
+    drawer_title: "Orario della Santa Messa in latino"
+  - title: "Notizie"
+    url: /it/#chapel-news
+    drawer_title: "Notizie della Cappella"
+  - title: "Multimedia"
+    url: /it/multimedia/
+    children:
+      - title: "Sermoni in video"
+        url: /it/multimedia/#sermoni-in-video
+      - title: "Santa Messa in latino ed estratti"
+        url: /it/multimedia/#santa-messa-in-latino
+      - title: "Sermoni e conferenze scelti di Mons. Pivarunas"
+        url: /it/multimedia/#mons-pivarunas
+      - title: "Sermoni nella Cappella"
+        url: /it/multimedia/#sermoni-nella-cappella
+      - title: "Sermoni dei Santi"
+        url: /it/multimedia/#sermoni-dei-santi
+  - title: "Risorse"
+    url: /it/risorse/
+    sections: resources
+  - title: "Contatti"
+    url: /it/contatti/
+  - title: "Donazioni"
+    url: /it/donazioni/
+
+footer:
+  - title: "S.E. Mons. Mark Anthony Pivarunas, CMRI"
+    url: https://cmri.org/cmri-home/indice-testi-in-italiano/il-superiore-generale-s-e-mons-mark-a-pivarunas-cmri/
+  - title: "Congregazione di Maria Immacolata Regina – CMRI"
+    url: https://cmri.org/cmri-home/indice-testi-in-italiano/
+  - title: "Vero Papato"
+    url: /it/vero-papato/
+  - title: "Codice di abbigliamento"
+    url: /it/codice-di-abbigliamento/

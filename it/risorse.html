@@ -1,0 +1,43 @@
+---
+layout: page
+title: Risorse
+permalink: /it/risorse/
+en_url: /resources/
+description: Simboli della fede, catechismi, Sacra Scrittura, messali, preghiere, documenti papali, il messaggio di Fatima, letture spirituali e altre risorse consigliate da Our Lady of the Most Holy Trinity Chapel.
+---
+{%- comment -%}
+The Italian Resources page (since 2026-12-30): the sections of _data/resources.yml in the
+English page's order (resources.html), with their Italian twins (title_it, description_it) and
+their cards (_includes/resource-card.html shows each card's title_it, summary_it, cover_it,
+url_it, and "In inglese" or "In spagnolo" in the kind line of a card in another language).
+{%- endcomment -%}
+{%- include lang.html -%}
+<p class="narrow text text--md text--center page-intro">La biblioteca della Cappella: simboli della fede, catechismi, Sacra Scrittura, messali, preghiere, documenti papali e letture spirituali. Scelga una sezione, poi faccia clic su un titolo per aprirlo: i documenti si aprono su questo sito, i link ad altri siti in una nuova scheda. La maggior parte dei testi è in inglese ed è indicata come tale.</p>
+<div class="resource-layout">
+  <nav class="resource-nav" id="sections" aria-label="{{ t.resources_sections_label }}">
+    <p class="resource-nav__title">{{ t.resources_sections }}</p>
+    <ul class="resource-nav__list">
+      {%- for sec in site.data.resources %}
+      <li><a href="#{{ sec.id }}"><span class="resource-nav__name">{{ sec.title_it | default: sec.title }}</span><span class="resource-nav__count" aria-label="{{ sec.items.size }} {% if sec.items.size == 1 %}{{ t.item_one }}{% else %}{{ t.item_many }}{% endif %}">{{ sec.items.size }}</span></a></li>
+      {%- endfor %}
+    </ul>
+  </nav>
+  <div class="resource-sections">
+    {%- for sec in site.data.resources %}
+    <section class="resource-section" id="{{ sec.id }}" aria-labelledby="{{ sec.id }}-title">
+      {%- for old in sec.old_ids %}<span class="resource-section__anchor" id="{{ old }}"></span>{% endfor %}
+      <h2 class="doc-category__title resource-section__title" id="{{ sec.id }}-title">{{ sec.title_it | default: sec.title }}</h2>
+      {%- assign desc = sec.description_it | default: sec.description %}
+      {%- if desc %}
+      <p class="doc-category__desc resource-section__desc">{{ desc | markdownify | remove: "<p>" | remove: "</p>" | strip }}</p>
+      {%- endif %}
+      <div class="resource-grid">
+        {%- for item in sec.items %}
+        {% include resource-card.html item=item %}
+        {%- endfor %}
+      </div>
+      <p class="resource-section__back"><a href="#sections">{{ t.back_to_sections }}</a></p>
+    </section>
+    {%- endfor %}
+  </div>
+</div>

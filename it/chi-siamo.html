@@ -1,0 +1,41 @@
+---
+layout: "default"
+title: "Chi siamo"
+permalink: "/it/chi-siamo/"
+en_url: "/about/"
+description: "Chi siamo: Our Lady of the Most Holy Trinity Chapel, una cappella cattolica romana tradizionale costituita in Texas nel 1993."
+---
+{%- comment -%}
+The Italian About page (since 2026-12-30): the English About page (about.html) translated, with
+the same picture and the same summaries (_data/about.yml, shown with their Italian twins
+label_it, title_it, text_it, image_alt_it and each link's title_it by summary-band.html).
+When the English story changes, change it here too.
+{%- endcomment -%}
+<section class="section">
+  <div class="container">
+    <h1 class="section-title about-title">Chi siamo</h1>
+    <h2 class="heading-logo about-name">{{ site.title }}</h2>
+    <div class="grid grid--4-8 about-intro">
+      <img src="{{ '/assets/img/sacred-heart-roses.jpg' | relative_url }}" alt="La statua del Sacro Cuore di Gesù circondata da rose rosse e bianche davanti all’altare maggiore di Our Lady of the Most Holy Trinity Chapel">
+      <div>
+        <div class="rich text text--md text--slate">
+<p><strong>Abbiamo ricevuto il nostro atto costitutivo come Chiesa Cattolica Romana Tradizionale, con il nome legale di Our Lady of the Most Holy Trinity Church, nello Stato del Texas il 13 maggio 1993; il 7 luglio 2026, però, il Segretario di Stato del Texas ha approvato l’uso della nostra denominazione Our Lady of the Most Holy Trinity Chapel. Non facciamo parte della Chiesa del Vaticano II. Ringraziamo la divina Provvidenza di Dio perché in precedenza siamo stati sotto l’autorità di S.E. Mons. Martín Dávila Gándara, della </strong><em><strong>Sociedad Sacerdotal Trento (SST)</strong></em><strong>, fino al 20 ottobre 2026, quando egli e Padre Lamberto Melchor Moreno, SST, ci hanno comunicato di essere profondamente dispiaciuti di non poterci più assistere, a causa dei problemi di salute di diversi loro sacerdoti. Siamo molto grati di aver avuto il Ministero Sacerdotale della SST nella nostra Cappella di Corpus Christi, iniziato con la prima visita di Padre Dámaso Ruiz Loya (R.I.P.) nel giugno 2009 e proseguito più volte all’anno, con visite di circa due o tre settimane, fino al dicembre 2013, prima della sua morte, avvenuta in Messico il 21 febbraio 2014. Siamo inoltre grati di aver avuto da allora l’aiuto di altri sacerdoti della SST e quello del sacerdote a riposo Padre John Akito Nariai (R.I.P.), morto a Tokyo nel gennaio 2020. Li ricorderemo tutti nelle nostre preghiere.</strong></p>
+<p><br></p>
+<p><strong>Perciò, dopo aver pregato e cercato altri sacerdoti cattolici che ci assistessero, i nostri Rosari quotidiani e le nostre preghiere sono stati esauditi il 22 ottobre 2026, quando Sua Eccellenza Mons. Mark Anthony Pivarunas, CMRI, ha gentilmente accettato di aiutarci con sacerdoti cattolici a partire dalla grande festa di Cristo Re, il 25 ottobre, e gliene siamo profondamente grati! Deo gratias...+</strong></p>
+<p><br></p>
+<p><strong>Professiamo tutti i dogmi e le dottrine della Chiesa Cattolica, come li insegnarono i veri Papi fino alla morte di Papa Pio XII nel 1958, prima che venisse fondata la Nuova Chiesa, o Chiesa del Vaticano II. Preghiamo perché presto vi sia un vero e santo Papa, e recitiamo e incoraggiamo gli altri a recitare il Rosario quotidiano e a portare lo scapolare marrone: una veste di grazia per la salvezza delle anime nella Chiesa Cattolica di Nostro Signore Gesù Cristo, che regna per mezzo della vera devozione al Cuore Immacolato di Maria e a San Giuseppe...+</strong></p>
+<p><br></p>
+{% comment %} Ephesians 4:5 in Archbishop Antonio Martini's translation of the Vulgate (La sacra Bibbia, Passigli, 1844, p. 616, archive.org bub_gb_h8dstLcdR8UC: "Un solo Signore, una sola fede, un solo battesimo."). {% endcomment %}
+<p><strong>“Un solo Signore, una sola fede, un solo battesimo” [Efesini 4, 5]</strong></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% for item in site.data.about.summaries %}
+{%- assign odd = forloop.index0 | modulo: 2 %}
+{% if odd == 0 %}{% include summary-band.html item=item panel=true %}{% else %}{% include summary-band.html item=item reverse=true %}{% endif %}
+{% endfor %}
+
+{% include donate-band.html %}
