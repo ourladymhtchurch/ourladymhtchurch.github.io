@@ -1,0 +1,43 @@
+{%- comment -%}
+Groups of books under their own heading, at the end of Featured Content on the four home pages
+(groups: in _data/featured.yml). Since 2026-12-29: the user asked for three books under a
+"Catholic Apologetics" label there and on the Resources page. A group is a section of the
+Resources page (_data/resources.yml) shown here too: the same heading and, for each book, its
+brown cover, the line saying what it is and where it opens, its title, its sentence and a "Read
+the book" button (read_book in _data/i18n.yml). So the books are added, changed and taken off in
+resources.yml only, with their Spanish, Vietnamese and Japanese twins. For sections of links: a
+card that is a document of this site (doc:) is left out. Styles: _sass/olmht/_home.scss.
+Usage: {% include featured-groups.html %}
+{%- endcomment -%}
+{%- include lang.html -%}
+{%- assign k_summary = "summary" | append: sfx -%}
+{%- assign k_cover = "cover" | append: sfx -%}
+{%- for group in site.data.featured.groups -%}
+{%- assign group_section = site.data.resources | where: "id", group.resources | first -%}
+{%- if group_section %}
+    <h3 class="content-heading featured__group">{{ group_section[k_title] | default: group_section.title }}</h3>
+    <div class="tiles tiles--books">
+      {%- for book in group_section.items -%}
+      {%- assign b_url = book[k_url] | default: book.url -%}
+      {%- if b_url -%}
+      {%- assign b_title = book[k_title] | default: book.title -%}
+      {%- assign b_summary = book[k_summary] | default: book.summary -%}
+      {%- assign b_kind = book.kind | default: "Book" -%}
+      {%- assign b_source = b_url | split: "/" -%}
+      {%- assign b_source = book.source | default: b_source[2] | remove_first: "www." -%}
+      {%- assign b_language = nil -%}
+      {%- unless book[k_url] %}{% assign b_language = book.language | default: "English" %}{% assign b_language = t.in_language[b_language] %}{% endunless %}
+      <article class="tile">
+        <div class="tile__cover" aria-hidden="true">{% include resource-icon.html kind="Book" %}<span class="tile__cover-title">{{ book[k_cover] | default: book.cover | default: b_title }}</span></div>
+        <div class="tile__body">
+          <p class="tile__label">{{ t.kinds[b_kind] | default: b_kind }} · {{ b_source }}{% if b_language %} · {{ b_language }}{% endif %}</p>
+          <h4 class="tile__title">{{ b_title }}</h4>
+          {% if b_summary %}<p class="tile__text">{{ b_summary }}</p>{% endif %}
+          <p class="tile__actions"><a class="btn" href="{{ b_url }}" target="_blank" rel="noopener" aria-label="{{ t.read_book }}: {{ b_title | escape }}">{{ t.read_book }}</a></p>
+        </div>
+      </article>
+      {%- endif -%}
+      {%- endfor %}
+    </div>
+{% endif -%}
+{%- endfor -%}

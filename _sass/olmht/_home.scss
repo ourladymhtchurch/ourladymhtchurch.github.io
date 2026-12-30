@@ -137,3 +137,16 @@
 
 /* The Liturgical Year: a heading over a group of video cards (groups: in _data/liturgical_year.yml, since 2026-12-13) */
 .liturgical-year__group { text-align: center; margin: 48px 0 24px; }
+
+/* Featured Content: books under their own heading, each with the brown cover of its card on the
+   Resources page (groups: in _data/featured.yml, _includes/featured-groups.html, since 2026-12-29) */
+.featured__group { text-align: center; margin: 48px 0 24px; }
+@media (min-width: 768px) { .tiles--books { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.tile__cover {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+  min-height: 150px; padding: 20px; text-align: center; background: var(--brown); color: #fff;
+}
+.tile__cover-title { font-family: var(--font-logo); font-weight: 600; font-size: 30px; line-height: 1.1; text-wrap: balance; }
+/* a Japanese title breaks only where its cover_ja has a <wbr> */
+.tile__cover-title:lang(ja) { word-break: keep-all; }
+@media (min-width: 768px) { .tile__cover { min-height: 190px; } }

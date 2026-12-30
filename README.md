@@ -220,7 +220,11 @@ except in those quoted texts.
   remember the whole site should stay under about 1 GB. Add `audio:` (an MP3's Google
   Drive link, see "MP3s and PDFs on Google Drive" below) to a video card for a "Listen (MP3)" button under the video. `type: link`
   opens another page, with an optional picture and button text. Cards show two to a row
-  (`wide: true` makes one fill a row, picture or video on the left).
+  (`wide: true` makes one fill a row, picture or video on the left). After the cards, books can
+  stand under their own heading: `groups:` at the end of the file names a section of the Resources
+  page, and the home page shows that section's heading and books, each with a "Read the book"
+  button (since December 29, 2026: Catholic Apologetics, three books). Add, change or take off
+  such a book in `_data/resources.yml` only; the home page and the Resources page both follow.
 - **Media page** (`/sermons/`, "Media" in both menus; it was called the Sermons page until
   November 17, 2026, and keeps its address so old links work): edit `_data/sermons.yml`.
   The Media menu lists the page's sections in the page's order; when you add, rename or

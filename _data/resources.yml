@@ -171,6 +171,72 @@
       summary_vi: "Sách Giáo Lý của Công đồng Triđentinô bằng tiếng Tây Ban Nha."
       summary_ja: "スペイン語によるトリエント公会議の公教要理。"
 
+# Since 2026-12-29 (the user's request: "3 good traditional Catholic books", from 1958 or earlier,
+# "under a Catholic Apologetics label under Featured Content and under Resources"). The home page
+# shows this section's cards too, at the end of Featured Content (groups: in _data/featured.yml,
+# _includes/featured-groups.html): add, change or take off a book here only. These editions are in
+# the public domain in the United States (published before 1931). Checked that day in the Internet
+# Archive's scans: the title pages (Burns & Oates, third edition, 1909; John Murphy Company, no date,
+# a book of 1818; Sands & Co., third edition, imprimatur of May 16, 1911) and that each PDF opens
+# (27, 22 and 7 MB). The first and the third are also on the Apologetics shelf of the CMRI's bookstore
+# (miqcenter.com). The second took the place of Cardinal Gibbons's "The Faith of Our Fathers" the same
+# night ("Is there another book besides Gibbon's book?"): Bishop Milner (1752-1826) was Vicar Apostolic
+# of the Midland District of England; his devotion to the Holy See earned him the title of "the English
+# Athanasius" (Catholic Encyclopedia). Don't use the Archive's wherewegotbibleo00grah: it is listed as
+# 1924 but is a 1987 reprint; nor its Laux "Catholic Apologetics", which is TAN's edition of 2008.
+- id: catholic-apologetics
+  title: Catholic Apologetics
+  description: Classic books that explain and defend the Catholic Faith.
+  title_es: "Apologética católica"
+  title_vi: "Hộ giáo Công Giáo"
+  title_ja: "カトリック護教論"
+  description_es: "Libros clásicos que explican y defienden la fe católica."
+  description_vi: "Những cuốn sách kinh điển giải thích và bảo vệ Đức Tin Công Giáo."
+  description_ja: "カトリックの信仰を説明し、擁護する古典。"
+  items:
+    - title: "The Catholic Controversy"
+      url: https://archive.org/download/catholiccontrove00sain/catholiccontrove00sain.pdf
+      kind: PDF
+      cover: "The Catholic Controversy"
+      summary: "St. Francis de Sales, Doctor of the Church, answers the Calvinists on the Church, Holy Scripture, Tradition and the Pope, in Canon Mackey’s translation (third edition, 1909)."
+      title_es: "Las Controversias"
+      title_vi: "Cuộc tranh luận Công Giáo"
+      title_ja: "カトリック論争"
+      cover_es: "Las Controversias"
+      cover_vi: "Cuộc Tranh Luận Công Giáo"
+      cover_ja: "カトリック<wbr>論争"
+      summary_es: "San Francisco de Sales, Doctor de la Iglesia, responde a los calvinistas sobre la Iglesia, la Sagrada Escritura, la Tradición y el Papa, en la traducción inglesa del canónigo Mackey (tercera edición, 1909)."
+      summary_vi: "Thánh Phanxicô Salêsiô, Tiến Sĩ Hội Thánh, trả lời những người theo Calvin về Giáo Hội, Thánh Kinh, Thánh Truyền và Đức Giáo Hoàng, bản dịch tiếng Anh của Kinh sĩ Mackey (ấn bản thứ ba, năm 1909)."
+      summary_ja: "教会博士の聖フランシスコ・サレジオが、教会、聖書、聖伝、教皇についてカルヴァン派に答えた書。マッキー参事会員の英訳（第3版、1909年刊）。"
+    - title: "The End of Religious Controversy"
+      url: https://archive.org/download/a592890400milnuoft/a592890400milnuoft.pdf
+      kind: PDF
+      cover: "The End of Religious Controversy"
+      summary: "Bishop John Milner, called “the English Athanasius,” shows the marks of the true Church to a society of Protestants and answers their objections, in friendly letters (first published in 1818)."
+      title_es: "El fin de la controversia religiosa"
+      title_vi: "Chấm dứt cuộc tranh luận tôn giáo"
+      title_ja: "宗教論争の終結"
+      cover_es: "El Fin de la Controversia Religiosa"
+      cover_vi: "Chấm Dứt Cuộc Tranh Luận Tôn Giáo"
+      cover_ja: "宗教論争の<wbr>終結"
+      summary_es: "El Obispo John Milner, llamado “el Atanasio inglés”, muestra a una sociedad de protestantes las notas de la verdadera Iglesia y responde a sus objeciones, en cartas amistosas (publicado por primera vez en 1818)."
+      summary_vi: "Đức Cha John Milner, được gọi là “Athanasiô của nước Anh”, chỉ cho một nhóm người Tin Lành thấy những đặc tính của Giáo Hội thật và trả lời những vấn nạn của họ, qua các bức thư thân tình (xuất bản lần đầu năm 1818)."
+      summary_ja: "「英国のアタナシオ」と呼ばれたジョン・ミルナー司教が、プロテスタントの人々にまことの教会のしるしを示し、その反論に答えた友好的な書簡集（初版1818年）。"
+    - title: "Where We Got the Bible"
+      url: https://archive.org/download/wherewegotbibleo0000unse_q8q8/wherewegotbibleo0000unse_q8q8.pdf
+      kind: PDF
+      cover: "Where We Got the Bible"
+      summary: "Fr. Henry G. Graham, a convert from the Church of Scotland and later a bishop, on our debt to the Catholic Church for the Holy Bible (first published in 1911)."
+      title_es: "De dónde recibimos la Biblia"
+      title_vi: "Chúng ta nhận được Thánh Kinh từ đâu"
+      title_ja: "聖書はどこから来たのか"
+      cover_es: "De Dónde Recibimos la Biblia"
+      cover_vi: "Chúng Ta Nhận Được Thánh Kinh Từ Đâu"
+      cover_ja: "聖書はどこから<wbr>来たのか"
+      summary_es: "El P. Henry G. Graham, converso de la Iglesia de Escocia y más tarde obispo, sobre lo que debemos a la Iglesia católica por la Sagrada Biblia (publicado por primera vez en 1911)."
+      summary_vi: "Cha Henry G. Graham, người trở lại đạo từ Giáo Hội Scotland và về sau làm giám mục, viết về món nợ của chúng ta đối với Giáo Hội Công Giáo vì bộ Thánh Kinh (xuất bản lần đầu năm 1911)."
+      summary_ja: "スコットランド国教会から改宗し、後に司教となったヘンリー・G・グラハム神父が、聖書について私たちがカトリック教会に負っているものを説いた書（初版1911年）。"
+
 - id: holy-scripture
   title: Holy Scripture
   description: The Douay-Rheims Bible and Father Haydock's commentary.

@@ -40,6 +40,11 @@
 # A + in a word of the title ("Chris+mas") is drawn as a small cross, as in the line in italics
 # (motto: in _data/schedule.yml).
 #
+# groups: (at the end of this file, since 2026-12-29) puts books under their own heading after the
+# cards. Each group is a section of the Resources page: resources: its id in _data/resources.yml,
+# where its heading and its books are, with their translations. So add, change or take off a book
+# there; take the group's line off here to hide it on the home pages only.
+#
 # On the site, always write "Holy Latin Mass", not "Mass" (see README.md).
 #
 # The Spanish home page (/es/, since 2026-12-15) shows the same cards. A card can have Spanish
@@ -221,3 +226,7 @@ items:
     image: /assets/img/fatima.jpg
     image_alt: "The chapel's mural of Our Lady holding the Rosary and the Brown Scapular, crowned by the Most Holy Trinity"
     button: "Watch the recordings"
+
+# Books under their own heading, after the cards (see groups: at the top of this file).
+groups:
+  - resources: catholic-apologetics
