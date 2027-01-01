@@ -201,21 +201,6 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
-  - date: "Friday, January 1, 2027"
-    also_next: true
-    highlight: "Holy Day of Obligation"
-    time: "8:00 AM"
-    feast: "Circumcision of Our Lord"
-    feast_es: "Circuncisión de Nuestro Señor"
-    feast_vi: "Lễ Chúa Chịu Cắt Bì"
-    feast_ja: "主の御割礼"
-    feast_it: "Circoncisione di Nostro Signore"
-    celebrant: "Rev. Father Adam Joseph Craig, CMRI"
-    note: "After the Holy Latin Mass: Adoration and Benediction of the Most Blessed Sacrament."
-    note_es: "Después de la Santa Misa en latín: Adoración y Bendición con el Santísimo Sacramento."
-    note_vi: "Sau Thánh Lễ Latinh: Chầu và Phép Lành Mình Thánh Chúa."
-    note_ja: "ラテン語聖ミサの後：聖体礼拝と聖体降福式。"
-    note_it: "Dopo la Santa Messa in latino: Adorazione e Benedizione del Santissimo Sacramento."
   - date: "Saturday, January 2, 2027"
     time: "8:00 AM"
     feast: "Blessed Virgin Mary on Saturday (St. Gaspar del Bufalo, C)"
