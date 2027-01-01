@@ -107,6 +107,21 @@ mass_videos:
 home_videos: []
 
 videos:
+  - title: "Faithfulness to God’s Law Including the Little Things"
+    by: "Rev. Father Adam Joseph Craig, CMRI"
+    text: "Friday, January 1, 2027, the Circumcision of Our Lord, at Our Lady of the Most Holy Trinity Chapel."
+    title_es: "Fidelidad a la ley de Dios, incluso en las cosas pequeñas"
+    title_vi: "Trung thành với luật Chúa, kể cả trong những việc nhỏ"
+    title_ja: "小さなことに至るまで、天主の掟に忠実であること"
+    title_it: "Fedeltà alla legge di Dio, anche nelle piccole cose"
+    text_es: "Viernes 1 de enero de 2027, Circuncisión de Nuestro Señor, en Our Lady of the Most Holy Trinity Chapel."
+    text_vi: "Thứ Sáu, ngày 1 tháng 1 năm 2027, Lễ Chúa Chịu Cắt Bì, tại Our Lady of the Most Holy Trinity Chapel."
+    text_ja: "2027年1月1日（金）、主の御割礼の祝日、Our Lady of the Most Holy Trinity Chapel にて。"
+    text_it: "Venerdì 1° gennaio 2027, Circoncisione di Nostro Signore, presso Our Lady of the Most Holy Trinity Chapel."
+    # The title is the user's (2027-01-01). On the chapel's YouTube channel since 2027-01-01; the
+    # video opens with Father reading the Gospel, and zooms in where he emphasizes a point.
+    youtube: T9QBe2Qm_eg
+
   - title: "Daily Resolve to Feed Your Soul: Take and Read"
     by: "Rev. Father Mary Brendan Hughes, CMRI"
     text: "Sunday, December 27, 2026, the Feast of St. John, Apostle and Evangelist, at Our Lady of the Most Holy Trinity Chapel."
