@@ -122,6 +122,7 @@ videos:
     # (the first upload, "Faithfulness to God's Law Including the Little Things", was T9QBe2Qm_eg).
     # The video opens with Father reading the Gospel, and zooms in where he emphasizes a point.
     youtube: WwslnOhdbOk
+    audio: https://drive.google.com/file/d/17U4aTx8JeLTh0djEb7fRbbE28YYBSWZu/view
 
   - title: "Daily Resolve to Feed Your Soul: Take and Read"
     by: "Rev. Father Mary Brendan Hughes, CMRI"
@@ -467,6 +468,19 @@ groups:
     description_ja: "Our Lady of the Most Holy Trinity Chapel で行われた説教の録音。新しいものから順に並んでいます。動画にも撮られた説教は「動画の説教」にあります。"
     description_it: "Registrazioni audio dei sermoni predicati presso Our Lady of the Most Holy Trinity Chapel, in inglese, dal più recente al meno recente. I sermoni che sono stati anche filmati si trovano in Sermoni in video."
     sermons:
+      - title: "In 2027, obey God’s Law and be faithful to the “little” things to get to Heaven"
+        by: "Father Adam Joseph Craig, CMRI"
+        text: "Friday, January 1, 2027, the Circumcision of Our Lord."
+        title_es: "En 2027, obedece la Ley de Dios y sé fiel en las cosas «pequeñas» para llegar al Cielo"
+        title_vi: "Năm 2027, hãy vâng giữ Luật Chúa và trung thành trong những việc “nhỏ” để được lên Thiên Đàng"
+        title_ja: "2027年、天国に至るために、天主の掟に従い、「小さな」ことに忠実でありなさい"
+        title_it: "Nel 2027, obbedisci alla Legge di Dio e sii fedele nelle «piccole» cose per arrivare in Cielo"
+        text_es: "Viernes 1 de enero de 2027, Circuncisión de Nuestro Señor."
+        text_vi: "Thứ Sáu, ngày 1 tháng 1 năm 2027, Lễ Chúa Chịu Cắt Bì."
+        text_ja: "2027年1月1日（金）、主の御割礼の祝日。"
+        text_it: "Venerdì 1° gennaio 2027, Circoncisione di Nostro Signore."
+        url: https://drive.google.com/file/d/17U4aTx8JeLTh0djEb7fRbbE28YYBSWZu/view
+
       - title: "Daily Resolve to Feed Your Soul: Take and Read"
         by: "Father Mary Brendan Hughes, CMRI"
         text: "Sunday, December 27, 2026, the Feast of St. John, Apostle and Evangelist."
