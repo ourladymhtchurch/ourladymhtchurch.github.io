@@ -202,23 +202,7 @@ priests:
     phone: "(509) 714-8366"
 
 masses:
-  - date: "Saturday, January 2, 2027"
-    time: "8:00 AM"
-    feast: "Blessed Virgin Mary on Saturday (St. Gaspar del Bufalo, C)"
-    feast_es: "Santísima Virgen María en sábado (San Gaspar del Búfalo, Confesor)"
-    feast_vi: "Đức Mẹ ngày thứ Bảy (Thánh Gaspar del Bufalo, Hiển tu)"
-    feast_ja: "土曜日の聖母（証聖者聖ガスパル・デル・ブファロ）"
-    feast_it: "Santa Maria in sabato (San Gaspare del Bufalo, Confessore)"
-    devotion:
-      title: "First Saturday Immaculate Heart of Mary Devotion"
-      title_es: "Devoción de los primeros sábados al Inmaculado Corazón de María"
-      title_vi: "Việc sùng kính Trái Tim Vô Nhiễm Đức Mẹ ngày Thứ Bảy Đầu Tháng"
-      title_ja: "初土曜日の聖母の汚れなき御心への信心"
-      title_it: "Devozione dei primi sabati al Cuore Immacolato di Maria"
-      url: "/documents/our-ladys-fatima-message/#first-saturday-devotion"
-    celebrant: "Rev. Father Adam Joseph Craig, CMRI"
   - date: "Sunday, January 3, 2027"
-    also_next: true
     time: "8:00 AM"
     feast: "Holy Name of Jesus (St. Genevieve, V)"
     feast_es: "Santísimo Nombre de Jesús (Santa Genoveva, Virgen)"
